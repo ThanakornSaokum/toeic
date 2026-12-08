@@ -1,0 +1,525 @@
+# Test 2 — Part 7 ข้อ 176–200
+
+GROUP 176-180 | Brochure and e-mail
+@passage
+## Brochure
+### ALPHA LANDSCAPING SERVICES
+www.alpha-landscaping.net
+
+Alpha Landscaping Services can help you make the most of your outdoor space as well as add value to your property. Make a great outdoor space your family can enjoy or update the appearance of your commercial site. Our services are outlined below. All of our staff members must pass a rigorous safety course, much stricter than the industry standards, so you can be confident about working with us. Contact us at info@alpha-landscaping.net for a price quote.
+
+**MAINTENANCE**
+We can keep your garden looking its best with regular visits throughout the entire year. This includes mowing, trimming bushes and trees, and weeding. We are busiest from April to September, so book ahead to avoid disappointment. You can select from weekly, bi-weekly, or monthly visits.
+
+**DESIGN**
+Let one of our landscape artists design the garden of your dreams, no matter what your budget is. We'll keep adjusting the plan until it's just right. From lights and fountains to simple flower beds, we can make it happen. No garden is too big or too small for us to handle.
+
+**RESET**
+Book a one-time visit to tackle a neglected garden and get it back into shape for you to care for easily. If your outdoor space is getting out of control, we can help you return it to its original condition.
+
+**RENTAL**
+Unlike other businesses, we allow customers to rent our garden equipment without having one of our employees hired to use it. That means you can do the work yourself and save money. Each piece of machinery comes with a clear user manual.
+---
+## E-mail
+**To:** info@alpha-landscaping.net
+**From:** loriroth@thehomeinbox.com
+**Date:** April 19
+**Subject:** Services
+
+To Whom It May Concern:
+
+I've recently purchased a home in the Longmont neighborhood. Although I really enjoy gardening, this garden is too much for me to deal with initially. It hasn't had any care in several years, so I'd like to have your crew visit once to help get everything in order. I already have the standard tools and equipment that you would need. The sooner you can visit, the better. My colleague at Seltice Enterprises, Alex Brooks, used your services at his home and recommended you highly.
+
+Sincerely,
+Lori Roth
+@end
+Q 176
+S: In the brochure, the word "update" in paragraph 1, line 2, is closest in meaning to
+A: modernize
+B: inform
+C: highlight
+D: invest
+EV: update the appearance of your commercial site
+WHY: update the appearance = ปรับรูปลักษณ์ให้ทันสมัย → modernize
+XB: inform = แจ้งข้อมูล (update someone = แจ้งความคืบหน้า) ไม่ใช่ความหมายนี้
+XC: highlight = เน้น
+XD: invest = ลงทุน
+GT: Synonym in context — update
+GR: update มีสองความหมายหลัก: (1) ทำให้ทันสมัย update the design → modernize (2) แจ้งข้อมูลล่าสุด update me on… → inform
+ดูกรรม: the appearance (สิ่งของ) → ความหมาย (1)
+GE: The hotel modernized its lobby last year.
+GE: Please update me on the project's progress.
+VOC: appearance = รูปลักษณ์
+
+Q 177
+S: What is NOT indicated about Alpha Landscaping Services?
+A: It operates year-round.
+B: It works on gardens of any size.
+C: It is committed to safety.
+D: It is a family-owned business.
+EV: Make a great outdoor space your family can enjoy
+WHY: คำว่า family ในโบรชัวร์หมายถึงครอบครัวของลูกค้า ไม่ได้บอกว่าบริษัทเป็นธุรกิจครอบครัว → D ไม่ได้ถูกระบุ
+XA: ระบุไว้ — regular visits throughout the entire year
+XB: ระบุไว้ — No garden is too big or too small for us
+XC: ระบุไว้ — rigorous safety course, much stricter than the industry standards
+VOC: rigorous = เข้มงวด; year-round = ตลอดปี
+
+Q 178
+S: According to the brochure, what is unique about the equipment in the Rental service?
+A: It can be delivered for no additional fee.
+B: It does not require a company employee to use it.
+C: It is discounted for longer rental periods.
+D: It includes a training session on how to operate it.
+EV: Unlike other businesses, we allow customers to rent our garden equipment without having one of our employees hired to use it.
+WHY: “ต่างจากธุรกิจอื่น” (unique) = เช่าอุปกรณ์ได้โดยไม่ต้องจ้างพนักงานมาใช้งาน
+XA: ไม่ได้พูดถึงการจัดส่งฟรี
+XC: ไม่มีส่วนลดเช่านาน
+XD: มีคู่มือ ไม่ใช่การอบรม
+VOC: unlike = ไม่เหมือน; machinery = เครื่องจักร
+
+Q 179
+S: What service will Ms. Roth probably use?
+A: Maintenance
+B: Reset
+C: Design
+D: Rental
+EV: It hasn't had any care in several years, so I'd like to have your crew visit once to help get everything in order. I already have the standard tools and equipment
+WHY: สวนไม่ได้ดูแลมาหลายปี ต้องการให้มา “ครั้งเดียว” จัดการให้เรียบร้อย ตรงกับบริการ Reset (one-time visit to tackle a neglected garden)
+XA: Maintenance เป็นการมาเป็นประจำ แต่เธอต้องการครั้งเดียว
+XC: เธอไม่ได้ต้องการออกแบบสวนใหม่
+XD: เธอมีเครื่องมือแล้ว ไม่ต้องเช่า
+VOC: neglected = ถูกปล่อยปละละเลย; get … in order = จัดให้เรียบร้อย
+
+Q 180
+S: What is suggested about Mr. Brooks?
+A: He currently lives in the Longmont neighborhood.
+B: He is the former owner of Ms. Roth's property.
+C: He is satisfied with Alpha Landscaping Services' work.
+D: He used to work as a professional gardener.
+EV: Alex Brooks, used your services at his home and recommended you highly.
+WHY: เขาเคยใช้บริการและแนะนำอย่างมาก → พึงพอใจกับผลงาน
+XA: ไม่ได้บอกว่าเขาอยู่ย่าน Longmont
+XB: ไม่ได้บอกว่าเป็นเจ้าของบ้านเดิม
+XD: เขาทำงานที่ Seltice Enterprises ไม่ใช่คนสวน
+VOC: highly recommend = แนะนำอย่างยิ่ง
+
+GROUP 181-185 | Article and letter
+@passage
+## Article — Medical World Magazine, July Issue
+### Creating a Calming Waiting Room
+Attending a medical appointment provokes anxiety in many people. Follow the tips below to combat this issue by creating a relaxing space for your patients. This can foster a positive mindset in patients, easing built-up tension and making the appointment go more smoothly.
+
+**Color Choices and Wall Décor**
+• Use shades of blue or green to create a calming atmosphere.
+• Decorate the walls with paintings in complementary colors, especially those with nature scenes.
+• Restrict posters with medical information to those that are absolutely necessary.
+
+**Layout and Furniture**
+• Make sure the chairs and sofas have a soft covering to create a cozy and home-like feeling.
+• Taller chairs are easy to get in and out of, which is useful for people with mobility issues.
+• Use modular seating that can be moved into different configurations, as some people may visit alone and want privacy while others may come with family members and want to sit together.
+
+**Sounds**
+• Background music or nature sounds should be played at a low volume.
+• Thick curtains can help to absorb sound and reduce echoes in a room.
+
+Valued readers, we hope you have found these tips helpful. What would you like to learn about in future issues?
+---
+## Letter to the Editor — Medical World Magazine
+I would like to offer a correction to some information you provided about creating calming waiting rooms. While it is important for the furniture in a waiting room to be inviting and comfortable, this goal must not take precedence over health and safety considerations. Upholstery that is soft and cloth-like can absorb fluids into the underlying cushion, making it difficult to disinfect.
+
+A better option is furniture that is covered in vinyl. It is robust, lasting over ten years with heavy use, and can be wiped down quickly and easily to remove dirt and germs. The stylish and practical furniture made by my company, Free-Form Inc., uses vinyl with an antimicrobial surface, effectively reducing the spread of disease in medical settings.
+
+Dominic McAlister
+@end
+Q 181
+S: What is NOT a suggestion made in the article?
+A: Keeping audio levels low
+B: Improving mobility through chairs with wheels
+C: Minimizing the use of medical posters
+D: Including colors that have a relaxing effect
+EV: Taller chairs are easy to get in and out of, which is useful for people with mobility issues.
+WHY: บทความแนะนำ “เก้าอี้สูง” สำหรับคนที่เคลื่อนไหวลำบาก ไม่ได้แนะนำเก้าอี้มีล้อ → B ไม่ใช่คำแนะนำในบทความ (กับดักคำ mobility)
+XA: มีคำแนะนำ — played at a low volume
+XC: มีคำแนะนำ — Restrict posters with medical information
+XD: มีคำแนะนำ — shades of blue or green to create a calming atmosphere
+VOC: mobility = การเคลื่อนไหว; restrict = จำกัด
+
+Q 182
+S: Why is movable furniture mentioned?
+A: Because more empty floor space may be needed on some days
+B: Because the floor under the furniture should be cleaned daily
+C: Because changing the layout periodically gives a fresh appearance
+D: Because visitors may be in groups of different sizes
+EV: some people may visit alone and want privacy while others may come with family members and want to sit together
+WHY: ที่นั่งเคลื่อนย้ายได้เพราะบางคนมาคนเดียว บางคนมากับครอบครัว = กลุ่มผู้มาเยือนมีขนาดต่างกัน
+XA: ไม่ได้พูดถึงพื้นที่ว่าง
+XB: ไม่ได้พูดถึงการทำความสะอาดพื้น
+XC: ไม่ได้บอกให้เปลี่ยนเพื่อความสดใหม่
+VOC: modular = แยกส่วนประกอบได้; configuration = การจัดวางรูปแบบ
+
+Q 183
+S: What is indicated about Medical World Magazine?
+A: It is provided to hospitals at no charge.
+B: Its editors want topic suggestions from readers.
+C: It sells some of the products mentioned in its publications.
+D: Its owner is seeking new freelance writers.
+EV: What would you like to learn about in future issues?
+WHY: ท้ายบทความถามผู้อ่านว่าอยากเรียนรู้เรื่องอะไรในฉบับต่อไป = บรรณาธิการต้องการหัวข้อจากผู้อ่าน
+XA: ไม่ได้บอกว่าแจกฟรี
+XC: ไม่ได้ขายสินค้า (ผู้ขายคือ Free-Form ของผู้เขียนจดหมาย)
+XD: ไม่ได้รับสมัครนักเขียน
+VOC: issue = ฉบับ
+
+Q 184
+S: What is most likely true about Mr. McAlister?
+A: He previously worked at a medical clinic.
+B: He read the July edition of Medical World Magazine.
+C: He invented a new kind of textile.
+D: He spends a lot of time in waiting rooms.
+EV: I would like to offer a correction to some information you provided about creating calming waiting rooms.
+WHY: เขาเขียนแก้ข้อมูลเรื่องห้องรอที่สงบ ซึ่งอยู่ในฉบับเดือนกรกฎาคม → เขาได้อ่านฉบับนั้น (เชื่อมสองเอกสาร)
+XA: ไม่ได้บอกว่าเคยทำงานที่คลินิก
+XC: บริษัทเขาใช้ไวนิล แต่ไม่ได้บอกว่าเขาประดิษฐ์ผ้าใหม่
+XD: ไม่มีข้อมูล
+VOC: correction = การแก้ไข; edition = ฉบับ
+
+Q 185
+S: What is suggested about products from Free-Form Inc.?
+A: They can be delivered quickly.
+B: They are made from recycled materials.
+C: They come with a ten-year warranty.
+D: They are easy to clean.
+EV: furniture that is covered in vinyl ... can be wiped down quickly and easily to remove dirt and germs. The stylish and practical furniture made by my company, Free-Form Inc., uses vinyl
+WHY: เฟอร์นิเจอร์หุ้มไวนิลเช็ดทำความสะอาดได้ง่ายและเร็ว และ Free-Form ใช้ไวนิล → ทำความสะอาดง่าย
+XA: “quickly” ใช้กับการเช็ด ไม่ใช่การจัดส่ง
+XB: ไม่ได้พูดถึงวัสดุรีไซเคิล
+XC: ใช้งานได้นานกว่า 10 ปี ไม่ได้หมายถึงการรับประกัน 10 ปี (กับดัก)
+VOC: upholstery = วัสดุหุ้มเบาะ; antimicrobial = ต้านจุลชีพ; disinfect = ฆ่าเชื้อ
+
+GROUP 186-190 | E-mails and article
+@passage
+## E-mail 1
+**To:** Chloe Willis
+**From:** Steven Emery
+**Date:** August 19
+**Subject:** Wonder Luggage
+
+Dear Ms. Willis,
+
+It was a pleasure meeting you when I stopped in earlier today. As we discussed, I am looking for a new location for my luggage store. We are currently operating from a small retail unit in the Sandway Mall, but I would like to move to a larger space in its own building. A spacious display area is required, and on-site parking for customers would be a bonus. The maximum I prefer to spend on rent per month is $5,500.
+
+I would like to have the business open at the new location by November 20, as that would allow our store to participate in the launch of Mizara's new Eco-Max luggage line. Please let me know if you find anything that would suit my needs. I am available any day next week to view possible sites.
+
+Warmest regards,
+Steven Emery
+Owner, Wonder Luggage
+---
+## E-mail 2
+**To:** Steven Emery
+**From:** Chloe Willis
+**Date:** August 20
+**Subject:** Re: Wonder Luggage
+
+Dear Mr. Emery,
+
+I have done some research on retail units that would be appropriate for your business. Please see the list below and let me know if there are any that you would like to visit in person.
+
+1. **Address:** 1258 Tolliver Street — Square Footage: 7,512 / Monthly Rent: $5,500
+Notes: This unit was previously owned by a clothing store, and the display area has been recently renovated.
+2. **Address:** 908 Braxton Avenue — Square Footage: 8,940 / Monthly Rent: $5,000
+Notes: The building owner requires the rental of the adjoining parking lot in a separate lease at $450 per month.
+3. **Address:** 446 Cabell Street — Square Footage: 9,650 / Monthly Rent: $6,000
+Notes: The foot traffic in this area is very high. There is a public parking area across the street.
+
+Sincerely,
+Chloe Willis
+487-555-0149
+---
+## Article
+### Wonder Luggage Finds New Home
+*by Katheryn Clark*
+
+STRAFFORD (November 10)—Wonder Luggage—an independently owned business selling a range of suitcases, roller bags, carry-on luggage, and more—held its grand re-opening yesterday at its new location. Previously operating from the Sandway Mall, the store has found a new home at 908 Braxton Avenue. It is open daily from 9 A.M. to 8 P.M.
+
+Most of the staff members remain the same, and they can advise customers on what sort of bag to purchase. Owner Steven Emery says that he is excited about the new location and that the store will continue to sell high-quality luggage that can endure rough handling.
+
+Shoppers will love not only the products but also the atmosphere, as the new location has large windows, so it isn't as dark as the mall unit. If you are looking for a long-lasting bag and excellent customer service, I highly recommend stopping by Wonder Luggage.
+@end
+Q 186
+S: Where most likely does Ms. Willis work?
+A: At a luggage store
+B: At a manufacturing facility
+C: At a financial institution
+D: At a real estate firm
+EV: I have done some research on retail units that would be appropriate for your business. Please see the list below
+WHY: เธอหาพื้นที่ค้าปลีกให้เช่าพร้อมราคาค่าเช่าและนัดดูสถานที่ = บริษัทอสังหาริมทรัพย์
+XA: Mr. Emery เป็นเจ้าของร้านกระเป๋า ไม่ใช่เธอ
+XB: ไม่ใช่โรงงาน
+XC: ไม่ใช่สถาบันการเงิน
+VOC: retail unit = พื้นที่ร้านค้าปลีก
+
+Q 187
+S: What is indicated about Wonder Luggage?
+A: It pays a monthly rental fee of six thousand dollars.
+B: It has a one-year lease at its new site.
+C: It is the largest luggage store in the area.
+D: It reopened in time for a product launch.
+EV: open at the new location by November 20, as that would allow our store to participate in the launch of Mizara's new Eco-Max luggage line ... (November 10)—Wonder Luggage ... held its grand re-opening yesterday
+WHY: ต้องการเปิดก่อน 20 พ.ย. เพื่อร่วมการเปิดตัวสินค้า Eco-Max และเปิดจริงวันที่ 9 พ.ย. (เมื่อวานของวันที่ 10) → ทันการเปิดตัวสินค้า
+XA: ย้ายไป 908 Braxton ค่าเช่า $5,000 ไม่ใช่ $6,000
+XB: ไม่ได้บอกระยะสัญญา
+XC: ไม่ได้บอกว่าใหญ่ที่สุด
+VOC: in time for = ทันเวลาสำหรับ
+
+Q 188
+S: What is suggested about Mr. Emery?
+A: He is also renting a parking area.
+B: He plans to open another branch.
+C: He did not renovate a display area.
+D: He is benefitting from heavy foot traffic.
+EV: 908 Braxton Avenue ... The building owner requires the rental of the adjoining parking lot in a separate lease at $450 per month.
+WHY: ร้านย้ายไป 908 Braxton Avenue ซึ่งเจ้าของอาคารบังคับให้เช่าลานจอดรถด้วย → เขาเช่าที่จอดรถเพิ่ม (เชื่อม e-mail 2 กับบทความ)
+XB: ย้ายร้าน ไม่ได้เปิดสาขาใหม่
+XC: ไม่มีข้อมูลว่าปรับปรุงพื้นที่จัดแสดงหรือไม่ (ที่ปรับปรุงแล้วคือ Tolliver Street)
+XD: คนพลุกพล่านคือ Cabell Street ซึ่งเขาไม่ได้เลือก
+VOC: adjoining = ติดกัน; separate lease = สัญญาเช่าแยก
+
+Q 189
+S: In the article, the word "endure" in paragraph 2, line 5, is closest in meaning to
+A: withstand
+B: meet
+C: permit
+D: continue
+EV: high-quality luggage that can endure rough handling
+WHY: กระเป๋าที่ “ทนทาน” ต่อการใช้งานหนัก → endure = withstand (ทนต่อ)
+XB: meet = พบ/ตรงตาม
+XC: permit = อนุญาต
+XD: continue = ดำเนินต่อ (endure บางครั้งแปลว่าคงอยู่ แต่ในบริบทนี้มีกรรม rough handling จึงแปลว่าทนต่อ)
+GT: Synonym in context — endure
+GR: endure + กรรม (ความยากลำบาก/แรงกระทำ) = ทนต่อ → withstand, bear
+endure (ไม่มีกรรม) = คงอยู่ยาวนาน → last
+GE: These boots can withstand extreme cold.
+GE: The bridge was designed to endure strong winds.
+VOC: rough handling = การใช้งาน/ขนย้ายอย่างรุนแรง
+
+Q 190
+S: How is the new store different from the old store?
+A: It has a more convenient location.
+B: It has a brighter interior.
+C: It has longer opening hours.
+D: It has a larger display space.
+EV: the new location has large windows, so it isn't as dark as the mall unit
+WHY: ร้านใหม่มีหน้าต่างใหญ่ จึงไม่มืดเหมือนร้านในห้าง = ภายในสว่างกว่า
+XA: ไม่ได้บอกว่าทำเลสะดวกกว่า
+XC: บอกเวลาเปิด 9–20 น. แต่ไม่ได้เปรียบเทียบกับร้านเก่า
+XD: ร้านใหม่ใหญ่กว่าจริงตามอีเมล แต่บทความไม่ได้ระบุเรื่องพื้นที่จัดแสดง — ความแตกต่างที่ระบุชัดคือความสว่าง
+VOC: interior = ภายใน
+
+GROUP 191-195 | Announcement, Web page, and receipt
+@passage
+## Announcement
+### Foundation of Canadian Artists
+The Foundation of Canadian Artists (FCA) is delighted to announce filmmaker Sunder Chadda as the winner of this year's FCA Achievement Award. You are invited to attend a banquet celebrating Mr. Chadda's work on Friday, 19 July, at 6:30 P.M., at the Irving Hotel in Toronto.
+
+Mr. Chadda's documentaries have entertained and educated audiences for the past decade. The award-winning documentary *Flight* follows the migration of Canadian geese, with footage gathered near Mr. Chadda's hometown of Edmonton all the way to Santa Fe, New Mexico in the U.S. *Pushed Out* explores the effect of urbanization on the habitats of wolves. Mr. Chadda said that he made this film to emphasize how tough it is for these creatures to adapt to changes in their environment. *Two Little Cubs* centers on a polar bear raising her cubs. The film includes an interview with Helen Ortiz, a professor at Damon University.
+
+Tickets for the event can be purchased online at www.fcartists.ca/events on or before 16 July. Admission includes a four-course dinner followed by entertainment featuring Josefina Adams. We have negotiated a special price on rooms at Irving Hotel for attendees (whether members or non-members) who plan to stay overnight in Toronto. In addition, those who sign up for the FCA newsletter can get a voucher for a free breakfast at the hotel.
+---
+## Web page — www.irvinghotel.ca
+### Special Rate for Event Attendees: FCA Achievement Award Ceremony
+Reserve a room at the Irving Hotel for the FCA Achievement Award Ceremony that will be held on July 19. Attendees to this event who stay for two nights or more can get 30% off the rate for any of our rooms! This gives you plenty of time to enjoy the event, which includes an after-dinner performance from a live band, and to spend some extra time in the beautiful city of Toronto. Our standard checkout time is 11 A.M., and guests can get an extended checkout time of noon for an additional $8.99. This fee is waived for members of the Irving Rewards Program. Make your booking no later than July 6 to take advantage of this offer.
+---
+## Receipt
+### Irving Hotel, Toronto — Customer Receipt
+| Item | Detail |
+|---|---|
+| Date | 22 July |
+| Guest Name | Raymond Frazer |
+| Payment | Credit Card XXXX-XXXX-XXXX-8509 |
+| Room / Type | 327 / Deluxe |
+| Check-in | 19 July, 2:43 P.M. |
+| Check-out | 22 July, 11:55 A.M. |
+| Room Fee | $220.00 × 3 = $660.00 |
+| Extended checkout | $0.00 |
+| Discount | 30% (FCA) −$198.00 |
+| **TOTAL** | **$462.00** |
+
+Thank you for your patronage!
+@end
+Q 191
+S: What do all of Mr. Chadda's listed films have in common?
+A: They were filmed only in Canada.
+B: They have a wildlife theme.
+C: They received funding from the FCA.
+D: They feature interviews with professors.
+EV: Flight follows the migration of Canadian geese ... Pushed Out explores the effect of urbanization on the habitats of wolves ... Two Little Cubs centers on a polar bear
+WHY: ห่าน หมาป่า หมีขั้วโลก — ทั้งสามเรื่องเกี่ยวกับสัตว์ป่า
+XA: Flight ถ่ายถึงซานตาเฟในสหรัฐฯ
+XC: ไม่ได้บอกว่าได้รับทุนจาก FCA
+XD: มีสัมภาษณ์ศาสตราจารย์เฉพาะ Two Little Cubs
+VOC: migration = การอพยพ; urbanization = การขยายตัวของเมือง
+
+Q 192
+S: In the announcement, the word "tough" in paragraph 2, line 6, is closest in meaning to
+A: powerful
+B: stern
+C: challenging
+D: determined
+EV: to emphasize how tough it is for these creatures to adapt to changes in their environment
+WHY: how tough it is to adapt = การปรับตัวยากลำบากเพียงใด → tough = challenging (ยาก ท้าทาย)
+XA: powerful = ทรงพลัง (tough ที่แปลว่าแข็งแกร่งใช้กับคน/วัตถุ)
+XB: stern = เข้มงวด ดุ
+XD: determined = มุ่งมั่น
+GT: Synonym in context — tough
+GR: tough มีหลายความหมาย: ยาก (a tough decision), แข็งแรงทนทาน (tough material), เข้มงวด (tough rules)
+โครงสร้าง it is tough (for sb) to V = …ทำได้ยาก → challenging/difficult
+GE: It is challenging for small firms to compete with large retailers.
+GE: It was a tough decision, but we closed the branch.
+VOC: adapt = ปรับตัว
+
+Q 193
+S: What is indicated about customers receiving Irving Hotel's special rate?
+A: They will be offered a free breakfast.
+B: They must check in on July 16.
+C: They will occupy rooms on a certain floor.
+D: They must stay for a minimum of two nights.
+EV: Attendees to this event who stay for two nights or more can get 30% off
+WHY: ส่วนลด 30% สำหรับผู้พักตั้งแต่ 2 คืนขึ้นไป = ต้องพักอย่างน้อย 2 คืน
+XA: อาหารเช้าฟรีสำหรับคนที่สมัครจดหมายข่าว FCA ไม่ใช่ทุกคนที่ได้ราคาพิเศษ
+XB: 16 ก.ค. คือวันสุดท้ายซื้อตั๋วงาน
+XC: ไม่ได้บอกว่าต้องอยู่ชั้นใด (ได้ส่วนลดทุกประเภทห้อง)
+VOC: special rate = ราคาพิเศษ
+
+Q 194
+S: Who most likely is Josefina Adams?
+A: An event planner
+B: A comedian
+C: A musician
+D: The FCA President
+EV: entertainment featuring Josefina Adams ... the event, which includes an after-dinner performance from a live band
+WHY: ประกาศบอกว่ามีการแสดงโดย Josefina Adams หลังอาหาร และเว็บโรงแรมบอกว่าหลังอาหารเป็นการแสดงของวงดนตรีสด → เธอน่าจะเป็นนักดนตรี (เชื่อมสองเอกสาร)
+XA: ไม่ได้เป็นผู้จัดงาน
+XB: entertainment อาจเป็นตลก แต่เอกสารที่สองระบุว่าเป็นวงดนตรี
+XD: ไม่มีข้อมูลว่าเป็นประธาน FCA
+VOC: entertainment = การแสดงบันเทิง
+
+Q 195
+S: What is suggested about Mr. Frazer?
+A: He is a member of a rewards program.
+B: He signed up for a newsletter.
+C: He received a free room upgrade.
+D: He attended the event last year.
+EV: Check-out: 22 July, 11:55 A.M. ... Extended checkout: $0.00 — This fee is waived for members of the Irving Rewards Program.
+WHY: เขาเช็กเอาต์ 11:55 (เลยเวลา 11 โมง = extended checkout) แต่ค่าธรรมเนียมเป็น $0 ซึ่งยกเว้นให้สมาชิก Irving Rewards เท่านั้น → เขาเป็นสมาชิก (เชื่อมเว็บเพจกับใบเสร็จ)
+XB: ไม่มีหลักฐานเรื่องอาหารเช้าฟรีในใบเสร็จ
+XC: ไม่มีข้อมูลการอัปเกรดห้องฟรี
+XD: ไม่มีข้อมูลปีที่แล้ว
+VOC: waive = ยกเว้น; patronage = การอุดหนุน
+
+GROUP 196-200 | Web page, e-mail, and survey
+@passage
+## Web page — www.buildbusinessbest.com/workshops
+Get ready to take your business skills to the next level with a full day of workshops hosted by Build Business Best (BBB)! Our next workshop series will take place at the Oakridge Conference Center on Wednesday, April 22. All of our instructors are BBB members as well as experienced professionals. Hubert Wong is back with our most popular workshop on how to create a business plan, either for a new business or as an expansion of your existing business. We'll also have workshops by Claire Ladner, Isaac Tineo, and Mei Han. Those will be followed by the last session, in which you'll learn about conflict resolution through role-playing in small groups.
+
+The fee for the entire day of workshops is $85, and this includes an on-site catered lunch. If you have any special dietary needs, please let us know in advance. Registration for BBB members opens on March 3 and for the general public on March 10. A link will be added to this page as well as the home page when registration is open.
+---
+## E-mail
+**To:** Isaac Tineo <i.tineo@wdmail.com>
+**From:** Darlene Mendoza <mendozad@buildbusinessbest.com>
+**Date:** April 25
+**Subject:** Survey response
+
+Dear Mr. Tineo,
+
+I'd like to thank you once again for agreeing to teach in our most recent workshop series. We hope you will be able to contribute to one of our events again. I've attached a survey response for your reference. Many other students had similar remarks about your session on how to manage work-related stress in the workplace. As young professionals make up the majority of our participants, providing key skills to support their career success is very important. I am happy to send more comments once I have everything organized.
+
+All the best,
+Darlene Mendoza
+Activity Coordinator, Build Business Best
+---
+## Survey — BBB Workshop Series Feedback Survey
+**Name:** Felix Roland · **Attendance Date:** April 22
+
+How likely are you to recommend BBB Workshops to others? ☒ Very Likely ☐ Somewhat Likely ☐ Not Likely
+
+| Category (1 = Not Satisfied, 5 = Very Satisfied) | Rating |
+|---|---|
+| Sign-Up Process | 4 |
+| Handouts | 4 |
+| Classroom Atmosphere | 2 |
+| Instructors' Knowledge | 5 |
+| Workshop Timing | 5 |
+| Lunch | 5 |
+
+**Comments:** Overall, I believe I learned a lot from these sessions, though I had to miss the last session due to being called away on an urgent work matter. I thought the workshop on managing stress related to work was the most helpful one. My only complaint was that the classroom was very hot. This was somewhat distracting at times.
+@end
+Q 196
+S: What is indicated about the workshop series?
+A: Some people can register earlier than others.
+B: BBB members are eligible for a discount.
+C: It will take place over several days.
+D: Its fee includes the cost of two meals.
+EV: Registration for BBB members opens on March 3 and for the general public on March 10.
+WHY: สมาชิก BBB ลงทะเบียนได้ตั้งแต่ 3 มี.ค. ส่วนบุคคลทั่วไป 10 มี.ค. = บางคนลงทะเบียนได้ก่อน
+XB: ไม่มีส่วนลดสำหรับสมาชิก
+XC: จัดวันเดียว (a full day, April 22)
+XD: รวมอาหารกลางวันมื้อเดียว
+VOC: registration = การลงทะเบียน; general public = บุคคลทั่วไป
+
+Q 197
+S: Why did Ms. Mendoza send the e-mail?
+A: To ask for a survey to be completed
+B: To provide an instructor with feedback
+C: To confirm the date of the next session
+D: To suggest a new topic for instruction
+EV: I've attached a survey response for your reference. Many other students had similar remarks about your session
+WHY: ส่งแบบสำรวจความคิดเห็นของผู้เรียนให้ Mr. Tineo (ผู้สอน) = ให้ฟีดแบ็กผู้สอน
+XA: แบบสำรวจถูกกรอกแล้ว ไม่ได้ขอให้กรอก
+XC: ไม่ได้ยืนยันวันครั้งต่อไป
+XD: ไม่ได้เสนอหัวข้อใหม่
+VOC: remark = ความคิดเห็น
+
+Q 198
+S: In the e-mail, the phrase "make up" in paragraph 1, line 4, is closest in meaning to
+A: fill
+B: prepare
+C: invent
+D: comprise
+EV: As young professionals make up the majority of our participants
+WHY: make up the majority = ประกอบเป็นส่วนใหญ่ → comprise (ประกอบด้วย/ประกอบเป็น)
+XA: fill = เติม ไม่ใช่ความหมายนี้
+XB: prepare = เตรียม (make up a bed/room)
+XC: invent = แต่งขึ้น (make up a story)
+GT: Phrasal verb meaning — make up
+GR: make up มีหลายความหมาย: ประกอบเป็น (make up 60% of), แต่งเรื่อง (make up an excuse), ชดเชย (make up for), คืนดี (make up with)
+บริบท make up the majority of… = ประกอบเป็นส่วนใหญ่ → comprise/constitute
+GE: Women make up 60% of the company's workforce.
+GE: The committee is comprised of five members.
+VOC: majority = ส่วนใหญ่
+
+Q 199
+S: What is suggested about Mr. Roland?
+A: He thought some noise was distracting.
+B: He has recommended the workshops to others.
+C: He did not participate in a role-play activity.
+D: He gave the handouts the top rating.
+EV: I had to miss the last session ... (Web page) the last session, in which you'll learn about conflict resolution through role-playing in small groups
+WHY: เขาพลาด session สุดท้าย และเว็บไซต์บอกว่า session สุดท้ายเป็นการแสดงบทบาทสมมุติ → เขาไม่ได้ร่วมกิจกรรม role-play
+XA: สิ่งที่รบกวนคือห้องร้อน ไม่ใช่เสียงดัง
+XB: เขาตอบว่า “มีแนวโน้มจะแนะนำ” แต่ยังไม่ได้บอกว่าแนะนำไปแล้ว
+XD: ให้ handouts 4 คะแนน ไม่ใช่คะแนนสูงสุด (5)
+VOC: role-play = การแสดงบทบาทสมมุติ; distracting = ทำให้เสียสมาธิ
+
+Q 200
+S: Which instructor's session did Mr. Roland find most helpful?
+A: Hubert Wong
+B: Claire Ladner
+C: Isaac Tineo
+D: Mei Han
+EV: I thought the workshop on managing stress related to work was the most helpful one. ... (E-mail to Mr. Tineo) your session on how to manage work-related stress in the workplace
+WHY: เขาชอบเวิร์กช็อปการจัดการความเครียดจากงานมากที่สุด และอีเมลบอกว่านั่นคือ session ของ Isaac Tineo
+XA: Hubert Wong สอนการเขียนแผนธุรกิจ
+XB: Claire Ladner ไม่ได้ระบุหัวข้อ และไม่ใช่ผู้สอนเรื่องความเครียด
+XD: Mei Han ไม่ได้ระบุหัวข้อ
+VOC: work-related = เกี่ยวกับงาน

@@ -1,0 +1,516 @@
+# Test 1 — Part 5 (Incomplete Sentences) ข้อ 101–130
+
+Q 101
+S: If you are not ------- with the service you receive at Luxe Salon, let our manager know.
+A: pleased
+B: pleasure
+C: pleasing
+D: please
+WHY: หลัง be (are not) ต้องการคำคุณศัพท์บอกความรู้สึกของประธาน “you” ซึ่งเป็นผู้ “รู้สึก” พอใจ → ใช้ V3/-ed adjective “pleased” และมีวลีตายตัว be pleased with = พอใจกับ…
+XB: pleasure เป็นคำนาม (ความพอใจ) วางหลัง are not แบบนี้ไม่ได้ความ และไม่ใช้กับ with
+XC: pleasing (-ing adj.) แปลว่า “น่าพอใจ” ใช้บรรยายสิ่งที่ทำให้คนอื่นพอใจ เช่น a pleasing design ไม่ใช่ความรู้สึกของคน
+XD: please เป็นกริยาแท้ (ทำให้พอใจ) ไม่สามารถตามหลัง are not ได้
+GT: Participial adjectives (-ed vs -ing)
+GR: • -ed adjective = บอก “ความรู้สึกของคน” (คนเป็นผู้ถูกกระทำให้รู้สึก): pleased, interested, satisfied, excited
+• -ing adjective = บอก “ลักษณะของสิ่งที่ทำให้เกิดความรู้สึก”: pleasing, interesting, satisfying, exciting
+• สำนวนที่ควรจำ: be pleased with + สิ่ง / be pleased to + V1
+GE: The clients were pleased with the new website design. (ลูกค้าพอใจกับดีไซน์เว็บใหม่)
+GE: The results of the survey were pleasing to the board. (ผลสำรวจเป็นที่น่าพอใจสำหรับคณะกรรมการ)
+VOC: be pleased with = พอใจกับ
+
+Q 102
+S: When searching for an auto glass repair shop, make sure to choose one that has certified technicians like -------.
+A: we
+B: our
+C: ours
+D: ourselves
+WHY: หลังบุพบท like ต้องเป็นกรรม และต้องใช้แทน “our certified technicians” (สิ่งที่เป็นของเรา) → possessive pronoun “ours” (= our technicians)
+XA: we เป็นสรรพนามประธาน ใช้หลังบุพบทไม่ได้
+XB: our เป็น possessive adjective ต้องมีคำนามตามหลัง เช่น our technicians
+XD: ourselves เป็น reflexive ใช้เมื่อประธานและกรรมเป็นคนเดียวกัน หรือเน้นย้ำ ไม่เข้ากับบริบท
+GT: Pronouns — possessive pronoun (mine, yours, ours…)
+GR: • Subject: I, we, they → หน้ากริยา
+• Object: me, us, them → หลังกริยา/บุพบท
+• Possessive adjective: my, our, their + คำนาม
+• Possessive pronoun: mine, ours, theirs = ใช้ “แทน” คำนามที่มีเจ้าของ (ไม่มีคำนามตาม)
+• Reflexive: myself, ourselves → ประธาน = กรรม
+GE: Their prices are higher than ours. (ours = our prices)
+GE: This laptop isn't mine; it's Kevin's.
+VOC: certified = ได้รับการรับรอง; technician = ช่าง
+
+Q 103
+S: Ms. Chin ------- Mr. Stepp's duties while he is at a weeklong marketing seminar.
+A: assumed
+B: to assume
+C: is assumed
+D: will assume
+WHY: ประโยคต้องการกริยาแท้ และอนุประโยค while he is at… (Present simple ในอนุประโยคเวลา) บอกเหตุการณ์ในอนาคต → ประโยคหลักใช้อนาคต will assume (จะรับหน้าที่แทน) และต้องเป็น active เพราะ Ms. Chin เป็นผู้ทำ มีกรรม duties ตามหลัง
+XA: assumed (อดีต) ขัดกับ he is at (ปัจจุบัน/อนาคต)
+XB: to assume เป็น to-infinitive ไม่ใช่กริยาแท้ ประโยคจะไม่มีกริยาหลัก
+XC: is assumed เป็น passive แต่มีกรรม duties ตามหลัง และ Ms. Chin เป็นผู้กระทำ
+GT: Future tense กับอนุประโยคบอกเวลา (time clause)
+GR: เมื่อประโยคหลักเป็นอนาคต อนุประโยคที่ขึ้นต้นด้วย when, while, before, after, until, as soon as, once ใช้ Present Simple (ไม่ใช้ will)
+โครงสร้าง: S + will + V1 … + while/when + S + V(present)
+GE: I will call you as soon as the shipment arrives.
+GE: Mr. Lee will manage the store while the owner is on vacation.
+VOC: assume duties = รับหน้าที่แทน; weeklong = ยาวหนึ่งสัปดาห์
+
+Q 104
+S: After accepting a delivery from a frozen food supplier, ------- transfer the items to the restaurant's freezer.
+A: quickly
+B: enough
+C: closely
+D: partly
+WHY: ประโยคคำสั่ง (transfer …) ต้องการ adverb ขยายกริยา และในบริบทอาหารแช่แข็งต้อง “รีบ” ย้ายเข้าช่องแช่แข็ง → quickly
+XB: enough ใช้หลัง adj./adv. หรือหน้าคำนาม (fast enough, enough time) วางหน้ากริยาคำสั่งไม่ได้ความ
+XC: closely = อย่างใกล้ชิด/ละเอียด (watch closely) ไม่เข้ากับการย้ายของ
+XD: partly = บางส่วน ทำให้ความหมายแปลก (ย้ายบางส่วน)
+GT: Adverb ขยายกริยาในประโยคคำสั่ง (vocabulary-based)
+GR: ประโยคคำสั่ง (imperative) ขึ้นต้นด้วย V1 โดยไม่มีประธาน สามารถวาง adverb ไว้หน้ากริยาได้ เช่น Quickly transfer…, Carefully read…
+ข้อนี้ทุกตัวเลือกเป็น adverb จึงต้องเลือกจาก “ความหมาย” ที่เข้ากับบริบท
+GE: Please carefully review the contract before signing it.
+GE: Quickly return any items that are damaged during shipping.
+VOC: supplier = ผู้จัดส่งสินค้า; transfer = ย้าย
+
+Q 105
+S: Snap Sauces handed out all of its product samples to trade show attendees ------- 11 a.m. on the first day.
+A: about
+B: by
+C: for
+D: in
+WHY: by + เวลา = “ภายใน/ไม่เกิน (เวลานั้น)” ใช้กับการกระทำที่เสร็จสิ้นก่อนจุดเวลา → แจกตัวอย่างสินค้าหมด “ภายใน” 11 โมงของวันแรก
+XA: about 11 a.m. (ประมาณ) ทางไวยากรณ์พอได้ แต่ความหมายไม่เน้นการ “หมดก่อนเวลา” ซึ่งเป็นจุดของประโยค (handed out all…) — by เป็นคำตอบที่ตรงที่สุด
+XC: for ใช้กับช่วงระยะเวลา (for two hours) ไม่ใช่จุดเวลา
+XD: in ใช้กับเดือน/ปี/ช่วงของวัน (in May, in the morning) ไม่ใช้กับเวลาที่เป็นนาฬิกา
+GT: Prepositions of time — by / until / at / in / for
+GR: • by + เวลา = ไม่เกิน, ภายใน (เสร็จก่อนหรือ ณ เวลานั้น) — เน้นเส้นตาย
+• until + เวลา = จนถึง (การกระทำต่อเนื่องไปถึงเวลานั้น)
+• at + เวลา = ณ เวลา (at 11 a.m.)
+• for + ระยะเวลา, in + เดือน/ปี/ช่วงวัน
+GE: Please submit your report by Friday.
+GE: The store is open until 9 p.m.
+VOC: hand out = แจก; attendee = ผู้เข้าร่วมงาน
+
+Q 106
+S: The Foy County Parks Department has compiled a list of hiking trails ------- by bus.
+A: accessibility
+B: accessible
+C: accessibly
+D: access
+WHY: ต้องการคำคุณศัพท์มาขยายคำนาม trails จากด้านหลัง (ย่อมาจาก trails that are accessible by bus) → accessible by bus = เข้าถึงได้โดยรถบัส
+XA: accessibility เป็นคำนาม (ความสามารถในการเข้าถึง) วางต่อหลัง trails ไม่ได้
+XC: accessibly เป็น adverb ขยายคำนามไม่ได้
+XD: access เป็นคำนาม/กริยา (trails access by bus ไม่ถูกโครงสร้าง)
+GT: Adjective ขยายคำนามจากด้านหลัง (reduced relative clause)
+GR: Adjective สามารถตามหลังคำนามได้เมื่อมีวลีขยายต่อท้าย โดยย่อมาจาก relative clause:
+trails [that are] accessible by bus → trails accessible by bus
+คำที่มักใช้แบบนี้: available, accessible, responsible, eligible, suitable
+GE: We have three rooms available for the conference.
+GE: Employees eligible for the bonus will be notified by e-mail.
+VOC: compile = รวบรวม; trail = เส้นทางเดิน
+
+Q 107
+S: Nia Aldridge has shown ------- for learning the skills needed to become a software engineer.
+A: enthusiast
+B: enthusiastic
+C: enthusiastically
+D: enthusiasm
+WHY: หลังกริยา has shown (แสดงให้เห็น) ต้องการกรรมเป็นคำนาม และต้องเป็นคำนามนามธรรม “ความกระตือรือร้น” → enthusiasm for … = ความกระตือรือร้นต่อ…
+XA: enthusiast เป็นคำนามแต่หมายถึง “ผู้ที่ชื่นชอบ” (คน) และเป็นนามนับได้ ต้องมี a/an — แสดง “คน” ไม่ได้ความ
+XB: enthusiastic เป็น adjective ไม่ใช่กรรมของ show
+XC: enthusiastically เป็น adverb
+GT: Part of speech — คำนามเป็นกรรมของกริยา
+GR: ตำแหน่งหลังกริยาที่ต้องการกรรม (transitive verb) → ต้องเป็นคำนาม/สรรพนาม
+แยกคำนามคน vs คำนามนามธรรม: enthusiast (คน) / enthusiasm (สิ่ง), employer/employment, applicant/application
+GE: The new manager showed great enthusiasm for the project.
+GE: The team has demonstrated commitment to customer service.
+VOC: enthusiasm = ความกระตือรือร้น
+
+Q 108
+S: In accordance with company policy, incomplete requests for reimbursement will not be -------.
+A: approved
+B: achieved
+C: decided
+D: increased
+WHY: “คำขอเบิกเงินที่ไม่สมบูรณ์จะไม่ได้รับ ‘การอนุมัติ’” → approve a request เป็น collocation ที่ถูกต้อง
+XB: achieve = บรรลุ (เป้าหมาย) ใช้กับคำขอไม่ได้
+XC: decide = ตัดสินใจ ใช้กับคำถามหรือเรื่อง ไม่ใช่คำขอ (requests will not be decided ไม่เป็นธรรมชาติ)
+XD: increase = เพิ่มขึ้น ไม่เข้ากับคำขอ
+GT: Vocabulary — collocation ของ request
+GR: คำนาม request มักใช้คู่กับกริยา approve / deny / reject / submit / process / grant
+ข้อนี้เป็นรูป passive: will not be + V3 จึงต้องเลือก V3 ที่ใช้กับ request ได้
+GE: Your vacation request has been approved by the manager.
+GE: All requests must be submitted through the online portal.
+VOC: reimbursement = การเบิกเงินคืน; in accordance with = ตาม (กฎ/นโยบาย)
+
+Q 109
+S: Sonia Ray was the lead singer of the band Indigo Mist for several years ------- becoming a solo act.
+A: before
+B: except
+C: then
+D: yet
+WHY: ช่องว่างตามด้วย V-ing (becoming) จึงต้องเป็นคำที่ทำหน้าที่บุพบท/ตัวเชื่อมที่ตามด้วย V-ing ได้ และความหมาย “ก่อนจะเป็นศิลปินเดี่ยว” → before + V-ing
+XB: except = ยกเว้น ความหมายไม่เข้า
+XC: then เป็น adverb (แล้วจากนั้น) ไม่สามารถเชื่อมกับ V-ing โดยตรงได้ ต้องเป็น and then became…
+XD: yet เป็นคำเชื่อมขัดแย้ง (แต่) ไม่ตามด้วย V-ing และความหมายไม่เข้า
+GT: Preposition + V-ing (before / after / since / without)
+GR: before, after, since, without, by, upon เป็นบุพบทได้ จึงตามด้วย V-ing ได้ (และ before/after/since ยังเป็น conjunction ตามด้วย S+V ได้ด้วย)
+before + V-ing = ก่อนที่จะ…
+GE: Please read the instructions before installing the software.
+GE: After graduating from college, she joined an accounting firm.
+VOC: solo act = ศิลปินเดี่ยว
+
+Q 110
+S: The employee picnic celebrating the start of summer may need to be postponed if the rain -------.
+A: continue
+B: continues
+C: had continued
+D: continuing
+WHY: อนุประโยค if ในเงื่อนไขแบบที่ 1 (เป็นไปได้จริง) ใช้ Present Simple และประธาน the rain เป็นเอกพจน์ → continues
+XA: continue ไม่ผันตามประธานเอกพจน์ (ต้องเติม -s)
+XC: had continued เป็น past perfect ใช้กับเงื่อนไขแบบที่ 3 (สมมุติอดีต) ไม่เข้ากับ may need ในประโยคหลัก
+XD: continuing ไม่ใช่กริยาแท้
+GT: Conditional sentence Type 1 + Subject-Verb Agreement
+GR: If + S + V1(present simple), S + will/may/can + V1 → เงื่อนไขที่อาจเกิดขึ้นจริง
+ประธานเอกพจน์ (the rain, it, he) + V-s/es
+GE: If the shipment arrives late, we will notify the customer.
+GE: The event may be canceled if the speaker cancels her trip.
+VOC: postpone = เลื่อนออกไป
+
+Q 111
+S: Ever since the Dwyerton Building's construction, its architecture has been considered the most ------- in the city.
+A: beauty
+B: beauties
+C: beautiful
+D: beautifully
+WHY: หลัง the most (superlative) และหลัง be considered ต้องการ adjective → the most beautiful (สวยที่สุด)
+XA: beauty เป็นคำนาม ใช้รูป the most beauty ไม่ได้
+XB: beauties เป็นคำนามพหูพจน์
+XD: beautifully เป็น adverb ใช้ขยายกริยา ไม่ใช่ส่วนเติมเต็มของ be considered
+GT: Superlative adjective หลัง consider / be considered
+GR: S + be considered + (to be) + adjective/noun → ถูกมองว่า…
+the most + adjective (คำ 2 พยางค์ขึ้นไป) = ที่สุด เช่น the most beautiful, the most efficient
+GE: Ms. Ito is considered the most experienced engineer on the team.
+GE: This route is considered the most efficient way to downtown.
+VOC: architecture = สถาปัตยกรรม; ever since = นับตั้งแต่
+
+Q 112
+S: UBN Tours will offer daily walking tours of downtown Peralt ------- this week onward.
+A: among
+B: from
+C: over
+D: toward
+WHY: from … onward = ตั้งแต่ … เป็นต้นไป เป็นวลีตายตัว → from this week onward
+XA: among = ท่ามกลาง (3 สิ่งขึ้นไป) ไม่ใช้กับเวลา
+XC: over this week = ตลอดสัปดาห์นี้ แต่ใช้กับ onward ไม่ได้
+XD: toward = ไปทาง/ใกล้ (toward the end of the week) ใช้คู่กับ onward ไม่ได้
+GT: Prepositional phrase — from … onward
+GR: from + จุดเวลา + onward(s) = ตั้งแต่…เป็นต้นไป
+คำที่ใช้คล้ายกัน: starting (from) + เวลา, as of + เวลา, effective + วันที่
+GE: The new parking rules apply from next Monday onward.
+GE: As of July 1, all employees must wear ID badges.
+VOC: onward = เป็นต้นไป
+
+Q 113
+S: The management team of Shelzan Pharmaceuticals has developed a ------- for expanding its operations into China within a few years.
+A: meeting
+B: benefit
+C: strategy
+D: recognition
+WHY: develop a strategy for + V-ing = พัฒนากลยุทธ์สำหรับการ… เข้ากับบริบทการขยายธุรกิจไปจีน
+XA: develop a meeting ไม่ใช่ collocation (ใช้ hold a meeting)
+XB: benefit (ประโยชน์) ไม่ได้ความกับการขยายธุรกิจ
+XD: recognition = การยอมรับ/ยกย่อง ไม่เข้ากับ for expanding
+GT: Vocabulary — develop a strategy / plan
+GR: กริยา develop มักใช้กับ strategy, plan, product, policy, program
+เลือกคำนามที่สอดคล้องกับความหมาย “แผนการเพื่อทำบางอย่าง” (for + V-ing)
+GE: The firm developed a strategy for reducing operating costs.
+GE: We need a clear plan for launching the product in Asia.
+VOC: expand = ขยาย; operations = การดำเนินงาน
+
+Q 114
+S: By conducting extensive marketing -------, RIV Associates can produce crucial insights into your target consumers.
+A: research
+B: researched
+C: researching
+D: researchers
+WHY: ต้องการคำนามเป็นกรรมของ conducting และเกิดเป็นคำนามประสม marketing research (การวิจัยการตลาด) → conduct research = ทำวิจัย (research เป็นนามนับไม่ได้)
+XB: researched เป็น V2/V3 ไม่ใช่คำนาม
+XC: researching เป็น gerund แต่ไม่ใช้ในคำนามประสมนี้ (conduct research ไม่ใช่ conduct researching)
+XD: researchers = นักวิจัย (คน) “ดำเนินการนักวิจัยการตลาด” ไม่ได้ความ
+GT: Compound noun + collocation (conduct research)
+GR: คำนามประสม (noun + noun) คำแรกทำหน้าที่คล้าย adjective: marketing research, customer service, safety regulations
+collocation: conduct/carry out/do research, conduct a survey, conduct an inspection
+GE: The company conducted market research before launching the app.
+GE: Our team carried out a customer survey last month.
+VOC: extensive = กว้างขวาง ครอบคลุม; insight = ความเข้าใจเชิงลึก
+
+Q 115
+S: ------- the old lighting has been replaced with more efficient fixtures, the office's electricity bills will be lower.
+A: Unless
+B: At once
+C: Now that
+D: Although
+WHY: ช่องว่างตามด้วย S + V (อนุประโยค) จึงต้องใช้ conjunction และความหมายเป็น “เหตุ-ผล”: เพราะ (ตอนนี้) เปลี่ยนไฟใหม่แล้ว ค่าไฟจะลดลง → Now that = เนื่องจากตอนนี้…
+XA: Unless = ถ้าไม่ ขัดความหมาย (ถ้าไม่เปลี่ยนไฟ ค่าไฟจะลด ไม่สมเหตุผล)
+XB: At once = ทันที เป็น adverb เชื่อมอนุประโยคไม่ได้
+XD: Although = แม้ว่า ใช้กับความขัดแย้ง แต่สองส่วนนี้เป็นเหตุและผล
+GT: Subordinating conjunctions of reason — now that / because / since
+GR: Now that + S + V = เนื่องจากตอนนี้… (เหตุผลจากสถานการณ์ใหม่)
+คำเชื่อมเหตุผล: because, since, as, now that (+ อนุประโยค) / because of, due to (+ คำนาม)
+คำเชื่อมขัดแย้ง: although, even though (+ อนุประโยค) / despite, in spite of (+ คำนาม)
+GE: Now that the new system is installed, orders are processed faster.
+GE: Now that you have finished training, you can work at the front desk.
+VOC: fixture = อุปกรณ์ติดตั้งถาวร (เช่น โคมไฟ); efficient = มีประสิทธิภาพ
+
+Q 116
+S: For the premiere of its new film, Lofton Studios's publicity team has been instructed to reserve the largest theater -------.
+A: secure
+B: certain
+C: welcome
+D: available
+WHY: the largest theater available = โรงที่ใหญ่ที่สุดเท่าที่มีให้ (ว่าง) — available มักวางหลังคำนามโดยเฉพาะหลัง superlative
+XA: secure (ปลอดภัย/มั่นคง) วางหลังคำนามแบบนี้ไม่ได้ความ
+XB: certain (แน่นอน/บางอย่าง) ไม่เข้าความหมาย
+XC: welcome (ยินดีต้อนรับ) ไม่เข้ากับ theater
+GT: Adjective หลังคำนาม — superlative + noun + available/possible
+GR: โครงสร้าง the + superlative + noun + available/possible = …ที่สุดเท่าที่มี/เป็นไปได้
+คำ available, possible, imaginable สามารถตามหลังคำนามได้
+GE: Please book the earliest flight available.
+GE: We will deliver the order as soon as possible.
+VOC: premiere = รอบปฐมทัศน์; publicity = การประชาสัมพันธ์
+
+Q 117
+S: The company encourages customers to review its products ------- on shopping Web sites.
+A: favorable
+B: favorably
+C: favorite
+D: favor
+WHY: ต้องการ adverb ขยายกริยา review (รีวิวในทางที่ดี) → review … favorably
+XA: favorable เป็น adjective ต้องขยายคำนาม (a favorable review)
+XC: favorite เป็น adjective/คำนาม (ที่ชอบที่สุด)
+XD: favor เป็นคำนาม/กริยา
+GT: Adverb ขยายกริยา (V + O + adverb)
+GR: adverb ที่ขยายกริยาที่มีกรรม มักวางหลังกรรม: review its products favorably, complete the form carefully
+ตรวจหา -ly เป็นรูป adverb ส่วน -able เป็น adjective
+GE: The critics reviewed the movie very favorably.
+GE: Please answer all the questions honestly.
+VOC: favorably = ในทางที่ดี
+
+Q 118
+S: ------- the next few weeks, the CEO of Serna Mining will announce her successor.
+A: Until
+B: Provided
+C: Within
+D: Involving
+WHY: within + ระยะเวลา = ภายใน (ช่วงเวลา) → ภายในไม่กี่สัปดาห์ข้างหน้า CEO จะประกาศผู้สืบทอด
+XA: Until = จนกระทั่ง ใช้กับการกระทำต่อเนื่อง แต่ announce เป็นการกระทำครั้งเดียว และความหมาย “จนถึงหลายสัปดาห์ข้างหน้าจะประกาศ” ไม่ได้ความ
+XB: Provided (that) = ถ้า ต้องตามด้วยอนุประโยค
+XD: Involving = เกี่ยวข้องกับ ไม่ได้ความ
+GT: Prepositions of time — within / during / over
+GR: within + ระยะเวลา = ภายใน (ไม่เกินช่วงนั้น)
+during + ช่วงเหตุการณ์ = ระหว่าง, over + ช่วงเวลา = ตลอดช่วง
+GE: You will receive a confirmation e-mail within 24 hours.
+GE: Sales increased over the past three months.
+VOC: successor = ผู้สืบทอดตำแหน่ง
+
+Q 119
+S: Planning committee members were proud that the final cost of the project matched their initial estimate -------.
+A: occasionally
+B: briefly
+C: lately
+D: exactly
+WHY: ต้นทุนจริง “ตรงกับประมาณการ ‘อย่างพอดี’” → match … exactly จึงภูมิใจ
+XA: occasionally = เป็นครั้งคราว ไม่เข้ากับเหตุการณ์ครั้งเดียว
+XB: briefly = ชั่วครู่ ไม่ได้ความ
+XC: lately = เมื่อเร็ว ๆ นี้ ใช้กับ present perfect และไม่ได้ความ
+GT: Vocabulary — adverb (match exactly)
+GR: เลือก adverb จากความหมาย: exactly = ตรงทุกประการ, precisely, closely
+คำที่มักออกสอบ: lately (recently), shortly (soon), nearly (almost), highly (very)
+GE: The final design matched the client's request exactly.
+GE: The meeting will begin shortly.
+VOC: initial estimate = การประมาณการเบื้องต้น
+
+Q 120
+S: The catalogue should include the information that dishwashers described as "compact" are ------- 18 inches wide.
+A: normal
+B: normally
+C: normalize
+D: normalization
+WHY: ต้องการ adverb ขยายวลี 18 inches wide (โดยปกติแล้วกว้าง 18 นิ้ว) → normally
+XA: normal เป็น adjective แต่ “are normal 18 inches wide” ผิดโครงสร้าง
+XC: normalize เป็นกริยา
+XD: normalization เป็นคำนาม
+GT: Adverb ขยายวลีบอกขนาด/ปริมาณ
+GR: adverb สามารถขยาย adjective หรือวลีบอกจำนวน เช่น normally 18 inches wide, approximately 20 people, usually two days
+GE: The package is typically delivered within three days.
+GE: The tables are approximately two meters long.
+VOC: compact = ขนาดกะทัดรัด
+
+Q 121
+S: After considering sites around the country, Noitech ------- built its new factory in Murin.
+A: intensely
+B: ultimately
+C: concisely
+D: already
+WHY: “หลังจากพิจารณาสถานที่ทั่วประเทศ ในที่สุดก็สร้างโรงงานที่ Murin” → ultimately = ในท้ายที่สุด เหมาะกับลำดับเหตุการณ์ After … ultimately …
+XA: intensely = อย่างเข้มข้น ไม่ได้ความกับ built
+XC: concisely = อย่างกระชับ (ใช้กับการพูด/เขียน)
+XD: already = แล้ว ไม่เข้ากับความหมาย “หลังจากพิจารณาจึงตัดสินใจ”
+GT: Vocabulary — adverb บอกผลลัพธ์สุดท้าย
+GR: ultimately / eventually / finally / in the end = ในที่สุด ใช้หลังกระบวนการพิจารณา
+GE: After months of negotiation, the two firms ultimately agreed to merge.
+GE: The project was eventually completed in March.
+VOC: site = ที่ตั้ง
+
+Q 122
+S: Clury Insurance made a ------- donation to charity on its tenth anniversary in business.
+A: wide
+B: primary
+C: sizable
+D: severe
+WHY: sizable donation = การบริจาคจำนวนมาก (ใหญ่พอสมควร) เป็น collocation ที่ถูกต้อง
+XA: wide = กว้าง ใช้กับขนาดทางกายภาพ ไม่ใช้กับจำนวนเงินบริจาค
+XB: primary = หลัก/อันดับแรก ไม่ได้ความ
+XD: severe = รุนแรง ใช้กับสิ่งไม่ดี (severe weather)
+GT: Vocabulary — adjective + donation/amount
+GR: คำบอก “จำนวนมาก”: sizable, substantial, considerable, generous (donation)
+GE: The foundation received a generous donation from a local business.
+GE: The renovation required a substantial investment.
+VOC: donation = เงินบริจาค; anniversary = วันครบรอบ
+
+Q 123
+S: Bullard Park Hotel has ------- to upgrade its business facilities in preparation for the upcoming trade convention.
+A: since
+B: shortly
+C: whereas
+D: attempted
+WHY: has + V3 (present perfect) ต้องการกริยารูป V3 และ attempt + to V1 = พยายาม → has attempted to upgrade
+XA: since เป็นบุพบท/คำเชื่อม ไม่ใช่กริยา
+XB: shortly เป็น adverb
+XC: whereas เป็นคำเชื่อม (ในขณะที่)
+GT: Present perfect + verb pattern (attempt to V)
+GR: has/have + V3 ต้องมีกริยาช่อง 3 ตามหลังเสมอ
+กริยาที่ตามด้วย to V1: attempt, decide, plan, hope, agree, intend
+GE: The city has attempted to reduce traffic in the downtown area.
+GE: The company has decided to open a new branch.
+VOC: in preparation for = เพื่อเตรียมพร้อมสำหรับ
+
+Q 124
+S: Throughout his career as an artist, Mr. Lipscomb has ------- in creating intricate sculptures out of recycled materials.
+A: specialized
+B: distinguished
+C: approached
+D: committed
+WHY: specialize in + V-ing/คำนาม = เชี่ยวชาญด้าน… เป็นกริยาที่ใช้คู่กับบุพบท in
+XB: distinguish ใช้ distinguish oneself / distinguish A from B ไม่ใช้ has distinguished in creating
+XC: approach เป็นกริยามีกรรม (approach a problem) ไม่ตามด้วย in
+XD: commit ใช้ be committed to + V-ing (to ไม่ใช่ in)
+GT: Verb + preposition (specialize in)
+GR: จำกริยาที่ต้องไปกับบุพบทเฉพาะ: specialize in, participate in, succeed in, be committed to, depend on, comply with
+GE: Our firm specializes in tax consulting for small businesses.
+GE: All staff members participated in the safety training.
+VOC: intricate = ซับซ้อน ประณีต; recycled = รีไซเคิล
+
+Q 125
+S: A newspaper article on the ------- of public transportation in Laes City led to calls for fare decreases.
+A: afforded
+B: affordably
+C: affordability
+D: affordable
+WHY: หลัง the และหน้า of ต้องเป็นคำนาม → the affordability of … = ความสามารถในการจ่ายได้/ความคุ้มค่าของ…
+XA: afforded เป็นกริยาช่อง 2/3
+XB: affordably เป็น adverb
+XD: affordable เป็น adjective ต้องมีคำนามตามหลัง
+GT: Part of speech — the + Noun + of
+GR: โครงสร้าง the ___ of … ต้องใช้คำนามเสมอ
+คำลงท้ายคำนาม: -ity (affordability), -tion, -ment, -ness, -ance
+GE: The quality of the products has improved.
+GE: Customers are concerned about the availability of parking.
+VOC: fare = ค่าโดยสาร; call for = การเรียกร้อง
+
+Q 126
+S: Poulik Enterprises' stock prices rose upon the news of its proposed ------- of a competitor.
+A: investment
+B: acquisition
+C: agenda
+D: vision
+WHY: acquisition of a competitor = การเข้าซื้อกิจการคู่แข่ง ทำให้ราคาหุ้นขึ้น เข้ากับบริบทธุรกิจ
+XA: investment ใช้กับ in (investment in) ไม่ใช่ of a competitor
+XC: agenda = วาระการประชุม ไม่เข้ากับ of a competitor
+XD: vision = วิสัยทัศน์ ไม่ได้ความ
+GT: Vocabulary — business nouns (acquisition / merger)
+GR: acquisition of + บริษัท = การซื้อกิจการ, merger with = การควบรวม, investment in = การลงทุนใน
+GE: The acquisition of the startup was completed last month.
+GE: The company announced its merger with a rival firm.
+VOC: upon = เมื่อ (ทันทีที่); proposed = ที่ถูกเสนอ
+
+Q 127
+S: Croft Fitness Center has state-of-the-art equipment but a ------- relaxed atmosphere.
+A: remark
+B: remarks
+C: remarking
+D: remarkably
+WHY: ระหว่าง a และ adjective (relaxed) ต้องการ adverb มาขยาย adjective → a remarkably relaxed atmosphere = บรรยากาศผ่อนคลายอย่างน่าทึ่ง
+XA: remark เป็นคำนาม/กริยา
+XB: remarks เป็นคำนามพหูพจน์
+XC: remarking เป็น V-ing
+GT: Adverb + Adjective + Noun
+GR: โครงสร้าง article + adverb + adjective + noun เช่น a remarkably relaxed atmosphere, an extremely busy schedule
+adverb ทำหน้าที่ขยาย adjective ที่ตามหลังมา
+GE: The hotel offers surprisingly affordable rates.
+GE: It was an exceptionally successful year for the company.
+VOC: state-of-the-art = ทันสมัยที่สุด; atmosphere = บรรยากาศ
+
+Q 128
+S: The warranty expires when five years have passed since purchase or the tractor has been driven for 5,000 hours, ------- occurs first.
+A: anything
+B: whose
+C: however
+D: whichever
+WHY: whichever = อันไหนก็ตามที่… ใช้เลือกระหว่างตัวเลือกที่กล่าวมา (5 ปี หรือ 5,000 ชั่วโมง) และทำหน้าที่ประธานของ occurs → whichever occurs first = แล้วแต่อย่างไหนเกิดขึ้นก่อน
+XA: anything ไม่ใช่คำเชื่อมอนุประโยค
+XB: whose ต้องตามด้วยคำนาม (whose + noun)
+XC: however = อย่างไรก็ตาม/ไม่ว่าอย่างไร ต้องตามด้วย adj./adv. (however long) ไม่ใช่ประธานของ occurs
+GT: -ever words (whichever, whatever, whoever)
+GR: whichever = อันไหนก็ตาม (เลือกจากตัวเลือกที่จำกัด) เป็นทั้งคำเชื่อมและประธาน/กรรมในอนุประโยค
+whatever = อะไรก็ตาม, whoever = ใครก็ตาม
+สำนวนสำคัญ: whichever comes/occurs first (แล้วแต่อย่างใดถึงก่อน)
+GE: You may choose the blue or the black model, whichever you prefer.
+GE: The offer ends on May 31 or when supplies run out, whichever comes first.
+VOC: warranty = การรับประกัน; expire = หมดอายุ
+
+Q 129
+S: ------- the feedback from the focus group, we should choose a more readable font for the product label.
+A: Because
+B: Whether
+C: Considering
+D: Alongside
+WHY: ช่องว่างตามด้วยคำนาม (the feedback) จึงต้องเป็นบุพบท/คำที่ทำหน้าที่บุพบท และความหมาย “เมื่อพิจารณาจากความเห็นของกลุ่มตัวอย่าง” → Considering + คำนาม
+XA: Because ต้องตามด้วยอนุประโยค (S+V) ถ้าตามด้วยคำนามต้องใช้ because of
+XB: Whether = ไม่ว่า… หรือไม่ ต้องตามด้วยอนุประโยค
+XD: Alongside = ข้าง ๆ / ควบคู่กับ ความหมายไม่เข้า
+GT: Preposition vs Conjunction (Considering / Because of / Because)
+GR: • บุพบท (+ คำนาม/V-ing): considering, because of, due to, despite, given
+• คำเชื่อม (+ S + V): because, although, whether
+considering / given + คำนาม = เมื่อพิจารณาถึง…
+GE: Considering the cost, we decided to postpone the renovation.
+GE: Given the weather forecast, the picnic will be held indoors.
+VOC: focus group = กลุ่มตัวอย่างสำหรับสำรวจความเห็น; readable = อ่านง่าย
+
+Q 130
+S: Following Thursday's training, Ms. Adkins ------- the advantages of the new database software.
+A: acknowledged
+B: nominated
+C: belonged
+D: permitted
+WHY: acknowledge the advantages = ยอมรับถึงข้อดี (หลังผ่านการอบรม) เข้ากับบริบท
+XB: nominate = เสนอชื่อ ใช้กับคน
+XC: belong เป็นกริยาไม่มีกรรม ต้อง belong to
+XD: permit = อนุญาต ไม่เข้ากับ advantages
+GT: Vocabulary — verb + object (acknowledge)
+GR: acknowledge = ยอมรับ (ว่าเป็นจริง) / ตอบรับ (acknowledge receipt of)
+belong เป็น intransitive verb ต้องมี to ก่อนกรรม
+GE: The manager acknowledged the benefits of working remotely.
+GE: Please acknowledge receipt of this e-mail.
+VOC: advantage = ข้อดี; following = หลังจาก

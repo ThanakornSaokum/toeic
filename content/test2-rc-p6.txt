@@ -1,0 +1,318 @@
+# Test 2 — Part 6 ข้อ 131–146
+
+GROUP 131-134 | E-mail
+@passage
+## E-mail
+**To:** All Urias Data Staff
+**From:** Gabriella Shaw
+**Subject:** Staff appreciation
+**Date:** April 15
+
+For Urias Data's annual staff appreciation event, we will take a group hike at Walpole National Park during business hours on Friday, April 25. We hope everyone will come out to enjoy a fun day of [131] and getting to know each other better. Veronica Erikson is organizing a carpool so that employees [132] rides to the site. If you are one of the drivers, you will be reimbursed for the fuel that you use.
+
+We know that some of you have heavy workloads right now. [133], you should not assume that this means you will be unable to attend the event. [134] If you have concerns in this area, please bring them to your supervisor.
+@end
+Q 131
+S: Question 131
+A: exercise
+B: music
+C: education
+D: volunteering
+EV: we will take a group hike at Walpole National Park ... enjoy a fun day of exercise
+WHY: กิจกรรมคือการเดินป่าเป็นกลุ่ม (group hike) = การออกกำลังกาย จึงเป็น “a fun day of exercise”
+XB: ไม่มีกิจกรรมดนตรี
+XC: ไม่ใช่การศึกษา/อบรม
+XD: ไม่ใช่การทำงานอาสา
+GT: Vocabulary in context
+GR: คำตอบต้องสอดคล้องกับกิจกรรมที่ระบุไว้ก่อนหน้า (hike → exercise)
+GE: The retreat offers a relaxing day of yoga and hiking.
+GE: Join us for a fun afternoon of games and music.
+VOC: hike = เดินป่า; appreciation = การแสดงความขอบคุณ
+
+Q 132
+S: Question 132
+A: who shared
+B: sharing
+C: shares
+D: can share
+EV: Veronica Erikson is organizing a carpool so that employees can share rides to the site.
+WHY: so that + S + V (ต้องมีกริยาแท้ที่สมบูรณ์) มักใช้กับ can/will/could → so that employees can share rides = เพื่อให้พนักงานติดรถกันไปได้
+XA: who shared เป็น relative clause ทำให้อนุประโยคหลัง so that ไม่มีกริยาหลัก
+XB: sharing ไม่ใช่กริยาแท้
+XC: shares ไม่ผันตามประธานพหูพจน์ employees (ต้องเป็น share)
+GT: so that + S + can/will + V1 (บอกจุดประสงค์)
+GR: so that = เพื่อที่จะ ตามด้วยอนุประโยคสมบูรณ์ และนิยมใช้ modal (can, could, will, would)
+เปรียบเทียบ: in order to + V1 (ไม่มีประธาน)
+GE: Please arrive early so that we can start on time.
+GE: She saved the file online so that her team could access it.
+VOC: carpool = การนั่งรถร่วมกัน; reimburse = ชดใช้เงินคืน
+
+Q 133
+S: Question 133
+A: Furthermore
+B: Likewise
+C: However
+D: Otherwise
+EV: some of you have heavy workloads right now. However, you should not assume that this means you will be unable to attend the event.
+WHY: ประโยคแรกบอกว่ามีงานหนัก ประโยคต่อบอกว่า “อย่าคิดว่าจะมาไม่ได้” = ขัดแย้งกับความคาดหมาย → However
+XA: Furthermore = นอกจากนี้ ใช้เพิ่มข้อมูลแนวเดียวกัน
+XB: Likewise = ในทำนองเดียวกัน
+XD: Otherwise = มิฉะนั้น ไม่ได้ความ
+GT: Transition words — contrast (however)
+GR: However = อย่างไรก็ตาม ใช้เมื่อประโยคหลังขัดแย้ง/ไม่เป็นไปตามที่คาดจากประโยคแรก วางต้นประโยค ตามด้วย comma
+GE: The project is behind schedule. However, we expect to finish by May.
+GE: Prices have risen. However, demand remains strong.
+VOC: workload = ปริมาณงาน; assume = สันนิษฐาน
+
+Q 134
+S: Question 134
+A: One day will be subtracted from your allowance of paid leave.
+B: It is likely that a make-up session will be scheduled soon.
+C: The deadlines of non-urgent projects can be extended.
+D: A variety of convenience facilities are available at the park.
+EV: you should not assume that this means you will be unable to attend the event. The deadlines of non-urgent projects can be extended. If you have concerns in this area, please bring them to your supervisor.
+WHY: ต่อจากเรื่องงานหนักไม่ควรเป็นเหตุให้มาไม่ได้ → “ขยายเดดไลน์งานที่ไม่ด่วนได้” เป็นทางออก และประโยคถัดไป “ถ้ากังวลเรื่องนี้ให้คุยกับหัวหน้า” สอดคล้องกัน
+XA: หักวันลาขัดกับเจตนาที่อยากให้ทุกคนมา และงานจัดในเวลางาน
+XB: ไม่มีการพูดถึงรอบชดเชย
+XD: สิ่งอำนวยความสะดวกในสวนไม่เชื่อมกับเรื่อง workloads และ concerns in this area
+GT: Sentence insertion — ประโยคที่เชื่อมทั้งก่อนและหลัง
+GR: ตรวจทั้งประโยคก่อนหน้า (ปัญหา: งานหนัก) และหลัง (concerns in this area) ประโยคที่ถูกต้องต้องอยู่ในหัวข้อเดียวกัน
+GE: Some of you may be busy. Non-urgent tasks can be postponed until next week.
+GE: The deadline is tight. Extra staff will be assigned to help.
+VOC: extend = ขยาย; non-urgent = ไม่เร่งด่วน
+
+GROUP 135-138 | Review
+@passage
+## Review
+My first impression of McVay Accountants was positive. A representative responded quickly after I filled out a contact form requesting help with my small business's taxes. Nevertheless, I [135] an appointment with the firm again. My experience was that they do not show enough concern for [136]. I found no fewer than three errors in the tax return my accountant prepared for me. [137] What is more, it took several rounds of discussion and resending of documents before he figured out the sources of the issues and fixed them. In the future, I plan to [138] a firm based on a recommendation from a friend or associate.
+@end
+Q 135
+S: Question 135
+A: will not be booked
+B: was not booked
+C: will not be booking
+D: might not have booked
+EV: Nevertheless, I will not be booking an appointment with the firm again.
+WHY: ผู้รีวิวบอกการตัดสินใจในอนาคต (again = อีกครั้ง) และ I เป็นผู้จอง (active) มีกรรม an appointment ตามหลัง → will not be booking (future continuous, active)
+XA: will not be booked เป็น passive (ฉันจะไม่ถูกจอง) ผิดความหมาย
+XB: was not booked เป็น passive และอดีต
+XD: might not have booked = อาจไม่ได้จองในอดีต ขัดกับ again และบริบท
+GT: Future continuous (will be + V-ing) / Active vs Passive
+GR: will be + V-ing ใช้บอกแผน/การตัดสินใจในอนาคตแบบสุภาพหรือเป็นธรรมชาติ
+มีกรรมตามหลัง + ประธานเป็นผู้ทำ → active voice
+GE: I will not be attending the conference this year.
+GE: We will be offering free delivery next month.
+VOC: nevertheless = อย่างไรก็ตาม
+
+Q 136
+S: Question 136
+A: accuracy
+B: privacy
+C: communication
+D: diversity
+EV: they do not show enough concern for accuracy. I found no fewer than three errors in the tax return
+WHY: ประโยคถัดไปบอกว่าเจอข้อผิดพลาดถึง 3 จุดในแบบภาษี → บริษัทไม่ใส่ใจ “ความถูกต้อง” (accuracy)
+XB: privacy = ความเป็นส่วนตัว ไม่มีข้อมูลรั่วไหล
+XC: communication — ตอนแรกตอบกลับเร็ว จึงไม่ใช่ปัญหาการสื่อสาร
+XD: diversity = ความหลากหลาย ไม่เกี่ยว
+GT: Vocabulary in context (หาเหตุผลจากประโยคถัดไป)
+GR: ช่องว่างคำนามนามธรรมมักสรุปปัญหาที่ยกตัวอย่างในประโยคถัดไป errors → accuracy
+GE: Please check the figures for accuracy before submitting.
+GE: The report contained several errors, which raised concerns about accuracy.
+VOC: tax return = แบบแสดงรายการภาษี; no fewer than = ไม่น้อยกว่า
+
+Q 137
+S: Question 137
+A: This kind of delay is unacceptable.
+B: It turned out that he had misplaced them.
+C: There must be a more secure way to share files.
+D: One could have cost me thousands of dollars.
+EV: I found no fewer than three errors in the tax return my accountant prepared for me. One could have cost me thousands of dollars.
+WHY: One = one of the three errors (หนึ่งในข้อผิดพลาด) อาจทำให้เสียเงินหลายพันดอลลาร์ ขยายความความร้ายแรงของข้อผิดพลาดได้ต่อเนื่อง
+XA: ยังไม่มีการพูดถึงความล่าช้า
+XB: them ต้องหมายถึง errors ซึ่ง “วางผิดที่” ไม่ได้ความ
+XC: ไม่ได้พูดเรื่องความปลอดภัยของไฟล์
+GT: Sentence insertion — สรรพนาม one อ้างถึงคำนามพหูพจน์ก่อนหน้า
+GR: one = หนึ่งใน (คำนามที่เพิ่งกล่าวถึง) เช่น three errors → One (of them)
+could have + V3 = อาจจะ…ได้ (แต่ไม่ได้เกิดขึ้นจริง)
+GE: We found two mistakes. One could have delayed the shipment.
+GE: Three candidates applied. One has ten years of experience.
+VOC: cost (someone) = ทำให้เสีย (เงิน)
+
+Q 138
+S: Question 138
+A: develop
+B: launch
+C: select
+D: expand
+EV: In the future, I plan to select a firm based on a recommendation from a friend or associate.
+WHY: ในอนาคตจะ “เลือก” บริษัทบัญชีตามคำแนะนำของเพื่อน — select a firm เข้ากับบริบทลูกค้าที่เลือกใช้บริการ
+XA: develop a firm = พัฒนาบริษัท (เขาไม่ได้เป็นเจ้าของ)
+XB: launch a firm = ก่อตั้งบริษัท ไม่ได้ความ
+XD: expand a firm = ขยายบริษัท ไม่ได้ความ
+GT: Vocabulary — select / choose
+GR: บริบทผู้ใช้บริการ: select/choose/hire a firm; บริบทเจ้าของ: launch/expand/develop a business
+GE: We selected a supplier based on price and quality.
+GE: Customers often choose a bank recommended by friends.
+VOC: associate = เพื่อนร่วมงาน/หุ้นส่วน
+
+GROUP 139-142 | E-mail
+@passage
+## E-mail
+**To:** Samantha Vanetten <samantha@vanettenconsulting.com>
+**From:** Phillip Lee <plee@monroe-solutions.com>
+**Subject:** Inquiry
+**Date:** March 2
+**Attachment:** Monroe_Solutions
+
+Dear Ms. Vanetten,
+
+I recently received a [139] from my company for your seminar on establishing relationships with clients. I was initially hesitant about the event. This is because the content of other seminars I've attended has been either too basic or too technical. [140], your talk was perfect for someone of my experience level. Our firm is interested in hiring you for a private session at our company. [141] Please let me know if you are available. I have attached a brochure [142] our company's services.
+
+Warmest regards,
+Phillip Lee
+@end
+Q 139
+S: Question 139
+A: deposit
+B: subscription
+C: ticket
+D: venture
+EV: I recently received a ticket from my company for your seminar
+WHY: ได้รับ “ตั๋ว” เข้าสัมมนาจากบริษัท → receive a ticket for a seminar ได้ความตรงที่สุด
+XA: deposit = เงินมัดจำ ไม่ใช่สิ่งที่บริษัทให้เพื่อเข้าสัมมนา
+XB: subscription = การสมัครสมาชิก ใช้กับนิตยสาร/บริการ
+XD: venture = กิจการเสี่ยง ไม่ได้ความ
+GT: Vocabulary in context
+GR: เลือกคำนามที่ใช้ร่วมกับ for + event: ticket for a seminar/concert
+GE: I bought two tickets for the concert.
+GE: Each employee received a ticket for the conference.
+VOC: establish = สร้าง จัดตั้ง; hesitant = ลังเล
+
+Q 140
+S: Question 140
+A: In other words
+B: For instance
+C: In contrast
+D: To that end
+EV: the content of other seminars I've attended has been either too basic or too technical. In contrast, your talk was perfect for someone of my experience level.
+WHY: สัมมนาอื่นง่าย/ยากเกินไป แต่ “ในทางตรงข้าม” การบรรยายของเธอพอดี = เปรียบเทียบความแตกต่าง
+XA: In other words = กล่าวอีกนัยหนึ่ง (อธิบายซ้ำ)
+XB: For instance = ตัวอย่างเช่น
+XD: To that end = เพื่อจุดประสงค์นั้น
+GT: Transition words — contrast (in contrast / however / on the other hand)
+GR: In contrast ใช้เปรียบเทียบสองสิ่งที่ต่างกัน (สัมมนาอื่น vs ของคุณ)
+GE: Last year's sales were weak. In contrast, this year's results have been excellent.
+GE: The old model was heavy. In contrast, the new one weighs only 1 kg.
+VOC: initially = ในตอนแรก
+
+Q 141
+S: Question 141
+A: I hope that you found my suggestions helpful.
+B: All thirty of our salespeople would be in attendance.
+C: The auditorium's sound system was also impressive.
+D: We have received fewer client complaints since then.
+EV: Our firm is interested in hiring you for a private session at our company. All thirty of our salespeople would be in attendance.
+WHY: หลังบอกว่าอยากจ้างจัดเซสชันส่วนตัว ประโยคที่ต่อได้ดีคือข้อมูลรายละเอียด “พนักงานขายทั้ง 30 คนจะเข้าร่วม”
+XA: ผู้เขียนไม่ได้ให้คำแนะนำใด ๆ
+XC: ชมระบบเสียงของหอประชุมไม่เกี่ยวกับการจ้างจัดเซสชัน
+XD: since then ไม่มีจุดอ้างอิง และเซสชันยังไม่ได้จัด
+GT: Sentence insertion — ข้อมูลเพิ่มเติมของข้อเสนอ
+GR: would ใช้กับสถานการณ์สมมุติ/ข้อเสนอที่ยังไม่เกิด (ถ้าคุณมา พนักงานทุกคนจะเข้าร่วม)
+GE: We'd like to invite you to speak. About 50 managers would attend.
+GE: If you agree, the session would take place in our main office.
+VOC: in attendance = เข้าร่วม
+
+Q 142
+S: Question 142
+A: being outlined
+B: outlined these
+C: is outlining
+D: that outlines
+EV: I have attached a brochure that outlines our company's services.
+WHY: ต้องการส่วนขยายคำนาม a brochure และโบรชัวร์เป็นผู้ “สรุป” บริการ (active) มีกรรม our company's services → relative clause that outlines
+XA: being outlined = passive (ถูกสรุป) แต่มีกรรมตามหลัง
+XB: outlined these ทำให้ผิดโครงสร้าง (these ซ้อนกับ our)
+XC: is outlining เป็นกริยาแท้ ทำให้มีสองอนุประโยคโดยไม่มีคำเชื่อม
+GT: Relative clause (that + V) ขยายคำนาม
+GR: noun + that/which + V (active) = ที่… เช่น a brochure that outlines…
+ตรวจว่า noun เป็นผู้ทำ (active) หรือผู้ถูกกระทำ (passive)
+GE: Please read the guide that explains the new process.
+GE: We received a letter that describes the changes.
+VOC: outline (v.) = สรุปโครงร่าง
+
+GROUP 143-146 | Notice
+@passage
+## Notice
+The DC Analytics management team is aware that some files were permanently erased due to the recent system malfunction. We ask that you back up your work to external hard drives regularly. This will help us avoid a similar [143] in the future.
+
+Unfortunately, we are unable to use automatic cloud storage due to security issues. [144] You can sign up by contacting the IT office on extension 14. Each day at 4:45 P.M., the IT team [145] an e-mail with a reminder about file backups. If this is too frequent for you, you can arrange [146] the messages on a weekly basis instead.
+@end
+Q 143
+S: Question 143
+A: delay
+B: loss
+C: expense
+D: importance
+EV: some files were permanently erased due to the recent system malfunction ... This will help us avoid a similar loss in the future.
+WHY: ไฟล์ถูกลบถาวร = การสูญเสียข้อมูล การสำรองข้อมูลจะช่วยหลีกเลี่ยง “การสูญเสีย” ลักษณะเดียวกัน
+XA: ไม่ได้พูดถึงความล่าช้า
+XC: ไม่ได้พูดถึงค่าใช้จ่าย
+XD: avoid a similar importance ไม่ได้ความ
+GT: Vocabulary in context
+GR: similar + noun ต้องอ้างถึงเหตุการณ์ที่กล่าวไปแล้ว (files erased → loss)
+GE: Regular backups prevent data loss.
+GE: We must avoid a similar mistake next time.
+VOC: erase = ลบ; malfunction = การทำงานผิดปกติ
+
+Q 144
+S: Question 144
+A: Therefore, we are offering an alert system to help you remember.
+B: Do not share these files with unauthorized personnel.
+C: We will give a demonstration on how to use it next week.
+D: Of course, your home computer uses the same software.
+EV: we are unable to use automatic cloud storage due to security issues. Therefore, we are offering an alert system to help you remember. You can sign up by contacting the IT office
+WHY: เพราะใช้ระบบสำรองอัตโนมัติไม่ได้ จึง (Therefore) มีระบบแจ้งเตือนช่วยจำ และประโยคถัดไป “สมัครได้โดยติดต่อฝ่าย IT” ต้องมีสิ่งที่ให้สมัคร = ระบบแจ้งเตือน
+XB: ไม่เกี่ยวกับการแชร์ไฟล์ และไม่มีสิ่งให้ sign up
+XC: it ไม่มีสิ่งอ้างถึงที่ชัดเจน (cloud storage ใช้ไม่ได้)
+XD: คอมพิวเตอร์ที่บ้านไม่เกี่ยว
+GT: Sentence insertion — ประโยคที่ทำให้ประโยคถัดไปมีความหมาย
+GR: ประโยคถัดไป You can sign up… ต้องการคำนามที่ “สมัครได้” ในประโยคที่แทรก → an alert system
+Therefore เชื่อมเหตุ (ใช้ cloud ไม่ได้) → ผล (เสนอระบบแจ้งเตือน)
+GE: The shuttle bus is not running. Therefore, we are offering free taxi vouchers.
+GE: We have a new newsletter. You can subscribe on our website.
+VOC: alert = การแจ้งเตือน; unauthorized = ไม่ได้รับอนุญาต
+
+Q 145
+S: Question 145
+A: sent
+B: had been sending
+C: will send
+D: has sent
+EV: Each day at 4:45 P.M., the IT team will send an e-mail with a reminder about file backups.
+WHY: ระบบแจ้งเตือนเพิ่งเสนอ (ยังไม่เริ่ม) ผู้สมัครจะได้รับอีเมลทุกวันในอนาคต → will send
+XA: sent เป็นอดีต แต่ระบบยังไม่เริ่ม
+XB: had been sending เป็น past perfect continuous ขัดกับบริบท
+XD: has sent = ส่งไปแล้ว ไม่ได้บอกกิจวัตรในอนาคต
+GT: Future simple (will) สำหรับบริการที่จะเริ่ม
+GR: Part 6 ต้องดูบริบทว่าเหตุการณ์เริ่มหรือยัง: “we are offering… you can sign up” = บริการใหม่ → ใช้อนาคต
+GE: Once you register, you will receive a weekly newsletter.
+GE: Starting next month, the store will open at 8 A.M.
+VOC: reminder = การแจ้งเตือน
+
+Q 146
+S: Question 146
+A: receivable
+B: receipt
+C: receiving
+D: to receive
+EV: you can arrange to receive the messages on a weekly basis instead
+WHY: arrange + to V1 = จัดการให้… → arrange to receive the messages weekly
+XA: receivable เป็น adjective/คำนาม (ลูกหนี้)
+XB: receipt เป็นคำนาม (ใบเสร็จ/การรับ) ไม่ตามด้วยกรรม the messages ตรง ๆ
+XC: arrange ไม่ตามด้วย V-ing
+GT: Verb + to-infinitive (arrange to V)
+GR: กริยาที่ตามด้วย to V1: arrange, plan, agree, decide, hope, offer, refuse
+GE: I've arranged to meet the client at noon.
+GE: She offered to help with the presentation.
+VOC: on a weekly basis = เป็นรายสัปดาห์

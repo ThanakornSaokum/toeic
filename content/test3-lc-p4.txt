@@ -1,0 +1,377 @@
+# Test 3 — Part 4 ข้อ 71–100
+
+GROUP 71-73 | Telephone message
+Q 71
+A: At a moving company
+B: At an apartment complex
+C: At a landscaping firm
+D: At a hardware store
+EV: this is Sunmi from Vanover Landscape Contractors. I'm calling about your backyard renovation.
+WHY: ผู้พูดมาจากบริษัทรับเหมาจัดสวน (Landscape Contractors) = บริษัทจัดภูมิทัศน์
+XA: มีรถบรรทุกแต่ไม่ใช่บริษัทขนย้าย
+XB: ไม่ใช่อพาร์ตเมนต์
+XD: ไม่ใช่ร้านฮาร์ดแวร์
+VOC: landscaping = การจัดภูมิทัศน์/สวน
+
+Q 72
+A: An advance deposit
+B: A signed agreement
+C: A product shipment
+D: A repair request
+EV: We just confirmed receipt of your deposit payment
+WHY: ยืนยันว่าได้รับเงินมัดจำ (ก่อนเริ่มงาน) = เงินมัดจำล่วงหน้า
+XB: ไม่ได้พูดถึงสัญญาที่ลงนาม
+XC: ไม่ได้รับสินค้า
+XD: ไม่ใช่คำขอซ่อม
+VOC: deposit = เงินมัดจำ; receipt = การได้รับ
+
+Q 73
+A: They are easy to recognize.
+B: They make a lot of noise.
+C: They are large in size.
+D: They have tracking devices.
+EV: our trucks take up quite a bit of space, so it's a good idea to move your car out of your driveway
+WHY: รถบรรทุกกินพื้นที่มาก = ขนาดใหญ่
+XA: ไม่ได้บอกว่าจำง่าย
+XB: ไม่ได้พูดถึงเสียง
+XD: ไม่มีเครื่องติดตาม
+VOC: take up space = กินพื้นที่
+
+GROUP 74-76 | Announcement
+Q 74
+A: A manager was out of the office.
+B: A job description was outdated.
+C: A posting received too few responses.
+D: Some funding had to be secured.
+EV: The job scope had expanded and we didn't realize until after reviewing applications that we needed to revise the description
+WHY: ขอบเขตงานขยาย ต้องแก้คำบรรยายงาน = คำบรรยายงานล้าสมัย
+XA: ไม่มีผู้จัดการไม่อยู่
+XC: มีผู้สมัครพอ (พบหลายคน)
+XD: ไม่ได้พูดถึงเงินทุน
+VOC: job scope = ขอบเขตงาน; revise = แก้ไข
+
+Q 75
+A: Some interviews will take place.
+B: An office tour will be given.
+C: An orientation will begin.
+D: A job offer will be extended.
+EV: Tomorrow, we're going to offer the position to our top choice.
+WHY: พรุ่งนี้จะเสนองานให้ผู้สมัครอันดับหนึ่ง (extend a job offer)
+XA: สัมภาษณ์เสร็จแล้ว
+XB: ไม่มีพาชมสำนักงาน
+XC: ยังไม่มีการปฐมนิเทศ
+VOC: extend an offer = ยื่นข้อเสนอ
+
+Q 76
+A: Read a handout
+B: Greet a new colleague
+C: Go to a conference room
+D: Clean up a work space
+EV: the office manager's cubicle has become a kind of storage area. Can anyone who's keeping stuff there go and clear it out now?
+WHY: ขอให้คนที่วางของไว้ไปเก็บออกตอนนี้ = เคลียร์พื้นที่ทำงาน
+XA: ไม่มีเอกสารแจก
+XB: ผู้จัดการคนใหม่ยังไม่มา
+XC: ไม่ได้ให้ไปห้องประชุม
+VOC: clear out = เก็บออกให้โล่ง
+
+GROUP 77-79 | Excerpt from a meeting
+Q 77
+A: A festival
+B: A fund-raiser
+C: An awards ceremony
+D: A job fair
+EV: we're now just 1 month away from the career fair
+WHY: career fair = งานมหกรรมจัดหางาน (job fair)
+XA: ไม่ใช่เทศกาล
+XB: ไม่ใช่งานระดมทุน
+XC: ไม่ใช่พิธีมอบรางวัล
+VOC: career fair = งานแนะแนว/หางาน
+
+Q 78
+A: Obtaining a permit
+B: Recruiting volunteers
+C: Creating advertisements
+D: Renting furniture
+EV: I'm having trouble finding a place to rent the tables and chairs from.
+WHY: หาที่เช่าโต๊ะเก้าอี้ไม่ได้ = เช่าเฟอร์นิเจอร์
+XA: ไม่ได้ขอใบอนุญาต
+XB: ไม่ได้หาอาสาสมัคร
+XC: ไม่ได้ทำโฆษณา
+VOC: rate = อัตราค่าบริการ
+
+Q 79
+A: Changing the event date
+B: Hiring an outside specialist
+C: Confirming some attendees
+D: Reviewing records from last year
+EV: Could we check that all of the employees who registered this time are still planning to come?
+WHY: เสนอให้เช็กว่าผู้ลงทะเบียนยังจะมาทุกคนไหม (เพราะปีก่อนมีโต๊ะว่าง) = ยืนยันผู้เข้าร่วม
+XA: ไม่ได้เสนอเลื่อนวัน
+XB: ไม่ได้จ้างผู้เชี่ยวชาญ
+XD: นึกถึงปีที่แล้ว แต่ไม่ได้เสนอให้ตรวจบันทึก (กับดัก)
+VOC: register = ลงทะเบียน
+
+GROUP 80-82 | Broadcast
+Q 80
+A: Holiday travel
+B: A sports tournament
+C: The opening of a movie
+D: A sales promotion at a store
+EV: Wave Cruiser 3, the final film in the Wave Cruiser trilogy, will arrive on screens next Thursday.
+WHY: ข่าวเรื่องภาพยนตร์ที่จะเข้าฉายสัปดาห์หน้า
+XA: ไม่เกี่ยวกับการท่องเที่ยว
+XB: ไม่ใช่การแข่งขันกีฬา
+XD: ตั๋วขายหมด แต่ไม่ใช่โปรโมชันร้าน
+VOC: trilogy = ภาพยนตร์ไตรภาค
+
+Q 81
+S: What does the speaker imply when he says, "the number of visitors overloaded its website"?
+A: A service is currently unavailable.
+B: It is better to make a purchase in person.
+C: There is high demand for some tickets.
+D: Many people received a special discount.
+EV: the number of visitors overloaded its website. Fans reported waiting for as long as 3 hours ... tickets were successfully sold out
+WHY: คนเข้าเว็บมากจนเว็บรับไม่ไหว รอนาน 3 ชม. และตั๋วขายหมด = ความต้องการตั๋วสูงมาก
+XA: เว็บช้าแต่สุดท้ายขายได้ ไม่ได้บอกว่าใช้ไม่ได้ตอนนี้
+XB: ไม่ได้แนะนำให้ซื้อหน้าโรง
+XD: ไม่มีส่วนลด
+VOC: overload = ใช้งานเกินกำลัง; demand = ความต้องการ
+
+Q 82
+A: By issuing text messages
+B: By posting on social media
+C: By holding a press conference
+D: By sending a mass e-mail
+EV: the theater chain had announced through its social media accounts that tickets were successfully sold out
+WHY: ประกาศผ่านบัญชีโซเชียลมีเดีย
+XA: ไม่ได้ส่ง SMS
+XC: ไม่มีแถลงข่าว
+XD: ไม่ได้ส่งอีเมล
+VOC: theater chain = เครือโรงภาพยนตร์
+
+GROUP 83-85 | Tour information
+Q 83
+S: What does the speaker mean when she says, "My family has lived here for generations"?
+A: She recommends moving to the city.
+B: She has a useful background for her job.
+C: She prefers to vacation in other places.
+D: She is unhappy about a redevelopment plan.
+EV: don't hesitate to ask me your questions about this fascinating city. My family has lived here for generations now.
+WHY: เชิญให้ถามเรื่องเมือง แล้วบอกว่าครอบครัวอยู่ที่นี่มาหลายชั่วอายุคน = เธอรู้จักเมืองดี เป็นพื้นฐานที่เป็นประโยชน์ต่องานไกด์
+XA: ไม่ได้ชวนย้ายมาอยู่
+XC: ไม่ได้พูดถึงการไปเที่ยวที่อื่น
+XD: ไม่มีแผนพัฒนาเมือง
+VOC: for generations = หลายชั่วอายุคน
+
+Q 84
+A: Bring a bottle of water
+B: Arrive a few minutes early
+C: Wear comfortable shoes
+D: Place a lunch order
+EV: you all followed our instructions to choose shoes you can walk comfortably in
+WHY: ได้รับคำแนะนำให้ใส่รองเท้าที่เดินสบาย
+XA: ไม่ได้พูดถึงน้ำ
+XB: ไม่ได้ให้มาก่อนเวลา
+XD: มีคำว่า lunch แต่ไม่ได้ให้สั่งอาหาร
+VOC: instruction = คำแนะนำ
+
+Q 85
+A: Some public art
+B: A government building
+C: An outdoor market
+D: A waterway
+EV: Let's start by heading towards the monument decorated with striking sculptures.
+WHY: จุดแรกคืออนุสาวรีย์ที่ประดับประติมากรรม = ศิลปะสาธารณะ
+XB: ไม่ใช่อาคารรัฐ
+XC: ไม่ใช่ตลาด
+XD: ไม่ใช่ทางน้ำ
+VOC: monument = อนุสาวรีย์; sculpture = ประติมากรรม
+
+GROUP 86-88 | Telephone message
+Q 86
+A: Relocate its headquarters
+B: Negotiate a merger
+C: Undergo an audit
+D: Launch a product line
+EV: a team will be coming here to headquarters soon to conduct our company's first external audit
+WHY: บริษัทเตรียมรับการตรวจสอบบัญชีจากภายนอก
+XA: headquarters ถูกพูดถึงเป็นสถานที่ ไม่ได้ย้าย
+XB: ไม่ได้ควบรวม
+XD: ไม่ได้เปิดตัวสินค้า
+VOC: audit = การตรวจสอบบัญชี; external = ภายนอก
+
+Q 87
+A: Human Resources
+B: Finance
+C: Public Relations
+D: Security
+EV: some things from your department, namely the employee handbook and all recent versions of our organizational chart
+WHY: เอกสารที่ขอคือคู่มือพนักงานและแผนผังองค์กร ซึ่งเป็นงานของฝ่ายบุคคล
+XB: ผู้พูดอยู่ฝ่ายบัญชีเอง และเอกสารการเงินไม่ได้ขอจากผู้ฟัง
+XC: ไม่ใช่ประชาสัมพันธ์
+XD: ไม่ใช่ฝ่ายความปลอดภัย
+VOC: organizational chart = แผนผังองค์กร; namely = ได้แก่
+
+Q 88
+A: Revise a proposal
+B: Organize a meeting
+C: Gather some documents
+D: Postpone an announcement
+EV: Could you get those documents together this week?
+WHY: ขอให้รวบรวมเอกสารภายในสัปดาห์นี้
+XA: ไม่ได้แก้ข้อเสนอ
+XB: ไม่ได้จัดประชุม
+XD: ไม่ได้เลื่อนประกาศ
+VOC: get together = รวบรวม
+
+GROUP 89-91 | Excerpt from a meeting
+Q 89
+A: Finding uses for some waste
+B: Improving manufacturing practices
+C: Increasing staff retention rates
+D: Replacing a supplies vendor
+EV: I'd like to talk about ways to build our furniture more efficiently without sacrificing quality or safety.
+WHY: ประชุมเรื่องวิธีผลิตเฟอร์นิเจอร์ให้มีประสิทธิภาพมากขึ้น = ปรับปรุงการผลิต
+XA: ไม่ได้พูดถึงของเสีย
+XC: ไม่ได้พูดถึงการรักษาพนักงาน
+XD: ไม่ได้เปลี่ยนผู้ขาย
+VOC: sacrifice = เสียสละ ลดทอน
+
+Q 90
+A: A storage method
+B: A training period
+C: A uniform policy
+D: A safety regulation
+EV: last month we started storing many tools on wall hooks instead of keeping them hidden away in drawers
+WHY: เดือนก่อนเปลี่ยนวิธีเก็บเครื่องมือจากลิ้นชักเป็นตะขอบนผนัง = วิธีการจัดเก็บ
+XB: ไม่เกี่ยวกับการอบรม
+XC: ไม่เกี่ยวกับยูนิฟอร์ม
+XD: ไม่ได้เปลี่ยนกฎความปลอดภัย
+VOC: productivity = ผลผลิต
+
+Q 91
+A: Watch a slide presentation
+B: Report on their activities
+C: Handle some materials
+D: Establish a project team
+EV: I've brought a few pieces of wood sanded by a robot. Feel them and tell me what you think of the quality.
+WHY: ให้จับไม้ที่หุ่นยนต์ขัดเพื่อประเมินคุณภาพ = จับ/สัมผัสวัสดุ
+XA: ไม่มีสไลด์
+XB: ไม่ได้ให้รายงานกิจกรรม
+XD: ไม่ได้ตั้งทีม
+VOC: sand = ขัดด้วยกระดาษทราย
+
+GROUP 92-94 | Excerpt from a meeting
+Q 92
+A: Research team members
+B: Grocery store workers
+C: Theater actors
+D: Publishing staff
+EV: I'm pleased with how our study is going. We've made some interesting findings about the consumer behavior
+WHY: พูดถึง “การศึกษาของเรา” การค้นพบ และการทดลอง → สมาชิกทีมวิจัย
+XB: ศึกษาพฤติกรรมผู้ซื้อของชำ แต่ไม่ใช่พนักงานร้าน
+XC: Masato “แสดง” เป็นผู้เข้าร่วมการทดลอง แต่ไม่ใช่นักแสดงละคร (กับดัก)
+XD: งานวิจัยตีพิมพ์ในวารสาร แต่ผู้ฟังไม่ใช่สำนักพิมพ์
+VOC: finding = ผลการค้นพบ; consumer behavior = พฤติกรรมผู้บริโภค
+
+Q 93
+S: What does the speaker imply when she says, "he has the hardest role in the project"?
+A: An employee needs more assistance.
+B: An initial deadline may be missed.
+C: A personnel decision was easy to make.
+D: An accomplishment is especially impressive.
+EV: You've all been doing a great job, but he has the hardest role in the project. Well done, Masato.
+WHY: ชมทุกคน แต่ Masato มีบทบาทที่ยากที่สุด ตามด้วย Well done = ความสำเร็จของเขาน่าประทับใจเป็นพิเศษ
+XA: ไม่ได้บอกว่าต้องการความช่วยเหลือ
+XB: ไม่ได้พูดถึงเดดไลน์
+XC: ไม่ได้พูดถึงการตัดสินใจเรื่องบุคลากร
+VOC: convincingly = อย่างน่าเชื่อ
+
+Q 94
+A: A list of incomplete tasks
+B: Images of similar products
+C: The floor plan of a building
+D: A recent journal article
+EV: A similar study was just published in a major journal. Here, I've made copies for everyone.
+WHY: ถ่ายสำเนางานวิจัยที่เพิ่งตีพิมพ์ในวารสาร = บทความวารสารล่าสุด
+XA: ไม่ใช่รายการงานค้าง
+XB: similar ใช้กับ study ไม่ใช่สินค้า
+XC: ไม่ใช่แผนผังอาคาร
+VOC: journal = วารสาร
+
+GROUP 95-97 | Talk and shuttle bus route map
+IMG t3-g95.jpg
+Q 95
+A: Snow will fall periodically.
+B: A road will be resurfaced.
+C: A public facility will reopen.
+D: A competition will begin.
+EV: the Hagen Valley Ski Tournament kicks off today
+WHY: kick off = เริ่มต้น การแข่งขันสกีเริ่มวันนี้
+XA: ไม่ได้พูดถึงหิมะตก (กับดัก: ski)
+XB: ไม่ได้ซ่อมผิวถนน
+XC: ไม่มีสถานที่เปิดใหม่
+VOC: kick off = เริ่มต้น; tournament = การแข่งขัน
+
+Q 96
+S: Look at the graphic. Which section of the route does the speaker warn the listeners about?
+A: Section 1
+B: Section 2
+C: Section 3
+D: Section 4
+EV: we'll experience quite a bit of traffic, particularly between the far edge of town and the base of Hagen Mountain. That section could take much longer than the schedule estimates.
+WHY: ช่วงที่รถติดคือ “ระหว่างขอบเมืองด้านไกล กับเชิงเขา Hagen” ในแผนที่ Section 2 วิ่งผ่านตัวเมือง (กลุ่มอาคาร) แล้ว Section 3 คือช่วงจากขอบเมืองขึ้นไปถึงภูเขา → Section 3
+XA: Section 1 เป็นช่วงรีสอร์ต–สถานีรถไฟ
+XB: Section 2 อยู่ในตัวเมือง ยังไม่ถึงภูเขา
+XD: Section 4 อยู่บนภูเขาไปต่อถึงทะเลสาบ เลยเชิงเขาไปแล้ว
+VOC: base of a mountain = เชิงเขา; estimate = ประมาณการ
+
+Q 97
+A: Hold on to their belongings
+B: Silence their mobile phones
+C: Press a button before their stop
+D: Move to the back of the vehicle
+EV: please put your bags on your laps and keep a hand on them while we're on the road
+WHY: ขอให้วางกระเป๋าบนตักและจับไว้ = ถือสัมภาระไว้
+XB: ไม่ได้ให้ปิดเสียงโทรศัพท์
+XC: ไม่ได้ให้กดปุ่ม
+XD: ไม่ได้ให้ย้ายไปด้านหลัง
+VOC: belongings = ข้าวของส่วนตัว
+
+GROUP 98-100 | Broadcast and list of videos
+IMG t3-g98.jpg
+Q 98
+A: 11:25
+B: 6:10
+C: 14:35
+D: 4:50
+EV: If you'd like to work on that skill some more, check out my video on strumming technique.
+WHY: แนะนำวิดีโอเทคนิคการตีคอร์ด (Improve your Strumming Technique) ซึ่งยาว 6:10
+XA: 11:25 = Choosing the Right Guitar
+XC: 14:35 = Practice Exercises for Beginners
+XD: 4:50 = How to Hold the Pick
+VOC: strumming = การตีคอร์ดกีตาร์
+
+Q 99
+A: The composer of a song
+B: A recording studio owner
+C: A professional videographer
+D: A fan of the speaker's videos
+EV: I'd like to thank Natalie Newman of Newman Productions for filming and editing this video.
+WHY: เธอถ่ายและตัดต่อวิดีโอ = ช่างวิดีโอมืออาชีพ
+XA: เพลงเป็นของ Carl Brady band
+XB: ไม่ได้บอกว่าเป็นเจ้าของสตูดิโออัดเสียง
+XD: ไม่ใช่แฟนคลับ
+VOC: videographer = ช่างถ่ายวิดีโอ
+
+Q 100
+A: Positive ratings
+B: Topic suggestions
+C: Monetary donations
+D: Used musical instruments
+EV: if there's a topic that I haven't covered yet that you would like to see a video about, feel free to leave a comment requesting it
+WHY: เชิญชวนให้คอมเมนต์ขอหัวข้อที่อยากดู = เสนอหัวข้อ
+XA: ไม่ได้ขอให้กดไลก์/ให้คะแนน
+XC: ไม่ได้ขอบริจาค
+XD: ไม่ได้ขอเครื่องดนตรี
+VOC: suggestion = ข้อเสนอแนะ

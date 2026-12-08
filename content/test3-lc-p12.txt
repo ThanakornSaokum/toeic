@@ -1,0 +1,227 @@
+# Test 3 — Listening Part 1 & 2
+
+Q 1
+D: She's watering some plants.
+EV: She's harvesting some fruit.
+WHY: ผู้หญิงกำลังเด็ดผลส้มจากต้นในสวน = harvesting some fruit (เก็บเกี่ยวผลไม้)
+XA: เธอไม่ได้กำลังสวมถุงมือ (putting on = การกระทำ)
+XC: ไม่มีตะกร้าใส่ดิน
+XD: ไม่ได้รดน้ำต้นไม้
+VOC: harvest = เก็บเกี่ยว; soil = ดิน
+
+Q 2
+EV: The man is singing into a microphone.
+WHY: ผู้ชายสวมหูฟังและร้องเพลงใส่ไมโครโฟนในห้องอัด
+XA: ไม่ได้ต่อสายอุปกรณ์เสียง
+XB: มีคีย์บอร์ดในห้อง แต่เขาไม่ได้เล่นเครื่องดนตรี
+XC: เขาสวมหูฟังอยู่ แต่ไม่ได้กำลังปรับหูฟัง (มือไม่ได้จับหูฟัง)
+VOC: microphone = ไมโครโฟน; adjust = ปรับ
+
+Q 3
+EV: There are skyscrapers in the distance.
+WHY: ฉากหลังมีตึกระฟ้าอยู่ไกล ๆ (in the distance) ขณะที่คนสองคนยืดเส้นบนทางเดินริมน้ำ
+XA: being planted = กำลังถูกปลูก แต่ไม่มีใครปลูกต้นไม้
+XB: กำลังยืดเส้นที่ราวกั้น ไม่ได้ใช้เครื่องออกกำลังกาย
+XD: ผู้หญิงยืดขา ไม่ได้ก้มผูกเชือกรองเท้า
+VOC: skyscraper = ตึกระฟ้า; in the distance = ในระยะไกล
+
+Q 4
+EV: Railings have been installed on a staircase.
+WHY: บันไดหน้าอาคารมีราวจับติดตั้งอยู่ทั้งสองข้าง — have been installed บรรยายสภาพที่เสร็จแล้ว
+XA: being swept = กำลังถูกกวาด แต่ไม่มีคนในภาพ
+XB: โคมไฟอยู่ข้างประตู ไม่ได้อยู่สองข้างหน้าต่าง
+XC: ขอบหน้าต่างไม่มีกระถางดอกไม้
+VOC: railing = ราวจับ; staircase = บันได; ledge = ขอบ
+
+Q 5
+EV: One of the women is carrying a handbag on her arm.
+WHY: ผู้หญิงคนหนึ่งคล้องกระเป๋าถือไว้ที่แขน
+XB: ไม่มีใครกดปุ่มบนผนัง
+XC: พวกเขาออกมาจากลิฟต์แล้ว ไม่ได้ยืนรอลิฟต์
+XD: ผู้ชายคุยโทรศัพท์ ไม่ได้ยื่นโทรศัพท์ให้ผู้หญิงดู
+VOC: handbag = กระเป๋าถือ
+
+Q 6
+EV: Airline staff are greeting some passengers.
+WHY: พนักงานสายการบินยืนต้อนรับผู้โดยสารที่ประตูเครื่องบิน
+XA: ไม่มีเครื่องขายตั๋ว
+XC: พนักงานไม่ได้ชี้ไปที่ผ้าม่าน
+XD: ไม่มีใครเก็บกระเป๋าในช่องเก็บสัมภาระ
+VOC: greet = ทักทาย ต้อนรับ; gesture = ชี้ ทำท่าทาง
+
+Q 7
+EV: Everyone on this list.
+WHY: Who was invited…? → “ทุกคนในรายชื่อนี้” ตอบว่าใครได้รับเชิญ
+XA: I'd be happy to. ใช้ตอบรับคำขอ/คำชวน ไม่ใช่ตอบ Who
+XB: ตอบเป็นช่องทาง (อีเมล) ไม่ใช่บุคคล
+VOC: press conference = การแถลงข่าว
+
+Q 8
+EV: Not that I'm aware of.
+WHY: “คุณ Yagami คิดจะย้ายโรงงานไหม” → “เท่าที่ฉันรู้ ไม่นะ” ตอบ Yes/No แบบสุภาพ
+XB: Her ไม่ตรงกับ Mr. Yagami และเรื่องรถไม่เกี่ยว
+XC: กฎระเบียบการผลิตใหม่ เกี่ยวกับ factory แต่ไม่ตอบคำถาม
+VOC: not that I'm aware of = เท่าที่ทราบไม่มี
+
+Q 9
+EV: When most of the guests have arrived.
+WHY: When should I set the appetizers out? → “เมื่อแขกส่วนใหญ่มาถึงแล้ว” บอกเวลา
+XA: Sure ตอบ When ไม่ได้ (ใช้ hungry หลอกเพราะเกี่ยวกับอาหาร)
+XB: reset ฟังคล้าย set (กับดักเสียง)
+VOC: appetizer = ของว่างเรียกน้ำย่อย; set out = จัดวาง
+
+Q 10
+EV: Do you have time right now?
+WHY: “มาคุยเรื่องที่ที่ปรึกษาแนะนำกันเถอะ” → ย้อนถาม “ตอนนี้ว่างไหม” = พร้อมคุยถ้าอีกฝ่ายว่าง
+XA: ตอบขอบคุณเหมือนได้รับความช่วยเหลือ ไม่เข้ากับข้อเสนอ
+XC: Along the hallway ตอบสถานที่
+VOC: consultant = ที่ปรึกษา
+
+Q 11
+EV: I think it's basics of tax accounting.
+WHY: Which training seminar… → บอกชื่อหัวข้อสัมมนา “พื้นฐานบัญชีภาษี”
+XB: ซ้ำคำ training และพูดถึงผู้สอน
+XC: No ตอบ Which ไม่ได้ และตอบสถานที่
+VOC: accounting = การบัญชี
+
+Q 12
+EV: My manager controls the volume.
+WHY: “ทำไมเพลงในร้านดังจัง” → “ผู้จัดการเป็นคนคุมเสียง” = ไม่ใช่ความผิด/อำนาจของฉัน (ตอบอ้อม)
+XA: บอกประเภทเพลง ไม่ใช่เหตุผล
+XB: turn them on ไม่ได้ความ (ควรเป็น turn it down)
+VOC: volume = ระดับเสียง
+
+Q 13
+EV: It certainly is.
+WHY: Tag question “คลินิกยุ่งวันนี้ใช่ไหม” → “ใช่แน่นอน”
+XB: นัดกับหมอ Smith เกี่ยวกับคลินิกแต่ไม่ตอบ
+XC: shift เกี่ยวกับการทำงาน แต่ No ขัดกับคำตอบ
+VOC: certainly = แน่นอน
+
+Q 14
+B: Because my commute is terrible.
+EV: Because my commute is terrible.
+WHY: Why are you looking for a new apartment? → “เพราะการเดินทางไปทำงานแย่มาก” ให้เหตุผลตรง
+XA: ย้อนถามเรื่องย่าน ไม่ได้ให้เหตุผล
+XC: รายการข่าวทีวีไม่เกี่ยว
+VOC: commute = การเดินทางไปทำงาน
+
+Q 15
+EV: After we expanded into electronics.
+WHY: When did your company update its logo? → “หลังจากเราขยายไปทำธุรกิจอิเล็กทรอนิกส์” ตอบเวลาโดยอ้างเหตุการณ์
+XA: เซ็นแบบฟอร์มแล้ว ไม่เกี่ยว
+XB: dates ฟังเกี่ยวกับเวลาแต่ไม่ตอบ
+VOC: expand into = ขยายไปสู่
+
+Q 16
+EV: To a room in the basement.
+WHY: Where are the workers taking… → “ไปห้องที่ชั้นใต้ดิน” บอกสถานที่
+XA: No ตอบ Where ไม่ได้
+XC: take ในความหมาย “หยิบ” เป็นกับดักคำซ้ำ
+VOC: basement = ชั้นใต้ดิน
+
+Q 17
+EV: Let me see your ID again.
+WHY: “คุณสะกดชื่อฉันผิดตรงนี้” → “ขอดูบัตรประชาชนอีกครั้ง” = จะตรวจและแก้ให้ถูก
+XB: paper towels ไม่เกี่ยว
+XC: ตรวจตัวเลขสองครั้ง ไม่ได้เกี่ยวกับชื่อ
+VOC: spell = สะกด; incorrectly = ไม่ถูกต้อง
+
+Q 18
+EV: I have an assignment due on Friday.
+WHY: “คุณจะไม่มาสัมภาษณ์กับเราหรือ” → “ฉันมีงานต้องส่งวันศุกร์” = ให้เหตุผลว่าทำไมไม่ไป
+XA: smaller one ไม่ได้ความ
+XB: she ไม่มีผู้ถูกอ้างถึง ใช้ candidate หลอก
+VOC: conduct an interview = ทำการสัมภาษณ์; due = ครบกำหนด
+
+Q 19
+EV: Yes. To reflect the new dress code.
+WHY: “คุณแก้คู่มือพนักงานแล้วใช่ไหม” → “ใช่ เพื่อให้สอดคล้องกับระเบียบการแต่งกายใหม่”
+XA: การส่งเครื่องเขียนไม่เกี่ยว
+XC: เอาของกลับที่เดิม ไม่เกี่ยว
+VOC: revise = แก้ไข; dress code = ระเบียบการแต่งกาย
+
+Q 20
+S: Tina can help you plan the workshop.
+EV: She's on vacation this week.
+WHY: “Tina ช่วยคุณวางแผนเวิร์กช็อปได้” → “สัปดาห์นี้เธอลาพักร้อน” = ช่วยไม่ได้ตอนนี้
+XB: they ไม่ตรงกับ Tina
+XC: ช็อปปิ้งออนไลน์ไม่เกี่ยว (workshop → shopping เสียงคล้าย)
+VOC: on vacation = ลาพักร้อน
+
+Q 21
+EV: I'll have to show you.
+WHY: How do you adjust…? → “เดี๋ยวฉันสาธิตให้ดู” ตอบวิธีแบบอ้อม
+XA: ขนาดความสูงสูงสุด ไม่ใช่วิธีปรับ
+XC: ที่นั่งที่สบายกว่า ไม่ตอบ How
+VOC: adjust = ปรับ; height = ความสูง
+
+Q 22
+EV: That's what I told the presenter.
+WHY: “ข้อความบนสไลด์ควรใช้ฟอนต์ใหญ่กว่านี้ไม่ใช่หรือ” → “ฉันก็บอกผู้นำเสนออย่างนั้น” = เห็นด้วย
+XA: textbooks ฟังคล้าย text (กับดัก)
+XC: กล่องที่ใหญ่ที่สุด ใช้ larger → biggest หลอก
+VOC: presenter = ผู้นำเสนอ
+
+Q 23
+EV: My house is just a short walk away.
+WHY: “คุณไปสวนพฤกษศาสตร์บ่อยไหม” → “บ้านฉันเดินไปแป๊บเดียวถึง” = ไปบ่อย (ตอบอ้อม)
+XA: คนรักธรรมชาติ ไม่ตอบความถี่
+XC: “ฉันจะไม่อยู่ช่วงนั้น” ใช้กับการชวน ไม่ใช่คำถามความถี่
+VOC: botanical garden = สวนพฤกษศาสตร์
+
+Q 24
+EV: I can give you the leader's email address.
+WHY: How do I join the book club? → “ฉันให้อีเมลหัวหน้าชมรมได้” = บอกวิธีติดต่อเพื่อสมัคร
+XA: No ตอบ How ไม่ได้
+XC: She ไม่มีผู้ถูกอ้างถึง และพูดเรื่องหนังสือที่เลือก
+VOC: book club = ชมรมหนังสือ
+
+Q 25
+EV: It's almost 9:00 at night.
+WHY: “บนทางหลวงจะไม่ติดเหรอ” → “ตอนนี้เกือบสามทุ่มแล้ว” = ดึกแล้ว รถคงไม่ติด
+XB: โครงการขยายทางหลวง ใช้คำซ้ำ
+XC: air traffic controller (เจ้าหน้าที่ควบคุมการจราจรทางอากาศ) ใช้ traffic หลอก
+VOC: traffic = การจราจร
+
+Q 26
+EV: It can take a while to fully unload the plane.
+WHY: “กระเป๋าของฉันยังไม่มาที่สายพาน” → “การขนกระเป๋าลงจากเครื่องอาจใช้เวลาสักพัก” = ให้รอ
+XB: ผูกป้ายพิเศษ ใช้ในขั้นตอนเช็กอิน
+XC: ฉันบินบ่อย ไม่ตอบ
+VOC: baggage claim = จุดรับกระเป๋า; unload = ขนลง
+
+Q 27
+EV: I'm on my way to a meeting. Sorry.
+WHY: Where should I submit…? → “ฉันกำลังจะไปประชุม ขอโทษนะ” = ไม่สะดวกตอบตอนนี้
+XA: No ตอบ Where ไม่ได้
+XC: ไม่เกิน $50 ตอบจำนวนเงิน
+VOC: expense report = รายงานค่าใช้จ่าย
+
+Q 28
+EV: Can you send me the link?
+WHY: “ช่วยโพสต์ตอบรีวิวลูกค้าได้ไหม” → “ส่งลิงก์มาให้ได้ไหม” = ยินดีทำและขอข้อมูลที่ต้องใช้
+XA: view ฟังคล้าย review (กับดักเสียง)
+XB: ป้ายหน้าประตู ไม่ตอบ
+VOC: post a reply = โพสต์ตอบกลับ
+
+Q 29
+EV: Could you get both, please?
+WHY: คำถามเลือก (ดอกไม้ หรือ การ์ด) → “ซื้อทั้งสองอย่างได้ไหม” ตอบแบบเลือกทั้งคู่
+XB: ใช้อดีต was และเป็นคำชม ไม่ตอบ
+XC: Because ตอบ Why
+VOC: flower arrangement = ช่อดอกไม้จัด
+
+Q 30
+EV: Our client's office is on the ground floor.
+WHY: “รู้ไหมว่าลิฟต์อยู่ที่ไหน” → “สำนักงานลูกค้าเราอยู่ชั้นล่าง” = ไม่ต้องใช้ลิฟต์ (ตอบอ้อม)
+XA: Yes แต่ her ไม่สัมพันธ์
+XB: การตรวจสอบตามปกติ ใช้ elevator → inspection หลอก
+VOC: ground floor = ชั้นล่าง
+
+Q 31
+EV: The terrace does get a lot of visitors.
+WHY: คำถามเลือก (ใกล้ทางเข้า หรือ ใกล้ระเบียงจัดเลี้ยง) → “ระเบียงมีคนผ่านเยอะนะ” = เลือกระเบียงโดยให้เหตุผล
+XA: Yes ตอบคำถามเลือกไม่ได้
+XB: แผนผังงานนิทรรศการ ไม่ได้เลือก
+VOC: booth = บูธ; catering = การจัดเลี้ยง

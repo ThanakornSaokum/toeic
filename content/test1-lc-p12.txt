@@ -1,0 +1,224 @@
+# Test 1 — Listening Part 1 & 2
+# ตัวเลือก Part 1/2 ดึงจาก Audio Script อัตโนมัติ (แก้ได้โดยใส่ A:/B:/C:/D: ทับ)
+
+Q 1
+D: They're holding some files.
+EV: They're examining a camera.
+WHY: ในภาพคนสองคนกำลังก้มดูและพิจารณากล้องถ่ายรูปในมือ คำว่า examine (ตรวจดู/พิจารณาอย่างละเอียด) ตรงกับท่าทางในภาพพอดี
+XA: wipe off a desk = เช็ดโต๊ะ — ในภาพไม่มีใครกำลังทำความสะอาด
+XC: lift a computer monitor = ยกจอคอมพิวเตอร์ — จอวางอยู่บนโต๊ะ ไม่มีใครยก (กับดัก: เห็นจอในภาพจึงใส่คำนี้มาหลอก)
+XD: ในภาพสิ่งที่ถืออยู่คือกล้อง ไม่ใช่แฟ้ม/เอกสาร (ใน script เสียงช่วงท้ายไม่ชัด แต่ไม่ตรงภาพแน่นอน)
+VOC: examine = ตรวจดู พิจารณา; wipe off = เช็ดออก; lift = ยก
+
+Q 2
+EV: There are products stacked on shelves.
+WHY: ภาพแสดงชั้นวางที่มีกล่องสินค้าวางซ้อนกันเต็มชั้น — be stacked on shelves (ถูกวางซ้อนบนชั้น) บรรยายสภาพของสิ่งของได้ตรง
+XA: ผู้หญิงถือแฟ้ม/คลิปบอร์ดอยู่จริง แต่กำลังเอื้อมมือไปที่ชั้น ไม่ได้ “เขียนโน้ต” (กับดัก: ใช้คำนามที่เห็นในภาพแต่ผิดการกระทำ)
+XB: ไม่มีการเลื่อนเปิดประตูกระจก (slide open = เลื่อนเปิด)
+XD: binders (แฟ้มห่วง) อยู่บนชั้นด้านขวา ไม่ได้วางอยู่บน counter (เคาน์เตอร์)
+VOC: be stacked = ถูกวางซ้อนกัน; binder = แฟ้มห่วง; clipboard = คลิปบอร์ด
+
+Q 3
+D: One of the men is unpacking some stationery supplies.
+EV: The men are on opposite sides of a table.
+WHY: ชายสองคนยืนอยู่คนละฝั่งของโต๊ะที่มีกล่องวางอยู่ — on opposite sides of = อยู่ฝั่งตรงข้ามกัน บอกตำแหน่งได้ถูกต้อง
+XB: ไม่มีใครห่อกล่องด้วยพลาสติก (wrap ... in plastic)
+XC: ชั้นวาง (shelving) ตั้งอยู่เฉย ๆ ไม่มีใครเคลื่อนย้าย
+XD: ไม่ได้แกะ/หยิบเครื่องเขียนออกจากกล่อง — ระวังคำว่า stationery (เครื่องเขียน) ที่ออกเสียงเหมือน stationary (อยู่กับที่)
+VOC: opposite = ตรงข้าม; shelving = ชั้นวาง; stationery = เครื่องเขียน
+
+Q 4
+EV: Some people are standing behind a vehicle.
+WHY: คนในภาพยืนอยู่บริเวณท้ายรถที่เปิดฝากระโปรงหลังไว้ — standing behind a vehicle ตรงที่สุด (vehicle = ยานพาหนะ เป็นคำกว้างที่ใช้แทน car บ่อยใน Part 1)
+XA: ไม่มี display (สิ่งของที่จัดแสดง) ให้คนมามุงดู
+XC: มีกระเป๋าเดินทางในภาพ แต่ไม่มีใครค้นของในกระเป๋า (search through = ค้นหา)
+XD: ไม่มีใครยกเฟอร์นิเจอร์ สิ่งที่ยกคือกระเป๋า
+VOC: vehicle = ยานพาหนะ; gather around = มารวมตัวรอบ ๆ; search through = ค้นหาในสิ่งของ
+
+Q 5
+EV: Some trees are growing by a building.
+WHY: ในภาพมีต้นไม้ขึ้นอยู่ข้างอาคารและลานจอดรถ — be growing by (ขึ้นอยู่ข้าง ๆ) อธิบายสภาพได้ตรง
+XA: อาคารมีหน้าต่างก็จริง แต่ถนนไม่ได้ “พลุกพล่าน” (busy street) และไม่ได้มองลงไปเห็นถนน
+XB: รถจอดอยู่ในลานจอด ไม่ได้หยุดที่ทางแยก (intersection)
+XC: be being painted = กำลังถูกทาสี (ต้องมีคนทำอยู่ในภาพ) — ในภาพไม่มีคนทาสีเส้น
+VOC: overlook = มองลงไปเห็น; intersection = สี่แยก; parking lot = ลานจอดรถ
+
+Q 6
+D: Some light fixtures are being installed.
+EV: A framed picture is mounted on the wall.
+WHY: ภาพทางเดินมีภาพใส่กรอบติดอยู่บนผนัง — be mounted on (ถูกติดตั้ง/แขวนบน) เป็นรูปประโยคบรรยายสภาพ (state) ที่ถูกต้อง
+XB: ไม่มีหนังสือกระจัดกระจายบนพรม (be scattered = กระจัดกระจาย)
+XC: is being placed = กำลังถูกวาง (ต้องมีคนกำลังวาง) — ม้านั่งวางอยู่แล้ว ไม่มีคนในภาพ
+XD: are being installed = กำลังถูกติดตั้ง ต้องมีคนกำลังติดตั้ง แต่ภาพไม่มีคนเลย (กฎสำคัญ Part 1: ภาพไม่มีคน → ตัด being + V3 ทิ้งได้เกือบทุกครั้ง)
+VOC: framed = ใส่กรอบ; mount = ติดตั้ง แขวน; light fixture = โคมไฟ/อุปกรณ์ไฟ
+
+Q 7
+WHY: คำถาม Why (ทำไมหมอมาสาย) → ตอบด้วย “เหตุผล” She had car trouble. (รถเสีย) ตรงประเด็นที่สุด
+EV: She had car trouble.
+XA: ตอบเรื่องไม่รู้สึกป่วย — ใช้คำว่า sick ให้นึกถึง doctor (กับดักคำที่เกี่ยวข้องกัน) แต่ไม่ได้บอกเหตุผล
+XC: ตอบ No ไม่ได้กับคำถาม Wh- และ early ฟังคล้ายเรื่องเวลาแต่ไม่ตอบคำถาม
+VOC: run late = มาช้ากว่ากำหนด; car trouble = รถมีปัญหา
+
+Q 8
+WHY: Where (หาอุปกรณ์ศิลปะได้ที่ไหน) → ตอบสถานที่ “in aisle 7” (ทางเดินชั้นวางที่ 7)
+EV: In aisle 7.
+XA: ตอบเรื่องชนิดของสี (What) ไม่ใช่สถานที่ — ใช้คำ paint ล่อเพราะเกี่ยวกับ art supplies
+XC: To pass the time ตอบคำถาม Why (เพื่ออะไร) ไม่ใช่ Where
+VOC: art supplies = อุปกรณ์ศิลปะ; aisle = ทางเดินระหว่างชั้นสินค้า
+
+Q 9
+WHY: Who (ใครรดน้ำต้นไม้ในล็อบบี้) → ตอบชื่อคน Gerald does. ถูกโดยตรง
+EV: Gerald does.
+XA: เกี่ยวกับลิฟต์ ไม่ใช่บุคคล — ใช้ lobby → elevator เป็นคำที่เกี่ยวข้องหลอก
+XC: thirsty (หิวน้ำ) เชื่อมกับ water แบบผิดความหมาย (water ในโจทย์คือกริยา “รดน้ำ”)
+
+Q 10
+WHY: “มีโทรศัพท์ให้ยืมไหม” → ตอบ I'm expecting a call. (ฉันกำลังรอสายอยู่) = ปฏิเสธอ้อม ๆ ว่าให้ยืมไม่ได้ตอนนี้ เป็นรูปแบบคำตอบทางอ้อมที่เจอบ่อยใน Part 2
+EV: I'm expecting a call.
+XA: Who was it? (ใครโทรมา) ใช้คำเกี่ยวกับโทรศัพท์หลอก แต่ไม่สัมพันธ์กับการขอยืม
+XB: coupon ไม่เกี่ยวกับการขอใช้โทรศัพท์
+VOC: expect a call = รอสาย
+
+Q 11
+WHY: How can we welcome… (จะต้อนรับนักศึกษาฝึกงานภาคฤดูร้อนอย่างไร) → เสนอวิธี “ทีมพากันไปกินข้าวกลางวัน” ตรงกับคำถาม How
+EV: The team could go out to lunch together.
+XA: air conditioning เชื่อมกับคำว่า summer แต่ไม่ใช่วิธีต้อนรับ
+XB: ตอบเรื่องการจบการศึกษา (graduating) ซึ่งเกี่ยวกับ intern แต่ไม่ตอบคำถาม และ She ไม่มีผู้ถูกอ้างถึง
+VOC: intern = นักศึกษาฝึกงาน; welcome = ต้อนรับ
+
+Q 12
+WHY: When (การทดสอบสินค้าจะเริ่มเมื่อไร) → ตอบ “Flora เพื่อนร่วมงานของฉันน่าจะรู้” เป็นคำตอบแบบ “ไม่รู้ / ถามคนอื่น” ซึ่งถูกเสมอใน Part 2 ถ้าตัวเลือกอื่นผิด
+EV: My coworker Flora would know.
+XB: ตอบตำแหน่งในรายงาน (Where) ไม่ใช่เวลา
+XC: ตอบสถานที่/แหล่งที่มา ใช้คำ laboratory เกี่ยวกับ testing มาหลอก
+
+Q 13
+WHY: ถามเดดไลน์ของโปรเจกต์ → ตอบ “It's not urgent.” (ไม่ด่วน) = บอกโดยนัยว่ายังมีเวลา เป็นคำตอบอ้อมที่สมเหตุสมผล
+EV: It's not urgent.
+XA: him ไม่มีผู้ถูกอ้างถึง และเรื่องเจอกันที่เวิร์กช็อปไม่เกี่ยว
+XB: projector ฟังคล้าย project (กับดักเสียงคล้าย)
+VOC: deadline = กำหนดส่ง; urgent = เร่งด่วน
+
+Q 14
+WHY: What did you think of… (คิดอย่างไรกับผู้สมัคร) → ให้ความเห็น “I thought he was impressive.” ตรงที่สุด
+EV: I thought he was impressive.
+XA: บอกสถานที่เจอผู้สมัคร (Where) และซ้ำคำ job มาหลอก
+XB: It tastes delicious ใช้กับอาหาร ไม่ใช่คน
+VOC: candidate = ผู้สมัคร; impressive = น่าประทับใจ
+
+Q 15
+WHY: Did you find a buyer…? (หาคนซื้อบ้านได้หรือยัง) → No, it's still on the market. (ยัง ยังประกาศขายอยู่) สอดคล้องทั้ง No และเหตุผล
+EV: No, it's still on the market.
+XB: Yes แต่ตามด้วยป้ายหน้าบ้าน ไม่ได้ตอบว่าหาคนซื้อได้
+XC: บอกขนาดบ้าน ไม่เกี่ยวกับคำถาม
+VOC: on the market = ประกาศขายอยู่; buyer = ผู้ซื้อ
+
+Q 16
+WHY: “ต้องใส่อะไรไปถ่ายรูปบริษัท” → ตอบด้วยคำถามย้อน “ไม่ได้อ่านบันทึก (memo) หรือ?” = ข้อมูลอยู่ใน memo แล้ว เป็นแบบคำตอบย้อนถามที่พบบ่อย
+EV: Didn't you read the memo?
+XA: aware ฟังคล้าย wear (กับดักเสียง)
+XC: Yes/No ใช้ตอบคำถาม What ไม่ได้ และ he ไม่มีผู้ถูกอ้างถึง
+VOC: photo shoot = การถ่ายภาพ; memo = บันทึกภายใน
+
+Q 17
+WHY: ประโยคบอกเล่า “แกลเลอรีปิดหลายเดือน” → ตอบแสดงความเห็น “หวังว่าการปรับปรุงจะเสร็จเร็ว ๆ” เชื่อมเหตุผลการปิด (ปรับปรุง) ได้เป็นธรรมชาติ
+EV: I hope the renovations end soon.
+XB: drawer is open — ใช้คำตรงข้าม closed/open หลอก แต่เป็นลิ้นชัก ไม่ใช่แกลเลอรี
+XC: “คงจะไปสักแห่ง” ไม่สอดคล้อง เพราะแกลเลอรีปิด
+VOC: renovation = การปรับปรุง
+
+Q 18
+WHY: ขอให้ออกแบบการ์ดเชิญ → ตอบ “วันหยุดพักร้อนของฉันเริ่มพรุ่งนี้” = ปฏิเสธทางอ้อมว่าทำไม่ได้
+EV: My vacation starts tomorrow.
+XA: A soft color scheme เป็นรายละเอียดการออกแบบ แต่ไม่ได้ตอบรับ/ปฏิเสธคำขอ
+XB: They're excited to attend พูดถึงแขก (เกี่ยวกับ invitation) แต่ไม่ตอบคำขอ
+VOC: invitation = บัตรเชิญ; color scheme = โทนสี
+
+Q 19
+WHY: Tag question “หนังสือเล่มล่าสุดได้เข้าชิงรางวัล Voss ใช่ไหม” → No. For some other award. (ไม่ใช่ เป็นรางวัลอื่น) ตอบตรงประเด็นและแก้ข้อมูล
+EV: No. For some other award.
+XB: The top shelf ตอบ Where และเกี่ยวกับ book แบบหลอก
+XC: A few films ไม่เกี่ยวกับรางวัลหนังสือ
+VOC: nominate = เสนอชื่อเข้าชิง
+
+Q 20
+WHY: When (งานถนนจะเสร็จเมื่อไร) → ตอบอ้อม “They're making good progress.” (คืบหน้าไปได้ดี) = ใกล้เสร็จแล้ว
+EV: They're making good progress.
+XA: Oh, did he? ไม่มีผู้ถูกอ้างถึง และไม่ตอบเวลา
+XB: จำนวนคนงาน (How many) ใช้คำ work → workers หลอก
+VOC: road work = งานซ่อมถนน; make progress = มีความคืบหน้า
+
+Q 21
+WHY: เสนอเสื้อไซซ์ใหญ่ขึ้น → ตอบรับ “ขอบคุณ ตัวนี้คับไปหน่อย” สมเหตุสมผล
+EV: Thanks. It is a bit tight.
+XB: That's good to know เป็นการรับรู้ข้อมูล ไม่ใช่การตอบข้อเสนอ
+XC: พิมพ์ข้อมูลยอดขาย (sales) ไม่เกี่ยว ใช้คำ size/sale หลอก
+VOC: tight = คับ
+
+Q 22
+WHY: “วันนี้ในโรงละครมีที่ว่างเยอะ ใช่ไหม” → “วันธรรมดาเงียบเสมอ” ให้เหตุผลที่คนน้อย
+EV: Weekdays are always quiet.
+XA: soft drinks เกี่ยวกับโรงละครแต่ไม่ตอบ
+XC: Here's my ticket ใช้คำเกี่ยวกับโรงละครหลอก
+VOC: empty seat = ที่นั่งว่าง
+
+Q 23
+WHY: When can I visit… (ไปดูโรงงานได้เมื่อไร) → “แวะมาได้ตลอดสัปดาห์หน้า” ตอบเวลาโดยตรง
+EV: Come by anytime next week.
+XA: samples → apples (เสียงคล้าย) เป็นกับดัก
+XC: factor ฟังคล้าย factory และตอบ No กับคำถาม When ไม่ได้
+VOC: come by = แวะมา; production sample = ตัวอย่างสินค้าจากสายการผลิต
+
+Q 24
+WHY: “คุณ Oba บอกให้โทรหาเธอเมื่อเครื่องพิมพ์ซ่อมเสร็จไม่ใช่หรือ” → “ใช่ เราควรโทรหาเธอตอนนี้” ตอบรับและเสนอสิ่งที่ต้องทำ
+EV: Yes, we'd better call her now.
+XB: ขายอุปกรณ์สำนักงาน — printer → office equipment เป็นคำที่เกี่ยวข้องหลอก
+XC: technician เกี่ยวกับการซ่อม แต่ “that belongs to” ไม่ตอบคำถาม
+VOC: had better = ควรจะ
+
+Q 25
+WHY: คำถามแบบเลือก (today or tomorrow) → ตอบ “She'll get here this evening.” = มาถึงวันนี้ (ตอนเย็น)
+EV: She'll get here this evening.
+XA: Their first time attendees ไม่ตอบคำถาม
+XB: หัวข้อสุนทรพจน์ ใช้คำ speaker → speech หลอก
+VOC: keynote speaker = ผู้บรรยายหลัก; fly in = บินมาถึง
+
+Q 26
+WHY: “คุณเขียนบทความประเภทไหนให้นิตยสาร” → “ส่วนใหญ่ฉันทำงานแก้ไขต้นฉบับ (editing)” = แก้ความเข้าใจผิดว่าเธอไม่ได้เป็นคนเขียนเป็นหลัก
+EV: I mostly do editing.
+XA: ซ้ำคำ magazine และตอบเป็นช่องทาง (Through) ไม่ใช่ชนิดบทความ
+XC: Thanks. We're proud of it. ตอบคำชม ไม่ใช่คำถาม
+
+Q 27
+WHY: “คลาสวันจันทร์เป็นยังไงบ้าง” → “ฉันไปทำงานต่างจังหวัด” = ไม่ได้เข้าคลาส จึงตอบไม่ได้ (คำตอบอ้อม)
+EV: I was traveling for work.
+XB: Yes ตอบคำถาม How ไม่ได้
+XC: A different instructor เกี่ยวกับ class แต่ไม่ได้บอกความรู้สึกต่อคลาส
+VOC: instructor = ผู้สอน
+
+Q 28
+WHY: ชวนกินข้าวที่ร้านในโรงแรม → ย้อนถาม “มีเมนูมังสวิรัติไหม” = สนใจแต่ขอข้อมูลก่อนตัดสินใจ
+EV: Does it have vegetarian options?
+XA: No ตามด้วยเวลา 8 โมงเย็น ไม่สอดคล้องกัน
+XB: สมาชิกทัวร์ ไม่เกี่ยวกับคำชวน
+VOC: vegetarian option = ตัวเลือกมังสวิรัติ
+
+Q 29
+WHY: “ถ้าห้องประชุมไม่ว่าง เราจะประชุมที่ไหนได้” → “ห้องทำงานใหม่ของฉันค่อนข้างใหญ่” = เสนอที่ประชุมแทน
+EV: My new office is pretty big.
+XA: half an hour ago ตอบเวลา
+XC: ซ้ำคำ meeting หลอก ไม่ได้ตอบสถานที่
+
+Q 30
+WHY: “ไม่แน่ใจว่าเราพร้อมเล่นเพลงนี้ในคอนเสิร์ต” → “ซ้อมเพิ่มอีกหน่อยเถอะ” เป็นการเสนอทางแก้ที่เข้ากัน
+EV: Let's rehearse it some more.
+XB: venue เกี่ยวกับคอนเสิร์ต แต่เรื่องทิศทางไม่เกี่ยว
+XC: The lead guitarist ไม่ตอบ
+VOC: rehearse = ซ้อม; venue = สถานที่จัดงาน
+
+Q 31
+WHY: “ทำไมไม่ขนพัสดุขึ้นรถ เราจะได้ไปส่ง” (ข้อเสนอ/ขอร้อง) → “อยู่ในรถบรรทุกแล้ว” = ทำไปแล้ว
+EV: They're already in the truck.
+XA: ใช้คำ load/space หลอก “เคยมีพื้นที่เยอะ” ไม่ตอบ
+XB: Most of us enjoyed it ไม่เกี่ยว
+VOC: load up = บรรทุกของขึ้น

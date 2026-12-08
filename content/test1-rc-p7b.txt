@@ -1,0 +1,511 @@
+# Test 1 — Part 7 (multiple passages) ข้อ 176–200
+
+GROUP 176-180 | Web page and e-mail
+@passage
+## Web page — hanley.com/authors/wg
+Wendell Green has been represented by Locke and Hanley Literary Agents since his debut. His first full-length work, *Race Against Time*, was included in the SLP 10, the Society of Library Professionals' yearly list of the best novels aimed at teenagers. He now writes in a variety of genres. Before becoming a full-time author, Mr. Green taught history to high school students. He lives in Armenta with his wife.
+
+### Recent Works by Wendell Green
+**In Wylie Cove**
+Adventurous journalist Tony Bradley learns a startling secret while investigating strange occurrences in his small coastal town. Over two million copies sold!
+
+**Swing Away**
+The players on the Spriggs Academy baseball team have very different personalities. Can they figure out how to work together before the season ends? *Fraser's Quarterly* called this "a must-read for young baseball fans."
+
+**Sarah Saves the World**
+Middle-school student Sarah Fitch tries to keep her new superpowers a secret from her friends and family. A fun and touching graphic novel featuring illustrations by Eva Pineda.
+
+**Nails on a Chalkboard**
+Teaching may be difficult, but it is never boring! This collection of essays about the profession touches on its humorous, frustrating, and heartbreaking aspects.
+---
+## E-mail
+**To:** Wendell Green
+**From:** Katherine Hanley
+**Subject:** Exciting news
+**Date:** March 2
+
+Hi Wendell,
+
+I got a call this week from a producer at Hickson Media about developing a film based on your latest book. Her name is Maura Dayton, and she seemed very enthusiastic about the project. She said that Tony Bradley is a great character and they could probably attract a top actor for the part.
+
+Ms. Dayton would like to meet with both of us to present her idea for the adaptation. Could you come in to our office for that sometime this month? Let me know.
+
+Best,
+Katherine Hanley, Literary Agent
+@end
+Q 176
+S: What is the SLP 10 a list of?
+A: Fictional characters
+B: First-time authors
+C: Books for youth
+D: Public libraries
+EV: the SLP 10, the Society of Library Professionals' yearly list of the best novels aimed at teenagers
+WHY: SLP 10 คือรายชื่อนิยายที่ดีที่สุดสำหรับวัยรุ่นประจำปี = หนังสือสำหรับเยาวชน (youth = teenagers)
+XA: เป็นรายชื่อนิยาย ไม่ใช่ตัวละคร
+XB: หนังสือที่ติดอันดับเป็นผลงานแรกของเขา (debut) แต่รายชื่อไม่ได้จัดอันดับนักเขียนหน้าใหม่ (กับดัก)
+XD: จัดทำโดยสมาคมบรรณารักษ์ ไม่ใช่รายชื่อห้องสมุด
+VOC: aimed at = มุ่งเป้าไปที่; debut = ผลงานแรก
+
+Q 177
+S: What is indicated about Mr. Green?
+A: He lives near the ocean.
+B: He collaborates with a family member.
+C: He has written about his previous career.
+D: He sometimes contributes to Fraser's Quarterly.
+EV: Before becoming a full-time author, Mr. Green taught history to high school students. ... This collection of essays about the profession [teaching]
+WHY: เขาเคยเป็นครูสอนประวัติศาสตร์ และเขียน *Nails on a Chalkboard* ซึ่งเป็นความเรียงเกี่ยวกับอาชีพครู = เขียนเกี่ยวกับอาชีพเดิมของตัวเอง (ต้องเชื่อมข้อมูล 2 จุด)
+XA: เมืองชายฝั่งเป็นฉากในนิยาย In Wylie Cove ไม่ใช่ที่อยู่ของเขา
+XB: อาศัยกับภรรยา แต่ไม่ได้ทำงานร่วมกัน (ผู้วาดภาพคือ Eva Pineda)
+XD: Fraser's Quarterly แค่วิจารณ์หนังสือของเขา
+VOC: previous career = อาชีพเดิม; essay = ความเรียง
+
+Q 178
+S: In the e-mail, the word "part" in paragraph 1, line 4, is closest in meaning to
+A: component
+B: section
+C: portion
+D: role
+EV: they could probably attract a top actor for the part
+WHY: บริบทเป็นภาพยนตร์ “ดึงนักแสดงชั้นนำมารับบทนี้” → part = บทบาท (role)
+XA: component = ส่วนประกอบ (เครื่องจักร/ระบบ)
+XB: section = ตอน/ส่วนของเอกสาร
+XC: portion = ส่วนแบ่ง/ปริมาณ
+GT: Synonym in context — part
+GR: part มีหลายความหมาย: ส่วนหนึ่ง (a part of), ชิ้นส่วน (spare parts), บทบาทในละคร/ภาพยนตร์ (play the part of)
+แทนคำตอบในประโยค: attract a top actor for the role ✓
+GE: She was offered the lead role in a new play.
+GE: He played the part of a detective in the series.
+VOC: adaptation = การดัดแปลง (เป็นภาพยนตร์)
+
+Q 179
+S: According to the e-mail, which book may be adapted into a film?
+A: In Wylie Cove
+B: Swing Away
+C: Sarah Saves the World
+D: Nails on a Chalkboard
+EV: She said that Tony Bradley is a great character
+WHY: โปรดิวเซอร์ชมตัวละคร Tony Bradley ซึ่งเป็นตัวเอกของ *In Wylie Cove* (ตามหน้าเว็บ) → เชื่อมสองเอกสาร
+XB: Swing Away เกี่ยวกับทีมเบสบอล ไม่มี Tony Bradley
+XC: ตัวเอกคือ Sarah Fitch
+XD: เป็นความเรียง ไม่มีตัวละคร
+VOC: character = ตัวละคร
+
+Q 180
+S: What does Ms. Hanley ask Mr. Green to do in March?
+A: Meet with a lawyer
+B: Listen to a proposal
+C: Make an announcement
+D: Edit some writing
+EV: Ms. Dayton would like to meet with both of us to present her idea for the adaptation. Could you come in to our office for that sometime this month?
+WHY: อีเมลลงวันที่ 2 มีนาคม ขอให้มาในเดือนนี้เพื่อฟังโปรดิวเซอร์นำเสนอไอเดียการดัดแปลง = รับฟังข้อเสนอ (proposal)
+XA: Ms. Dayton เป็นโปรดิวเซอร์ ไม่ใช่ทนาย
+XC: ไม่ได้ให้ประกาศอะไร
+XD: ไม่ได้ให้แก้ต้นฉบับ
+VOC: present an idea = นำเสนอไอเดีย
+
+GROUP 181-185 | E-mail and form
+@passage
+## E-mail
+**To:** Member list
+**From:** Otis Community Center
+**Date:** February 3
+**Subject:** Cooking classes
+**Attachment:** Flyer
+
+As part of our ongoing efforts to celebrate cultural diversity, Otis Community Center will hold a series of one-time cooking classes on Asian dishes this spring. The classes will be held on the first Wednesday evening of each month from March through June. In order, the dishes covered will be Vietnamese chicken curry, Korean kimchi stew, Thai spring rolls, and Cantonese stir-fry beef.
+
+Guest instructors from Roark Culinary Academy will teach the classes in our dedicated cooking classroom. Advance registration and payment are required, and participants will be asked to show proof of registration to their instructor. Registration can be completed at our front desk from February 15 for all classes. Those who are not members of Otis Community Center will be required to pay a $5 registration fee.
+
+Please see the attached flyer for details including materials fees, which vary by class. Questions about the classes may be directed to Heather Tate, our programming specialist.
+
+Akio Hayashi, Director
+Otis Community Center
+---
+## Form
+### Otis Community Center — CLASS REGISTRATION CONFIRMATION FORM
+| Item | Detail |
+|---|---|
+| Name | Kayla Shull |
+| Membership Number | 499560 |
+| Class Title | Thai Spring Rolls |
+| Instructor | David Somsri |
+| Date & Time | May 6, 5 P.M. |
+| Registration Fee | WAIVED |
+| Materials Fee | $15 Paid |
+| Processed by | Eric Woodard |
+
+**Note:** Refunds of class fees are only issued for cancellations made at least one week before the class date. To cancel your registration, please visit the center or call our front desk at 555-0195.
+@end
+Q 181
+S: Why was the e-mail written?
+A: To recruit volunteer workers
+B: To issue invitations to special dinners
+C: To ask for feedback about a program
+D: To publicize some learning opportunities
+EV: Otis Community Center will hold a series of one-time cooking classes on Asian dishes this spring.
+WHY: อีเมลแจ้งสมาชิกเรื่องคลาสสอนทำอาหารเอเชีย = ประชาสัมพันธ์โอกาสการเรียนรู้
+XA: ไม่ได้รับสมัครอาสาสมัคร
+XB: เป็นคลาสทำอาหาร ไม่ใช่งานเลี้ยงอาหารค่ำ (แม้เรียนตอนเย็น)
+XC: ไม่ได้ขอความคิดเห็น
+VOC: publicize = ประชาสัมพันธ์; cultural diversity = ความหลากหลายทางวัฒนธรรม
+
+Q 182
+S: Where will a community activity take place?
+A: On a city street
+B: At Otis Community Center
+C: At several local restaurants
+D: At Roark Culinary Academy
+EV: Guest instructors from Roark Culinary Academy will teach the classes in our dedicated cooking classroom.
+WHY: คลาสจัดใน “ห้องเรียนทำอาหารของเรา” (our = Otis Community Center)
+XA: ไม่ได้จัดบนถนน
+XC: ไม่ได้จัดที่ร้านอาหาร
+XD: ครูมาจาก Roark Culinary Academy แต่สถานที่สอนคือศูนย์ชุมชน (กับดัก)
+VOC: dedicated = ที่จัดไว้โดยเฉพาะ
+
+Q 183
+S: What dish will be cooked in March?
+A: Vietnamese chicken curry
+B: Korean kimchi stew
+C: Thai spring rolls
+D: Cantonese stir-fry beef
+EV: from March through June. In order, the dishes covered will be Vietnamese chicken curry, Korean kimchi stew, Thai spring rolls, and Cantonese stir-fry beef.
+WHY: คลาสเรียงลำดับ มี.ค.–มิ.ย. (In order) เมนูแรกคือ Vietnamese chicken curry → เดือนมีนาคม
+XB: Korean kimchi stew = เมษายน
+XC: Thai spring rolls = พฤษภาคม (ตรงกับแบบฟอร์ม May 6)
+XD: Cantonese stir-fry beef = มิถุนายน
+VOC: in order = ตามลำดับ
+
+Q 184
+S: Why was a fee waived for Ms. Shull?
+A: She will provide some materials herself.
+B: She is a community center member.
+C: She registered before a certain date.
+D: She attended each session of a class.
+EV: Those who are not members of Otis Community Center will be required to pay a $5 registration fee. ... Membership Number: 499560 ... Registration Fee: WAIVED
+WHY: ค่าลงทะเบียน $5 เก็บเฉพาะผู้ที่ไม่ใช่สมาชิก Ms. Shull มีหมายเลขสมาชิก จึงได้รับการยกเว้น (waived) — ต้องเชื่อมอีเมลกับแบบฟอร์ม
+XA: เธอจ่ายค่าวัตถุดิบ $15 แล้ว
+XC: ไม่มีส่วนลดลงทะเบียนล่วงหน้า (ทุกคนต้องลงทะเบียนล่วงหน้าอยู่แล้ว)
+XD: เป็นคลาสครั้งเดียว (one-time) และยังไม่ได้เรียน
+VOC: waive = ยกเว้น (ค่าธรรมเนียม)
+
+Q 185
+S: To whom should Ms. Shull show her confirmation form?
+A: Ms. Tate
+B: Mr. Hayashi
+C: Mr. Somsri
+D: Mr. Woodard
+EV: participants will be asked to show proof of registration to their instructor ... Instructor: David Somsri
+WHY: ต้องแสดงหลักฐานการลงทะเบียนกับ “ผู้สอน” ของตน และแบบฟอร์มระบุผู้สอนคือ David Somsri
+XA: Ms. Tate เป็นผู้ตอบคำถามเกี่ยวกับคลาส
+XB: Mr. Hayashi เป็นผู้อำนวยการ
+XD: Mr. Woodard เป็นผู้ดำเนินการลงทะเบียน (Processed by)
+VOC: proof of registration = หลักฐานการลงทะเบียน
+
+GROUP 186-190 | E-mails and schedule
+@passage
+## E-mail 1
+**To:** Ingram Group staff
+**From:** James Buckley
+**Subject:** Upcoming software training
+**Date:** May 14
+**Attachment:** Training Schedule
+
+Hello everyone,
+
+In the next few weeks, we will have training sessions for two software programs that are important to our business.
+
+First, all employees must attend a 90-minute training on Skeddit, the scheduling software we will switch over to in June. The training session will be held multiple times before the transition to the new system.
+
+Second, a two-hour online training session on Calacad will be required only for engineering department staff. The developer created the training to publicize new functions that have been added to the software, and it will benefit all members of the department to learn about them.
+
+The full schedule for the trainings is attached to this e-mail. Registration can be completed on the "Training" page of the employee Web site.
+
+Sincerely,
+James Buckley
+Ingram Group
+---
+## Training Schedule
+| Date | Software | Time | Location |
+|---|---|---|---|
+| May 26 | Calacad | 9:00 A.M.–11:00 A.M. | Online |
+| May 30 | Skeddit | 9:00 A.M.–10:30 A.M. | Conference Room A |
+| June 1 | Skeddit | 1:00 P.M.–2:30 P.M. | Conference Room A |
+| June 5 | Calacad | 2:00 P.M.–4:00 P.M. | Online |
+| June 7 | Skeddit | 10:00 A.M.–11:30 A.M. | Conference Room A |
+| June 12 | Skeddit | 3:30 P.M.–5:00 P.M. | Conference Room A |
+
+The Web link for the online training will be sent to participants upon registration.
+---
+## E-mail 2
+**To:** James Buckley
+**From:** Lisa Chang
+**Subject:** Re: Upcoming software training
+**Date:** May 15
+
+Hi James,
+
+I'll need to take both of those trainings, but I have a meeting on the morning of May 26. It's with important external partners and I can't move it. Then I'll be out of the country on vacation from May 29 through June 9. In this situation, what do you recommend I do about the Calacad training?
+
+Thanks,
+Lisa
+@end
+Q 186
+S: What does the first e-mail mention about Calacad?
+A: It has acquired new capabilities.
+B: It was developed specifically for the company.
+C: It can be downloaded from the employee Web site.
+D: It is the subject of regular trainings.
+EV: The developer created the training to publicize new functions that have been added to the software
+WHY: มีฟังก์ชันใหม่ถูกเพิ่มเข้าไปในซอฟต์แวร์ = ได้ความสามารถใหม่ (new capabilities)
+XB: developer เป็นผู้พัฒนาซอฟต์แวร์ ไม่ได้บอกว่าทำเฉพาะบริษัทนี้
+XC: เว็บไซต์พนักงานใช้ลงทะเบียนอบรม ไม่ใช่ดาวน์โหลด
+XD: อบรมจัดเพราะฟังก์ชันใหม่ ไม่ได้บอกว่าจัดเป็นประจำ
+VOC: function = ฟังก์ชัน การทำงาน; capability = ความสามารถ
+
+Q 187
+S: What is NOT true about the schedule for Skeddit training sessions?
+A: It includes both morning and afternoon sessions.
+B: It spans a period of more than one month.
+C: All of the sessions will be held in the same location.
+D: The person who will conduct the training is not specified.
+EV: May 30 Skeddit ... June 12 Skeddit
+WHY: อบรม Skeddit ตั้งแต่ 30 พ.ค. ถึง 12 มิ.ย. = ประมาณ 2 สัปดาห์ ไม่เกินหนึ่งเดือน → ข้อ B ไม่จริง
+XA: จริง — มีทั้งช่วงเช้า (9:00, 10:00) และบ่าย (1:00, 3:30)
+XC: จริง — ทุกรอบที่ Conference Room A
+XD: จริง — ตารางไม่ได้ระบุผู้สอน
+VOC: span = ครอบคลุมช่วงเวลา
+
+Q 188
+S: Why did Ms. Chang write to Mr. Buckley?
+A: To ask for confirmation of a registration
+B: To request advice about a scheduling difficulty
+C: To inform him of a change to her vacation plans
+D: To express concern about some technology
+EV: In this situation, what do you recommend I do about the Calacad training?
+WHY: เธอติดประชุมและลาพักร้อนตรงกับรอบอบรม จึงถามว่า “แนะนำให้ทำอย่างไร” = ขอคำแนะนำเรื่องปัญหาตารางเวลา
+XA: ยังไม่ได้ลงทะเบียน
+XC: แจ้งวันลาพัก แต่ไม่ได้เปลี่ยนแผน
+XD: ไม่ได้กังวลเรื่องเทคโนโลยี
+VOC: recommend = แนะนำ
+
+Q 189
+S: What is suggested about Ms. Chang?
+A: She travels frequently for work.
+B: She fulfilled a training requirement.
+C: She is a member of the engineering department.
+D: She is glad that a software program will be replaced.
+EV: a two-hour online training session on Calacad will be required only for engineering department staff ... I'll need to take both of those trainings
+WHY: อบรม Calacad บังคับเฉพาะพนักงานฝ่ายวิศวกรรม และเธอบอกว่าต้องอบรม “ทั้งสองอย่าง” → เธอน่าจะอยู่ฝ่ายวิศวกรรม (เชื่อมสองอีเมล)
+XA: เธอไปต่างประเทศเพื่อพักร้อน ไม่ใช่เดินทางเพื่องานบ่อย
+XB: ยังไม่ได้อบรมเลย
+XD: ไม่ได้แสดงความรู้สึกเรื่องการเปลี่ยนซอฟต์แวร์
+VOC: fulfill = ทำให้ครบตามข้อกำหนด
+
+Q 190
+S: On what date will Ms. Chang most likely undergo some training?
+A: May 26
+B: June 1
+C: June 7
+D: June 12
+EV: I'll be out of the country on vacation from May 29 through June 9.
+WHY: เธอไม่ว่าง 29 พ.ค.–9 มิ.ย. รอบอบรมที่เหลือหลังกลับมาคือ Skeddit วันที่ 12 มิ.ย. → June 12
+XA: เช้า 26 พ.ค. ติดประชุมที่เลื่อนไม่ได้ (Calacad 9–11 โมง)
+XB: 1 มิ.ย. อยู่ช่วงลาพักร้อน
+XC: 7 มิ.ย. อยู่ช่วงลาพักร้อน
+VOC: undergo = เข้ารับ (การอบรม/การตรวจ)
+
+GROUP 191-195 | E-mail, schedule, and notice
+@passage
+## E-mail
+**To:** shinju.kaneko@zipmail.com
+**From:** s.armstrong@oknet.com
+**Date:** October 14
+**Subject:** RE: Visit
+
+Dear Ms. Kaneko,
+
+My family would be delighted to welcome you into 195 Strickland Boulevard. We are indeed quite proud to live in one of the few residences designed by Basma Itani. It would be a pleasure to share our home's unique beauty with others through the photographs in your book.
+
+It is easy to reach 195 Strickland Boulevard by public transportation from Harrington Airport. You simply take either Bus 412 or Bus 462 and get off at the final stop. The house is about one block back in the direction the bus came from. In fact, you are quite likely to see it from the window shortly before arriving. If you have any problems finding it, you can call me at 555-0185.
+
+I look forward to meeting you next week.
+
+Shane Armstrong
+---
+## Harrington Airport Bus Schedule
+*Seven days per week, year-round*
+| # | Route | First Bus | Last Bus |
+|---|---|---|---|
+| 410 | Airport → Downtown | 6:20 A.M. | 9:50 P.M. |
+| 412 | Airport → Downtown → Belmont | 6:05 A.M. | 10:05 P.M. |
+| 437 | Airport → Riverfront → Abbott Heights | 6:25 A.M. | 9:55 P.M. |
+| 450 | Airport → Edgewood | 6:15 A.M. | 9:45 P.M. |
+| 462 | Airport → Market District → Belmont | 6:10 A.M. | 10:10 P.M. |
+| 470 | Airport → Abbott Heights | 6:30 A.M. | 10:00 P.M. |
+---
+## Notice
+### HARRINGTON AIRPORT BUSES
+Today (October 19), the airport bus to Edgewood will stop on Bishop Street instead of Yeager Avenue. This change is necessary because of road closures for the Fall Festival. For details, visit the tourism desk.
+
+All bus passengers should be advised that, as always, your baggage cannot be placed on a seat unless you have bought the ticket for that specific seat. Otherwise, the baggage must be stored underneath the bus. The bus driver will help you load and unload it safely.
+@end
+Q 191
+S: Why most likely is Ms. Kaneko traveling to Mr. Armstrong's area?
+A: To attend a design exhibition
+B: To take pictures of a property
+C: To conduct an interview for a publication
+D: To advise him on a renovation project
+EV: It would be a pleasure to share our home's unique beauty with others through the photographs in your book.
+WHY: เธอจะมาถ่ายภาพบ้าน (property) เพื่อลงในหนังสือของเธอ
+XA: ไม่มีนิทรรศการ
+XC: มีหนังสือ (publication) แต่สิ่งที่ทำคือถ่ายภาพ ไม่ได้บอกว่าสัมภาษณ์
+XD: ไม่มีการปรับปรุงบ้าน
+VOC: residence = ที่พักอาศัย; property = อสังหาริมทรัพย์
+
+Q 192
+S: In his e-mail, what information does Mr. Armstrong indicate that Ms. Kaneko is already aware of?
+A: The composition of his family
+B: The architect of his house
+C: The location of his workplace
+D: The results of a building inspection
+EV: We are indeed quite proud to live in one of the few residences designed by Basma Itani.
+WHY: คำว่า indeed (จริง ๆ แล้ว/อย่างที่คุณว่า) แสดงว่ากำลังยืนยันข้อมูลที่อีกฝ่ายรู้อยู่แล้ว คือบ้านออกแบบโดยสถาปนิก Basma Itani
+XA: พูดถึงครอบครัวแต่ไม่ได้บอกจำนวน/องค์ประกอบ
+XC: ไม่ได้พูดถึงที่ทำงาน
+XD: ไม่มีการตรวจสอบอาคาร
+VOC: indeed = จริงทีเดียว (ใช้ยืนยัน); architect = สถาปนิก
+
+Q 193
+S: In what neighborhood is 195 Strickland Boulevard located?
+A: Downtown
+B: Belmont
+C: Abbott Heights
+D: Edgewood
+EV: You simply take either Bus 412 or Bus 462 and get off at the final stop.
+WHY: ทั้งรถสาย 412 และ 462 มีป้ายสุดท้ายที่ Belmont ตามตาราง → บ้านอยู่ย่าน Belmont
+XA: Downtown เป็นป้ายกลางทางของสาย 412
+XC: Abbott Heights เป็นปลายทางสาย 437 และ 470
+XD: Edgewood เป็นปลายทางสาย 450
+VOC: final stop = ป้ายสุดท้าย
+
+Q 194
+S: Which bus's route has temporarily changed?
+A: 410
+B: 437
+C: 450
+D: 470
+EV: Today (October 19), the airport bus to Edgewood will stop on Bishop Street instead of Yeager Avenue.
+WHY: รถที่ไป Edgewood เปลี่ยนจุดจอดวันนี้ (ชั่วคราว) ตามตาราง รถไป Edgewood คือสาย 450
+XA: 410 ไป Downtown
+XB: 437 ไป Riverfront และ Abbott Heights
+XD: 470 ไป Abbott Heights
+VOC: temporarily = ชั่วคราว; road closure = การปิดถนน
+
+Q 195
+S: What does the notice indicate about Harrington Airport buses?
+A: They have assigned seating.
+B: Tickets can be bought from their drivers.
+C: They have overhead baggage compartments.
+D: Their passengers may have to stand during the ride.
+EV: your baggage cannot be placed on a seat unless you have bought the ticket for that specific seat
+WHY: ผู้โดยสารซื้อตั๋วสำหรับ “ที่นั่งเฉพาะ” = มีการกำหนดที่นั่ง (assigned seating)
+XB: คนขับช่วยขนกระเป๋า ไม่ได้ขายตั๋ว
+XC: กระเป๋าเก็บใต้ท้องรถ ไม่ใช่ช่องเหนือศีรษะ
+XD: ไม่ได้พูดถึงการยืน
+VOC: assigned seating = การกำหนดที่นั่ง; underneath = ใต้
+
+GROUP 196-200 | Article, e-mail, and plan
+@passage
+## Article
+### Clemente Street Lot
+HAYWARD (March 2)—The Hayward City Council is exploring various options for the future of a 5-acre city-owned lot located on Clemente Street. Bids and proposals are being accepted at this time, with the Greenway Collaborative, a local environmental group, advocating for leaving the lot empty and in the city's possession. Hillview Property Development is interested in purchasing the lot. It intends to build Marshall Plaza, a small building with space for retail business, and establish a courtyard and a small green area with trees, benches, and flower gardens that would be designated for public use.
+
+"Our planned combination of retail units and green space is a viable solution for this neighborhood, which is in critical need of revitalization," said Luoyang Meng, a Hillview Property Development representative. "Our company has the resources to create an attractive and thriving retail center as well as the expertise to minimize disruptions to wildlife habitats. We hope to have the opportunity to showcase our skills."
+---
+## E-mail
+**From:** Clifford Mullen <clifford@busybeebakery.com>
+**To:** Racquel Shaw <r_shaw@hillviewprop.com>
+**Date:** November 18
+**Subject:** Rental inquiry
+
+Dear Ms. Shaw,
+
+I own the Busy Bee Bakery downtown, and I am interested in renting a second location to sell my baked goods. Marshall Plaza would be ideal for my business because of the anticipated foot traffic. I am also drawn to the convenience of the easy access to public transportation and the unloading area in the back. I need at least three hundred square meters of space, but I do not want cooking facilities, as our staff will bake at our main site and just deliver the goods to the secondary site. I'm also wondering if you could tell me the average rates for water, electricity, and gas. I know that these are not included in the monthly rental fee.
+
+Thanks for the information,
+Clifford Mullen
+---
+## Plan — Marshall Plaza Retail Units
+| Unit | Size | Status |
+|---|---|---|
+| Unit 101 | 225 m² | Available |
+| Unit 102 | 320 m² | Available |
+| Unit 103 | 270 m² | Available |
+| Unit 104 | 350 m² | Benny's Sweet Shop |
+| Unit 105 | 315 m² | Available — Includes kitchen |
+| (center) | Courtyard | — |
+@end
+Q 196
+S: What is the purpose of the article?
+A: To give an update about public land
+B: To notify local residents of a closure
+C: To promote the sale of an unused lot
+D: To elicit aid for a park upgrade
+EV: The Hayward City Council is exploring various options for the future of a 5-acre city-owned lot
+WHY: บทความรายงานความคืบหน้าว่าสภาเมืองกำลังพิจารณาอนาคตของที่ดินของเมือง (public land) และมีข้อเสนอจากใครบ้าง
+XB: ไม่มีการปิดสถานที่
+XC: บทความรายงานข่าว ไม่ได้ “โปรโมต” การขาย (ยังมีกลุ่มที่ต้องการให้เก็บไว้)
+XD: ไม่ได้ขอความช่วยเหลือปรับปรุงสวน
+VOC: city-owned = เป็นของเมือง; bid = การประมูล
+
+Q 197
+S: What beneficial aspect of Hillview Property Development does Mr. Meng mention?
+A: Its intention to create more jobs in the city of Hayward
+B: Its experience with keeping building expenditures under control
+C: Its use of environmentally friendly construction materials
+D: Its ability to preserve spaces where animals live
+EV: the expertise to minimize disruptions to wildlife habitats
+WHY: เขาบอกว่าบริษัทมีความเชี่ยวชาญในการลดการรบกวนถิ่นที่อยู่ของสัตว์ป่า = รักษาพื้นที่ที่สัตว์อาศัย
+XA: ไม่ได้พูดเรื่องการจ้างงาน
+XB: ไม่ได้พูดเรื่องควบคุมค่าใช้จ่ายก่อสร้าง
+XC: ไม่ได้พูดถึงวัสดุก่อสร้างรักษ์โลก (กับดัก: green space/environmental group)
+VOC: habitat = ถิ่นที่อยู่อาศัย; disruption = การรบกวน
+
+Q 198
+S: What is suggested about Hillview Property Development in Mr. Mullen's e-mail?
+A: It constructed the building where his bakery is.
+B: It is awaiting the final building permits.
+C: Its proposal was accepted by city officials.
+D: Its staff usually uses public transportation.
+EV: (March) Hillview Property Development is interested in purchasing the lot. It intends to build Marshall Plaza ... (November) I am interested in renting ... Marshall Plaza would be ideal for my business
+WHY: ในเดือนมีนาคม Hillview แค่ “สนใจซื้อ” และวางแผนสร้าง Marshall Plaza แต่ในเดือนพฤศจิกายนมีคนติดต่อเช่าพื้นที่ใน Marshall Plaza กับพนักงานของ Hillview (hillviewprop.com) → แปลว่าข้อเสนอของ Hillview ได้รับการอนุมัติจากเมืองแล้ว
+XA: ร้านเดิมอยู่ downtown ไม่ได้บอกว่าใครสร้าง
+XB: ไม่ได้พูดถึงใบอนุญาต
+XD: การเดินทางสะดวกเป็นจุดเด่นของสถานที่ ไม่ได้พูดถึงพนักงาน Hillview
+VOC: permit = ใบอนุญาต; foot traffic = จำนวนคนเดินผ่าน
+
+Q 199
+S: What information about Marshall Plaza does Mr. Mullen request?
+A: The security measures for the building
+B: The cost of utilities at a site
+C: The due date for monthly fees
+D: The size of an unloading area
+EV: I'm also wondering if you could tell me the average rates for water, electricity, and gas.
+WHY: ขออัตราค่าน้ำ ค่าไฟ ค่าแก๊ส = ค่าสาธารณูปโภค (utilities)
+XA: ไม่ได้ถามเรื่องความปลอดภัย
+XC: พูดถึงค่าเช่ารายเดือน แต่ไม่ได้ถามวันครบกำหนด
+XD: พูดถึงพื้นที่ขนถ่ายสินค้าว่าเป็นข้อดี ไม่ได้ถามขนาด
+VOC: utilities = สาธารณูปโภค (น้ำ ไฟ แก๊ส)
+
+Q 200
+S: Which unit would Mr. Mullen most likely be interested in?
+A: Unit 101
+B: Unit 102
+C: Unit 103
+D: Unit 105
+EV: I need at least three hundred square meters of space, but I do not want cooking facilities
+WHY: ต้องการพื้นที่อย่างน้อย 300 ตร.ม. และไม่ต้องการครัว — ห้องที่ว่าง ≥300 คือ 102 (320) และ 105 (315 แต่มีครัว) ส่วน 104 มีผู้เช่าแล้ว → Unit 102
+XA: Unit 101 มีแค่ 225 ตร.ม.
+XC: Unit 103 มีแค่ 270 ตร.ม.
+XD: Unit 105 ใหญ่พอแต่มีครัว (Includes kitchen) ซึ่งเขาไม่ต้องการ
+VOC: secondary site = สาขาที่สอง; cooking facilities = อุปกรณ์ทำอาหาร/ครัว

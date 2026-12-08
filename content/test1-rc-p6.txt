@@ -1,0 +1,345 @@
+# Test 1 — Part 6 (Text Completion) ข้อ 131–146
+
+GROUP 131-134 | E-mail
+@passage
+## E-mail
+**From:** customerservice@office-loft.com
+**To:** jahan.soltani@lux-mail.com
+**Subject:** Re: Order #7823
+**Date:** July 21
+**Attachment:** Coupon
+
+Dear Mr. Soltani,
+
+We are sorry to hear that Order #7823 arrived at your business after the promised date of July 14. It appears that the order [131] later than scheduled due to a problem with our shipping provider. We will refund the shipping charge to your account. In addition, please accept the attached coupon as compensation for the [132]. It will give you a 30% discount on your next order from our Web site. [133] You may also print out the coupon and use it at [134] of our offline stores.
+
+Sincerely,
+Scott Conrad
+Office Loft Customer Service
+@end
+Q 131
+S: Question 131
+A: will be delivered
+B: had to deliver
+C: was delivered
+D: is delivering
+EV: It appears that the order was delivered later than scheduled due to a problem with our shipping provider.
+WHY: ประธาน the order เป็นสิ่งที่ “ถูกส่ง” จึงต้องเป็น passive voice และเหตุการณ์เกิดขึ้นแล้วในอดีต (arrived after July 14) → was delivered (Past simple passive)
+XA: will be delivered เป็นอนาคต แต่ของมาถึงแล้ว (arrived)
+XB: had to deliver เป็น active (คำสั่งซื้อส่งของเองไม่ได้) และความหมาย “ต้องส่ง” ไม่เข้า
+XD: is delivering เป็น active + present continuous ผิดทั้งรูปและเวลา
+GT: Passive voice + Past simple
+GR: Passive = be + V3 ใช้เมื่อประธานเป็น “ผู้ถูกกระทำ”
+Past simple passive: was/were + V3 → เหตุการณ์ที่ถูกกระทำในอดีตและจบแล้ว
+วิธีเช็ก: ถามว่าประธานทำเองได้ไหม (order deliver ได้ไหม? ไม่ได้ → passive)
+GE: The package was delivered to the wrong address yesterday.
+GE: The meeting was postponed because of the storm.
+VOC: shipping provider = บริษัทขนส่ง
+
+Q 132
+S: Question 132
+A: delay
+B: work
+C: loss
+D: risk
+EV: please accept the attached coupon as compensation for the delay
+WHY: ทั้งอีเมลพูดถึงสินค้ามาถึง “ช้ากว่ากำหนด” คูปองจึงเป็นค่าชดเชยสำหรับ “ความล่าช้า” (delay)
+XB: work = งาน ไม่สื่อถึงปัญหาที่ลูกค้าเจอ
+XC: loss = การสูญหาย/ขาดทุน แต่ของไม่ได้หาย แค่มาช้า
+XD: risk = ความเสี่ยง ไม่มีความเสี่ยงที่ต้องชดเชย
+GT: Vocabulary in context (อ่านบริบททั้งย่อหน้า)
+GR: Part 6 ข้อคำศัพท์ต้องอ่านประโยครอบ ๆ — คำตอบมักเป็นคำที่สรุป “ปัญหา/เหตุการณ์” ที่กล่าวไว้ก่อนหน้า
+arrived after the promised date / later than scheduled → delay
+GE: We apologize for the delay in processing your order.
+GE: The passengers received meal vouchers as compensation for the delay.
+VOC: compensation = ค่าชดเชย; refund = คืนเงิน
+
+Q 133
+S: Question 133
+A: Thank you again for the feedback.
+B: Your user account will be restored soon.
+C: We hope you found the items satisfactory.
+D: Simply enter the code at the top at checkout.
+EV: It will give you a 30% discount on your next order from our Web site. Simply enter the code at the top at checkout. You may also print out the coupon
+WHY: ประโยคก่อนหน้าพูดถึงการใช้คูปองสั่งซื้อบน “เว็บไซต์” และประโยคถัดไปพูดถึงการใช้ที่ “หน้าร้าน” (You may also…) → ช่องว่างควรอธิบายวิธีใช้คูปองออนไลน์: ใส่โค้ดตอนชำระเงิน ทำให้ also เชื่อมสองวิธีได้อย่างลื่นไหล
+XA: ลูกค้าไม่ได้ให้ feedback ในอีเมลนี้ และ again ไม่มีที่มา
+XB: ไม่มีเรื่องบัญชีผู้ใช้ถูกระงับ
+XC: เรื่องความพึงพอใจของสินค้าไม่เชื่อมกับประโยคเรื่องคูปองก่อน/หลัง
+GT: Sentence insertion — ความต่อเนื่องของเนื้อหา (coherence)
+GR: วิธีทำข้อแทรกประโยค: 1) อ่านประโยคก่อนและหลังช่องว่าง 2) หา “คำเชื่อม/คำอ้างอิง” เช่น also, the code, this 3) เลือกประโยคที่ทำให้เรื่องไหลต่อเนื่อง
+ที่นี่ the code = รหัสบนคูปองที่เพิ่งพูดถึง และ also ในประโยคถัดไปบอกว่าเป็น “อีกวิธีหนึ่ง”
+GE: Your coupon is attached. Simply enter the code when you pay online.
+GE: The form is on our website. You may also pick up a paper copy at the front desk.
+VOC: checkout = ขั้นตอนชำระเงิน
+
+Q 134
+S: Question 134
+A: each
+B: one
+C: that
+D: which
+EV: You may also print out the coupon and use it at one of our offline stores.
+WHY: one of + คำนามพหูพจน์ (our offline stores) = หนึ่งใน… คูปองหนึ่งใบใช้ได้ที่ร้านใดร้านหนึ่ง
+XA: each of our stores = ทุกร้าน (แต่ละร้าน) — คูปองใบเดียวใช้ “ที่แต่ละร้าน” ไม่สมเหตุผล
+XC: that ไม่ใช้ในโครงสร้าง that of our stores ในความหมายนี้
+XD: which เป็นคำถาม/relative pronoun ไม่เข้ากับโครงสร้าง
+GT: Quantifiers — one of / each of + plural noun
+GR: one of + the/possessive + พหูพจน์ = หนึ่งใน… (กริยาตามเอกพจน์)
+each of + พหูพจน์ = แต่ละ… (ทุกตัวแยกกัน) ความหมายต่างกัน
+GE: You can pick up your order at one of our three locations.
+GE: Each of the participants will receive a certificate.
+VOC: offline store = ร้านค้าหน้าร้าน
+
+GROUP 135-138 | Memo
+@passage
+## Memo
+**From:** Clarence Tibbetts
+**To:** Banuelos Financial staff
+**Date:** March 8
+**Subject:** Carpeting work
+
+As you all have probably noticed, the carpet in our reception area is quite [135]. It no longer makes a good impression on visitors. So, I am happy to announce that the office [136] on Friday, March 17 as that section of carpet is replaced. I have found new carpeting of the same color but made of a more durable material and have hired a contractor to perform the removal and installation.
+
+[137] the office is closed, all Banuelos Financial employees must either work from home or use a paid vacation day. [138] If you have any questions or concerns about this situation, you may raise them at Monday's staff meeting.
+@end
+Q 135
+S: Question 135
+A: thick
+B: beautiful
+C: similar
+D: worn
+EV: the carpet in our reception area is quite worn. It no longer makes a good impression on visitors.
+WHY: ประโยคถัดไปบอกว่า “ไม่สร้างความประทับใจให้ผู้มาเยือนอีกต่อไป” และต้องเปลี่ยนพรมใหม่ → พรม “เก่า/สึก” (worn)
+XA: thick (หนา) ไม่ใช่เหตุผลที่ต้องเปลี่ยนพรม
+XB: beautiful ขัดกับ no longer makes a good impression
+XC: similar (คล้ายกัน) ต้องมีสิ่งเปรียบเทียบ ไม่ได้ความ
+GT: Vocabulary in context (adjective)
+GR: อ่านประโยคถัดไปเพื่อหาเหตุผลสนับสนุน: It no longer makes a good impression → เป็นคำเชิงลบ
+worn (adj.) = สึกหรอ เก่า มาจาก wear (V3 = worn)
+GE: The sofa in the lobby is badly worn and needs to be replaced.
+GE: These shoes look worn after only a month.
+VOC: impression = ความประทับใจ; worn = สึกหรอ
+
+Q 136
+S: Question 136
+A: had been closed
+B: was closing
+C: close
+D: will be closed
+EV: the office will be closed on Friday, March 17 as that section of carpet is replaced
+WHY: memo ลงวันที่ 8 มีนาคม แจ้งเรื่องวันที่ 17 มีนาคม (อนาคต) และสำนักงาน “ถูกปิด” → will be closed (Future passive)
+XA: had been closed เป็น past perfect ใช้กับอดีตก่อนอดีต ขัดกับวันที่ในอนาคต
+XB: was closing เป็นอดีต
+XC: close ไม่ผันตามประธานเอกพจน์ (closes) และไม่บอกอนาคต
+GT: Future passive (will be + V3) + การดูวันที่ในเอกสาร
+GR: Part 6 ข้อ tense ต้องดูวันที่ของเอกสาร (Date: March 8) เทียบกับเหตุการณ์ (March 17) → อนาคต
+Future passive: will be + V3
+GE: The road will be closed for repairs next weekend.
+GE: Your order will be shipped within two business days.
+VOC: announce = ประกาศ
+
+Q 137
+S: Question 137
+A: Throughout
+B: Often
+C: While
+D: At first
+EV: While the office is closed, all Banuelos Financial employees must either work from home or use a paid vacation day.
+WHY: ช่องว่างตามด้วยอนุประโยค (the office is closed) และอีกอนุประโยคหลัก จึงต้องเป็น conjunction → While = ในขณะที่/ระหว่างที่ สำนักงานปิด พนักงานต้อง…
+XA: Throughout เป็นบุพบท ตามด้วยคำนาม (throughout the day) ไม่ตามด้วย S + V
+XB: Often เป็น adverb เชื่อมอนุประโยคไม่ได้
+XD: At first เป็นวลี adverb (ในตอนแรก) เชื่อมอนุประโยคไม่ได้
+GT: Conjunction vs Preposition vs Adverb
+GR: ถ้าหลังช่องว่างมี S + V และมีอีกอนุประโยคหลัก → ต้องใช้ subordinating conjunction: while, when, because, although, if
+throughout/during + คำนาม (บุพบท), often/at first (adverb) ใช้เชื่อมไม่ได้
+GE: While the elevator is being repaired, please use the stairs.
+GE: During the repair, please use the stairs. (during + คำนาม)
+VOC: paid vacation day = วันลาพักร้อนแบบได้รับเงิน
+
+Q 138
+S: Question 138
+A: The reception desk must be kept neat.
+B: Please reschedule client appointments accordingly.
+C: The executive team is still considering the timeline.
+D: The contractor is a well-respected local firm.
+EV: all Banuelos Financial employees must either work from home or use a paid vacation day. Please reschedule client appointments accordingly.
+WHY: หลังแจ้งว่าวันนั้นสำนักงานปิดและพนักงานต้องทำงานที่บ้าน ประโยคที่ต่อเนื่องคือ “โปรดเลื่อนนัดลูกค้าตามนั้น” (accordingly = ให้สอดคล้อง)
+XA: เรื่องรักษาโต๊ะต้อนรับให้เรียบร้อยไม่เกี่ยวกับการปิดสำนักงาน
+XC: ขัดกับเนื้อหา เพราะกำหนดวันชัดเจนแล้ว (March 17) ไม่ได้ “ยังพิจารณาอยู่”
+XD: ข้อมูลผู้รับเหมาควรอยู่ในย่อหน้าแรกที่พูดถึง contractor ไม่ใช่หลังเรื่องทำงานที่บ้าน
+GT: Sentence insertion — ผลที่ตามมาจากประโยคก่อนหน้า
+GR: คำว่า accordingly (ตามนั้น/ให้สอดคล้อง) บอกว่าประโยคนี้ต้องตามหลังข้อมูลที่ทำให้ต้องปรับเปลี่ยน
+ตรวจความขัดแย้งด้วย: ตัวเลือกที่ขัดกับข้อเท็จจริงในเนื้อหา (C) ตัดทิ้งได้ทันที
+GE: The meeting has been moved to Room 5. Please update your calendars accordingly.
+GE: Prices will rise in May. Customers should plan their orders accordingly.
+VOC: accordingly = ตามนั้น; reschedule = เลื่อนนัด
+
+GROUP 139-142 | E-mail
+@passage
+## E-mail
+**To:** Grace Vaughn
+**From:** Sergio Fonseca
+**Subject:** Dennis-Lindstrom wedding
+**Date:** June 3
+
+Hi Grace,
+
+Here are the details of the wedding we will be photographing on Saturday. The ceremony will start at 4 P.M. at Zeller Inn. [139], please arrive a full two hours beforehand to help me with photographing the preparations. After the ceremony, you can take candid shots of the reception during the time I'm taking the composed family pictures. We are then scheduled to stay until the cake is cut, which may mean quite a long evening. [140]
+
+Thank you again for agreeing to [141] me with this. It is quite a high-profile event, and it will give me [142] to be supported by an experienced photographer like you.
+
+—Sergio
+@end
+Q 139
+S: Question 139
+A: Likewise
+B: If possible
+C: Before long
+D: Rather
+EV: If possible, please arrive a full two hours beforehand to help me with photographing the preparations.
+WHY: เป็นการขอร้องให้มาก่อนสองชั่วโมง ซึ่งเป็นคำขอที่สุภาพ → If possible (ถ้าเป็นไปได้) เข้ากับประโยคคำขอ please…
+XA: Likewise = เช่นเดียวกัน ต้องมีสิ่งที่คล้ายกันก่อนหน้า
+XC: Before long = อีกไม่นาน ไม่เข้ากับคำขอ
+XD: Rather = ค่อนข้าง/แต่กลับ ใช้แสดงการแย้ง ไม่มีสิ่งที่แย้ง
+GT: Transition words (คำเชื่อมระหว่างประโยค)
+GR: เลือกคำเชื่อมตามความสัมพันธ์: เพิ่มเติม (in addition), คล้ายกัน (likewise), ขัดแย้ง (however, rather), เงื่อนไขสุภาพ (if possible, if necessary)
+If possible + ประโยคคำสั่ง/คำขอ = ทำให้คำขอสุภาพขึ้น
+GE: If possible, please send the files before noon.
+GE: If necessary, we can extend the deadline by one week.
+VOC: beforehand = ล่วงหน้า; candid shot = ภาพแคนดิด (ไม่จัดท่า)
+
+Q 140
+S: Question 140
+A: Luckily, I have an extra camera you can use.
+B: We would get extra pay after 8 P.M., though.
+C: The venue offers some lovely backdrops.
+D: All of the guests will be dressed in formal wear.
+EV: We are then scheduled to stay until the cake is cut, which may mean quite a long evening. We would get extra pay after 8 P.M., though.
+WHY: ประโยคก่อนหน้าบอกข้อเสียว่า “อาจเป็นค่ำคืนที่ยาวนาน” → ประโยคต่อด้วย though (แต่ก็…) ให้ข้อดีชดเชย: ได้ค่าจ้างพิเศษหลัง 2 ทุ่ม เชื่อมกันอย่างสมเหตุสมผล
+XA: กล้องสำรองไม่เกี่ยวกับการทำงานดึก
+XC: ฉากหลังที่สวยไม่เชื่อมกับประโยค long evening
+XD: การแต่งกายของแขกไม่เกี่ยวกับประเด็นเวลาทำงาน
+GT: Sentence insertion — though ท้ายประโยค
+GR: though วางท้ายประโยค = “แต่ก็…/อย่างไรก็ตาม” ใช้แสดงข้อขัดแย้งกับประโยคก่อนหน้า (ข้อเสีย → ข้อดี)
+GE: The job is quite demanding. The pay is excellent, though.
+GE: The hotel is far from downtown. It has a free shuttle, though.
+VOC: extra pay = ค่าจ้างพิเศษ
+
+Q 141
+S: Question 141
+A: assist
+B: feature
+C: provide
+D: refer
+EV: Thank you again for agreeing to assist me with this.
+WHY: assist + คน + with + สิ่ง = ช่วยใคร (ในเรื่อง…) และบริบทคือ Grace มาช่วยถ่ายงานแต่งงาน
+XB: feature = นำเสนอ/มีลักษณะเด่น ไม่ใช้ feature me with
+XC: provide ใช้ provide someone with something (ให้สิ่งของแก่ใคร) — provide me with this = ให้งานนี้แก่ฉัน ไม่ได้ความ
+XD: refer ใช้ refer someone to (แนะนำให้ไปหา) ไม่ใช้ with
+GT: Verb patterns — assist sb with sth
+GR: assist/help + someone + with + something = ช่วยใครเรื่องอะไร
+provide + someone + with + something = จัดหาสิ่งของให้
+refer + someone + to + someone/something = ส่งต่อ/แนะนำให้ไปที่
+GE: Could you assist me with the inventory count?
+GE: The hotel provides guests with free breakfast.
+VOC: agree to + V1 = ตกลงที่จะ
+
+Q 142
+S: Question 142
+A: confide
+B: confided
+C: confiding
+D: confidence
+EV: it will give me confidence to be supported by an experienced photographer like you.
+WHY: give + คน + สิ่ง (กรรมสองตัว) → ช่องว่างเป็นกรรมตรงต้องเป็นคำนาม → confidence (ความมั่นใจ)
+XA: confide เป็นกริยา (บอกความลับ)
+XB: confided เป็นกริยาช่อง 2/3
+XC: confiding เป็น V-ing/adjective (ที่ไว้ใจ) ไม่ได้ความ
+GT: Part of speech — คำนามเป็นกรรมของ give (double object)
+GR: give + กรรมรอง (คน) + กรรมตรง (คำนาม): give me confidence, give them a chance
+คำนามที่ลงท้ายด้วย -ence/-ance: confidence, assistance, performance
+GE: Positive feedback gives employees confidence.
+GE: The training gave us a better understanding of the system.
+VOC: high-profile = เป็นที่จับตามอง; confidence = ความมั่นใจ
+
+GROUP 143-146 | Press release
+@passage
+## Press release
+(October 23)—Law firm Malley Turnbull Partners is proud to announce that Soo-Yeon Ko has been promoted to the rank of senior partner. She [143] managing partner Gerald Malley and four other senior partners as a partial owner of the firm.
+
+"This recognition is well deserved," said Mr. Malley. "Ms. Ko has made [144] contributions to our success over the past several years."
+
+Malley Turnbull Partners hired Ms. Ko five years ago as a senior associate concentrating on environmental law. [145], the firm has won some important cases in that area.
+
+"Ms. Ko possesses not only a very sharp legal mind but also an inspiring dedication to helping our junior lawyers grow professionally," said Mr. Malley. "[146]"
+@end
+Q 143
+S: Question 143
+A: joins
+B: was joining
+C: has been joined
+D: would have joined
+EV: She joins managing partner Gerald Malley and four other senior partners as a partial owner of the firm.
+WHY: ข่าวประกาศการเลื่อนตำแหน่งที่เพิ่งเกิดขึ้น ผลคือ “ตอนนี้” เธอเข้าร่วมกับหุ้นส่วนอาวุโสคนอื่นในฐานะเจ้าของร่วม → Present simple active (joins) และมีกรรม (managing partner…) ตามหลัง จึงเป็น active
+XB: was joining เป็นอดีตต่อเนื่อง ไม่เข้ากับข่าวประกาศปัจจุบัน
+XC: has been joined เป็น passive (ถูกร่วม) แต่มีกรรมตามหลัง และความหมายกลับด้าน
+XD: would have joined = สมมุติในอดีตที่ไม่เกิดขึ้น ขัดกับความจริงที่เธอได้รับการเลื่อนตำแหน่งแล้ว
+GT: Present simple ในข่าวประกาศ + Active vs Passive
+GR: ข่าวประชาสัมพันธ์ใช้ Present simple บอกสถานะปัจจุบันที่เป็นผลจากเหตุการณ์ (She joins… / The company welcomes…)
+ถ้ามีกรรมตามหลังกริยา → เกือบทุกครั้งเป็น active voice
+GE: Mr. Patel joins the board as its newest member.
+GE: The new CFO brings 20 years of experience to the company.
+VOC: partial owner = เจ้าของบางส่วน (หุ้นส่วน); promote = เลื่อนตำแหน่ง
+
+Q 144
+S: Question 144
+A: entire
+B: possible
+C: sturdy
+D: major
+EV: Ms. Ko has made major contributions to our success over the past several years.
+WHY: make major contributions = มีส่วนสำคัญอย่างมาก สอดคล้องกับคำชมว่าการเลื่อนตำแหน่งนี้สมควรแล้ว
+XA: entire (ทั้งหมด) ใช้กับคำนามที่เป็นหนึ่งเดียว (the entire team) ไม่ใช้กับ contributions
+XB: possible contributions = การมีส่วนที่เป็นไปได้ (ยังไม่เกิด) ขัดกับ has made
+XC: sturdy (แข็งแรง ทนทาน) ใช้กับวัตถุ
+GT: Vocabulary — collocation (make a major contribution)
+GR: contribution มักใช้กับ make + significant/major/valuable/important
+GE: She made a significant contribution to the project's success.
+GE: Volunteers make valuable contributions to the community.
+VOC: contribution = การมีส่วนร่วม/การอุทิศ; well deserved = สมควรได้รับ
+
+Q 145
+S: Question 145
+A: Instead
+B: Similarly
+C: Consequently
+D: In short
+EV: hired Ms. Ko five years ago as a senior associate concentrating on environmental law. Consequently, the firm has won some important cases in that area.
+WHY: ประโยคแรกเป็น “เหตุ” (จ้างคุณ Ko ผู้เชี่ยวชาญกฎหมายสิ่งแวดล้อม) ประโยคหลังเป็น “ผล” (บริษัทชนะคดีสำคัญในด้านนั้น) → Consequently = ผลที่ตามมาคือ
+XA: Instead = แทนที่จะ ใช้เมื่อมีการทดแทน
+XB: Similarly = ในทำนองเดียวกัน ต้องเป็นเรื่องที่คล้ายกัน
+XD: In short = กล่าวโดยสรุป ใช้สรุปหลายประเด็น ไม่ใช่บอกผล
+GT: Transition words of result (consequently / as a result / therefore)
+GR: ความสัมพันธ์เหตุ → ผล: consequently, as a result, therefore, thus
+ความเหมือน: similarly, likewise | การแทนที่: instead | การสรุป: in short, in summary
+GE: The supplier raised its prices. Consequently, we had to find a new vendor.
+GE: Sales doubled last year. As a result, the company hired 50 new employees.
+VOC: concentrate on = มุ่งเน้นที่; environmental law = กฎหมายสิ่งแวดล้อม
+
+Q 146
+S: Question 146
+A: We expect a good outcome to the case.
+B: More workshops will be organized soon.
+C: We welcome her to the leadership team.
+D: The position will not be open for long.
+EV: "Ms. Ko possesses not only a very sharp legal mind but also an inspiring dedication…," said Mr. Malley. "We welcome her to the leadership team."
+WHY: คำกล่าวปิดท้ายของ Mr. Malley หลังชมคุณสมบัติของคุณ Ko → “เรายินดีต้อนรับเธอสู่ทีมผู้บริหาร” สอดคล้องกับข่าวการเลื่อนเป็น senior partner
+XA: the case ไม่ได้ระบุว่าคดีไหน ไม่มีคดีที่กำลังพูดถึง
+XB: workshops ไม่เคยถูกพูดถึง (แม้จะพูดถึงการพัฒนาทนายรุ่นใหม่)
+XD: ตำแหน่งไม่ได้ “เปิดรับ” — เธอได้รับตำแหน่งไปแล้ว
+GT: Sentence insertion — ประโยคปิดท้ายที่สรุปจุดประสงค์ของเอกสาร
+GR: ข่าวประชาสัมพันธ์การเลื่อนตำแหน่งมักจบด้วยคำต้อนรับ/แสดงความยินดี
+ประโยคที่มี the + คำนาม ที่ไม่เคยปรากฏ (the case) มักเป็นตัวลวง เพราะไม่มีสิ่งที่อ้างถึง
+GE: We are delighted to welcome him to our board of directors.
+GE: Please join me in congratulating Ms. Rivera on her promotion.
+VOC: possess = มี ครอบครอง; dedication = ความทุ่มเท

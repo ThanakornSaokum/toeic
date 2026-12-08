@@ -1,0 +1,496 @@
+# Test 1 — Part 3 (Conversations)  ข้อ 32–70
+# transcript + โจทย์ ดึงจาก script อัตโนมัติ
+
+GROUP 32-34 | Conversation
+Q 32
+A: A seasonal sale
+B: A business's reopening
+C: A book's publication
+D: A local festival
+EV: I'm glad to see you're getting the bookstore ready for reopening
+WHY: ผู้ชายพูดว่าดีใจที่เห็นผู้หญิงกำลังเตรียมร้านหนังสือให้พร้อม “เปิดใหม่” (reopening) และผู้หญิงยืนยันว่า we'll finally reopen this weekend → การเปิดกิจการอีกครั้ง
+XA: ไม่มีการพูดถึงการลดราคาตามฤดูกาล
+XC: เป็นร้านหนังสือ แต่ไม่ได้พูดถึงการตีพิมพ์หนังสือเล่มใด (กับดักคำที่เกี่ยวข้อง bookstore → book)
+XD: ไม่มีเทศกาลในท้องถิ่น แม้จะพูดถึง Main Street business owner
+VOC: fellow = เพื่อนร่วม (อาชีพ/ฐานะเดียวกัน); reopening = การเปิดใหม่
+
+Q 33
+A: Its search kiosks
+B: Its gift certificates
+C: Its author readings
+D: Its in-store café
+EV: We'll have staff selling coffee and tea from that counter, and customers will be able to relax at the tables with their drinks and books
+WHY: ผู้หญิงชี้ให้ดูเคาน์เตอร์ที่จะขายกาแฟ/ชา และโต๊ะให้ลูกค้านั่งพักพร้อมเครื่องดื่ม = มีคาเฟ่ในร้าน (in-store café) เป็นการถอดความ (paraphrase)
+XA: ไม่มีตู้ค้นหาหนังสือ (kiosk)
+XB: ไม่มีบัตรของขวัญ
+XC: ไม่มีกิจกรรมนักเขียนอ่านหนังสือ
+VOC: layout = การจัดวางผัง; in-store = ภายในร้าน
+
+Q 34
+A: Purchase some supplies
+B: Start a cleaning process
+C: Hang up some signs
+D: Write a job posting
+EV: I need to head out now to buy the plates and silverware we'll need.
+WHY: ท้ายบทสนทนาผู้หญิงบอกว่าต้องออกไปซื้อจานและช้อนส้อม → “ซื้ออุปกรณ์” (purchase some supplies) คำถาม do next มักตอบจากประโยคสุดท้าย
+XB: ไม่ได้พูดถึงการทำความสะอาด
+XC: ไม่ได้พูดถึงการติดป้าย
+XD: พูดถึง staff ที่จะขายกาแฟ แต่ไม่ได้บอกว่าจะลงประกาศรับสมัครงาน
+VOC: head out = ออกไป; silverware = ช้อนส้อม
+
+GROUP 35-37 | Conversation
+Q 35
+A: At a bank
+B: At a medical clinic
+C: At a real estate agency
+D: At a fitness center
+EV: I'm a new member at the gym ... a personal training session with Tim
+WHY: ผู้ชายโทรมาบอกว่าเป็นสมาชิกใหม่ของ gym และนัด personal training → ผู้หญิงทำงานที่ฟิตเนส
+XA: มีคำว่า refunds (คืนเงิน) แต่ไม่ได้เกี่ยวกับธนาคาร
+XB: ไม่มีบริบทการรักษา แม้ “training/health” จะชวนให้คิดถึงสุขภาพ
+XC: ไม่มีเรื่องซื้อขายอสังหาริมทรัพย์
+VOC: personal training session = การฝึกกับเทรนเนอร์ส่วนตัว
+
+Q 36
+A: Locate a building
+B: Keep an appointment
+C: Transfer a payment
+D: Arrange transportation
+EV: I was supposed to have a personal training session with Tim yesterday at 7:00, but I missed it because of rush hour traffic
+WHY: เมื่อวานผู้ชายพลาดนัดฝึกเพราะรถติด → ไม่สามารถ keep an appointment (ไปตามนัด) ได้
+XA: เขารู้ที่ตั้งยิม แค่ไปไม่ทันเพราะรถติด
+XC: เรื่องเงินคือนโยบายไม่คืนเงิน ไม่ใช่การโอนเงิน
+XD: พูดถึงการจราจร (traffic) แต่ไม่ได้พูดว่าจัดการเรื่องการเดินทางไม่ได้ (กับดักคำที่เกี่ยวข้อง)
+VOC: keep an appointment = ไปตามนัด; rush hour = ชั่วโมงเร่งด่วน
+
+Q 37
+A: It suits his schedule.
+B: It is good for his health.
+C: It will be more enjoyable.
+D: It will reduce a fee.
+EV: Perfect. That will give me enough time to get there after finishing work.
+WHY: ผู้หญิงเสนอให้ฝึกกับ Derek ตอน 8 โมง ผู้ชายตอบว่าเพอร์เฟกต์ เพราะมีเวลาพอเดินทางไปหลังเลิกงาน → เหมาะกับตารางเวลาของเขา
+XB: ไม่ได้อ้างเรื่องสุขภาพ
+XC: ไม่ได้พูดว่าสนุกกว่า
+XD: ไม่มีการลดค่าธรรมเนียม (ยิมยังไม่คืนเงินด้วยซ้ำ)
+VOC: suit = เหมาะกับ; opening = ช่วงเวลาว่าง (ในตาราง)
+
+GROUP 38-40 | Conversation
+Q 38
+A: To show surprise
+B: To explain a refusal
+C: To request reimbursement
+D: To emphasize an item's value
+EV: It's for the installation of our new office fridge last month. ... That wasn't free?
+WHY: ผู้ชายเพิ่งรู้ว่ามีใบแจ้งหนี้ค่าติดตั้งตู้เย็น จึงพูด “That wasn't free?” แสดงความ “ประหลาดใจ” เพราะเข้าใจว่าการติดตั้งฟรี อีกฝ่ายจึงอธิบายต่อว่ามีงานเดินสายไฟเพิ่ม
+XB: ไม่ได้ปฏิเสธอะไร
+XC: ไม่ได้ขอเบิกเงินคืน
+XD: ไม่ได้เน้นว่าของมีมูลค่า แต่แปลกใจเรื่องค่าใช้จ่าย
+VOC: invoice = ใบแจ้งหนี้; installation = การติดตั้ง
+
+Q 39
+A: An appliance has broken down.
+B: Some paperwork is missing.
+C: Some technicians are unavailable.
+D: A budget has been exceeded.
+EV: With this charge, we've exceeded the budget
+WHY: ผู้ชายบอกว่าราคาตู้เย็นเกือบชนวงเงินที่ได้รับอนุมัติแล้ว พอรวมค่าติดตั้งนี้ “เกินงบ” → D
+XA: ตู้เย็นไม่ได้เสีย เป็นเรื่องค่าใช้จ่าย
+XB: ใบแจ้งหนี้มาถึงแล้ว ไม่ได้หาย
+XC: ช่างมาทำงานแล้ว ไม่ได้ไม่ว่าง
+VOC: exceed = เกิน; approve = อนุมัติ
+
+Q 40
+A: Look for a manual
+B: Cancel an order
+C: Make some copies
+D: Speak with a manager
+EV: I'll let Miss Brent know about the situation.
+WHY: ผู้หญิงบอกว่าจะแจ้งคุณ Brent (ผู้ที่อนุมัติงบ = หัวหน้า/ผู้จัดการ) → พูดคุยกับผู้จัดการ
+XA: ไม่ได้พูดถึงคู่มือ
+XB: ไม่ได้ยกเลิกคำสั่งซื้อ ตู้เย็นติดตั้งไปแล้ว
+XC: ไม่ได้ถ่ายสำเนา
+VOC: let someone know = แจ้งให้ใครทราบ
+
+GROUP 41-43 | Conversation
+Q 41
+A: To check on an order
+B: To receive a cost estimate
+C: To reserve an event venue
+D: To ask for a change to a route
+EV: I'm hoping to find out how much it would cost to rent one of your buses
+WHY: ผู้หญิงโทรมาเพื่อสอบถามว่าเช่ารถบัสจะมีค่าใช้จ่ายเท่าไร = ขอใบเสนอราคา/ประมาณการค่าใช้จ่าย (cost estimate) ต่อมาพนักงานก็พูดถึง quote ซึ่งความหมายเดียวกัน
+XA: ยังไม่มีคำสั่งซื้อให้ตรวจสอบ
+XC: สถานที่คือรีสอร์ต แต่เธอโทรมาเรื่องรถ ไม่ใช่จองสถานที่
+XD: ไม่ได้ขอเปลี่ยนเส้นทาง
+VOC: quote / estimate = ใบเสนอราคา; retreat = การไปสัมมนา/พักผ่อนนอกสถานที่
+
+Q 42
+A: A tour company
+B: A ski resort
+C: An insurance agency
+D: A pharmacy
+EV: It's a two-day company retreat for the pharmacy I own.
+WHY: ผู้หญิงพูดตรง ๆ ว่า “the pharmacy I own” → ร้านขายยา
+XA: เช่ารถบัสเพื่อเดินทาง แต่ธุรกิจของเธอไม่ใช่บริษัททัวร์
+XB: พูดถึง resort บนภูเขา เป็นจุดหมาย ไม่ใช่ธุรกิจของเธอ
+XC: ไม่มีการพูดถึงประกัน
+VOC: pharmacy = ร้านขายยา
+
+Q 43
+A: A form is confusing.
+B: She was not aware of it.
+C: A Web site was down.
+D: Her computer is outdated.
+EV: I couldn't understand how to fill out the request form.
+WHY: เธอเข้าเว็บแล้วแต่ “ไม่เข้าใจวิธีกรอกแบบฟอร์ม” = แบบฟอร์มทำให้สับสน
+XB: เธอบอกว่า “I tried to use the service” แปลว่ารู้อยู่แล้ว
+XC: ไม่ได้บอกว่าเว็บล่ม
+XD: ไม่ได้พูดถึงคอมพิวเตอร์เก่า
+VOC: fill out = กรอก (แบบฟอร์ม); confusing = ทำให้สับสน
+
+GROUP 44-46 | Conversation
+Q 44
+A: Who will lead a meeting
+B: Why a report is not finished
+C: What topics a newsletter covers
+D: When an executive will visit
+EV: I see you're reading the new issue of the company newsletter. What's it about?
+WHY: ผู้ชายถามว่าจดหมายข่าวฉบับใหม่ “เกี่ยวกับอะไร” = ถามหัวข้อที่จดหมายข่าวนำเสนอ
+XA: ไม่มีการประชุม
+XB: ไม่มีรายงานค้าง
+XD: CEO ถูกพูดถึงในฐานะผู้ตัดสินโลโก้ ไม่ใช่การมาเยือน
+VOC: issue = ฉบับ (นิตยสาร/จดหมายข่าว); newsletter = จดหมายข่าว
+
+Q 45
+A: A new logo will be chosen.
+B: A parking area will be expanded.
+C: A department will be restructured.
+D: A review will be published.
+EV: the CEO is going to pick the winning logo next month
+WHY: เดือนหน้า CEO จะเลือกโลโก้ที่ชนะ = จะมีการเลือกโลโก้ใหม่ (pick = choose)
+XB: ไม่มีเรื่องที่จอดรถ
+XC: ไม่มีการปรับโครงสร้างแผนก
+XD: จดหมายข่าวออกแล้ว ไม่ได้พูดถึงบทวิจารณ์
+VOC: submit = ส่ง (ผลงาน); pick = เลือก
+
+Q 46
+A: A revised list of names
+B: Guidelines for a competition
+C: Blueprints for a building
+D: A budget proposal
+EV: the announcement includes instructions for participants. You should take a look at them.
+WHY: ผู้หญิงแนะนำให้ดู “instructions for participants” ของการประกวดโลโก้ = แนวทาง/กติกาการแข่งขัน (guidelines for a competition)
+XA: ไม่มีรายชื่อที่แก้ไข
+XC: ไม่ใช่แบบแปลนอาคาร (design ในที่นี้คือออกแบบโลโก้)
+XD: ไม่มีข้อเสนองบประมาณ
+VOC: participant = ผู้เข้าร่วม; contest = การประกวด
+
+GROUP 47-49 | Conversation
+Q 47
+A: Clear a drain
+B: Remove a stain
+C: Protect some flooring
+D: Improve a room's odor
+EV: My bathroom drain is clogged and I need something that can clear it.
+WHY: ผู้ชายบอกว่าท่อระบายน้ำในห้องน้ำอุดตัน ต้องการของที่ทำให้ท่อโล่ง → clear a drain
+XB: ไม่ได้ลบคราบ
+XC: ไม่ได้ปกป้องพื้น
+XD: ไม่ได้พูดถึงกลิ่น
+VOC: clogged = อุดตัน; drain = ท่อระบายน้ำ
+
+Q 48
+A: It is environmentally friendly.
+B: It has a variety of uses.
+C: It is powerful.
+D: It is inexpensive.
+EV: Purify is the strongest drain cleaner on the market
+WHY: พนักงานแนะนำ Purify เพราะเป็นน้ำยาที่ “แรงที่สุดในตลาด” = powerful
+XA: ไม่ได้พูดว่ารักษ์โลก ตรงข้ามยังเตือนว่าสารเคมีอันตราย
+XB: ไม่ได้บอกว่าใช้ได้หลายอย่าง
+XD: ไม่ได้พูดถึงราคา
+VOC: on the market = ที่มีขายในท้องตลาด
+
+Q 49
+A: Leave some windows open
+B: Watch some videos
+C: Wear a pair of gloves
+D: Read a product label
+EV: Make sure to look over the safety information printed on the back of the bottle before you open it.
+WHY: ให้อ่านข้อมูลความปลอดภัยที่พิมพ์อยู่หลังขวด = อ่านฉลากสินค้า (label)
+XA: ไม่ได้บอกให้เปิดหน้าต่าง แม้สารเคมีจะอันตราย (กับดักการเดาจากความรู้ทั่วไป)
+XB: ไม่มีวิดีโอ
+XC: ไม่ได้บอกให้ใส่ถุงมือ
+VOC: look over = อ่านตรวจดู; label = ฉลาก
+
+GROUP 50-52 | Conversation with three speakers
+Q 50
+A: At an appliance store
+B: At a movie theater
+C: At an airport
+D: At a school
+EV: Welcome to the team here at Pritchard Airport.
+WHY: ประโยคแรก “Welcome to the team here at Pritchard Airport” และพูดถึง baggage handlers (พนักงานขนกระเป๋า) → สนามบิน
+XA: ไม่เกี่ยวกับร้านเครื่องใช้ไฟฟ้า
+XB: ไม่ใช่โรงภาพยนตร์
+XD: มี orientation (ปฐมนิเทศ) แต่เป็นของพนักงานใหม่ ไม่ใช่โรงเรียน
+VOC: baggage handler = พนักงานขนสัมภาระ; orientation = ปฐมนิเทศ
+
+Q 51
+A: To a staff break area
+B: To a cafeteria
+C: To a loading zone
+D: To a conference room
+EV: You'll see them when we visit the staff break room later this morning
+WHY: ช่วงสายจะไปที่ staff break room (ห้องพักพนักงาน) = staff break area
+XB: ห้องพักไม่ใช่โรงอาหาร
+XC: ขนกระเป๋าเกี่ยวกับ loading แต่ไม่ได้บอกว่าจะไป
+XD: ไม่ได้พูดถึงห้องประชุม
+VOC: belongings = ของใช้ส่วนตัว; shift = กะการทำงาน
+
+Q 52
+A: Who is part of a team
+B: How long a certain shift is
+C: Where to submit a document
+D: How to obtain a uniform
+EV: we're supposed to wear a reflective vest and black pants, right? Where do we get those from?
+WHY: ผู้ชายถามว่าจะได้เสื้อกั๊กสะท้อนแสงและกางเกงดำมาจากที่ไหน = ถามวิธีได้รับชุดทำงาน (uniform)
+XA: ไม่ได้ถามว่าใครอยู่ในทีม
+XB: shift ถูกพูดถึงโดยผู้หญิง (ตู้ล็อกเกอร์ระหว่างกะ) ไม่ได้ถามความยาวกะ
+XC: ไม่ได้ถามเรื่องส่งเอกสาร
+VOC: reflective vest = เสื้อกั๊กสะท้อนแสง; obtain = ได้รับ
+
+GROUP 53-55 | Conversation
+Q 53
+A: A company policy
+B: A production delay
+C: A damaged machine
+D: An upcoming interview
+EV: I'll be giving the interview that Tech News Weekly asked for
+WHY: ทั้งบทสนทนาพูดเรื่องใครจะให้สัมภาษณ์กับ Tech News Weekly ซึ่งยังไม่เกิดขึ้น = การสัมภาษณ์ที่กำลังจะมาถึง
+XA: ไม่ใช่นโยบายบริษัท
+XB: ไม่มีการผลิตล่าช้า
+XC: ไม่มีเครื่องจักรเสีย
+VOC: upcoming = ที่กำลังจะมาถึง
+
+Q 54
+A: Security
+B: Accounting
+C: Public Relations
+D: Human Resources
+EV: he would come here to the public relations department so we could prepare him for it
+WHY: ผู้หญิงพูดว่า “come here to the public relations department” แปลว่าเธออยู่แผนกประชาสัมพันธ์
+XA: ไม่เกี่ยวกับความปลอดภัย
+XB: ไม่เกี่ยวกับบัญชี
+XD: ไม่เกี่ยวกับฝ่ายบุคคล
+VOC: public relations (PR) = ประชาสัมพันธ์
+
+Q 55
+A: He missed a group outing.
+B: He already received some instructions.
+C: A plan changed a short time ago.
+D: A task has been completed.
+EV: That was this morning. ... Well, I spoke with him after lunch.
+WHY: ผู้หญิงบอกว่าคุยกับ Dean ล่าสุดเมื่อเช้า (แผนเดิมคือ Dean ให้สัมภาษณ์) ผู้ชายตอบว่า “ผมคุยกับเขาหลังมื้อกลางวัน” = ข้อมูลของผมใหม่กว่า แผนเพิ่งเปลี่ยนไม่นาน
+XA: ไม่มีการออกไปเที่ยวเป็นกลุ่ม (กับดัก: after lunch)
+XB: ไม่ได้หมายถึงได้รับคำสั่งแล้ว แต่หมายถึงแผนเปลี่ยน
+XD: การสัมภาษณ์ยังไม่เกิด จึงไม่ใช่งานเสร็จแล้ว
+VOC: imply = สื่อเป็นนัย; confirm = ยืนยัน
+
+GROUP 56-58 | Conversation with three speakers
+Q 56
+S: What did the speakers' company recently do?
+A: It launched a Web site.
+B: It renovated its office.
+C: It hired a spokesperson.
+D: It introduced a new policy.
+EV: what do you think of the company's new internal website?
+WHY: บทสนทนาเปิดด้วยการพูดถึง “เว็บไซต์ภายในใหม่ของบริษัท” = บริษัทเพิ่งเปิดตัวเว็บไซต์
+XB: ไม่มีการปรับปรุงสำนักงาน
+XC: ไม่มีการจ้างโฆษก
+XD: ไม่ใช่นโยบายใหม่ แต่เป็นเครื่องมือใหม่
+VOC: internal = ภายใน; launch = เปิดตัว
+
+Q 57
+A: It will attract new customers.
+B: It will lower maintenance costs.
+C: It will improve staff collaboration.
+D: It will make some travel unnecessary.
+EV: That should make it easier for teams to collaborate ... the companywide forum page is going to improve collaboration, too
+WHY: ผู้ชายทั้งสองบอกว่าการแชร์เอกสารและหน้า forum จะช่วยให้ทีม “ทำงานร่วมกัน” ได้ดีขึ้น
+XA: เว็บนี้เป็นเว็บภายใน ไม่เกี่ยวกับลูกค้า
+XB: ไม่ได้พูดเรื่องค่าบำรุงรักษา
+XD: ไม่ได้พูดว่าไม่ต้องเดินทาง
+VOC: collaborate = ทำงานร่วมกัน
+
+Q 58
+A: The reaction to an announcement
+B: The quality of a service
+C: The origin of an idea
+D: The status of a project
+EV: Where did the inspiration for the new website's forum page come from?
+WHY: ถาม Alexis ว่าไอเดียหน้า forum “มาจากไหน” = ที่มาของความคิด (origin of an idea)
+XA: ไม่ได้ถามปฏิกิริยาต่อประกาศ
+XB: ไม่ได้ถามคุณภาพบริการ
+XD: ไม่ได้ถามความคืบหน้าของโครงการ
+VOC: inspiration = แรงบันดาลใจ; propose = เสนอ
+
+GROUP 59-61 | Conversation
+Q 59
+A: At a fashion magazine
+B: At a restaurant
+C: At a Web development firm
+D: At a tailor shop
+EV: A lot of people don't know about the services that a tailor shop like this provides
+WHY: “a tailor shop like this” = ร้านตัดเสื้อแห่งนี้ ที่พวกเขาทำงานอยู่ และพูดถึงรูปเสื้อผ้าก่อน/หลังแก้ทรง
+XA: เกี่ยวกับเสื้อผ้าแต่ไม่ใช่นิตยสาร
+XB: ไม่ใช่ร้านอาหาร
+XC: พูดถึงโซเชียลมีเดีย/อินเทอร์เน็ต แต่ไม่ใช่บริษัทพัฒนาเว็บ
+VOC: tailor = ช่างตัดเสื้อ; tailoring = การแก้/ตัดเสื้อผ้า
+
+Q 60
+A: Mentor some colleagues
+B: Oversee social media accounts
+C: Organize a storage space
+D: Research a competitor
+EV: one of my duties will be managing our accounts on social media sites
+WHY: หน้าที่ใหม่คือดูแลบัญชีโซเชียลมีเดียของร้าน (manage = oversee)
+XA: ไม่ได้เป็นพี่เลี้ยง
+XC: ไม่ได้จัดห้องเก็บของ
+XD: ไม่ได้วิจัยคู่แข่ง
+VOC: oversee = ดูแล กำกับ; duty = หน้าที่
+
+Q 61
+A: Review a presentation
+B: Make some suggestions
+C: Take some pictures
+D: Pick up some food
+EV: If you have any ideas, please let me know.
+WHY: ผู้ชายขอให้ผู้หญิงบอกไอเดียถ้ามี = ขอคำแนะนำ (suggestions)
+XA: ไม่มีงานนำเสนอ
+XC: เขาจะโพสต์รูปเสื้อผ้าเอง ไม่ได้ขอให้เธอถ่าย (กับดัก: pictures)
+XD: ไม่เกี่ยวกับอาหาร
+
+GROUP 62-64 | Conversation and sign
+IMG t1-g62.jpg
+Q 62
+A: To get exercise outdoors
+B: To create artworks
+C: To collect samples of plants
+D: To repair electronics
+EV: I'm a photographer and I'm planning to spend the day taking pictures of the plant life on Baldwin Island.
+WHY: ผู้ชายเป็นช่างภาพ จะไปถ่ายภาพพืชบนเกาะ = สร้างผลงานศิลปะ (ภาพถ่าย) เป็นการถอดความแบบกว้าง
+XA: ไม่ได้ไปออกกำลังกาย
+XC: ถ่ายรูปพืช ไม่ใช่เก็บตัวอย่างพืช (กับดัก: plant life)
+XD: ไม่ได้ซ่อมเครื่องใช้ไฟฟ้า
+VOC: plant life = พืชพรรณ; artwork = งานศิลปะ
+
+Q 63
+A: It is after 6 P.M.
+B: It is a weekend day.
+C: He is a senior.
+D: He has a pass.
+EV: Yes, very. $4, please.
+WHY: ค่าตั๋วที่ต้องจ่ายคือ $4 ตามป้ายราคาตรงกับ “$4 on weekends” → วันนั้นเป็นวันหยุดสุดสัปดาห์ (ข้อ Look at the graphic ต้องจับตัวเลขที่ได้ยินไปเทียบกับตาราง)
+XA: หลัง 6 โมงเย็นราคา $6 และเขาจะไปถ่ายรูปทั้งวัน
+XC: ผู้สูงอายุจ่าย $3
+XD: ผู้ถือ WavePass จ่าย $3
+VOC: fare = ค่าโดยสาร; discount = ส่วนลด
+
+Q 64
+A: Have a small meal
+B: Board a passenger ferry
+C: Shop for souvenirs
+D: Retrieve his bicycle
+EV: I'd like to grab a bite to eat before getting on the ferry
+WHY: grab a bite to eat = หาอะไรกินเล็กน้อย = have a small meal (เรือออกอีกครึ่งชั่วโมง)
+XB: จะขึ้นเรือ “หลัง” กินข้าว ไม่ใช่สิ่งที่จะทำต่อทันที
+XC: ไม่ได้ซื้อของที่ระลึก
+XD: ไม่มีจักรยาน
+VOC: grab a bite = หาอะไรกินเร็ว ๆ; board = ขึ้น (ยานพาหนะ)
+
+GROUP 65-67 | Conversation and boxes
+IMG t1-g65.jpg
+Q 65
+A: At a travel agency
+B: At a school
+C: At a hospital
+D: At a bank
+EV: Our patients have donated a lot ... the medical staff and visitors have also been bringing things in
+WHY: คำว่า patients (ผู้ป่วย), medical staff (บุคลากรการแพทย์) และ visitors บ่งบอกว่าอยู่ในโรงพยาบาล
+XA: ไม่ใช่บริษัทนำเที่ยว
+XB: มีของเล่นเด็ก แต่คนบริจาคคือผู้ป่วย ไม่ใช่โรงเรียน (กับดัก: toys)
+XD: ไม่ใช่ธนาคาร
+VOC: charity drive = การรณรงค์รับบริจาค; donate = บริจาค
+
+Q 66
+A: Box 1
+B: Box 2
+C: Box 3
+D: Box 4
+EV: Someone's just dropped off all of these board games, dolls, and blocks.
+WHY: ของที่ผู้ชายถืออยู่คือ board games, dolls, blocks = ของเล่นทั้งหมด → กล่องที่เขียน Toys คือ Box 2
+XA: Box 1 = Canned Food (อาหารกระป๋อง)
+XC: Box 3 = Books
+XD: Box 4 = Clothing
+VOC: drop off = นำมาส่ง; doll = ตุ๊กตา
+
+Q 67
+A: Assessing the value of the contents
+B: Printing some new labels for the boxes
+C: Placing some items in individual bags
+D: Checking to see if there are missing pieces
+EV: don't put them in all together as the pieces may get mixed up. I brought some plastic bags to separate each item.
+WHY: ผู้หญิงแนะนำให้แยกของแต่ละชิ้นใส่ถุงพลาสติก (กันชิ้นส่วนปนกัน) = ใส่ของในถุงแยกกัน
+XA: ไม่ได้ประเมินมูลค่า
+XB: ไม่ได้พิมพ์ป้ายใหม่
+XD: พูดถึง pieces ว่าอาจปนกัน ไม่ใช่ให้เช็กว่าหาย (กับดักคำซ้ำ)
+VOC: separate = แยก; mix up = ปนกัน
+
+GROUP 68-70 | Conversation and floor plan
+IMG t1-g68.jpg
+Q 68
+A: Make a purchase
+B: Meet a friend
+C: Deliver a package
+D: Attend a job interview
+EV: I have a job interview there in a few minutes
+WHY: ผู้ชายบอกว่ามีสัมภาษณ์งานที่ร้านสะดวกซื้อในอีกไม่กี่นาที
+XA: ไปร้านสะดวกซื้อแต่ไม่ได้ไปซื้อของ (กับดัก)
+XB: ไม่ได้ไปพบเพื่อน
+XC: ไม่ได้ส่งพัสดุ
+VOC: convenience store = ร้านสะดวกซื้อ
+
+Q 69
+A: To the Information Desk
+B: To The Full Basket
+C: To Quality Spot
+D: To Uncle Freddie's
+EV: The convenience store is across from Uncle Freddy's
+WHY: ร้านสะดวกซื้ออยู่ “ตรงข้าม” Uncle Freddie's (มุมล่างซ้าย) ในแผนผัง ร้านที่อยู่ฝั่งตรงข้ามคือ Quality Spot (มุมล่างขวา)
+XA: Information Desk คือจุดที่เขายืนอยู่ตอนนี้
+XB: The Full Basket อยู่ฝั่งขวาแต่ด้านบน ไม่ได้ตรงข้าม Uncle Freddie's
+XD: Uncle Freddie's เป็นจุดอ้างอิง ไม่ใช่ร้านที่จะไป
+VOC: across from = ตรงข้ามกับ; floor plan = แผนผังชั้น
+
+Q 70
+A: An elevator skips some floors.
+B: A parking space has a time limit.
+C: A sales event is happening.
+D: An entrance is closed.
+EV: The other entrance is closed today
+WHY: ผู้หญิงบอกให้กลับออกทางนี้เพราะ “ทางเข้าอีกด้านปิดวันนี้”
+XA: ลิฟต์ไม่ได้ถูกพูดถึง
+XB: ไม่มีที่จอดรถ
+XC: ไม่มีงานลดราคา
+VOC: entrance = ทางเข้า
+
+# แก้โจทย์ที่ script ถอดเสียงผิด
+Q 37
+S: What does the man like about the woman's suggestion?
+Q 55
+S: What does the man imply when he says, "I spoke with him after lunch"?
+Q 66
+S: Look at the graphic. Which box will the man use?
+Q 38
+S: Why does the man say, "That wasn't free"?

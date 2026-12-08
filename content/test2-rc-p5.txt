@@ -1,0 +1,502 @@
+# Test 2 — Part 5 ข้อ 101–130
+
+Q 101
+S: Mr. Johnston is taking online classes that will assist ------- in getting promoted.
+A: his
+B: he
+C: him
+D: himself
+WHY: assist + กรรม (คน) + in + V-ing → ตำแหน่งหลังกริยา assist ต้องเป็นสรรพนามกรรม him (= Mr. Johnston) ประธานของ assist คือ online classes (that) ไม่ใช่ Mr. Johnston จึงใช้ reflexive ไม่ได้
+XA: his เป็น possessive adjective ต้องมีคำนามตาม
+XB: he เป็นสรรพนามประธาน วางหลังกริยาไม่ได้
+XD: himself ใช้เมื่อประธานกับกรรมเป็นคนเดียวกัน แต่ประธานของ assist คือ classes
+GT: Object pronoun vs Reflexive pronoun
+GR: • กรรมของกริยา/บุพบท → me, you, him, her, us, them
+• reflexive (myself, himself…) ใช้เมื่อ “ประธานของกริยานั้น” กับกรรมเป็นคนเดียวกัน
+ระวัง: ใน relative clause (that will assist…) ประธานคือ classes ไม่ใช่ Mr. Johnston
+GE: The training will help her in getting a promotion.
+GE: He taught himself to play the guitar. (he = himself)
+VOC: get promoted = ได้เลื่อนตำแหน่ง
+
+Q 102
+S: Attendees to the event can have their book ------- signed by the author.
+A: personal
+B: personally
+C: personalize
+D: personalizes
+WHY: ช่องว่างอยู่หน้า V3 (signed) ต้องการ adverb ขยายกริยา → personally signed = เซ็นด้วยตัวเอง (โครงสร้าง have + กรรม + V3)
+XA: personal เป็น adjective ขยายกริยา signed ไม่ได้
+XC: personalize เป็นกริยาแท้
+XD: personalizes เป็นกริยาแท้ผันกับเอกพจน์
+GT: Causative have + object + V3 และ adverb ขยาย V3
+GR: have + something + V3 = ให้ (ใคร) ทำบางอย่างกับสิ่งนั้น เช่น have my car repaired
+adverb วางหน้า V3 เพื่อขยาย: personally signed, carefully packed, newly renovated
+GE: You can have your documents professionally translated.
+GE: The products were carefully packed before shipping.
+VOC: attendee = ผู้เข้าร่วม; personally = ด้วยตัวเอง
+
+Q 103
+S: Readers of Ms. Alcorn's column on money management appreciate her ------- financial advice.
+A: thought
+B: thoughts
+C: thoughtfully
+D: thoughtful
+WHY: ระหว่าง possessive (her) กับคำนาม (financial advice) ต้องเป็น adjective → thoughtful advice = คำแนะนำที่รอบคอบ
+XA: thought เป็นคำนาม ทำให้มีคำนามซ้อนผิดความหมาย
+XB: thoughts เป็นคำนามพหูพจน์
+XC: thoughtfully เป็น adverb ขยายคำนามไม่ได้
+GT: Adjective ขยายคำนาม (her + adj + adj + noun)
+GR: ลำดับ: determiner (her/the/a) + adjective + (noun ที่ทำหน้าที่ adj) + noun
+หลายคำคุณศัพท์เรียงกันได้: thoughtful financial advice
+คำลงท้าย adj: -ful, -ous, -ive, -al, -able
+GE: The manager gave us helpful practical suggestions.
+GE: She received careful medical attention.
+VOC: column = คอลัมน์ (บทความประจำ); appreciate = ชื่นชม
+
+Q 104
+S: Prospective students are invited to learn more about the university's programs by viewing its ------- course schedule.
+A: detailed
+B: detail
+C: detailing
+D: details
+WHY: ขยายคำนาม course schedule ด้วย adjective → detailed (ที่มีรายละเอียด) เป็น -ed adjective ที่ใช้บ่อย
+XB: detail เป็นคำนาม/กริยา
+XC: detailing เป็น V-ing (การให้รายละเอียด) ไม่ใช้ขยายแบบนี้
+XD: details เป็นคำนามพหูพจน์
+GT: Participial adjective (-ed) ขยายคำนาม
+GR: บาง V3 ใช้เป็น adjective ประจำ: detailed (ละเอียด), experienced (มีประสบการณ์), qualified (มีคุณสมบัติ), limited (จำกัด)
+GE: Please read the detailed instructions before use.
+GE: We are looking for an experienced accountant.
+VOC: prospective = ที่คาดว่าจะเป็น (ว่าที่)
+
+Q 105
+S: At Hartway Terrace, all dishes are prepared under the ------- of master chef Yoo-Jeong Jin.
+A: style
+B: opinion
+C: attempt
+D: supervision
+WHY: under the supervision of = ภายใต้การควบคุมดูแลของ เป็นวลีตายตัว
+XA: under the style of ไม่ใช่ collocation (in the style of = ตามสไตล์)
+XB: under the opinion ไม่ได้ความ (in my opinion)
+XC: attempt = ความพยายาม ไม่ใช้กับ under
+GT: Collocation — under the supervision/direction of
+GR: วลี under + noun ที่ใช้บ่อย: under the supervision of, under the direction of, under construction, under review, under warranty
+GE: The interns work under the supervision of a senior engineer.
+GE: The bridge is still under construction.
+VOC: supervision = การควบคุมดูแล
+
+Q 106
+S: It is ------- that passengers be shown the safety briefing prior to the flight.
+A: abundant
+B: sudden
+C: distinctive
+D: imperative
+WHY: It is imperative that + S + V1 (subjunctive) = จำเป็นอย่างยิ่งที่… สังเกตกริยา be (ไม่ใช่ are) ในอนุประโยค เป็นสัญญาณของ subjunctive
+XA: abundant = อุดมสมบูรณ์ ไม่ได้ความ
+XB: sudden = ทันทีทันใด ไม่ได้ความ
+XC: distinctive = โดดเด่น ไม่ใช้ในโครงสร้างนี้
+GT: Subjunctive — It is imperative/essential/vital that + S + V1
+GR: หลัง adjective แสดงความจำเป็น (imperative, essential, vital, necessary, important) + that → กริยาในอนุประโยคใช้ V1 ไม่ผัน (be, submit, arrive) ไม่ว่าประธานจะเป็นอะไร
+GE: It is essential that every employee attend the meeting.
+GE: It is important that the report be submitted by Friday.
+VOC: imperative = จำเป็นอย่างยิ่ง; prior to = ก่อน
+
+Q 107
+S: Contract negotiations with Murphy Supplies should be conducted ------- consideration for the lack of alternative suppliers.
+A: by
+B: with
+C: so that
+D: while
+WHY: with consideration for = โดยคำนึงถึง… (with + คำนาม บอกลักษณะ/วิธี)
+XA: by consideration ไม่ใช่สำนวน
+XC: so that ต้องตามด้วยอนุประโยค (S + V)
+XD: while ต้องตามด้วย S+V หรือ V-ing
+GT: Preposition — with + abstract noun (with care, with consideration)
+GR: with + คำนามนามธรรม = อย่าง… / โดย…: with care (อย่างระมัดระวัง), with ease (อย่างง่ายดาย), with consideration for (โดยคำนึงถึง)
+GE: Please handle the package with care.
+GE: The plan was made with consideration for the budget.
+VOC: negotiation = การเจรจา; alternative = ทางเลือกอื่น
+
+Q 108
+S: Peggy Amos was ------- by the director for creating the library's popular "Future Entrepreneurs" lecture series.
+A: intended
+B: influenced
+C: commended
+D: allowed
+WHY: be commended for + V-ing = ได้รับคำชมเชยสำหรับ… เข้ากับการสร้างซีรีส์บรรยายที่เป็นที่นิยม
+XA: intend ใช้ be intended for/to (ตั้งใจให้) ไม่เข้ากับคน
+XB: be influenced by = ได้รับอิทธิพล แต่ for creating ไม่เข้า
+XD: be allowed to + V1 ไม่ใช่ for + V-ing
+GT: Vocabulary — commend/praise someone for + V-ing
+GR: กริยาที่ตามด้วย for + V-ing เพื่อบอกเหตุผล: commend, praise, thank, reward, recognize someone for…
+GE: The team was praised for completing the project early.
+GE: She was recognized for her outstanding service.
+VOC: commend = ชมเชย; entrepreneur = ผู้ประกอบการ
+
+Q 109
+S: Residential furnaces and boilers should undergo inspection ------- for safety reasons.
+A: annually
+B: overly
+C: certainly
+D: readily
+WHY: ต้องการ adverb บอกความถี่ของการตรวจ → annually = ทุกปี เข้ากับการตรวจความปลอดภัย
+XB: overly = มากเกินไป ใช้ขยาย adj. (overly cautious)
+XC: certainly = แน่นอน ความหมายไม่เข้าตำแหน่งนี้
+XD: readily = อย่างเต็มใจ/ง่ายดาย ไม่เข้า
+GT: Adverbs of frequency (annually, monthly, regularly)
+GR: adverb บอกความถี่แบบระบุ (annually, weekly, daily) มักวางท้ายวลีกริยา
+GE: The equipment is serviced annually.
+GE: Staff meetings are held weekly.
+VOC: undergo = เข้ารับ; furnace = เตาให้ความร้อน
+
+Q 110
+S: To maintain client -------, the destruction of old files must be carried out carefully.
+A: confiding
+B: confidential
+C: confidentiality
+D: confidentially
+WHY: maintain (รักษา) ต้องการกรรมเป็นคำนาม → client confidentiality = การรักษาความลับของลูกค้า (noun + noun)
+XA: confiding เป็น V-ing
+XB: confidential เป็น adjective ต้องมีคำนามตาม
+XD: confidentially เป็น adverb
+GT: Part of speech — คำนามเป็นกรรม + compound noun
+GR: maintain + noun: maintain confidentiality, maintain quality, maintain contact
+-ity เป็นคำลงท้ายคำนาม: confidentiality, security, quality
+GE: Our firm takes customer confidentiality very seriously.
+GE: We must maintain high standards of quality.
+VOC: confidentiality = การรักษาความลับ; carry out = ดำเนินการ
+
+Q 111
+S: The new ------- of the Home Health smartphone application features a list of exercise tips for beginners.
+A: version
+B: aspect
+C: route
+D: term
+WHY: new version of an application = แอปเวอร์ชันใหม่ เป็น collocation ที่ถูกต้อง
+XB: aspect = แง่มุม ไม่เข้ากับ new … of an application
+XC: route = เส้นทาง
+XD: term = เงื่อนไข/ศัพท์/ภาคเรียน
+GT: Vocabulary — version
+GR: version of + ซอฟต์แวร์/หนังสือ/สินค้า = ฉบับ/รุ่น เช่น the latest version, an updated version
+GE: Please download the latest version of the app.
+GE: The updated version of the report is attached.
+VOC: feature (v.) = มีเป็นจุดเด่น
+
+Q 112
+S: Ms. Webster's retirement party was attended by many coworkers and even several former students of -------.
+A: she
+B: her
+C: hers
+D: herself
+WHY: โครงสร้าง double possessive: a student of hers = นักเรียนคนหนึ่งของเธอ → หลัง of ใช้ possessive pronoun hers
+XA: she เป็นสรรพนามประธาน
+XB: students of her ไม่ใช้ในความหมายความเป็นเจ้าของ
+XD: herself ใช้เมื่อประธาน = กรรม
+GT: Double possessive — a friend of mine / of hers
+GR: a/several/some + noun + of + possessive pronoun (mine, yours, his, hers, ours, theirs)
+= …คนหนึ่ง/บางคนของ… เช่น a friend of mine
+GE: A colleague of mine recommended this restaurant.
+GE: Some clients of theirs have moved to our company.
+VOC: former = อดีต; retirement = การเกษียณ
+
+Q 113
+S: Several canopies were set up at the outdoor concert site at Radner Park in ------- of the rain.
+A: atmosphere
+B: proportion
+C: anticipation
+D: limitation
+WHY: in anticipation of = เพื่อเตรียมรับ/คาดการณ์ล่วงหน้า… → กางเต็นท์ไว้เพื่อรับมือฝนที่คาดว่าจะตก
+XA: atmosphere = บรรยากาศ ไม่ใช้ in atmosphere of
+XB: in proportion to = ตามสัดส่วน ไม่ได้ความ
+XD: limitation = ข้อจำกัด ไม่ได้ความ
+GT: Prepositional phrase — in anticipation of
+GR: in anticipation of + noun = โดยคาดการณ์/เตรียมพร้อมสำหรับ
+สำนวนคล้าย: in preparation for, in case of, in response to
+GE: Stores hired extra staff in anticipation of the holiday rush.
+GE: The roads were salted in anticipation of snow.
+VOC: canopy = เต็นท์/หลังคาผ้าใบ
+
+Q 114
+S: Employees who are ------- for exceeding their output goals are more likely to maintain a high level of productivity.
+A: rewarded
+B: reward
+C: rewarding
+D: rewards
+WHY: are + V3 = passive voice (พนักงาน “ได้รับรางวัล”) และ reward someone for… → are rewarded for exceeding…
+XB: reward เป็น V1/คำนาม ตาม are ไม่ได้
+XC: rewarding (adj.) = คุ้มค่า/ให้ผลตอบแทนดี ใช้กับงาน ไม่ใช่คน “ได้รับ” รางวัล
+XD: rewards ตาม are ไม่ได้
+GT: Passive voice (be + V3) ใน relative clause
+GR: Employees who are rewarded = พนักงานที่ได้รับรางวัล (ผู้ถูกกระทำ) → be + V3
+ระวัง: rewarding (-ing adj) = ที่ให้ความรู้สึกคุ้มค่า เช่น a rewarding job
+GE: Customers who are satisfied tend to return.
+GE: Teaching can be a very rewarding career.
+VOC: exceed = เกิน; output = ผลผลิต
+
+Q 115
+S: The user manual warns customers to keep the phone away from radiators and ovens because its components are ------- to heat.
+A: sensitive
+B: familiar
+C: released
+D: considerable
+WHY: be sensitive to + สิ่ง = ไวต่อ… → ชิ้นส่วนไวต่อความร้อน จึงต้องเก็บห่างจากเตา
+XB: be familiar with/to = คุ้นเคย ไม่ได้ความ
+XC: released = ถูกปล่อย/วางจำหน่าย ไม่ได้ความ
+XD: considerable = มาก ใช้ขยายปริมาณ
+GT: Adjective + preposition (sensitive to)
+GR: adjective ที่ตามด้วย to: sensitive to, resistant to, similar to, accessible to
+GE: This fabric is sensitive to high temperatures.
+GE: The coating is resistant to water.
+VOC: component = ส่วนประกอบ; radiator = เครื่องทำความร้อน
+
+Q 116
+S: The prescription must be collected tomorrow because the pharmacy has ------- closed for the day.
+A: yet
+B: too
+C: already
+D: hardly
+WHY: has already closed = ร้านขายยา “ปิดไปแล้ว” (present perfect + already) จึงต้องมารับพรุ่งนี้
+XA: yet ใช้ในประโยคปฏิเสธ/คำถาม และมักอยู่ท้ายประโยค
+XB: too = ด้วย/เกินไป ไม่ได้ความ
+XD: hardly = แทบจะไม่ ความหมายขัด
+GT: Present perfect + already / yet
+GR: • already (บอกเล่า) = แล้ว วางระหว่าง have กับ V3: has already closed
+• yet (ปฏิเสธ/คำถาม) = ยัง: hasn't closed yet / Has it closed yet?
+GE: The train has already left the station.
+GE: I haven't received the package yet.
+VOC: prescription = ใบสั่งยา
+
+Q 117
+S: The volume of disposable items is ------- despite concerns about the impact on the environment.
+A: grows
+B: growing
+C: grow
+D: grown
+WHY: is + V-ing = present continuous (กำลังเพิ่มขึ้น) grow เป็นกริยาไม่มีกรรมในความหมายนี้จึงไม่ใช้ passive
+XA: is grows ใช้กริยาแท้ซ้อนกันไม่ได้
+XC: is grow ผิดโครงสร้าง
+XD: is grown = passive (ถูกปลูก) ไม่ได้ความกับปริมาณ
+GT: Present continuous (is + V-ing) กับกริยาไม่มีกรรม
+GR: กริยา intransitive (grow, rise, increase, decline) ไม่ใช้รูป passive
+is growing = กำลังเพิ่มขึ้น (แนวโน้ม)
+GE: The number of online shoppers is increasing every year.
+GE: Sales are rising despite the economic slowdown.
+VOC: disposable = ใช้แล้วทิ้ง; despite = แม้ว่า
+
+Q 118
+S: The opening of the community center was only possible through the public's ------- support.
+A: generous
+B: identical
+C: bright
+D: spacious
+WHY: generous support = การสนับสนุนอย่างเอื้อเฟื้อ เป็น collocation
+XB: identical = เหมือนกันทุกประการ
+XC: bright = สว่าง/ฉลาด
+XD: spacious = กว้างขวาง (ใช้กับสถานที่)
+GT: Vocabulary — adjective + support
+GR: support มักใช้กับ generous, continued, strong, financial
+GE: We thank our sponsors for their generous support.
+GE: The project received strong support from the community.
+VOC: generous = เอื้อเฟื้อ ใจกว้าง
+
+Q 119
+S: The new yoga mat manufactured by Elita, Inc., maintains its shape even ------- many years of use.
+A: against
+B: up
+C: after
+D: without
+WHY: even after many years of use = แม้หลังจากใช้มาหลายปี (คงรูปร่างได้) เป็นความหมายที่สมเหตุสมผล
+XA: against = ต่อต้าน/ชิด ไม่ได้ความ
+XB: up ไม่ใช่บุพบทที่ใช้ตรงนี้
+XD: without many years of use = ไม่ต้องใช้หลายปี ขัดความหมาย
+GT: Preposition of time — after
+GR: even after + เวลา/เหตุการณ์ = แม้หลังจาก… (เน้นความทนทาน)
+GE: The paint looks new even after ten years.
+GE: The battery lasts all day even after heavy use.
+VOC: maintain its shape = คงรูปทรง
+
+Q 120
+S: The manufacturer offers a standard warranty on the dryer ------- three years.
+A: upon
+B: toward
+C: about
+D: for
+WHY: for + ระยะเวลา = เป็นเวลา… → warranty for three years
+XA: upon = เมื่อ/บน ไม่ใช้กับระยะเวลา
+XB: toward = ไปทาง/ใกล้
+XC: about = ประมาณ/เกี่ยวกับ ไม่เหมาะกับการรับประกันที่ต้องชัดเจน
+GT: Preposition — for + period of time
+GR: for + ระยะเวลา (for three years, for a week) บอกว่าเกิดยาวนานแค่ไหน
+during + ช่วง/เหตุการณ์ (during the holidays)
+GE: The laptop comes with a warranty for two years.
+GE: The store will be closed for a week.
+VOC: warranty = การรับประกัน
+
+Q 121
+S: Mr. Otis has the right ------- of people skills and career experience to succeed in the role.
+A: remedy
+B: sequence
+C: improvement
+D: combination
+WHY: the right combination of A and B = การผสมผสานที่ลงตัวของ A และ B
+XA: remedy = วิธีแก้ ไม่ได้ความ
+XB: sequence = ลำดับ ไม่ใช้กับทักษะ + ประสบการณ์
+XC: improvement = การปรับปรุง ไม่ได้ความ
+GT: Vocabulary — combination of A and B
+GR: combination of + สองสิ่งขึ้นไป = การผสมผสาน
+GE: The job requires a combination of technical and communication skills.
+GE: The dish is a combination of sweet and sour flavors.
+VOC: people skills = ทักษะการเข้ากับคน
+
+Q 122
+S: The focus of the board members is ------- investors react to the news of the CEO's retirement.
+A: among
+B: who
+C: where
+D: how
+WHY: หลัง is ต้องการ noun clause เป็นส่วนเติมเต็ม และอนุประโยค investors react… สมบูรณ์แล้ว (มีประธาน+กริยา) → how investors react = วิธีที่นักลงทุนตอบสนอง
+XA: among เป็นบุพบท ตามด้วยอนุประโยคไม่ได้
+XB: who ต้องทำหน้าที่ประธาน/กรรมในอนุประโยค แต่อนุประโยคมีประธานแล้ว
+XC: where = สถานที่ ไม่ได้ความกับ react to the news
+GT: Noun clause (how/what/whether + S + V)
+GR: noun clause ทำหน้าที่เป็นประธาน/กรรม/ส่วนเติมเต็ม
+• อนุประโยคสมบูรณ์ → ใช้ how, why, when, where, whether, that
+• อนุประโยคขาดประธาน/กรรม → ใช้ what, who, which
+GE: The main question is how customers will respond to the price change.
+GE: What matters is whether we finish on time.
+VOC: react = ตอบสนอง
+
+Q 123
+S: The program coordinator asked staff to circulate the volunteer recruitment post ------- using their personal social media accounts.
+A: widest
+B: widen
+C: wider
+D: widely
+WHY: ต้องการ adverb ขยายกริยา circulate (เผยแพร่อย่างกว้างขวาง) → widely
+XA: widest เป็น superlative adjective
+XB: widen เป็นกริยา
+XC: wider เป็น comparative adjective/adverb แต่ไม่มีการเปรียบเทียบ (than)
+GT: Adverb ขยายกริยา (circulate widely)
+GR: กริยา + กรรม + adverb: circulate the post widely, distribute the flyers widely
+widely = อย่างกว้างขวาง (มักใช้กับ known, used, available, circulated)
+GE: The software is widely used in hospitals.
+GE: Please share this announcement widely.
+VOC: circulate = เผยแพร่
+
+Q 124
+S: For the safety of everyone in the building, the area around the fire exit must remain ------- clear at all times.
+A: perfect
+B: perfectly
+C: perfection
+D: perfected
+WHY: remain + adjective (clear) และต้องการ adverb ขยาย adjective → perfectly clear = โล่งอย่างสมบูรณ์
+XA: perfect เป็น adjective ขยาย adjective ด้วยกันไม่ได้
+XC: perfection เป็นคำนาม
+XD: perfected เป็น V3
+GT: Linking verb + adverb + adjective
+GR: linking verbs (remain, stay, become, seem) + adjective
+adverb ขยาย adjective: remain perfectly clear, stay completely quiet
+GE: Please keep the hallway completely clear.
+GE: The instructions seem perfectly reasonable.
+VOC: fire exit = ทางหนีไฟ
+
+Q 125
+S: The architect's drawings for the structure differ greatly from the building that -------.
+A: is constructing
+B: constructed
+C: was constructed
+D: has constructed
+WHY: the building ถูกสร้าง (ผู้ถูกกระทำ) และเหตุการณ์เกิดในอดีต → was constructed (past passive)
+XA: is constructing เป็น active (อาคารสร้างเอง) ผิด
+XB: constructed (active อดีต) ต้องมีกรรมตาม และอาคารไม่ใช่ผู้สร้าง
+XD: has constructed เป็น active
+GT: Passive voice ใน relative clause
+GR: relative clause ที่ขยายคำนามซึ่งเป็น “ผู้ถูกกระทำ” → that/which + be + V3
+สัญญาณ: หลังช่องว่างไม่มีกรรม
+GE: The bridge that was built in 1920 is still in use.
+GE: The report that was submitted yesterday contains errors.
+VOC: differ from = แตกต่างจาก
+
+Q 126
+S: Benjamin has chosen new videoconferencing software for the training he will ------- remotely.
+A: appear
+B: conduct
+C: participate
+D: instruct
+WHY: the training (that) he will conduct = การอบรมที่เขาจะจัด/ดำเนินการ — conduct a training เป็น collocation และ training เป็นกรรมที่ถูกละ that
+XA: appear เป็นกริยาไม่มีกรรม
+XC: participate ต้องใช้ participate in
+XD: instruct ใช้กับคน (instruct staff) ไม่ใช้ instruct a training
+GT: Vocabulary — conduct + training/survey/interview
+GR: กริยาไม่มีกรรม (appear, participate) ใช้กับ relative clause ที่ละกรรมไม่ได้ เว้นแต่มีบุพบท (the training he will participate in)
+conduct = ดำเนินการ/จัด ใช้กับ training, meeting, research, survey, interview
+GE: Ms. Park will conduct the workshop online.
+GE: The survey we conducted last month showed positive results.
+VOC: remotely = จากระยะไกล
+
+Q 127
+S: ------- audience members arrive at the theater, an usher will direct them to the correct seats.
+A: Since
+B: Until
+C: Next
+D: Once
+WHY: Once + S + V = ทันทีที่/เมื่อ… → เมื่อผู้ชมมาถึง พนักงานจะพาไปที่นั่ง
+XA: Since = ตั้งแต่/เพราะ ไม่เข้ากับลำดับเหตุการณ์ในอนาคต
+XB: Until = จนกว่า ความหมายขัด (จนกว่าจะมาถึง พนักงานจะนำทาง)
+XC: Next เป็น adverb เชื่อมอนุประโยคไม่ได้
+GT: Time conjunction — once / as soon as / when
+GR: Once + S + V(present), S + will + V = ทันทีที่… (ใช้ present แทน future ในอนุประโยคเวลา)
+GE: Once the contract is signed, we will begin the project.
+GE: As soon as you arrive, please check in at the front desk.
+VOC: usher = พนักงานนำที่นั่ง
+
+Q 128
+S: Performers ------- from the competition are encouraged to stay and watch the remainder of the show.
+A: eliminating
+B: are eliminated
+C: eliminated
+D: that eliminate
+WHY: ประโยคมีกริยาหลัก are encouraged แล้ว ช่องว่างเป็นส่วนขยายคำนาม Performers แบบลดรูป และผู้แสดง “ถูกคัดออก” → eliminated (= who were eliminated)
+XA: eliminating = active (ผู้คัดคนอื่นออก) ผิดความหมาย
+XB: are eliminated ทำให้มีกริยาแท้สองตัวในประโยค
+XD: that eliminate เป็น active (คัดคนอื่นออก)
+GT: Reduced relative clause (V3 / V-ing ขยายคำนาม)
+GR: • V3 ขยายคำนาม = ความหมาย passive: performers eliminated (ผู้ถูกคัดออก)
+• V-ing ขยายคำนาม = ความหมาย active: employees working late (ที่ทำงานดึก)
+ประโยคหนึ่งมีกริยาแท้ได้หนึ่งตัวต่อหนึ่งอนุประโยค
+GE: Products damaged during shipping will be replaced.
+GE: Visitors arriving after 5 P.M. must use the side entrance.
+VOC: eliminate = คัดออก; remainder = ส่วนที่เหลือ
+
+Q 129
+S: Many commuters are enjoying shorter driving times ------- the expansion of Highway 5 is completed.
+A: together with
+B: now that
+C: because of
+D: in case
+WHY: ช่องว่างตามด้วยอนุประโยค (the expansion … is completed) และความหมาย “เนื่องจากตอนนี้การขยายทางหลวงเสร็จแล้ว” → now that
+XA: together with เป็นบุพบท ตามด้วยคำนามเท่านั้น
+XC: because of ตามด้วยคำนาม ไม่ใช่อนุประโยค
+XD: in case = เผื่อว่า ไม่ได้ความ
+GT: Conjunction vs Preposition (now that vs because of)
+GR: now that / because / since + S + V
+because of / due to / together with + noun
+GE: Now that the road is open, traffic has improved.
+GE: Because of the road closure, traffic was heavy.
+VOC: commuter = ผู้เดินทางไปทำงาน
+
+Q 130
+S: At the Rockford Apartment Complex, tenants may have to pay a fee if they ------- their lease agreement without sufficient notice.
+A: prohibit
+B: obstruct
+C: enclose
+D: terminate
+WHY: terminate a lease = ยกเลิกสัญญาเช่า ถ้ายกเลิกโดยไม่แจ้งล่วงหน้าพอจะเสียค่าธรรมเนียม
+XA: prohibit = ห้าม ไม่ใช้กับสัญญาของตัวเอง
+XB: obstruct = ขัดขวาง กีดขวาง
+XC: enclose = แนบ (เอกสาร) ไม่ได้ความ
+GT: Vocabulary — terminate a contract/lease
+GR: collocation เกี่ยวกับสัญญา: sign, renew, extend, terminate, breach a contract/lease
+GE: Either party may terminate the contract with 30 days' notice.
+GE: We plan to renew our lease next year.
+VOC: tenant = ผู้เช่า; lease = สัญญาเช่า; notice = การแจ้งล่วงหน้า

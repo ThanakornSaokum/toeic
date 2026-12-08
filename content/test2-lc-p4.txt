@@ -1,0 +1,378 @@
+# Test 2 — Part 4 ข้อ 71–100
+
+GROUP 71-73 | Advertisement
+Q 71
+A: A pharmacy
+B: A dental clinic
+C: A fitness center
+D: A hotel
+EV: Working out is the key. At Highland Gym, we have a wide variety of equipment and classes
+WHY: โฆษณา Highland Gym ที่มีอุปกรณ์ออกกำลังกายและคลาส = ฟิตเนส
+XA: พูดถึงสุขภาพ แต่ไม่ใช่ร้านขายยา
+XB: ไม่ใช่คลินิกทันตกรรม
+XD: จะสร้างสระว่ายน้ำ แต่ไม่ใช่โรงแรม
+VOC: work out = ออกกำลังกาย; on hand = พร้อมให้บริการ
+
+Q 72
+A: Its staff responsibilities
+B: Its standard fees
+C: Its cancelation policy
+D: Its hours of operation
+EV: We've recently extended our opening hours
+WHY: เพิ่งขยายเวลาเปิดทำการ = เปลี่ยนเวลาให้บริการ
+XA: พนักงานยังทำหน้าที่เดิม (ตอบคำถาม/สอนใช้เครื่อง)
+XB: ไม่ได้พูดถึงค่าธรรมเนียม
+XC: ไม่ได้พูดถึงนโยบายยกเลิก
+VOC: extend = ขยาย; hours of operation = เวลาทำการ
+
+Q 73
+S: What will happen on November 3?
+A: A construction project will begin.
+B: A prize drawing will be held.
+C: A newsletter will be sent.
+D: A new branch will open.
+EV: starting on November 3rd, we'll be building an addition that will house a pool and more class space
+WHY: เริ่มวันที่ 3 พ.ย. จะก่อสร้างส่วนต่อเติม (addition) = โครงการก่อสร้างเริ่มต้น
+XB: ไม่มีการจับรางวัล
+XC: ไม่มีจดหมายข่าว
+XD: เป็นส่วนต่อเติมอาคารเดิม ไม่ใช่สาขาใหม่ (กับดัก)
+VOC: addition = ส่วนต่อเติม; house (v.) = เป็นที่ตั้งของ
+
+GROUP 74-76 | Excerpt from a meeting
+Q 74
+A: Launching a product
+B: Relocating the office
+C: Attracting new clients
+D: Reorganizing some teams
+EV: I called this meeting to finally discuss how we'll restructure some of the work teams here at the office.
+WHY: ประชุมเรื่องปรับโครงสร้างทีมงาน (restructure = reorganize)
+XA: ไม่มีการเปิดตัวสินค้า
+XB: ไม่ได้ย้ายสำนักงาน
+XC: ลูกค้าถูกพูดถึงเป็นเหตุผลที่ล่าช้า ไม่ใช่หัวข้อหลัก
+VOC: restructure = ปรับโครงสร้าง; organizational chart = แผนผังองค์กร
+
+Q 75
+S: Why does the speaker say, "I've had several unexpected visits from clients this week"?
+A: To issue an invitation
+B: To offer an excuse
+C: To express encouragement
+D: To request assistance
+EV: I'm sorry that you've had to wait longer than planned for the details. I've had several unexpected visits from clients this week.
+WHY: หลังขอโทษที่ให้รอรายละเอียดนาน เขาบอกว่ามีลูกค้ามาเยี่ยมโดยไม่คาดคิด = ให้เหตุผล/ข้อแก้ตัวสำหรับความล่าช้า
+XA: ไม่ได้เชิญใคร
+XC: ไม่ใช่การให้กำลังใจ
+XD: ไม่ได้ขอความช่วยเหลือ
+VOC: excuse = ข้อแก้ตัว เหตุผล
+
+Q 76
+A: Communicating with colleagues
+B: Accessing a database
+C: Completing work assignments
+D: Receiving performance bonuses
+EV: we plan to hire several more part-time workers. So, that'll make it easier to finish the workload your team has been assigned.
+WHY: จ้างพนักงานพาร์ตไทม์เพิ่ม ทำให้งานที่ได้รับมอบหมายเสร็จง่ายขึ้น
+XA: ไม่ได้พูดถึงการสื่อสาร
+XB: ไม่มีฐานข้อมูล
+XD: ไม่มีโบนัส
+VOC: workload = ปริมาณงาน
+
+GROUP 77-79 | Announcement
+Q 77
+A: At a department store
+B: At a moving service
+C: At a tour company
+D: At a commercial airline
+EV: share the expertise you've gained during your time leading tours for our agency
+WHY: ผู้ฟังเป็นไกด์นำเที่ยวของ agency และวิดีโอนี้ใช้ฝึกไกด์ใหม่ → บริษัททัวร์
+XA: ไม่ใช่ห้างสรรพสินค้า
+XB: ไม่ใช่บริการขนย้าย
+XD: ไม่ใช่สายการบิน
+VOC: expertise = ความเชี่ยวชาญ; agency = บริษัทตัวแทน
+
+Q 78
+A: The history of the company
+B: Current sales territories
+C: Mandatory safety procedures
+D: Tips for new employees
+EV: this video featuring your expert advice for new guides will be a valuable tool in our training program
+WHY: วิดีโอนำเสนอคำแนะนำจากผู้เชี่ยวชาญสำหรับ “ไกด์ใหม่” = เคล็ดลับสำหรับพนักงานใหม่
+XA: ไม่ใช่ประวัติบริษัท
+XB: ไม่เกี่ยวกับพื้นที่การขาย
+XC: ไม่ได้พูดถึงขั้นตอนความปลอดภัย
+VOC: tip = เคล็ดลับ คำแนะนำ
+
+Q 79
+A: Watch a demonstration
+B: Pick up some equipment
+C: Read a script
+D: Set up some tables
+EV: You'll each wear a microphone that clips to your work vest. Why don't you pick those up now?
+WHY: ให้ไปหยิบไมโครโฟน (อุปกรณ์) ตอนนี้ = หยิบอุปกรณ์
+XA: ไม่มีการสาธิต
+XC: เป็นการพูดคุยสด ไม่มีบท
+XD: พื้นที่ถ่ายทำจัดไว้แล้ว
+VOC: clip = หนีบ
+
+GROUP 80-82 | Announcement
+Q 80
+S: Why does the speaker say, "the print shop used the wrong address"?
+A: To ask for some suggestions
+B: To apologize for a delay
+C: To recommend canceling a contract
+D: To explain some missing items
+EV: There were supposed to be name cards at the tables, but the print shop used the wrong address.
+WHY: ควรมีป้ายชื่อบนโต๊ะ แต่ร้านพิมพ์ส่งผิดที่อยู่ = อธิบายว่าทำไมป้ายชื่อหายไป
+XA: ไม่ได้ขอคำแนะนำ
+XB: ไม่ได้ขอโทษเรื่องความล่าช้าของงาน
+XC: ไม่ได้แนะนำให้ยกเลิกสัญญา
+VOC: be supposed to = ควรจะ; assigned seat = ที่นั่งที่กำหนด
+
+Q 81
+A: It does not need to be followed.
+B: It was carefully considered.
+C: It is the same every year.
+D: It had guests added to it.
+EV: We had put a lot of thought into the seating plan.
+WHY: “ใส่ความคิดไว้มาก” = วางแผนผังที่นั่งอย่างรอบคอบ
+XA: ตรงข้าม เขาหวังว่าทุกคนนั่งตามที่จัด
+XC: ไม่ได้บอกว่าเหมือนทุกปี
+XD: ไม่ได้บอกว่ามีแขกเพิ่ม
+VOC: put thought into = คิดอย่างรอบคอบ
+
+Q 82
+A: A singer
+B: A designer
+C: A researcher
+D: A building manager
+EV: I'd like to give a special thanks to Stephanie Ava, who conducted all of the research about the building's original condition and style.
+WHY: ขอบคุณ Stephanie Ava ผู้ทำวิจัยทั้งหมดเรื่องสภาพและสไตล์ดั้งเดิมของอาคาร = นักวิจัย
+XA: เป็นหอแสดงดนตรี แต่ไม่ได้ขอบคุณนักร้อง
+XB: ไม่ได้ออกแบบ
+XD: ไม่ใช่ผู้จัดการอาคาร
+VOC: restoration = การบูรณะ
+
+GROUP 83-85 | Telephone message
+Q 83
+A: She was given an award.
+B: She opened her own gallery.
+C: Her paintings are selling quickly.
+D: Her exhibition has been popular.
+EV: I'd like to tell you how excited I am that your exhibition is going so well. In fact, it's been our most visited event ever. Congratulations.
+WHY: นิทรรศการของเธอมีผู้เข้าชมมากที่สุดเท่าที่เคยมี = เป็นที่นิยม
+XA: ไม่ได้รับรางวัล
+XB: แกลเลอรีเป็นของผู้พูด ไม่ใช่ของเธอ
+XC: ไม่ได้พูดถึงการขาย
+VOC: exhibition = นิทรรศการ
+
+Q 84
+A: A museum will shut down.
+B: Copies of some artwork will go on sale.
+C: Some art will be featured in a magazine.
+D: A television interview will take place.
+EV: photos of your work will appear in ArtWorld magazine in July
+WHY: กรกฎาคมภาพผลงานจะลงในนิตยสาร ArtWorld
+XA: ไม่มีการปิดพิพิธภัณฑ์ (มีแต่ขยายเวลานิทรรศการ)
+XB: ไม่ได้ขายสำเนา
+XD: ไม่มีสัมภาษณ์ทีวี
+VOC: feature = นำเสนอ ลงตีพิมพ์
+
+Q 85
+A: To register for an event
+B: To read some comments
+C: To upload some photographs
+D: To join a mailing list
+EV: you should visit the testimonials page of our website ... seeing the positive comments people are leaving about your work
+WHY: ให้เข้าหน้าคำรับรองบนเว็บเพื่ออ่านความคิดเห็นเชิงบวก
+XA: ไม่ต้องลงทะเบียน
+XC: ภาพลงนิตยสาร ไม่ใช่อัปโหลด
+XD: ไม่มีรายชื่ออีเมล
+VOC: testimonial = คำรับรอง
+
+GROUP 86-88 | Broadcast
+Q 86
+A: At a research institute
+B: At a radio station
+C: At a manufacturing plant
+D: At a grocery store
+EV: thanks for listening to Better Bodies ... we'll also be taking your questions live on the air
+WHY: “ขอบคุณที่รับฟัง” รายการ + รับคำถามสดออนแอร์ + ข้อความจากผู้สนับสนุน → สถานีวิทยุ
+XA: แขกรับเชิญทำงานที่สถาบันวิจัย ไม่ใช่ผู้พูด (กับดัก)
+XC: ไม่ใช่โรงงาน
+XD: อัลมอนด์เป็นอาหาร แต่ไม่ใช่ร้านขายของชำ
+VOC: on the air = ออกอากาศ; sponsor = ผู้สนับสนุน
+
+Q 87
+A: Hospital management
+B: Audio production
+C: Mechanical engineering
+D: Food science
+EV: Dr. Max Ramirez, a food scientist working at the Kentwood Institute
+WHY: Dr. Ramirez เป็นนักวิทยาศาสตร์การอาหาร = เชี่ยวชาญด้าน food science
+XA: เป็น Dr. แต่ไม่ใช่ด้านบริหารโรงพยาบาล
+XB: ไม่ใช่การผลิตเสียง (แม้อยู่ในรายการวิทยุ)
+XC: ไม่ใช่วิศวกรรมเครื่องกล
+VOC: specialize in = เชี่ยวชาญ
+
+Q 88
+A: It enables people to concentrate better.
+B: It helps with weight loss efforts.
+C: It can be stored for a long time.
+D: It improves the quality of people's sleep.
+EV: eating almonds before bed helps you have better, more refreshing sleep
+WHY: กินอัลมอนด์ก่อนนอนช่วยให้นอนหลับดีขึ้น = ปรับปรุงคุณภาพการนอน
+XA: ไม่ได้พูดถึงสมาธิ
+XB: ไม่ได้พูดถึงการลดน้ำหนัก
+XC: ไม่ได้พูดถึงการเก็บรักษา
+VOC: refreshing = สดชื่น
+
+GROUP 89-91 | Excerpt from a meeting
+Q 89
+S: What does the speaker mean when he says, "We've never done this before"?
+A: He can explain an error.
+B: He wants to adjust a schedule.
+C: He is nervous about a plan.
+D: He is praising an accomplishment.
+EV: these headphones were the top seller in their category last month. We've never done this before. You should all be very proud.
+WHY: หูฟังขายดีที่สุดในหมวดเป็นครั้งแรก ตามด้วย “คุณทุกคนควรภูมิใจ” = ชื่นชมความสำเร็จ
+XA: ไม่มีข้อผิดพลาด
+XB: ไม่ได้ปรับตาราง
+XC: ไม่ได้กังวล (กับดัก: never done before อาจฟังเหมือนกังวลถ้าไม่ดูบริบท)
+VOC: accomplishment = ความสำเร็จ
+
+Q 90
+A: Some investors will visit.
+B: A new executive will be hired.
+C: Some training sessions will take place.
+D: A promotion will be announced.
+EV: representatives from the Landry Group are visiting our offices next Monday. Their investment is essential to our operations.
+WHY: ตัวแทนของ Landry Group ซึ่งการลงทุนของพวกเขาสำคัญต่อบริษัท จะมาเยี่ยมวันจันทร์หน้า = นักลงทุนมาเยี่ยม
+XB: ไม่มีการจ้างผู้บริหาร
+XC: ไม่มีการอบรม
+XD: ไม่มีการเลื่อนตำแหน่ง
+VOC: representative = ตัวแทน; investment = การลงทุน
+
+Q 91
+A: Stay within a budget
+B: Review some job duties
+C: Clean up a workspace
+D: Use a sign-up sheet
+EV: before you leave on Friday, don't forget to make sure your desk and cubicle are tidy
+WHY: เตือนให้จัดโต๊ะและคอกทำงานให้เรียบร้อย = ทำความสะอาดพื้นที่ทำงาน
+XA: ไม่ได้พูดถึงงบ
+XB: ไม่ได้ทบทวนหน้าที่งาน
+XD: ไม่มีใบลงชื่อ
+VOC: tidy = เรียบร้อย; cubicle = คอกทำงาน
+
+GROUP 92-94 | Introduction
+Q 92
+A: To celebrate an anniversary
+B: To promote a new product
+C: To welcome new employees
+D: To congratulate a department
+EV: welcome you all to this dinner commemorating our 25th year in business
+WHY: งานเลี้ยงฉลองครบ 25 ปีของบริษัท = ฉลองวันครบรอบ
+XB: ไม่มีสินค้าใหม่
+XC: ไม่ได้ต้อนรับพนักงานใหม่
+XD: ขอบคุณหัวหน้าฝ่าย IT แต่ไม่ใช่วัตถุประสงค์ของงาน
+VOC: commemorate = ระลึกถึง ฉลอง; milestone = ก้าวสำคัญ
+
+Q 93
+A: He designed a training program.
+B: He oversaw a company expansion.
+C: He improved some security measures.
+D: He negotiated an important contract.
+EV: who upgraded the security on our computers and other systems to ensure that our clients' confidential documents would remain safe
+WHY: Mr. Diaz อัปเกรดระบบความปลอดภัยคอมพิวเตอร์ = ปรับปรุงมาตรการความปลอดภัย
+XA: ไม่ได้ออกแบบโปรแกรมอบรม
+XB: ไม่ได้ดูแลการขยายบริษัท
+XD: ช่วยดึงลูกค้าใหญ่ได้ แต่ไม่ได้เป็นผู้เจรจาสัญญา
+VOC: confidential = เป็นความลับ
+
+Q 94
+A: A group photo will be taken.
+B: A series of videos will be shown.
+C: Other workers will be recognized.
+D: Messages from clients will be read.
+EV: We'll highlight other staff members' contributions throughout the night. But first, let's enjoy the delicious dishes
+WHY: หลังรับประทานอาหาร (ตลอดคืน) จะกล่าวถึงผลงานของพนักงานคนอื่น ๆ = ยกย่องพนักงานคนอื่น
+XA: ไม่มีถ่ายรูปหมู่
+XB: ไม่มีวิดีโอ
+XD: ไม่มีการอ่านข้อความจากลูกค้า
+VOC: recognize = ยกย่อง ให้การยอมรับ
+
+GROUP 95-97 | Talk and map
+IMG t2-g95.jpg
+Q 95
+A: The East Wing
+B: The West Wing
+C: The North Wing
+D: The Main Hall
+EV: I apologize that the tour did not include seeing the accessories worn by pilots. Unfortunately, that area will be closed for about 10 days
+WHY: โซนที่ปิดคือโซนอุปกรณ์ของนักบิน ตามแผนที่คือ West Wing: Pilot Accessories
+XA: East Wing = The Jet Age
+XC: North Wing = Early Flights
+XD: Main Hall = Model Airplanes
+VOC: temporarily = ชั่วคราว; display case = ตู้จัดแสดง
+
+Q 96
+A: Keeping a receipt
+B: Visiting a gift shop
+C: Attending a talk
+D: Taking a brochure
+EV: I highly recommend going to the 2:00 lecture.
+WHY: แนะนำให้ไปฟังบรรยาย (lecture = talk) ตอนบ่ายสองโมง
+XA: ไม่ได้พูดถึงใบเสร็จ
+XB: ร้านขายของที่ระลึกเป็นแค่จุดสังเกตตำแหน่งห้อง (กับดัก)
+XD: ไม่มีโบรชัวร์
+VOC: lecture = การบรรยาย
+
+Q 97
+A: A professional photographer
+B: A history professor
+C: A film director
+D: A commercial pilot
+EV: Celia Watson, a photographer for the journal Flight Monthly
+WHY: Celia Watson เป็นช่างภาพของวารสาร Flight Monthly
+XB: เธอพูดเรื่องภาพเครื่องบินประวัติศาสตร์ แต่ไม่ใช่อาจารย์ประวัติศาสตร์
+XC: ไม่ใช่ผู้กำกับ
+XD: ไม่ใช่นักบิน
+VOC: journal = วารสาร
+
+GROUP 98-100 | Telephone message and calendar
+IMG t2-g98.jpg
+Q 98
+A: October 4
+B: October 5
+C: October 6
+D: October 7
+EV: I've scheduled it for the day before your preview screening.
+WHY: รายการทีวีนัดไว้ “วันก่อนรอบฉายพิเศษ” ในปฏิทิน Preview Screening คือ 6 ต.ค. → วันก่อนหน้าคือ 5 ต.ค.
+XA: 4 ต.ค. มี Magazine Photo Shoot
+XC: 6 ต.ค. คือวัน Preview Screening เอง
+XD: 7 ต.ค. คือวันหลังรอบฉาย
+VOC: preview screening = รอบฉายพิเศษก่อนเข้าโรง; appearance = การปรากฏตัว
+
+Q 99
+S: What does the speaker say she will send?
+A: Suggestions for revisions
+B: Some driving directions
+C: A confirmation number
+D: A guest list
+EV: There are a few things that I think should be revised, so I'll send you my notes about those later.
+WHY: เธอตรวจสุนทรพจน์แล้วมีจุดที่ควรแก้ จะส่งโน้ตให้ = ข้อเสนอแนะสำหรับการแก้ไข
+XB: ไม่ได้ส่งเส้นทาง
+XC: จองโรงแรมแล้วแต่ไม่ได้บอกว่าจะส่งหมายเลขยืนยัน
+XD: ไม่มีรายชื่อแขก
+VOC: revise = แก้ไข; proofread = พิสูจน์อักษร
+
+Q 100
+A: A hotel was fully booked.
+B: No direct flights were available.
+C: A fee has recently increased.
+D: A building is difficult to find.
+EV: I wasn't able to get your first choice of hotel. Unfortunately, there were no rooms available for that night.
+WHY: โรงแรมที่เลือกอันดับแรกไม่มีห้องว่าง = เต็ม (fully booked)
+XB: ไม่ได้พูดถึงเที่ยวบิน
+XC: ไม่ได้พูดถึงค่าธรรมเนียม
+XD: ไม่มีอาคารที่หายาก
+VOC: fully booked = จองเต็ม

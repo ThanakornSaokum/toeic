@@ -1,0 +1,491 @@
+# Test 2 — Part 3 ข้อ 32–70
+
+GROUP 32-34 | Conversation
+Q 32
+A: At a manufacturing plant
+B: At a department store
+C: At a restaurant
+D: At a dry cleaner
+EV: we have a lot of dry cleaning to finish
+WHY: ผู้หญิงบอกว่ามีงานซักแห้ง (dry cleaning) ต้องทำให้เสร็จจำนวนมาก และมีออเดอร์หมอนจากโรงแรม → ร้านซักแห้ง
+XA: ไม่ใช่โรงงานผลิต
+XB: ไม่ใช่ห้างสรรพสินค้า
+XC: Jenkins Hotel เป็นลูกค้า ไม่ใช่ร้านอาหาร
+VOC: call in sick = โทรลาป่วย; dry cleaner = ร้านซักแห้ง
+
+Q 33
+A: A handout
+B: Some safety equipment
+C: Some identification
+D: A key card
+EV: I forgot to bring my name tag with me.
+WHY: ผู้ชายลืมป้ายชื่อ (name tag) = สิ่งที่ใช้ระบุตัวตน (identification)
+XA: ไม่ใช่เอกสารแจก
+XB: ไม่ใช่อุปกรณ์ความปลอดภัย
+XD: ไม่ใช่คีย์การ์ด
+VOC: identification = สิ่งที่ใช้ระบุตัวตน
+
+Q 34
+A: It could result in long-term business.
+B: It is for a local charity event.
+C: It is for a renowned company.
+D: It will be featured in a magazine.
+EV: It's essential that we do a good job on that order as they're considering giving us a permanent contract.
+WHY: ออเดอร์สำคัญเพราะโรงแรมกำลังพิจารณาให้ “สัญญาถาวร” = อาจนำไปสู่ธุรกิจระยะยาว
+XB: ไม่ใช่งานการกุศล
+XC: ไม่ได้บอกว่าโรงแรมมีชื่อเสียง
+XD: ไม่มีนิตยสาร
+VOC: permanent contract = สัญญาถาวร; essential = จำเป็นมาก
+
+GROUP 35-37 | Conversation
+Q 35
+A: A training session
+B: An event registration
+C: Some promotional materials
+D: Some festival booths
+EV: I had a chance to look over your design for the promotional flyers we're passing out at next week's festival.
+WHY: ทั้งบทสนทนาพูดถึงการออกแบบใบปลิวโปรโมต ราคาพิมพ์ และรูปที่ใช้ = สื่อส่งเสริมการขาย
+XA: ไม่มีการอบรม
+XB: ไม่ได้ลงทะเบียนงาน
+XD: festival ถูกพูดถึงแค่เป็นที่แจกใบปลิว ไม่ได้คุยเรื่องบูธ
+VOC: flyer = ใบปลิว; pass out = แจก
+
+Q 36
+A: Check a Web site
+B: Request a price reduction
+C: Proofread a document
+D: Research other businesses
+EV: Well, I can ask them for a discount.
+WHY: ผู้หญิงเสนอจะขอส่วนลดจากโรงพิมพ์ = ขอลดราคา
+XA: ไม่ได้เสนอเช็กเว็บไซต์
+XC: ไม่ได้เสนอพิสูจน์อักษร
+XD: ไม่ได้เสนอหาข้อมูลร้านอื่น
+VOC: negotiate = ต่อรอง; estimate = ใบประเมินราคา
+
+Q 37
+A: Schedules for upcoming shows
+B: Images of a recent event
+C: A sample contract
+D: A mailing address
+EV: After lunch, I'll send you the ones from our dance studio show last week.
+WHY: หลังมื้อกลางวัน (this afternoon) เขาจะส่งรูปจากการแสดงของสตูดิโอเต้นเมื่อสัปดาห์ก่อน = ภาพจากงานล่าสุด
+XA: ส่ง “รูป” จากโชว์ที่ผ่านมา ไม่ใช่ตารางโชว์ที่จะมาถึง
+XC: ไม่มีสัญญา
+XD: ไม่มีที่อยู่
+VOC: outdated = ล้าสมัย
+
+GROUP 38-40 | Conversation
+Q 38
+A: A construction firm
+B: A dental clinic
+C: An appliance store
+D: A post office
+EV: This is Michelle from Reynolds Appliances.
+WHY: ผู้หญิงแนะนำตัวว่ามาจาก Reynolds Appliances และโทรแจ้งการส่งเครื่องซักผ้า → ร้านเครื่องใช้ไฟฟ้า
+XA: ไม่ใช่บริษัทก่อสร้าง แม้มีการพูดถึงถนนปิดซ่อม
+XB: ไม่ใช่คลินิกทันตกรรม
+XD: มีการ “ส่ง” ของ แต่ไม่ใช่ไปรษณีย์
+VOC: appliance = เครื่องใช้ไฟฟ้า
+
+Q 39
+S: What does the man say he wants to do?
+A: Add a service request
+B: Reschedule a visit
+C: Receive an invoice
+D: Make a complaint
+EV: I originally requested delivery only, but I'm wondering if I can have the machine installed as well.
+WHY: เดิมขอแค่จัดส่ง ตอนนี้อยากให้ติดตั้งด้วย = เพิ่มคำขอบริการ
+XB: ไม่ได้ขอเลื่อนเวลา (บอกว่าจะอยู่บ้าน)
+XC: ไม่ได้ขอใบแจ้งหนี้
+XD: ไม่ได้ร้องเรียน
+VOC: install = ติดตั้ง
+
+Q 40
+A: Whom to contact
+B: When to arrive
+C: What samples to bring
+D: Which road to take
+EV: please tell them they should take Lang Avenue to get here as Patterson Street is currently closed for repairs
+WHY: ผู้ชายแนะนำให้ทีมงานใช้ถนน Lang Avenue เพราะ Patterson Street ปิด = แนะนำเส้นทาง
+XA: ไม่ได้แนะนำว่าติดต่อใคร
+XB: เวลาส่งถูกกำหนดโดยร้านแล้ว
+XC: ไม่มีตัวอย่างสินค้า
+VOC: closed for repairs = ปิดซ่อม
+
+GROUP 41-43 | Conversation
+Q 41
+A: A fund-raising campaign
+B: A company policy
+C: A workshop
+D: An advertisement
+EV: could you update me on the progress of our TV commercial for Marquez Athletics
+WHY: คุยเรื่องความคืบหน้าของโฆษณาทีวี (TV commercial) = โฆษณา
+XA: เป็น promotional campaign ไม่ใช่การระดมทุน (กับดักคำ campaign)
+XB: ไม่ใช่นโยบายบริษัท
+XC: feedback session ไม่ใช่เวิร์กช็อป
+VOC: commercial = โฆษณา (ทีวี/วิทยุ); air = ออกอากาศ
+
+Q 42
+A: Some customers were impressed.
+B: A task was completed early.
+C: Product sales have increased.
+D: The company received a grant.
+EV: We just held a feedback session with some customers and they loved it.
+WHY: ข่าวดีคือกลุ่มลูกค้าชอบโฆษณามาก (ประทับใจแอนิเมชันและเนื้อเรื่อง)
+XB: การตัดต่อเสร็จแล้ว แต่ไม่ได้บอกว่าเสร็จก่อนกำหนด
+XC: ไม่ได้พูดถึงยอดขาย
+XD: ไม่มีเงินทุนสนับสนุน
+VOC: impressive = น่าประทับใจ; memorable = น่าจดจำ
+
+Q 43
+S: What will happen next Tuesday?
+A: Some investors will visit.
+B: Some managers will meet.
+C: A winner will be announced.
+D: A business trip will begin.
+EV: It'll most likely get final approval at the management meeting which is next Tuesday.
+WHY: วันอังคารหน้ามีการประชุมฝ่ายบริหาร (management meeting) = ผู้จัดการจะประชุมกัน
+XA: ไม่มีนักลงทุนมาเยี่ยม
+XC: ไม่มีการประกาศผู้ชนะ
+XD: ไม่มีการเดินทาง
+VOC: approval = การอนุมัติ
+
+GROUP 44-46 | Conversation with three speakers
+Q 44
+A: Wait for Pamela
+B: Contact a coworker
+C: Check a schedule
+D: Proofread a document
+EV: Would you like me to open up the staff calendar and make sure?
+WHY: ผู้หญิงเสนอจะเปิดปฏิทินพนักงานเพื่อเช็กว่า Pamela ลาหรือไม่ = ตรวจตารางเวลา
+XA: ไม่ได้เสนอรอ Pamela
+XB: ไม่ได้เสนอติดต่อเพื่อนร่วมงาน (ภายหลังแนะนำให้ไปหา Shawn ซึ่งเป็นอีกเรื่อง)
+XD: ไม่ได้เสนอพิสูจน์อักษร
+VOC: take a day off = ลาหยุด
+
+Q 45
+A: Write media announcements
+B: Conduct performance evaluations
+C: Make travel arrangements
+D: Introduce new clients to the business
+EV: Pamela drafts most of our press releases
+WHY: Pamela ร่างข่าวประชาสัมพันธ์ (press releases) ส่วนใหญ่ = เขียนประกาศสำหรับสื่อ
+XB: ไม่ได้ประเมินผลงาน
+XC: ไม่ได้จัดการเดินทาง
+XD: ไม่ได้แนะนำลูกค้าใหม่
+VOC: draft = ร่าง; press release = ข่าวประชาสัมพันธ์
+
+Q 46
+A: He used to perform it regularly.
+B: He wants to learn new skills.
+C: He has a relevant degree.
+D: He has the lightest workload.
+EV: You should have Shawn help you with that. He has a degree in journalism.
+WHY: ผู้หญิงแนะนำ Shawn เพราะเขาจบด้านวารสารศาสตร์ = มีวุฒิที่เกี่ยวข้อง
+XA: ไม่ได้บอกว่าเขาเคยทำเป็นประจำ
+XB: ไม่ได้บอกว่าอยากเรียนรู้
+XD: Shawn บอกว่ามีเวลาว่างตอนนี้ แต่เหตุผลที่ผู้หญิงให้คือวุฒิ ไม่ใช่งานน้อยที่สุด
+VOC: journalism = วารสารศาสตร์; relevant = ที่เกี่ยวข้อง
+
+GROUP 47-49 | Conversation
+Q 47
+A: At a factory
+B: At a department store
+C: At a repair shop
+D: At a consulting firm
+EV: I can confirm that our manufacturing plant can produce the goods for you starting from next week.
+WHY: ผู้หญิงพูดถึง “โรงงานผลิตของเรา” ที่จะผลิตรองเท้าให้ → ทำงานที่โรงงาน
+XB: ไม่ใช่ห้างสรรพสินค้า
+XC: ไม่ใช่ร้านซ่อม
+XD: ไม่ใช่บริษัทที่ปรึกษา
+VOC: manufacturing plant = โรงงานผลิต
+
+Q 48
+A: A contract period
+B: A color option
+C: A discount offer
+D: A shipping fee
+EV: How much would the delivery costs be?
+WHY: ผู้ชายถามค่าขนส่งไปคลังสินค้าที่สิงคโปร์ = ค่าจัดส่ง
+XA: ไม่ได้ถามระยะสัญญา
+XB: ไม่ได้ถามสี
+XC: ส่วนลดถูกพูดถึงโดยผู้หญิง ไม่ใช่สิ่งที่ผู้ชายถาม
+VOC: shipping fee = ค่าจัดส่ง; overseas = ต่างประเทศ
+
+Q 49
+A: Making an in-person visit
+B: Speaking to a supervisor
+C: Changing a design
+D: Placing a large order
+EV: I suggest taking advantage of our generous bulk discounts.
+WHY: แนะนำให้ใช้ส่วนลดเมื่อสั่งจำนวนมาก (bulk discounts) = สั่งออเดอร์ขนาดใหญ่
+XA: ไม่ได้แนะนำให้มาด้วยตนเอง
+XB: ไม่ได้แนะนำให้คุยกับหัวหน้า
+XC: ไม่ได้ให้เปลี่ยนแบบ
+VOC: bulk = จำนวนมาก; generous = ใจกว้าง (ส่วนลดเยอะ)
+
+GROUP 50-52 | Conversation with three speakers
+Q 50
+A: At a bookstore
+B: At a warehouse
+C: At a medical clinic
+D: At a library
+EV: This is Bethany Reeves, our new head librarian.
+WHY: แนะนำบรรณารักษ์หัวหน้าคนใหม่ พูดถึงโครงการอ่านหนังสือภาคฤดูร้อนและสาขา Farmington → ห้องสมุด
+XA: เกี่ยวกับหนังสือแต่ไม่ใช่ร้านหนังสือ
+XB: ไม่ใช่คลังสินค้า
+XC: ไม่ใช่คลินิก
+VOC: librarian = บรรณารักษ์; branch = สาขา
+
+Q 51
+A: Take a building tour
+B: Complete some paperwork
+C: Observe other colleagues
+D: Read a user manual
+EV: you'll spend the morning together because there are lots of forms from the human resources department that you need to fill out
+WHY: ช่วงเช้าต้องกรอกแบบฟอร์มฝ่ายบุคคลจำนวนมาก = ทำเอกสาร
+XA: ไม่มีทัวร์อาคาร
+XC: ไม่ได้สังเกตการทำงานของคนอื่น
+XD: ไม่ได้อ่านคู่มือ
+VOC: paperwork = งานเอกสาร; fill out = กรอก
+
+Q 52
+S: What does Clara ask Bethany about?
+A: The usefulness of some training
+B: The number of participants in a program
+C: The duration of her previous job
+D: The reason she transferred branches
+EV: Oh, how long were you at the Farmington branch, Bethany?
+WHY: Clara ถามว่า Bethany ทำงานที่สาขา Farmington นานเท่าไร = ระยะเวลาของงานเดิม
+XA: ไม่ได้ถามเรื่องการอบรม
+XB: ไม่ได้ถามจำนวนผู้เข้าร่วม
+XD: ไม่ได้ถามเหตุผลที่ย้าย
+VOC: duration = ระยะเวลา
+
+GROUP 53-55 | Conversation
+Q 53
+A: To change a phone number
+B: To report a potential error
+C: To pay an outstanding bill
+D: To update an address
+EV: I received my bill for September and it was $40 more than I expected.
+WHY: ผู้ชายโทรมาเพราะบิลสูงกว่าที่คาด $40 = แจ้งว่าอาจมีข้อผิดพลาด
+XA: ไม่ได้เปลี่ยนเบอร์
+XC: ไม่ได้โทรมาชำระบิลค้าง
+XD: ไม่ได้เปลี่ยนที่อยู่
+VOC: outstanding bill = บิลค้างชำระ; potential = ที่อาจเกิด
+
+Q 54
+A: He took a trip overseas.
+B: He extended a warranty.
+C: He upgraded his phone.
+D: He downloaded a lot of files.
+EV: Yes, I upgraded to a new smartphone model
+WHY: เดือนกันยายนเขาอัปเกรดเป็นสมาร์ตโฟนรุ่นใหม่
+XA: ไม่ได้เดินทางต่างประเทศ
+XB: ต่อสัญญา ไม่ใช่ขยายการรับประกัน (กับดัก renewing)
+XD: ไม่ได้ดาวน์โหลดไฟล์
+VOC: renew = ต่ออายุ; merchandise = สินค้า
+
+Q 55
+A: Make a copy of a receipt
+B: Keep a product's packaging
+C: Speak to a manager
+D: Read an agreement carefully
+EV: That's why we advise customers to thoroughly read the contract so that they understand the terms.
+WHY: บริษัทแนะนำให้ลูกค้าอ่านสัญญาอย่างละเอียด (contract = agreement)
+XA: ไม่ได้พูดถึงใบเสร็จ
+XB: ไม่ได้พูดถึงบรรจุภัณฑ์
+XC: ไม่ได้แนะนำให้คุยกับผู้จัดการ
+VOC: thoroughly = อย่างละเอียด; terms = เงื่อนไข
+
+GROUP 56-58 | Conversation
+Q 56
+A: She started her own business.
+B: She got a book published.
+C: She relocated to a new city.
+D: She was featured in an article.
+EV: you opened your hair salon last week, right?
+WHY: เธอเปิดร้านทำผมเมื่อสัปดาห์ก่อน = เริ่มธุรกิจของตัวเอง
+XB: ไม่ได้ตีพิมพ์หนังสือ
+XC: ไม่ได้ย้ายเมือง
+XD: ไม่ได้ลงบทความ (review คือรีวิวจากลูกค้า)
+VOC: salon = ร้านเสริมสวย
+
+Q 57
+A: Some price estimates
+B: Some favorable reviews
+C: A local award
+D: A bank loan
+EV: I'm hoping to get some positive reviews soon.
+WHY: เธอหวังจะได้รีวิวเชิงบวก (positive = favorable)
+XA: ไม่ได้หวังใบเสนอราคา
+XC: ไม่ได้พูดถึงรางวัล
+XD: ไม่ได้พูดถึงเงินกู้
+VOC: favorable = ในทางที่ดี
+
+Q 58
+S: Why does the woman say, "I have a stack of business cards"?
+A: To ask for a favor
+B: To cancel an order
+C: To express concern
+D: To correct an error
+EV: I can tell them about your salon if you want. ... Oh, really? Actually, I have a stack of business cards. I'd be happy to pass them out.
+WHY: ผู้ชายเสนอจะบอกเพื่อนร่วมงานเรื่องร้าน เธอตอบว่ามีนามบัตรเป็นปึก (เป็นนัยว่าอยากให้ช่วยแจกนามบัตร) = ขอความช่วยเหลือ
+XB: ไม่มีคำสั่งซื้อที่ต้องยกเลิก
+XC: ไม่ได้แสดงความกังวล
+XD: ไม่มีข้อผิดพลาด
+VOC: a stack of = กองหนึ่ง/ปึกหนึ่ง; ask a favor = ขอความช่วยเหลือ
+
+GROUP 59-61 | Conversation
+Q 59
+A: Submitting an annual report
+B: Recruiting staff for a project
+C: Taking an overseas business trip
+D: Registering for an industry event
+EV: I heard that you'll be representing our company at the automotive trade show this year. ... I'm trying to sign up on the website right now
+WHY: กำลังลงทะเบียน (sign up) งานแสดงสินค้ายานยนต์ = ลงทะเบียนงานของอุตสาหกรรม
+XA: ไม่มีรายงานประจำปี
+XB: ไม่ได้รับสมัครพนักงาน
+XC: ไม่ได้พูดถึงการเดินทางต่างประเทศ
+VOC: trade show = งานแสดงสินค้า; sign up = ลงทะเบียน
+
+Q 60
+S: What does the man imply when he says, "I did it last year"?
+A: He knows some personnel well.
+B: An experience was valuable for his career.
+C: He can provide advice on a process.
+D: A responsibility should be given to someone else.
+EV: I'm having a little trouble. ... Well, I did it last year. What's the problem?
+WHY: เมื่อเพื่อนบอกว่ามีปัญหาในการลงทะเบียน เขาตอบว่า “ปีที่แล้วผมเคยทำ” แล้วถามว่ามีปัญหาอะไร = บอกเป็นนัยว่าช่วยแนะนำขั้นตอนได้
+XA: ไม่ได้พูดถึงการรู้จักบุคลากร
+XB: ไม่ได้พูดถึงคุณค่าต่ออาชีพ
+XD: ไม่ได้บอกให้คนอื่นทำแทน
+VOC: imply = บอกเป็นนัย
+
+Q 61
+A: A sales goal
+B: A final budget
+C: A preferred size
+D: A departure time
+EV: you need to choose how large our company's booth will be. ... That should be our manager's decision.
+WHY: ต้องเลือกขนาดบูธ ซึ่งผู้จัดการเป็นคนตัดสิน → จะไปถามขนาดที่ผู้จัดการต้องการ
+XA: ไม่ใช่เป้ายอดขาย
+XB: ไม่ใช่งบประมาณ
+XD: ไม่ใช่เวลาออกเดินทาง
+VOC: booth = บูธ; exhibit = จัดแสดง
+
+GROUP 62-64 | Conversation and e-mail inbox
+IMG t2-g62.jpg
+Q 62
+A: A recruitment event
+B: A product launch
+C: A food festival
+D: A board meeting
+EV: Thanks for helping me to plan the recruiting session for finding new software developers.
+WHY: กำลังวางแผนงานรับสมัครนักพัฒนาซอฟต์แวร์ = งานสรรหาพนักงาน
+XB: ไม่ใช่การเปิดตัวสินค้า
+XC: สั่งอาหารว่าง แต่ไม่ใช่เทศกาลอาหาร
+XD: ไม่ใช่ประชุมคณะกรรมการ
+VOC: recruiting = การสรรหา; turnout = จำนวนผู้มาร่วม
+
+Q 63
+A: Mr. Parsons's
+B: Mr. Martino's
+C: Ms. Landrum's
+D: Ms. Cordero's
+EV: did you read the email about caterers? We can only use ones that have been preapproved.
+WHY: ผู้หญิงพูดถึงอีเมลเรื่อง caterers ที่ได้รับอนุมัติ ในกล่องจดหมาย หัวข้อ “Approved catering companies” ส่งโดย Roy Martino
+XA: Parsons ส่งเรื่อง Volunteers needed
+XC: Landrum ส่งเรื่อง New extension number
+XD: Cordero ส่งเรื่อง Vacation request reminder
+VOC: caterer = ผู้ให้บริการจัดเลี้ยง; preapproved = อนุมัติล่วงหน้า
+
+Q 64
+A: Contacting technical support
+B: Practicing a presentation
+C: Checking a budget
+D: Reserving a room
+EV: why don't we rehearse the presentation we're giving at the event?
+WHY: ผู้ชายเสนอให้ซ้อม (rehearse) การนำเสนอ = ฝึกการนำเสนอ
+XA: ไม่เกี่ยวกับฝ่ายเทคนิค
+XC: ไม่ได้ตรวจงบ
+XD: ไม่ได้จองห้อง
+VOC: rehearse = ซ้อม
+
+GROUP 65-67 | Conversation and sign
+IMG t2-g65.jpg
+Q 65
+A: She has attended the event before.
+B: She currently lives near the man.
+C: She is borrowing a company car.
+D: She has an office in the event center.
+EV: my house is in your neighborhood, remember? It wasn't out of my way.
+WHY: ผู้หญิงเตือนความจำว่า “บ้านฉันอยู่ละแวกเดียวกับคุณ” = เธออาศัยอยู่ใกล้ผู้ชาย
+XA: ไม่ได้บอกว่าเคยไปงานนี้
+XC: ไม่ได้ยืมรถบริษัท
+XD: ไม่มีสำนักงานที่ศูนย์จัดงาน
+VOC: out of one's way = อ้อม/ไม่ใช่ทางผ่าน; give a ride = ให้ติดรถไปด้วย
+
+Q 66
+A: Oakridge Lane
+B: Ashford Street
+C: Powell Street
+D: Yorkie Road
+EV: there has been an accident on Ashford Street. We need to take exit 16.
+WHY: มีอุบัติเหตุบน Ashford Street จึงต้องใช้ exit 16 ตามป้าย exit 16 คือ Yorkie Road
+XA: Oakridge Lane = Exit 11
+XB: Ashford Street (Exit 13) มีอุบัติเหตุ จึงไม่ใช้ (กับดัก: ได้ยินชื่อถนนนี้ชัด)
+XC: Powell Street = Exit 14
+VOC: exit = ทางออก (ทางด่วน)
+
+Q 67
+A: Meet the speakers at a different entrance
+B: Pick up some informational pamphlets
+C: Save the speakers' seats in the auditorium
+D: Approve funds for a parking fee
+EV: I'd better text Benjamin and ask him to wait for us there instead of at the north entrance.
+WHY: จะส่งข้อความให้ Benjamin รอที่ทางเข้าด้านใต้แทนทางเข้าด้านเหนือ = พบกันที่ทางเข้าอื่น
+XB: ไม่มีแผ่นพับ
+XC: ไม่ได้ให้จองที่นั่ง
+XD: ไม่ได้ขออนุมัติเงินค่าจอดรถ
+VOC: instead of = แทนที่
+
+GROUP 68-70 | Conversation and coupon
+IMG t2-g68.jpg
+Q 68
+A: Start a different job
+B: Have some guests
+C: Move to a new home
+D: Teach a workshop
+EV: some friends of mine are visiting from out of town next month and staying with me
+WHY: เดือนหน้าเพื่อนจากต่างเมืองจะมาพักที่บ้าน = มีแขกมาพัก
+XA: ไม่ได้เปลี่ยนงาน
+XC: ไม่ได้ย้ายบ้าน
+XD: ไม่ได้สอนเวิร์กช็อป
+VOC: from out of town = จากต่างเมือง
+
+Q 69
+S: What does the woman say about Hazel fertilizer?
+A: It is often sold out.
+B: It has a good reputation.
+C: It has the cheapest price.
+D: It is environmentally friendly.
+EV: Everyone says it's very effective.
+WHY: “ใคร ๆ ก็บอกว่ามันได้ผลดี” = มีชื่อเสียงดี (good reputation)
+XA: ไม่ได้บอกว่าขายหมดบ่อย
+XC: มีคูปองส่วนลด แต่ไม่ได้บอกว่าถูกที่สุด
+XD: ไม่ได้พูดเรื่องรักษ์โลก
+VOC: fertilizer = ปุ๋ย; reputation = ชื่อเสียง
+
+Q 70
+A: $20.00
+B: $36.00
+C: $49.50
+D: $60.00
+EV: Okay, I'll get a second bag. Based on my yard's size, it doesn't make sense to get more than that.
+WHY: เธอจะซื้อ “ถุงที่สอง” (รวม 2 ถุง) และไม่ซื้อมากกว่านั้น ตามคูปอง 2 bags = $36.00
+XA: $20 คือราคา 1 ถุง
+XC: $49.50 คือ 3 ถุง
+XD: $60 คือ 4 ถุง (แม้จะคุ้มที่สุด แต่เธอบอกว่าไม่จำเป็น)
+VOC: stock up = ซื้อตุนไว้

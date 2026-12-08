@@ -1,0 +1,521 @@
+# Test 2 — Part 7 ข้อ 147–175
+
+GROUP 147-148 | Product description
+@passage
+## Product description
+### Try our new product! A Great Way to Save Time
+With its stainless-steel finish and hidden control panel, the Kemper 25 is an elegant addition to any household. It can wash a full load in as little as one hour—no more waiting for clean dishes! In addition to this speedy "One-Hour" setting, the Kemper 25 offers a "Normal" setting with high water efficiency, and a "Heavy" setting useful for items like greasy pots and pans. No matter which setting you choose, the heated drying system ensures your dishes will be table-ready at the end of the cycle. Even large dishes such as serving platters can be cleaned with ease thanks to the Kemper 25's removable top rack. Visit your local Kemper dealership to learn more!
+@end
+Q 147
+S: What is the product description about?
+A: An item of clothing
+B: A kitchen appliance
+C: A vacuum cleaner
+D: A fitness machine
+EV: It can wash a full load in as little as one hour—no more waiting for clean dishes!
+WHY: Kemper 25 ล้างจาน หม้อ กระทะ และอบแห้ง = เครื่องล้างจาน ซึ่งเป็นเครื่องใช้ไฟฟ้าในครัว
+XA: ไม่ใช่เสื้อผ้า (load ในที่นี้คือจานหนึ่งรอบ)
+XC: ไม่ใช่เครื่องดูดฝุ่น
+XD: ไม่ใช่เครื่องออกกำลังกาย
+VOC: appliance = เครื่องใช้ไฟฟ้า; greasy = มันเยิ้ม
+
+Q 148
+S: What is indicated about the product?
+A: It is easy to keep clean.
+B: It uses energy efficiently.
+C: It has multiple noise settings.
+D: It has an adjustable structure.
+EV: Even large dishes such as serving platters can be cleaned with ease thanks to the Kemper 25's removable top rack.
+WHY: ชั้นวางด้านบนถอดออกได้ (removable top rack) = โครงสร้างปรับได้ เพื่อใส่จานใบใหญ่
+XA: ล้างจานได้ง่าย ไม่ได้บอกว่าตัวเครื่องทำความสะอาดง่าย
+XB: บอกว่าประหยัด “น้ำ” (water efficiency) ไม่ใช่พลังงาน (กับดัก)
+XC: มีหลายโหมดการล้าง ไม่ใช่โหมดเสียง
+VOC: removable = ถอดออกได้; adjustable = ปรับได้
+
+GROUP 149-150 | Instructions
+@passage
+## Instructions
+### Bennett Mobile: Reimbursement Request Form Instructions
+1. Write your name and employee number at the top of the form.
+2. For each listed item, write a brief note about the reason for the spending.
+3. Staple the relevant receipts to the form.
+4. Have your manager sign the form and sign it yourself as well. Unsigned requests will not be processed.
+5. To have the payment appear on your monthly paycheck on the 25th, submit the form by the 15th of the month.
+
+If you make frequent purchases, you may be eligible to receive a credit card under Bennett Mobile's account. Speak to the finance team to request approval.
+@end
+Q 149
+S: According to the instructions, what must be included on the form?
+A: The employee's phone number
+B: The signature of a supervisor
+C: A department number
+D: A copy of an ID card
+EV: Have your manager sign the form and sign it yourself as well. Unsigned requests will not be processed.
+WHY: ต้องให้ผู้จัดการเซ็น (manager = supervisor) ไม่เช่นนั้นจะไม่ดำเนินการ
+XA: ต้องเขียนรหัสพนักงาน ไม่ใช่เบอร์โทร
+XC: ไม่มีหมายเลขแผนก
+XD: แนบใบเสร็จ ไม่ใช่สำเนาบัตรประชาชน
+VOC: staple = เย็บติด; process = ดำเนินการ
+
+Q 150
+S: What is indicated about the finance team members?
+A: They can issue company credit cards.
+B: They need the form by the 25th of every month.
+C: They must approve all purchases in advance.
+D: They have recently changed a policy.
+EV: you may be eligible to receive a credit card under Bennett Mobile's account. Speak to the finance team to request approval.
+WHY: พนักงานที่ซื้อบ่อยสามารถขอบัตรเครดิตบริษัทได้โดยติดต่อทีมการเงิน → ทีมการเงินออกบัตรเครดิตบริษัทได้
+XB: ต้องส่งภายในวันที่ 15 ส่วนวันที่ 25 คือวันรับเงินเดือน
+XC: ไม่ได้บอกว่าต้องอนุมัติการซื้อล่วงหน้าทุกครั้ง
+XD: ไม่มีการเปลี่ยนนโยบาย
+VOC: eligible = มีสิทธิ์; issue = ออก (บัตร)
+
+GROUP 151-152 | Receipt
+@passage
+## Receipt
+**Receipt of Cash** No: 013394 · Date: December 6
+
+| Recipient Details | |
+|---|---|
+| Name | Thea Lemke |
+| Department | Engineering |
+| Extension | 345 |
+| Amount Dispensed | $150 |
+| Description | Meal allowance for a business trip to Atlanta (December 8–10) to perform the inspection of the Cayce Building and surrounding grounds. |
+| Approved by | Steven Rivera |
+
+I agree that the above details are correct and that I have received the specified amount. I understand that I must provide records showing how it is spent and return any unused portions to the company.
+
+Signature: Thea Lemke
+@end
+Q 151
+S: What does Ms. Lemke plan to do in Atlanta?
+A: Inspect a building
+B: Negotiate a contract
+C: Apply for a loan
+D: Demonstrate a product
+EV: a business trip to Atlanta (December 8–10) to perform the inspection of the Cayce Building
+WHY: เดินทางไปตรวจสอบอาคาร Cayce = ตรวจอาคาร
+XB: ไม่มีการเจรจาสัญญา
+XC: ไม่ได้ขอสินเชื่อ
+XD: ไม่ได้สาธิตสินค้า
+VOC: inspection = การตรวจสอบ; allowance = เบี้ยเลี้ยง
+
+Q 152
+S: What does the receipt confirm?
+A: Ms. Lemke's enrollment in an association
+B: Issuance of funds to Ms. Lemke
+C: Ms. Lemke's purchase of travel tickets
+D: The loaning of equipment to Ms. Lemke
+EV: I agree that the above details are correct and that I have received the specified amount.
+WHY: ใบเสร็จยืนยันว่าเธอได้รับเงินสด $150 (Amount Dispensed) = การจ่ายเงินให้ Ms. Lemke
+XA: ไม่ใช่การสมัครสมาชิกสมาคม
+XC: เป็นค่าอาหาร ไม่ใช่ซื้อตั๋วเดินทาง
+XD: ไม่ใช่การยืมอุปกรณ์
+VOC: dispense = จ่าย แจกจ่าย; issuance = การออก/การจ่าย
+
+GROUP 153-154 | Text-message chain
+@passage
+## Text-message chain
+**Nina Simpson [9:37 A.M.]** Hi, Anthony. Do we know what's going on with the brand strategist position yet? I've had a few follow-up inquiries from the candidates we screened.
+**Anthony Winslow [9:38 A.M.]** I just spoke with Florence Gracey, the head of the marketing department. She doesn't have time to sit down with everyone who passed the phone screen because she'll be away on a business trip next week. So she wants to meet with them all at once.
+**Nina Simpson [9:39 A.M.]** Really? I don't think that's a good idea. It would be difficult to compare their answers to our questions, because some candidates would have extra time to come up with good responses. It would be better to put the process on hold for that week.
+**Anthony Winslow [9:40 A.M.]** That's true. I'll talk to Florence again and see how strongly she feels about her idea.
+@end
+Q 153
+S: What does Ms. Gracey want to do?
+A: Hold a group interview
+B: Postpone her business trip
+C: Hire a temporary worker
+D: Take a marketing course
+EV: So she wants to meet with them all at once.
+WHY: เธออยากพบผู้สมัครทุกคนพร้อมกัน = สัมภาษณ์กลุ่ม
+XB: เธอจะไปทริป ไม่ได้เลื่อน
+XC: ไม่ได้จ้างพนักงานชั่วคราว
+XD: เธอเป็นหัวหน้าฝ่ายการตลาด ไม่ได้ไปเรียน
+VOC: phone screen = การคัดกรองทางโทรศัพท์; all at once = พร้อมกันทั้งหมด
+
+Q 154
+S: At 9:40 A.M., what does Mr. Winslow most likely mean when he writes, "That's true"?
+A: He knows that a decision is not up to him.
+B: He agrees that Ms. Gracey has a busy schedule.
+C: He shares Ms. Simpson's opinion of a job candidate.
+D: He thinks a hiring process should be paused.
+EV: It would be better to put the process on hold for that week. ... That's true.
+WHY: Ms. Simpson เสนอให้หยุดกระบวนการคัดเลือกไว้หนึ่งสัปดาห์ เขาตอบว่า “จริง” = เห็นด้วยว่าควรพักกระบวนการจ้างงาน
+XA: เขาจะไปคุยกับ Florence อีก แต่ “That's true” ไม่ได้หมายถึงอำนาจตัดสินใจ
+XB: ไม่ได้ตอบเรื่องตารางงาน
+XC: ไม่มีความเห็นต่อผู้สมัครคนใดคนหนึ่ง
+VOC: put on hold = พักไว้ก่อน
+
+GROUP 155-157 | Brochure
+@passage
+## Brochure
+### VANDIVIA — Your gateway to freshness
+New owner-operator Ernesto Stewart welcomes you to Vandivia!
+
+**Fresh Food**
+We grow delicious, organic produce for fine-dining restaurants, high-end supermarkets, and more. A new batch of free samples is offered every hour. At the end of your visit, don't forget to take some more goodies home to cook with!
+
+**Fresh Air**
+Visitors are encouraged to join the bicycle tour of our grounds led by one of our employees. Take in our rustic architecture and the enticing scents of our vegetable patches and fruit orchards. The tour lasts about two hours and bicycles are provided.
+
+**Fresh Ideas**
+Vandivia holds daily workshops on growing herbs and organic gardening in our big red barn. Visitors may also be able to arrange a workshop on vegetarian cooking with Mr. Stewart, an award-winning chef, depending on his schedule.
+
+The entrance fee is $20 per person and covers all the activities listed above. Our location is rather remote, so we recommend that drivers use a satellite navigation system to find us. Alternatively, we offer a $5 round-trip shuttle service from Wadena Station.
+
+Visit www.vandivia.com for more information.
+@end
+Q 155
+S: What most likely is Vandivia?
+A: A farm
+B: A restaurant
+C: A beach resort
+D: A national park
+EV: We grow delicious, organic produce ... vegetable patches and fruit orchards ... our big red barn
+WHY: ปลูกผักผลไม้ออร์แกนิก มีแปลงผัก สวนผลไม้ และโรงนา → ฟาร์ม
+XB: ส่งผลผลิตให้ร้านอาหาร ไม่ใช่ร้านอาหารเอง (กับดัก)
+XC: ไม่ใช่รีสอร์ตชายหาด
+XD: มีทัวร์จักรยาน แต่ไม่ใช่อุทยานแห่งชาติ
+VOC: produce = ผลผลิต; orchard = สวนผลไม้; barn = โรงนา
+
+Q 156
+S: What is indicated about Vandivia?
+A: It has increased the charge for entry.
+B: It has been nominated for an award.
+C: It rents satellite navigation systems.
+D: It is under new management.
+EV: New owner-operator Ernesto Stewart welcomes you to Vandivia!
+WHY: มีเจ้าของ-ผู้บริหารคนใหม่ = อยู่ภายใต้การบริหารใหม่
+XA: บอกค่าเข้า $20 แต่ไม่ได้บอกว่าขึ้นราคา
+XB: Mr. Stewart เป็นเชฟที่ได้รางวัล แต่ฟาร์มไม่ได้ถูกเสนอชื่อเข้าชิงรางวัล
+XC: แนะนำให้ใช้ระบบนำทาง ไม่ได้ให้เช่า
+VOC: owner-operator = เจ้าของผู้ดำเนินการเอง
+
+Q 157
+S: What is available for an additional fee?
+A: Transportation to a site
+B: Product samples
+C: Bicycle tours
+D: Educational workshops
+EV: The entrance fee is $20 per person and covers all the activities listed above. ... we offer a $5 round-trip shuttle service from Wadena Station.
+WHY: ค่าเข้า $20 ครอบคลุมทุกกิจกรรมข้างต้น สิ่งที่ต้องจ่ายเพิ่มคือรถรับส่งไป-กลับ $5 = การเดินทางไปยังสถานที่
+XB: ตัวอย่างสินค้าฟรีทุกชั่วโมง
+XC: ทัวร์จักรยานรวมในค่าเข้า
+XD: เวิร์กช็อปรวมในค่าเข้า
+VOC: round-trip = ไป-กลับ; remote = ห่างไกล
+
+GROUP 158-160 | Memo
+@passage
+## Memo
+**To:** Coffee Max Staff
+**From:** Adriana Clawson
+**Date:** October 20
+**Subject:** Special drinks
+
+Dear Staff,
+
+The holiday season is approaching! To get into the spirit and hopefully boost sales, I want to offer a temporary menu of holiday-themed drinks to Coffee Max customers. Please help with this project by using the café's slow periods to try to come up with a delicious and unique coffee drink. If you succeed, send me an e-mail outlining the ingredients and how to make it.
+
+I will choose three drinks for our special menu. If yours is chosen, you will receive a $50 gift certificate to Eva Department Store, so you can shop right across the street before or after work.
+
+The deadline for submissions is the end of the day on Sunday, October 30, and there are a few extra considerations to keep in mind. The drinks should not use too many costly ingredients, and if there are any ingredients that might be dangerous for customers with food allergies, include suggestions for substitutions. In addition, our staff must be able to make each drink quickly.
+
+Thank you!
+Adriana
+@end
+Q 158
+S: Why was the memo written?
+A: To describe changes to a drinks menu
+B: To request recipe ideas from staff
+C: To ask for referrals for temporary workers
+D: To announce a holiday party
+EV: Please help with this project by using the café's slow periods to try to come up with a delicious and unique coffee drink. If you succeed, send me an e-mail outlining the ingredients and how to make it.
+WHY: ขอให้พนักงานคิดสูตรเครื่องดื่มใหม่และส่งส่วนผสมและวิธีทำ = ขอไอเดียสูตร
+XA: เมนูยังไม่เปลี่ยน กำลังรวบรวมไอเดีย
+XC: temporary คือเมนูชั่วคราว ไม่ใช่พนักงานชั่วคราว (กับดัก)
+XD: ไม่มีงานปาร์ตี้
+VOC: come up with = คิดขึ้นมา; ingredient = ส่วนผสม
+
+Q 159
+S: What is indicated about Eva Department Store?
+A: It is within walking distance of Coffee Max.
+B: It is holding a sales event.
+C: It gives discounts to Coffee Max employees.
+D: It will open its own coffee shop.
+EV: so you can shop right across the street before or after work
+WHY: ห้างอยู่ “ฝั่งตรงข้ามถนน” = เดินไปได้
+XB: ไม่ได้บอกว่ามีงานลดราคา
+XC: เป็นบัตรของขวัญรางวัล ไม่ใช่ส่วนลดพนักงาน
+XD: ไม่ได้บอกว่าจะเปิดร้านกาแฟ
+VOC: gift certificate = บัตรของขวัญ; across the street = ฝั่งตรงข้ามถนน
+
+Q 160
+S: What is NOT mentioned as a characteristic of some drinks?
+A: They can be prepared in a short time.
+B: They are inexpensive to make.
+C: They do not include allergens.
+D: They share a seasonal theme.
+EV: if there are any ingredients that might be dangerous for customers with food allergies, include suggestions for substitutions
+WHY: เมโมไม่ได้บอกว่าเครื่องดื่มต้อง “ไม่มีสารก่อภูมิแพ้” แค่ให้เสนอส่วนผสมทดแทนถ้ามี → C ไม่ได้ถูกระบุเป็นคุณสมบัติ
+XA: ระบุไว้ — staff must be able to make each drink quickly
+XB: ระบุไว้ — should not use too many costly ingredients
+XD: ระบุไว้ — holiday-themed drinks
+VOC: allergen = สารก่อภูมิแพ้; substitution = การทดแทน
+
+GROUP 161-163 | Memo
+@passage
+## Memo
+**From:** Krista Nocera
+**To:** All Staff
+**Date:** February 11
+**Re:** Flooring
+
+Dear Staff,
+
+A crew from Trevino Contractors will visit our office this weekend to renovate the main hallway. — [[1]] —. Because of the location of the work, it won't be necessary to move furniture or personal belongings in your office or other shared rooms. — [[2]] —.
+
+However, if you need to work over the weekend, we ask that you do so remotely. We understand that some of you need specialized software to complete your tasks, so please see David Rogowski in the IT department to request the use of a company laptop. — [[3]] —. If you plan to work late on Friday, please let the security team know if your car is by the Boyd Street entrance. — [[4]] —. The crew needs the first row of the lot clear to unload their materials on Saturday morning.
+
+Thank you for your cooperation!
+Krista Nocera
+@end
+Q 161
+S: What should employees speak to Mr. Rogowski about?
+A: Storing some personal items
+B: Getting a software upgrade
+C: Moving to a new office
+D: Borrowing some equipment
+EV: please see David Rogowski in the IT department to request the use of a company laptop
+WHY: ติดต่อ Mr. Rogowski เพื่อขอใช้แล็ปท็อปของบริษัท = ยืมอุปกรณ์
+XA: ไม่ต้องย้ายของส่วนตัว
+XB: ต้องใช้ซอฟต์แวร์เฉพาะ แต่ไม่ได้ขออัปเกรด (กับดัก)
+XC: ไม่ได้ย้ายสำนักงาน
+VOC: specialized = เฉพาะทาง
+
+Q 162
+S: What is suggested about the Boyd Street entrance?
+A: It will be locked by the security team.
+B: It faces heavy traffic.
+C: It is near a parking area.
+D: It has the building's largest doors.
+EV: please let the security team know if your car is by the Boyd Street entrance. ... The crew needs the first row of the lot clear
+WHY: “รถของคุณอยู่ข้างทางเข้า Boyd Street” และต่อด้วยลานจอด (the lot) → ทางเข้านี้อยู่ใกล้ลานจอดรถ
+XA: ไม่ได้บอกว่าจะล็อก
+XB: ไม่ได้พูดถึงการจราจร
+XD: ไม่ได้พูดถึงขนาดประตู
+VOC: lot = ลานจอดรถ; unload = ขนลง
+
+Q 163
+S: In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? "The flooring will be replaced, and the walls will be repainted."
+A: [1]
+B: [2]
+C: [3]
+D: [4]
+EV: A crew from Trevino Contractors will visit our office this weekend to renovate the main hallway. — [1] —
+WHY: ประโยคแทรกอธิบายรายละเอียดของงานปรับปรุงทางเดิน (เปลี่ยนพื้นและทาสีผนัง) จึงต่อจากประโยคที่บอกว่าจะ renovate the main hallway ที่ [1]
+XB: [2] หลังเรื่องไม่ต้องย้ายเฟอร์นิเจอร์ การกลับไปบอกรายละเอียดงานจะขาดตอน
+XC: [3] อยู่ในเรื่องการขอยืมแล็ปท็อป
+XD: [4] อยู่ในเรื่องลานจอดรถ
+GT: Sentence insertion — รายละเอียดขยายประโยคหลัก
+GR: ประโยคที่ให้รายละเอียด (what exactly) มักวางต่อจากประโยคที่กล่าวถึงเรื่องนั้นแบบกว้าง ๆ (renovate the hallway → flooring replaced, walls repainted)
+GE: We will upgrade the lobby next week. New lights will be installed, and the furniture will be replaced.
+GE: The kitchen is being renovated. The counters and cabinets will be updated.
+VOC: renovate = ปรับปรุง; flooring = พื้น
+
+GROUP 164-167 | Notice
+@passage
+## Notice
+### Springdale Connects
+Are you a fashion designer? Use your talent to support your local community!
+
+Springdale Connects, a locally based nonprofit organization, is holding a fashion show at the historic Medlin Theater to raise project funds. You can help by designing and sewing a special outfit for the event using the theme "Timeless Classics".
+
+Tickets to the fashion show will be sold on our Web site and at various businesses throughout Springdale. The proceeds from the event will be used to purchase guitars, keyboards, trumpets, and more to be given to elderly people living in Springdale to form the town's first-ever senior citizen band. This can help participants to learn a new skill and meet new people.
+
+If you'd like to participate, please visit our Web site at www.springdaleconnects.org to find out the required submission date, the suggested clothing size, and a list of the accessories we can provide. There you can also submit a brief biography including your work and experience. This will be printed on the flyer that will be distributed to audience members when they arrive.
+@end
+Q 164
+S: What does the notice ask people to do?
+A: Provide items for a fundraising event
+B: Become a member of a charity
+C: Volunteer to set up a venue
+D: Donate money to an organization
+EV: You can help by designing and sewing a special outfit for the event
+WHY: ขอให้นักออกแบบตัดเย็บชุดสำหรับแฟชั่นโชว์ระดมทุน = จัดหาสิ่งของ (ชุด) ให้งานระดมทุน
+XB: ไม่ได้ชวนสมัครสมาชิก
+XC: ไม่ได้ขออาสาจัดสถานที่
+XD: ไม่ได้ขอบริจาคเงิน (เงินได้จากการขายตั๋ว)
+VOC: fundraising = การระดมทุน; outfit = ชุด
+
+Q 165
+S: What does Springdale Connects aim to do?
+A: Host free fashion design courses
+B: Help to restore a historic theater
+C: Prepare and serve meals to elderly residents
+D: Provide musical instruments to community members
+EV: The proceeds from the event will be used to purchase guitars, keyboards, trumpets, and more to be given to elderly people
+WHY: รายได้นำไปซื้อเครื่องดนตรีให้ผู้สูงอายุตั้งวงดนตรี = จัดหาเครื่องดนตรีให้คนในชุมชน
+XA: ไม่มีคอร์สออกแบบฟรี
+XB: โรงละครเป็นสถานที่จัดงาน ไม่ได้บูรณะ
+XC: ช่วยผู้สูงอายุ แต่ไม่ได้ทำอาหาร
+VOC: proceeds = รายได้; senior citizen = ผู้สูงอายุ
+
+Q 166
+S: What is NOT indicated as information provided on the Web site?
+A: A photo gallery
+B: A deadline
+C: Details on available accessories
+D: Sizing recommendations
+EV: to find out the required submission date, the suggested clothing size, and a list of the accessories we can provide
+WHY: เว็บไซต์มีวันส่งงาน ขนาดชุดที่แนะนำ และรายการเครื่องประดับ แต่ไม่ได้พูดถึงแกลเลอรีภาพ → A
+XB: ระบุไว้ — required submission date
+XC: ระบุไว้ — list of the accessories we can provide
+XD: ระบุไว้ — suggested clothing size
+VOC: submission = การส่ง (ผลงาน)
+
+Q 167
+S: According to the notice, where will participants' biographies be seen?
+A: In an online newsletter
+B: On a handout
+C: On a Web site
+D: On a notice in the lobby
+EV: This will be printed on the flyer that will be distributed to audience members when they arrive.
+WHY: ประวัติจะพิมพ์บนใบปลิวที่แจกผู้ชม = เอกสารแจก (handout)
+XA: ไม่มีจดหมายข่าวออนไลน์
+XC: ส่งประวัติผ่านเว็บ แต่แสดงบนใบปลิว (กับดัก)
+XD: ไม่มีป้ายในล็อบบี้
+VOC: biography = ประวัติย่อ; distribute = แจกจ่าย
+
+GROUP 168-171 | Online chat discussion
+@passage
+## Online chat discussion
+**Charles Vaughn [1:22 P.M.]** Good afternoon, everyone. I wanted to let you know that I still don't have any news on the Hogan Tech event.
+**Heather Dengler [1:23 P.M.]** Nico Apparel wants to hire us for that same day.
+**Charles Vaughn [1:25 P.M.]** Then we'll need to find out whether Hogan Tech has plans. We don't have enough cooks and servers to do both. Hogan Tech is a bigger order, but I'd hate to turn down another client until we know for certain what's going on.
+**Heather Dengler [1:26 P.M.]** I promised Nico Apparel that we would confirm either way by the end of the day.
+**Charles Vaughn [1:27 P.M.]** I see. I tried to get in touch with Daniel Garrett at Hogan Tech, but there was no answer at his office. Do we have another phone number for him?
+**Natasha Kopp [1:28 P.M.]** I've never needed one before. I'll look into that.
+**Charles Vaughn [1:31 P.M.]** If we end up accepting the job from Nico Apparel, we'll have to get the pricing estimate ready right away. We don't want to seem disorganized. Heather, I'd like you to do that.
+**Natasha Kopp [1:34 P.M.]** Got it. I've forwarded that to you, Charles.
+**Charles Vaughn [1:42 P.M.]** Mr. Garrett said they've decided to use a different company instead. While he liked our menu suggestions, they wanted to use a company that specializes in vegetarian dishes. So, Heather, can you send me a finished file by 3 P.M.?
+**Heather Dengler [1:43 P.M.]** Yes, that'll be enough time if I start now.
+@end
+Q 168
+S: Where most likely do the writers work?
+A: At a catering company
+B: At a graphic design firm
+C: At a technology firm
+D: At a clothing manufacturer
+EV: We don't have enough cooks and servers to do both. ... he liked our menu suggestions
+WHY: มีพ่อครัว พนักงานเสิร์ฟ และเสนอเมนูให้ลูกค้าจัดงาน → บริษัทจัดเลี้ยง (catering)
+XB: ไม่ได้ออกแบบกราฟิก
+XC: Hogan Tech เป็นลูกค้า ไม่ใช่ที่ทำงานของผู้เขียน
+XD: Nico Apparel เป็นลูกค้า
+VOC: catering = การจัดเลี้ยง; turn down = ปฏิเสธ
+
+Q 169
+S: At 1:28 P.M., what does Ms. Kopp mean when she writes, "I'll look into that"?
+A: She will try to schedule a client visit.
+B: She will check a meeting space's availability.
+C: She will search for some contact information.
+D: She will inquire about a fee.
+EV: Do we have another phone number for him? ... I've never needed one before. I'll look into that.
+WHY: ตอบคำถามว่ามีเบอร์โทรอื่นของ Mr. Garrett ไหม → “จะลองหาดู” = ค้นหาข้อมูลติดต่อ
+XA: ไม่ได้นัดลูกค้า
+XB: ไม่มีห้องประชุม
+XD: ไม่ได้ถามค่าธรรมเนียม
+VOC: look into = ตรวจสอบ ค้นหา
+
+Q 170
+S: What does Mr. Vaughn tell the other writers about?
+A: When to arrive for an event
+B: Why a decision was made
+C: Who is representing Nico Apparel
+D: Where to file a report
+EV: they've decided to use a different company instead. While he liked our menu suggestions, they wanted to use a company that specializes in vegetarian dishes.
+WHY: เขาเล่าว่า Hogan Tech ตัดสินใจใช้บริษัทอื่น “เพราะ” ต้องการบริษัทที่เชี่ยวชาญอาหารมังสวิรัติ = เหตุผลของการตัดสินใจ
+XA: ไม่ได้บอกเวลามาถึงงาน
+XC: ไม่ได้บอกว่าใครเป็นตัวแทน Nico Apparel
+XD: ไม่ได้บอกว่าส่งรายงานที่ไหน
+VOC: specialize in = เชี่ยวชาญ
+
+Q 171
+S: What will Ms. Dengler most likely do next?
+A: Update a Web site
+B: Prepare an estimate
+C: Find a new supplier
+D: Speak to Mr. Garrett
+EV: we'll have to get the pricing estimate ready right away. ... Heather, I'd like you to do that. ... can you send me a finished file by 3 P.M.? — Yes, that'll be enough time if I start now.
+WHY: Hogan Tech ไม่ใช้บริการแล้ว จึงรับงาน Nico Apparel และ Heather (Ms. Dengler) ได้รับมอบหมายให้ทำใบเสนอราคาและจะเริ่มทันที
+XA: ไม่มีเว็บไซต์
+XC: ไม่ต้องหาซัพพลายเออร์ใหม่
+XD: Mr. Vaughn คุยกับ Mr. Garrett ไปแล้ว
+VOC: estimate = ใบประเมินราคา
+
+GROUP 172-175 | Article
+@passage
+## Article
+### Bulk of Difficult Sewer Improvement Project Finished
+STENDHAM (September 25)—Yesterday, the city of Stendham announced the conclusion of the first phase of the Lundgate Shore project. Located on the west bank of the Garmine River, the shore is named for nearby Lundgate Bridge. The covered waterways that now sit there will stop excess sewage from spilling into the river by redirecting it into Clearway, Stendham's enormous "sewage highway". — [[1]] —. The smooth completion of the phase is remarkable given the complex feats of engineering that were involved.
+
+The most challenging part was the installation of the 3,700-tonne main channel. The Lundgate Shore is in a tidal area, and the river covers it completely at high tide. Bauright Group, the company responsible for Phase 1, decided to make use of this feature and float the pre-built channel into place. — [[2]] —. "We had successfully used tidewater to move structures in other Clearway projects," Bauright chief engineer Nancy Majors explained. Still, the method required precise timing. The channel had to pass under Lundgate Bridge, so it could not be moved during high tide. — [[3]] —. On the other hand, if the move was done when the water level was too low, the channel might not float all the way to its correct position. Ms. Majors said her team completed the difficult task without incident thanks to "extremely careful planning."
+
+Yesterday's announcement also revealed that the simpler second phase of the project, which will be handled by Perriott, LLC, will end in November. — [[4]] —. Perriott will add a walking path, benches, and greenery to the public land above the new sewer structures.
+@end
+Q 172
+S: What problem is the Lundgate Shore project most likely intended to address?
+A: Pollution of a river by wastewater
+B: Excessive traffic on a highway
+C: The deterioration of an old bridge
+D: A lack of sewer service to some homes
+EV: The covered waterways that now sit there will stop excess sewage from spilling into the river
+WHY: โครงการหยุดน้ำเสียไม่ให้ล้นลงแม่น้ำ = แก้ปัญหามลพิษในแม่น้ำจากน้ำเสีย
+XB: “sewage highway” เป็นชื่อเรียกท่อระบายน้ำ ไม่ใช่ทางหลวงรถ (กับดัก)
+XC: สะพานถูกพูดถึงเป็นจุดอ้างอิง ไม่ได้ทรุดโทรม
+XD: ไม่ได้พูดถึงบ้านที่ขาดบริการท่อ
+VOC: sewage = น้ำเสีย; spill = ล้น ไหลออก
+
+Q 173
+S: What is suggested by Ms. Majors?
+A: She often works on oceanfront structures.
+B: She was promoted due to her contributions to Clearway's construction.
+C: The Lundgate Shore is the largest project she has overseen.
+D: She based a decision about the Lundgate Shore on past experiences.
+EV: "We had successfully used tidewater to move structures in other Clearway projects," Bauright chief engineer Nancy Majors explained.
+WHY: เธออธิบายว่าเคยใช้น้ำขึ้นเคลื่อนย้ายโครงสร้างสำเร็จในโครงการอื่นมาแล้ว = การตัดสินใจลอยท่อครั้งนี้มาจากประสบการณ์เดิม
+XA: เป็นงานริมแม่น้ำ ไม่ใช่ริมทะเล
+XB: ไม่ได้พูดถึงการเลื่อนตำแหน่ง
+XC: ไม่ได้บอกว่าเป็นโครงการใหญ่ที่สุดของเธอ
+VOC: tidewater = น้ำขึ้นน้ำลง; precise = แม่นยำ
+
+Q 174
+S: What is indicated about Perriott, LLC?
+A: It is owned by Bauright Group.
+B: It will create a public leisure area.
+C: It is running behind schedule.
+D: It submitted a bid to carry out Phase 1.
+EV: Perriott will add a walking path, benches, and greenery to the public land above the new sewer structures.
+WHY: Perriott จะสร้างทางเดิน ม้านั่ง และพื้นที่สีเขียวบนที่ดินสาธารณะ = พื้นที่พักผ่อนสาธารณะ
+XA: ไม่ได้บอกว่าเป็นของ Bauright
+XC: จะเสร็จเดือนพฤศจิกายน ไม่ได้บอกว่าล่าช้า
+XD: ไม่ได้บอกว่าเคยประมูลระยะที่ 1
+VOC: greenery = พื้นที่สีเขียว; leisure = การพักผ่อน
+
+Q 175
+S: In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? "Phase 1 finished on time and within budget."
+A: [1]
+B: [2]
+C: [3]
+D: [4]
+EV: — [1] —. The smooth completion of the phase is remarkable given the complex feats of engineering that were involved.
+WHY: ประโยค “ระยะที่ 1 เสร็จตรงเวลาและไม่เกินงบ” วางก่อน “การเสร็จสิ้นอย่างราบรื่นของระยะนี้น่าทึ่ง…” ที่ [1] ทำให้ smooth completion อ้างถึงข้อมูลที่เพิ่งกล่าวได้พอดี
+XB: [2] อยู่กลางคำอธิบายวิธีลอยท่อ
+XC: [3] อยู่กลางเรื่องจังหวะน้ำขึ้นน้ำลง
+XD: [4] อยู่ในส่วนของระยะที่ 2
+GT: Sentence insertion — ข้อมูลที่ประโยคถัดไปอ้างถึง
+GR: the smooth completion of the phase เป็นการสรุป/อ้างถึงข้อมูลเรื่อง “เสร็จตามกำหนด” จึงต้องมีประโยคนั้นมาก่อน
+GE: The project finished two weeks early. This quick progress surprised everyone.
+GE: Sales rose by 20%. The strong growth was driven by online orders.
+VOC: within budget = ไม่เกินงบประมาณ; remarkable = น่าทึ่ง

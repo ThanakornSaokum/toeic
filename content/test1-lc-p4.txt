@@ -1,0 +1,377 @@
+# Test 1 — Part 4 (Short Talks) ข้อ 71–100
+
+GROUP 71-73 | Introduction
+Q 71
+A: At a university
+B: At a sports arena
+C: At a national park
+D: At a science museum
+EV: Welcome to the Prescott Science Museum. I'm Hans Olrich, the institution's volunteer program coordinator.
+WHY: ผู้พูดต้อนรับสู่ Prescott Science Museum และเป็นผู้ประสานงานอาสาสมัคร → ผู้ฟัง (อาสาสมัครใหม่) อยู่ที่พิพิธภัณฑ์วิทยาศาสตร์
+XA: institution อาจทำให้นึกถึงมหาวิทยาลัย แต่บอกชัดว่าเป็นพิพิธภัณฑ์
+XB: ไม่ใช่สนามกีฬา
+XC: ไม่ใช่อุทยาน
+VOC: institution = สถาบัน องค์กร; coordinator = ผู้ประสานงาน
+
+Q 72
+A: It has won awards.
+B: It has a large facility.
+C: It runs many programs.
+D: It uses new technology.
+EV: the museum building is massive at over 20,000 square m.
+WHY: ผู้พูดเน้นว่าอาคารใหญ่มาก (massive) กว่า 20,000 ตร.ม. จึงไม่คาดหวังให้จำทุกอย่าง → มีสถานที่ขนาดใหญ่
+XA: ไม่ได้พูดถึงรางวัล
+XC: พูดถึง volunteer program แค่โครงการเดียว ไม่ได้เน้นว่ามีหลายโครงการ
+XD: ไม่ได้พูดถึงเทคโนโลยี
+VOC: massive = ใหญ่โตมาก; facility = สถานที่ อาคาร
+
+Q 73
+A: Take a tour
+B: Fill out forms
+C: Introduce themselves
+D: Put on special clothing
+EV: I'll start today by showing you around the entire facility.
+WHY: show you around = พาเดินชมรอบ ๆ = take a tour
+XB: ไม่มีแบบฟอร์ม
+XC: ไม่ได้ให้แนะนำตัว
+XD: ไม่ได้ให้ใส่ชุดพิเศษ
+VOC: show around = พาเที่ยวชม; overview = ภาพรวม
+
+GROUP 74-76 | Announcement
+Q 74
+A: A technical support provider
+B: A marketing manager
+C: A legal advisor
+D: A product development specialist
+EV: I'm Cynthia Hughes from the IT department.
+WHY: ผู้พูดมาจากฝ่าย IT และประกาศเรื่องติดตั้งเครื่องถ่ายเอกสาร → ผู้ให้การสนับสนุนด้านเทคนิค
+XB: ไม่ใช่การตลาด
+XC: ไม่ใช่ที่ปรึกษากฎหมาย
+XD: ไม่ได้พัฒนาสินค้า
+VOC: technical support = ฝ่ายสนับสนุนทางเทคนิค
+
+Q 75
+A: A welcome reception
+B: An equipment installation
+C: A photography session
+D: An online seminar
+EV: Tomorrow, the new copier for this floor will finally be delivered and set up.
+WHY: พรุ่งนี้เครื่องถ่ายเอกสารใหม่จะถูกส่งและติดตั้ง (set up) = การติดตั้งอุปกรณ์
+XA: ไม่มีงานเลี้ยงต้อนรับ
+XC: copy ไม่ใช่ photo — ไม่มีการถ่ายภาพ
+XD: ไม่มีสัมมนาออนไลน์
+VOC: copier = เครื่องถ่ายเอกสาร; set up = ติดตั้ง
+
+Q 76
+A: To receive a discount
+B: To operate a machine
+C: To log in to a Web site
+D: To enter a building
+EV: You'll have to enter that code in order to use the new copier.
+WHY: ต้องใส่รหัสสี่หลักเพื่อ “ใช้เครื่องถ่ายเอกสาร” = ใช้งานเครื่อง (operate a machine)
+XA: ไม่มีส่วนลด
+XC: ไม่เกี่ยวกับเว็บไซต์
+XD: ใช้ enter (ใส่รหัส) เหมือนกันแต่ไม่ใช่การเข้าอาคาร (กับดักคำ enter)
+VOC: assign = กำหนดให้; four-digit code = รหัส 4 หลัก
+
+GROUP 77-79 | News report
+Q 77
+A: A music concert
+B: A sports tournament
+C: A transportation project
+D: An approaching storm
+EV: there is a lot of excitement for the Kever Bledsoe concert that will be held tonight
+WHY: ข่าวทั้งหมดพูดถึงคอนเสิร์ตของนักร้องป๊อปที่จะจัดคืนนี้
+XB: จัดที่ stadium แต่ไม่ใช่การแข่งขันกีฬา (กับดักสถานที่)
+XC: พูดถึง subway แค่เป็นคำแนะนำการเดินทาง ไม่ใช่โครงการคมนาคม
+XD: ไม่มีพายุ
+VOC: venue = สถานที่จัดงาน; sold out = ขายหมด
+
+Q 78
+A: A list of road closures
+B: Contact information
+C: Video footage
+D: A technical drawing
+EV: Many of them have posted smartphone video footage online
+WHY: ผู้ชมโพสต์วิดีโอจากสมาร์ตโฟนลงออนไลน์
+XA: พูดถึงการจราจรหนาแน่น แต่ไม่มีรายการถนนปิด
+XB: ไม่มีข้อมูลติดต่อ
+XD: ไม่มีแบบทางเทคนิค
+VOC: footage = ภาพวิดีโอที่ถ่ายไว้; reveal = เผยให้เห็น
+
+Q 79
+S: What does the speaker mean when he says, "the subways run until midnight"?
+A: Subway schedules have changed recently.
+B: Attendees of an event should use the subway.
+C: Some work must take place after midnight.
+D: A city's transit services are well-funded.
+EV: If you're looking for an easier way to get to and from the stadium, the subways run until midnight.
+WHY: บริบทก่อนหน้า: ตั๋วขายหมดและรถจะติดหนัก ถ้าอยากเดินทางไป-กลับง่ายกว่า… รถไฟใต้ดินวิ่งถึงเที่ยงคืน = แนะนำให้ผู้ไปคอนเสิร์ตใช้รถไฟใต้ดิน (ข้อ implied meaning ต้องดูบริบทรอบประโยค)
+XA: ไม่ได้บอกว่าตารางเปลี่ยน
+XC: ไม่มีงานที่ต้องทำหลังเที่ยงคืน
+XD: ไม่ได้พูดถึงงบประมาณ
+VOC: attendee = ผู้เข้าร่วม; transit = การขนส่งสาธารณะ
+
+GROUP 80-82 | Telephone message
+Q 80
+A: Film critic
+B: Radio producer
+C: Event coordinator
+D: Book editor
+EV: calling about your application for the producer position at our station
+WHY: ผู้พูดจาก Wilkit Public Radio โทรเรื่องใบสมัครตำแหน่ง producer ที่สถานี = โปรดิวเซอร์รายการวิทยุ
+XA: ไม่ใช่นักวิจารณ์ภาพยนตร์
+XC: ไม่ใช่ผู้ประสานงานอีเวนต์
+XD: ไม่ใช่บรรณาธิการหนังสือ
+VOC: application = ใบสมัคร; position = ตำแหน่ง
+
+Q 81
+A: A writing style
+B: A training process
+C: A company's goals
+D: A podcast's creation
+EV: I'd be very interested in learning more about your contributions to the making of that show.
+WHY: เธออยากรู้เพิ่มเติมว่าเขามีส่วนในการทำพอดแคสต์ Culture Week อย่างไร = การสร้างพอดแคสต์
+XA: ไม่ได้พูดถึงสไตล์การเขียน
+XB: ไม่ได้พูดถึงการฝึกอบรม
+XC: ไม่ได้พูดถึงเป้าหมายบริษัท
+VOC: contribution = การมีส่วนร่วม; podcast = รายการเสียงออนไลน์
+
+Q 82
+A: Forward some documents
+B: Leave for a business trip
+C: Confirm a pay rate
+D: Update a job advertisement
+EV: I'm going to send your application materials on to them now.
+WHY: จะส่งต่อเอกสารใบสมัครไปยังฝ่ายบุคคลตอนนี้ (send on = forward)
+XB: ไม่ได้เดินทาง
+XC: ไม่ได้ยืนยันอัตราค่าจ้าง
+XD: ไม่ได้แก้ประกาศรับสมัคร
+VOC: forward = ส่งต่อ; human resources = ฝ่ายบุคคล
+
+GROUP 83-85 | Telephone message
+Q 83
+A: A hotel manager
+B: A café owner
+C: A city official
+D: A gallery curator
+EV: I'm trying to reach the manager of Penver Inn and Suites.
+WHY: ผู้พูดต้องการติดต่อผู้จัดการของ Penver Inn and Suites (inn = โรงแรมขนาดเล็ก) → ผู้จัดการโรงแรม
+XB: ไม่ใช่ร้านกาแฟ
+XC: ไม่ใช่เจ้าหน้าที่เมือง
+XD: ล็อบบี้มีงานศิลปะ แต่ผู้รับคือผู้จัดการโรงแรม ไม่ใช่ภัณฑารักษ์แกลเลอรี (กับดัก)
+VOC: inn = โรงแรมเล็ก; curator = ภัณฑารักษ์
+
+Q 84
+S: What does the speaker mean when he says, "Do you show works by local artists?"
+A: He wants to buy art that was made nearby.
+B: He hopes to learn about regional trends.
+C: He thinks a museum exhibit is incomplete.
+D: He wants the listener to display his work.
+EV: I'm an artist ... and I live nearby in Sundale. So, I thought I'd ask, do you show works by local artists? If so, I can email you some high-quality images of my work.
+WHY: เขาเป็นศิลปินที่อาศัยใกล้ ๆ แล้วถามว่าโรงแรมแสดงผลงานศิลปินท้องถิ่นไหม ตามด้วยเสนอส่งภาพผลงาน = อยากให้โรงแรมนำผลงานของเขาไปจัดแสดง
+XA: เขาเป็นคนขาย/แสดงผลงาน ไม่ใช่ผู้ซื้อ
+XB: ไม่ได้สนใจเทรนด์ในภูมิภาค
+XC: ไม่ใช่พิพิธภัณฑ์ และไม่ได้วิจารณ์ว่าไม่ครบ
+VOC: local = ท้องถิ่น; display = จัดแสดง
+
+Q 85
+A: Send some electronic files
+B: Answer the listener's questions
+C: Pay to use some images
+D: Give some driving directions
+EV: I can email you some high-quality images of my work.
+WHY: เสนอ “อีเมลภาพผลงานความละเอียดสูง” = ส่งไฟล์อิเล็กทรอนิกส์
+XB: ไม่ได้เสนอตอบคำถาม (ขอให้โทรกลับ)
+XC: เขาจะส่งภาพให้ ไม่ใช่จ่ายเงินเพื่อใช้ภาพ
+XD: ไม่ได้บอกทาง
+VOC: high-quality = คุณภาพสูง
+
+GROUP 86-88 | Introduction
+Q 86
+A: Meeting management
+B: Cost-reduction ideas
+C: Staff recruitment
+D: Data organization
+EV: I'll be teaching you how to lead meetings confidently and effectively.
+WHY: สัมมนาสอนวิธีนำการประชุมอย่างมั่นใจและมีประสิทธิภาพ = การบริหารการประชุม
+XB: ไม่ได้พูดเรื่องลดต้นทุน
+XC: ไม่ได้พูดเรื่องรับสมัครพนักงาน
+XD: ไม่ได้พูดเรื่องจัดระเบียบข้อมูล
+VOC: effectively = อย่างมีประสิทธิภาพ
+
+Q 87
+A: A trial version of some software
+B: A calendar of events
+C: Sample contracts
+D: Client testimonials
+EV: as you can see on my website, many of them say it has helped them succeed
+WHY: บนเว็บไซต์มีธุรกิจหลายแห่งบอกว่าสัมมนาช่วยให้ประสบความสำเร็จ = คำรับรอง/รีวิวจากลูกค้า (testimonials)
+XA: ไม่มีซอฟต์แวร์ทดลอง
+XB: ไม่มีปฏิทินกิจกรรม
+XC: ไม่มีสัญญาตัวอย่าง
+VOC: testimonial = คำรับรองจากลูกค้า
+
+Q 88
+A: Talk with a partner
+B: Watch a short film
+C: Listen to some rules
+D: Get some refreshments
+EV: I'd like to start by telling you a few rules for the day.
+WHY: ผู้พูดจะเริ่มด้วยการบอกกฎของวันนี้ → ผู้ฟังจะฟังกฎ
+XA: ไม่ได้ให้จับคู่คุย
+XB: ไม่มีภาพยนตร์
+XD: ไม่มีของว่าง
+VOC: guideline = แนวทาง
+
+GROUP 89-91 | Excerpt from a meeting
+Q 89
+A: A facility tour
+B: A security upgrade
+C: An employee orientation
+D: A cleaning requirement
+EV: The keypads on the doors will be replaced with key card readers.
+WHY: หัวข้อหลักคือการอัปเกรดระบบล็อกประตูห้องแล็บ จากแป้นรหัสเป็นเครื่องอ่านบัตร = อัปเกรดระบบความปลอดภัย
+XA: พูดถึง facility แต่ไม่มีการพาชม
+XC: ไม่ใช่การปฐมนิเทศพนักงานใหม่
+XD: ไม่เกี่ยวกับการทำความสะอาด
+VOC: keypad = แป้นกดรหัส; key card reader = เครื่องอ่านบัตร
+
+Q 90
+A: An identification badge
+B: A safety helmet
+C: A floor plan
+D: A computer program
+EV: everyone will be issued a scannable badge with their name and picture on it
+WHY: ทุกคนจะได้รับบัตรสแกนได้ที่มีชื่อและรูป = บัตรประจำตัว (identification badge)
+XB: ไม่มีหมวกนิรภัย
+XC: ไม่มีแผนผัง
+XD: ไม่มีโปรแกรมคอมพิวเตอร์ แม้ต้องไปลงทะเบียนกับฝ่าย IT
+VOC: issue = ออก (บัตร/เอกสาร) ให้
+
+Q 91
+S: Why does the speaker say, "the process only takes a few minutes"?
+A: To express concern
+B: To correct a scheduling mistake
+C: To reassure the listeners
+D: To ask for assistance
+EV: everyone needs to visit information technology before then to register for a badge. I've already done it and the process only takes a few minutes.
+WHY: ผู้พูดสั่งให้ทุกคนไปลงทะเบียนก่อนสุดสัปดาห์ แล้วบอกว่าตัวเองทำแล้วใช้เวลาแค่ไม่กี่นาที = ทำให้ผู้ฟังสบายใจว่าไม่ยุ่งยาก (reassure)
+XA: ไม่ได้แสดงความกังวล ตรงข้ามคือทำให้หายกังวล
+XB: ไม่มีการแก้ตารางเวลา
+XD: ไม่ได้ขอความช่วยเหลือ
+VOC: reassure = ทำให้มั่นใจ/สบายใจ; register = ลงทะเบียน
+
+GROUP 92-94 | Excerpt from a workshop
+Q 92
+A: At a commercial laundry facility
+B: At an auto repair shop
+C: At a warehouse
+D: At a moving company
+EV: those of you whose duties include moving inventory by hand when it's too small for the forklifts
+WHY: พูดถึงการย้ายสินค้าคงคลัง (inventory) และรถยก (forklifts) → คลังสินค้า
+XA: ไม่ใช่โรงซักรีด
+XB: ไม่ใช่อู่ซ่อมรถ
+XD: มีการยกกล่อง แต่ inventory + forklift บ่งชี้คลังสินค้ามากกว่าบริษัทขนย้าย
+VOC: inventory = สินค้าคงคลัง; forklift = รถยก
+
+Q 93
+A: Storing chemicals
+B: Lifting loads
+C: Packing boxes
+D: Folding fabric items
+EV: When you're lifting loads off of the ground, you must use the technique my colleague is demonstrating.
+WHY: ต้องใช้เทคนิคนี้เมื่อยกของขึ้นจากพื้น = lifting loads
+XA: ไม่มีสารเคมี
+XC: พูดถึงกล่องเปล่า แต่ไม่ได้สอนแพ็กกล่อง
+XD: ไม่มีการพับผ้า
+VOC: load = ของที่บรรทุก; demonstrate = สาธิต
+
+Q 94
+A: Less wasting of supplies
+B: Fewer complaints from customers
+C: Increased productivity
+D: Lower risk of injury
+EV: This technique has been proven to lower its users' risk of suffering an injury.
+WHY: เทคนิคนี้ได้รับการพิสูจน์ว่าช่วยลดความเสี่ยงการบาดเจ็บ
+XA: ไม่ได้พูดเรื่องลดการสิ้นเปลือง
+XB: ไม่ได้พูดถึงลูกค้า
+XC: ไม่ได้พูดเรื่องผลผลิต
+VOC: injury = การบาดเจ็บ
+
+GROUP 95-97 | Broadcast and map
+IMG t1-g95.jpg
+Q 95
+A: At Stop A
+B: At Stop B
+C: At Stop C
+D: At Stop D
+EV: I'm here at the Malley Station bus stop for those traveling east on Roper Street
+WHY: ผู้พูดอยู่ที่ป้ายสำหรับคนเดินทาง “ไปทางตะวันออก” บน Roper Street (ถนนแนวตะวันออก-ตะวันตก) ในแผนที่ป้ายที่ลูกศรชี้ไปทางตะวันออก (EAST) คือ Stop C
+XA: Stop A ลูกศรชี้ไปทางตะวันตก
+XB: Stop B อยู่บน Peace Avenue ลูกศรชี้ทิศเหนือ
+XD: Stop D ลูกศรชี้ทิศใต้
+VOC: bus shelter = ศาลาที่พักรอรถเมล์
+
+Q 96
+A: To give people a place to sit while waiting
+B: To keep people comfortable despite bad weather
+C: To protect people from air pollution
+D: To prevent traffic accidents
+EV: the city's primary reason for constructing these shelters is the powerful air purification system in its roof. This filters out car exhaust and dust
+WHY: เหตุผลหลัก (primary reason) คือระบบฟอกอากาศที่กรองไอเสียรถและฝุ่น = ปกป้องผู้คนจากมลพิษทางอากาศ
+XA: มีที่นั่งจริง แต่ผู้พูดใช้ However บอกว่าไม่ใช่เหตุผลหลัก (กับดัก: ข้อมูลจริงแต่ไม่ตอบ main reason)
+XB: ปิดทุกด้านแต่ไม่ได้พูดถึงสภาพอากาศเลวร้าย
+XD: ไม่ได้พูดถึงอุบัติเหตุ
+VOC: purification = การทำให้บริสุทธิ์; exhaust = ไอเสีย
+
+Q 97
+A: A virtual tour
+B: Some statistics
+C: A feedback form
+D: A project schedule
+EV: Visit the department's website to see the planned construction dates for each site.
+WHY: บนเว็บไซต์มีวันที่วางแผนก่อสร้างแต่ละจุด = ตารางเวลาของโครงการ
+XA: ไม่มีทัวร์เสมือน
+XB: ตัวเลข 100 ป้าย/2 ปี เป็นแผน ไม่ใช่สถิติที่อยู่บนเว็บ
+XC: ไม่มีแบบฟอร์มความคิดเห็น
+VOC: construction = การก่อสร้าง
+
+GROUP 98-100 | Announcement and sign
+IMG t1-g98.jpg
+Q 98
+A: At a coffee shop
+B: At a fruit orchard
+C: At a grocery store
+D: At a cooking school
+EV: Our supermarket is celebrating spring with daily specials on desserts
+WHY: “Our supermarket” → ร้านขายของชำ/ซูเปอร์มาร์เก็ต (grocery store)
+XA: มีของหวานแต่ไม่ใช่ร้านกาแฟ
+XB: พูดถึงผลไม้ตามฤดูกาล แต่ไม่ใช่สวนผลไม้ (กับดัก)
+XD: มี bakers แต่ไม่ใช่โรงเรียนสอนทำอาหาร
+VOC: seasonal = ตามฤดูกาล; bakery section = แผนกเบเกอรี่
+
+Q 99
+S: Look at the graphic. What is today's special?
+A: Cheesecake
+B: Pie
+C: Pudding
+D: Tarts
+EV: Yesterday's cherry pie sold out well before closing time. And today, our bakers have prepared a cool treat
+WHY: เมื่อวานคือ Cherry Pie (วันศุกร์) ดังนั้นวันนี้คือวันเสาร์ → Mango Pudding (และ “cool treat” ของหวานเย็น ๆ สอดคล้องกับพุดดิ้ง)
+XA: Cheesecake คือวันพฤหัสบดี (สองวันก่อน)
+XB: Pie คือของเมื่อวาน — กับดักเพราะได้ยินคำว่า cherry pie ชัดที่สุด
+XD: Tarts คือวันอาทิตย์ (พรุ่งนี้)
+VOC: sell out = ขายหมด; treat = ของกินพิเศษ
+
+Q 100
+A: A coupon
+B: Eating utensils
+C: Gift wrapping
+D: Storage instructions
+EV: our staff will be happy to provide you with forks or spoons so that you can enjoy your dessert anywhere
+WHY: ถ้าซื้อ พนักงานจะให้ส้อมหรือช้อน = อุปกรณ์การกิน (eating utensils)
+XA: ไม่มีคูปอง (samples ให้ชิมฟรีแต่ไม่ใช่คูปอง)
+XC: ไม่มีการห่อของขวัญ
+XD: ไม่มีคำแนะนำการเก็บรักษา
+VOC: utensil = อุปกรณ์ (เครื่องใช้ในครัว/การกิน); sample = ตัวอย่างให้ชิม

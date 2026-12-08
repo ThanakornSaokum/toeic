@@ -1,0 +1,549 @@
+# Test 1 — Part 7 (single passages) ข้อ 147–175
+
+GROUP 147-148 | Brochure
+@passage
+## Brochure
+### Deftlee
+*More than a decade of helping start-ups take flight*
+
+**What we offer:**
+• Convenient outsourcing of human resources tasks
+• Project-based consulting on personnel issues
+• Full-service HR technology platform for long-term clients
+
+Areas of expertise include recruiting, training, payroll, and much more.
+Visit www.deftlee.com to schedule a consultation.
+
+**Client testimonials:**
+"I highly recommend Deftlee. Their HR platform alone is worth the prices they charge. Our managers love how it has simplified tasks like tracking time off and performance evaluations." —Ryan Maas, Aurora Logistics
+
+"My business has grown from four employees to more than 50, and Deftlee has been there every step of the way. I'm always impressed by their ability to adapt to our changing needs." —Kasumi Tanaka, TBR Solutions
+@end
+Q 147
+S: What is most likely true about Deftlee?
+A: It offers to handle employee compensation for its clients.
+B: It advises businesses on environmental issues.
+C: It has grown rapidly in a short time.
+D: It develops project management software.
+EV: Areas of expertise include recruiting, training, payroll, and much more.
+WHY: Deftlee รับทำงาน HR แทน (outsourcing) และมีความเชี่ยวชาญด้าน payroll (การจ่ายเงินเดือน) → รับจัดการค่าตอบแทนพนักงานให้ลูกค้าได้ (compensation = ค่าตอบแทน เป็นการถอดความของ payroll)
+XB: ให้คำปรึกษาเรื่องบุคลากร (personnel) ไม่ใช่สิ่งแวดล้อม
+XC: ทำมา “กว่าทศวรรษ” ไม่ได้เติบโตเร็วในเวลาสั้น — ที่โตจาก 4 เป็น 50 คนคือธุรกิจของลูกค้า (Ms. Tanaka)
+XD: มีแพลตฟอร์ม HR ไม่ใช่ซอฟต์แวร์บริหารโครงการ (project-based consulting คือคำปรึกษาเป็นโครงการ)
+VOC: outsourcing = การจ้างภายนอก; payroll = ระบบเงินเดือน; personnel = บุคลากร
+
+Q 148
+S: What does Ms. Tanaka appreciate about Deftlee?
+A: Its pricing
+B: Its flexibility
+C: Its technology
+D: Its confidentiality
+EV: I'm always impressed by their ability to adapt to our changing needs.
+WHY: Ms. Tanaka ประทับใจ “ความสามารถในการปรับตัวตามความต้องการที่เปลี่ยนไป” = ความยืดหยุ่น (flexibility)
+XA: ราคาถูกพูดถึงโดย Ryan Maas ไม่ใช่ Tanaka
+XC: แพลตฟอร์ม HR (เทคโนโลยี) เป็นสิ่งที่ Ryan Maas ชม
+XD: ไม่มีการพูดถึงการรักษาความลับ
+VOC: adapt = ปรับตัว; testimonial = คำรับรอง
+
+GROUP 149-150 | Notice
+@passage
+## Notice
+### CONOVER'S
+Dear Customers:
+
+Since our opening nearly 30 years ago, Conover's has been proud to equip Mandeville residents for a wide range of indoor and outdoor sports. However, we have recently made the difficult decision to remove fishing gear, supplies, and equipment from our inventory due to poor sales. The floor space this stock used to occupy will instead be used to display additional workout apparel. This step will help Conover's remain profitable so that we can continue supporting Mandeville's athletes for many years to come. Still, we apologize for the inconvenience this will cause for the fishing enthusiasts among our customers.
+
+—Conover's Management
+@end
+Q 149
+S: What does Conover's sell?
+A: Groceries
+B: Electronics
+C: Art supplies
+D: Sporting goods
+EV: Conover's has been proud to equip Mandeville residents for a wide range of indoor and outdoor sports.
+WHY: ร้านจัดหาอุปกรณ์สำหรับกีฬาทั้งในร่มและกลางแจ้ง มีอุปกรณ์ตกปลาและชุดออกกำลังกาย → สินค้ากีฬา
+XA: ไม่ขายของชำ
+XB: ไม่ขายเครื่องใช้ไฟฟ้า
+XC: ไม่ขายอุปกรณ์ศิลปะ (supplies ในเนื้อหาคือ fishing supplies)
+VOC: equip = จัดหาอุปกรณ์ให้; apparel = เสื้อผ้า
+
+Q 150
+S: What is the notice about?
+A: A change in inventory
+B: An anniversary celebration
+C: A temporary store closure
+D: A fund-raising event
+EV: we have recently made the difficult decision to remove fishing gear, supplies, and equipment from our inventory
+WHY: ประกาศแจ้งว่าจะเลิกขายอุปกรณ์ตกปลาและใช้พื้นที่วางชุดออกกำลังกายเพิ่ม = การเปลี่ยนแปลงสินค้าในร้าน
+XB: พูดถึงการเปิดร้านเกือบ 30 ปี แต่ไม่ใช่งานฉลองครบรอบ (กับดัก)
+XC: ร้านไม่ได้ปิด
+XD: ไม่มีกิจกรรมระดมทุน
+VOC: inventory = สินค้าในคลัง/ที่มีขาย; profitable = มีกำไร
+
+GROUP 151-152 | E-mail
+@passage
+## E-mail
+**From:** customerservice@irishair.com
+**To:** Kevin Reilly
+**Subject:** Emerald Club
+**Date:** 4 October
+
+Dear Mr. Reilly,
+
+We received your request to let your sister use your excess frequent-flyer miles. This is only possible after connecting your Emerald Club accounts, which must be done through our Web site. Please follow these steps.
+
+1. Log in to your Emerald Club member page. Select "Add a Family Member" from the sidebar.
+2. Enter the requested information about your relative.
+3. After reviewing the guidelines on documents that we will accept as proof of your relationship, upload eligible documents.
+4. Click "Submit" at the bottom of the page. Within five business days, you will receive an e-mail confirming the connection or requesting additional documentation.
+
+Please let us know if you encounter difficulties with this process.
+
+Orla Collins
+Irish Air Customer Service
+@end
+Q 151
+S: What is suggested about Mr. Reilly?
+A: He reported a security issue with his account.
+B: He is a travel agent.
+C: He often flies with Irish Air.
+D: A member of his family works for Irish Air.
+EV: We received your request to let your sister use your excess frequent-flyer miles.
+WHY: เขามีไมล์สะสม “ส่วนเกิน” (excess frequent-flyer miles) มากจนแบ่งให้น้องสาว → บ่งบอกว่าเขาบินกับ Irish Air บ่อย (ข้อ suggested = อนุมานจากข้อมูล)
+XA: ไม่ได้รายงานปัญหาความปลอดภัย แต่ขอโอนไมล์
+XB: ไม่มีข้อมูลว่าเป็นตัวแทนท่องเที่ยว
+XD: น้องสาวจะใช้ไมล์ ไม่ได้บอกว่าทำงานที่สายการบิน
+VOC: frequent flyer = ผู้โดยสารที่บินบ่อย; excess = ส่วนเกิน
+
+Q 152
+S: What is Mr. Reilly instructed to do?
+A: Change his log-in credentials
+B: Provide some documents by mail
+C: Check his member page for updates
+D: Verify a relationship online
+EV: After reviewing the guidelines on documents that we will accept as proof of your relationship, upload eligible documents.
+WHY: เขาต้องอัปโหลดเอกสารพิสูจน์ความสัมพันธ์ผ่านเว็บไซต์ = ยืนยันความสัมพันธ์ทางออนไลน์
+XA: ให้ log in ไม่ใช่เปลี่ยนรหัส
+XB: ส่งเอกสารโดย “อัปโหลด” ไม่ใช่ทางไปรษณีย์
+XC: ผลจะแจ้งทาง e-mail ไม่ใช่ให้เช็กหน้าสมาชิก
+VOC: proof = หลักฐาน; eligible = ที่มีคุณสมบัติ/ใช้ได้; credentials = ข้อมูลเข้าสู่ระบบ
+
+GROUP 153-154 | Text-message chain
+@passage
+## Text-message chain
+**Tyrone Belton, 7:14 P.M.**
+Hi, Nadia. I just noticed we have a problem with some promotional materials I packed for the trade show. They have our Stahl Street address on them.
+
+**Nadia Guseva, 7:15 P.M.**
+Which ones?
+
+**Tyrone Belton, 7:16 P.M.**
+The brochures for our Nimble line of power tools. I guess we never had them reprinted with our new address after the move.
+
+**Nadia Guseva, 7:17 P.M.**
+Well, there are print shops near the convention center, right? You could go to one tonight or early tomorrow morning, and ask them to print correction stickers for you to put on the brochures.
+
+**Tyrone Belton, 7:18 P.M.**
+That should work! Thanks for your help.
+@end
+Q 153
+S: What problem does Mr. Belton have?
+A: He misplaced some posters.
+B: He was mistaken about a venue's address.
+C: He is unable to use a power tool.
+D: He has outdated brochures.
+EV: I guess we never had them reprinted with our new address after the move.
+WHY: โบรชัวร์ยังมีที่อยู่เก่า (Stahl Street) เพราะไม่ได้พิมพ์ใหม่หลังย้าย = โบรชัวร์ล้าสมัย (outdated)
+XA: ไม่ได้ทำโปสเตอร์หาย
+XB: ที่อยู่ที่ผิดคือที่อยู่บริษัทบนโบรชัวร์ ไม่ใช่ที่อยู่สถานที่จัดงาน
+XC: power tools เป็นสินค้าในโบรชัวร์ ไม่ได้ใช้ไม่เป็น (กับดักคำ)
+VOC: promotional materials = สื่อส่งเสริมการขาย; reprint = พิมพ์ใหม่
+
+Q 154
+S: At 7:18 P.M., what does Mr. Belton mean when he writes, "That should work"?
+A: A device seems to have been repaired.
+B: The proposed plan is likely to succeed.
+C: He is surprised that a promotional effort is unpopular.
+D: An announcement could resolve a misunderstanding.
+EV: ask them to print correction stickers for you to put on the brochures. ... That should work! Thanks for your help.
+WHY: Nadia เสนอให้ไปร้านพิมพ์ทำสติกเกอร์แก้ที่อยู่ เขาตอบว่า “น่าจะได้ผล” = เห็นด้วยว่าแผนที่เสนอน่าจะสำเร็จ
+XA: work ไม่ได้หมายถึงเครื่องทำงานได้ (ไม่มีอุปกรณ์เสีย)
+XC: ไม่ได้แปลกใจ และไม่ได้พูดว่าแคมเปญไม่เป็นที่นิยม
+XD: ไม่มีการประกาศ
+VOC: correction sticker = สติกเกอร์แก้ไขข้อความ
+
+GROUP 155-157 | Job advertisement
+@passage
+## Job advertisement
+### Carder Bay Automotive Seeks Electric Auto Mechanic
+To keep up with changes in consumer preferences, Carder Bay Automotive will begin providing maintenance and repair services for electric automobiles. Therefore, we are seeking an auto mechanic with knowledge of this area. Candidates must possess at least two years of work experience in maintaining, diagnosing problems with, and repairing electric vehicles.
+
+Carder Bay Automotive requires all employees to be punctual, well-organized, and able to work well as part of a team. Mechanics must also be licensed to operate commercial vehicles. Candidates invited to interview for this position should expect to be asked a variety of questions intended to assess their technical skills. Those interested should visit www.carderbayauto.com/jobs/326 to fill out an electronic application.
+@end
+Q 155
+S: Why is the mechanic position being offered?
+A: Business hours have been extended.
+B: A new type of vehicle will be serviced.
+C: An additional location is opening.
+D: New regulations will go into effect.
+EV: Carder Bay Automotive will begin providing maintenance and repair services for electric automobiles. Therefore, we are seeking an auto mechanic
+WHY: อู่จะเริ่มให้บริการรถยนต์ไฟฟ้า (ประเภทรถใหม่สำหรับอู่) จึง (Therefore) รับช่างที่มีความรู้ด้านนี้
+XA: ไม่ได้ขยายเวลาทำการ
+XC: ไม่ได้เปิดสาขาใหม่
+XD: เหตุผลคือความต้องการของผู้บริโภค ไม่ใช่กฎระเบียบใหม่
+VOC: consumer preference = ความชอบของผู้บริโภค; service (v.) = ให้บริการซ่อมบำรุง
+
+Q 156
+S: What is NOT a stated requirement of the position?
+A: Teamwork skills
+B: Repair experience
+C: A maintenance certification
+D: A driver's license
+EV: able to work well as part of a team ... at least two years of work experience in maintaining, diagnosing problems with, and repairing ... licensed to operate commercial vehicles
+WHY: ข้อ NOT ต้องหาสิ่งที่ “ไม่ได้ระบุ” — ประกาศต้องการประสบการณ์ซ่อมบำรุง 2 ปี แต่ไม่ได้ขอ “ใบรับรอง” ด้านการซ่อมบำรุง (certification) → C
+XA: ระบุไว้: able to work well as part of a team
+XB: ระบุไว้: two years of work experience in … repairing electric vehicles
+XD: ระบุไว้: licensed to operate commercial vehicles (ใบขับขี่รถเชิงพาณิชย์)
+VOC: certification = ใบรับรอง; punctual = ตรงต่อเวลา
+
+Q 157
+S: According to the job advertisement, what will candidates be asked to do during interviews?
+A: Discuss automotive technology
+B: Take an online proficiency test
+C: Assess the condition of an automobile
+D: Provide documents proving their qualifications
+EV: Candidates invited to interview for this position should expect to be asked a variety of questions intended to assess their technical skills.
+WHY: ในการสัมภาษณ์จะถูกถามคำถามประเมินทักษะทางเทคนิค = ต้องพูดคุยเรื่องเทคโนโลยียานยนต์
+XB: ใบสมัครเป็นแบบออนไลน์ แต่ไม่มีแบบทดสอบออนไลน์ (กับดักคำ electronic)
+XC: assess ในเนื้อหาคือประเมินทักษะ “ผู้สมัคร” ไม่ใช่ให้ผู้สมัครประเมินสภาพรถ (กับดักคำซ้ำ)
+XD: ไม่ได้ขอเอกสาร
+VOC: proficiency = ความชำนาญ; assess = ประเมิน
+
+GROUP 158-160 | Article
+@passage
+## Article
+### Housing Prices on the Rise
+*By Yong-Joon Wang*
+
+DROSSER (May 6)—Housing prices in Drosser continue to increase, according to data from Turtle.com, the online real estate marketplace. The average home price for the area jumped 5.2% from last year to $392,500.
+
+"Higher home values mean more revenue from property taxes," commented Ada Ferrell, chair of the Drosser Housing Authority Board. "The city will be able to generate extra funding for its social services."
+
+However, Ms. Ferrell pointed out that the trend also poses problems for individual households. "Some homeowners will struggle to pay their higher property tax bill," she said. "Moreover, we know that rent prices have risen correspondingly in the past year, increasing the burden on rental tenants. Rent is becoming an increasingly large share of their living costs."
+
+Residents experiencing financial difficulties due to housing can find a variety of resources on the Drosser Housing Authority Board's Web site, www.drossercity.org/dhab.
+@end
+Q 158
+S: Who most likely is Ms. Ferrell?
+A: A tax accountant
+B: The manager of a rental property
+C: A real estate agent
+D: A housing official
+EV: Ada Ferrell, chair of the Drosser Housing Authority Board
+WHY: เธอเป็นประธานคณะกรรมการการเคหะของเมือง = เจ้าหน้าที่ด้านที่อยู่อาศัย (official)
+XA: พูดถึงภาษีทรัพย์สิน แต่ไม่ใช่นักบัญชีภาษี
+XB: พูดถึงผู้เช่า แต่ไม่ใช่ผู้จัดการอาคารให้เช่า
+XC: Turtle.com เป็นตลาดอสังหาฯ ไม่ใช่เธอ
+VOC: authority = หน่วยงานที่มีอำนาจ; chair = ประธาน
+
+Q 159
+S: The word "poses" in paragraph 3, line 2, is closest in meaning to
+A: pretends
+B: models
+C: presents
+D: states
+EV: the trend also poses problems for individual households
+WHY: pose a problem = ก่อให้เกิด/สร้างปัญหา ความหมายใกล้ที่สุดคือ presents (present a problem)
+XA: pretend = แสร้งทำ (pose as ใครบางคน = ปลอมตัว) ไม่ใช่ความหมายนี้
+XB: model = เป็นแบบ (pose for a photo) ไม่ใช่ความหมายนี้
+XD: state = กล่าว แถลง ใช้กับคน ไม่ใช่แนวโน้ม
+GT: Synonym question — ดูความหมายตามบริบท
+GR: คำที่มีหลายความหมายต้องแทนคำตอบลงในประโยคเดิมแล้วอ่านดูว่าเข้ากันไหม: the trend also presents problems ✓
+pose มีหลายความหมาย: โพสท่า / แสร้งเป็น / ก่อให้เกิด (ปัญหา ความเสี่ยง คำถาม)
+GE: The heavy rain poses a risk to the harvest.
+GE: The new rules present challenges for small businesses.
+VOC: household = ครัวเรือน
+
+Q 160
+S: What does Ms. Ferrell mention about the rise in housing prices?
+A: It has a downside for some homeowners.
+B: A city organization is seeking ways to reverse it.
+C: It has caused more people to choose to rent housing.
+D: It is the result of the city's popular tax policies.
+EV: Some homeowners will struggle to pay their higher property tax bill
+WHY: เธอบอกว่าแม้เมืองจะได้ภาษีเพิ่ม แต่เจ้าของบ้านบางรายจะลำบากจ่ายภาษีที่สูงขึ้น = มีข้อเสีย (downside) สำหรับเจ้าของบ้านบางคน
+XB: ไม่มีการบอกว่าจะพยายามทำให้ราคากลับลดลง
+XC: ค่าเช่าสูงขึ้นด้วย แต่ไม่ได้บอกว่าคนหันมาเช่ามากขึ้น
+XD: ไม่ได้บอกว่าเป็นผลจากนโยบายภาษี
+VOC: downside = ข้อเสีย; burden = ภาระ
+
+GROUP 161-163 | E-mail
+@passage
+## E-mail
+**To:** Bridget Deng
+**From:** Candice Holt
+**Subject:** Information
+**Date:** August 27
+**Attachment:** Holt_Aug27
+
+Dear Bridget,
+
+As you requested, this is your reminder that I'm starting my two-week medical leave on Monday. — [[1]] —. Attached you'll find the list of marketing campaigns that I'm currently working on, with details about the status of each. I've also notified the other employees involved in each campaign about my absence. — [[2]] —. In most cases, it will not be difficult for one of them to take over my duties for those two weeks.
+
+The only task left is to meet with Jonathan to hand over the digital promotion plans for the launch of Yancey Cosmetic's new nail polish line. I haven't been able to do that yet because I needed to make some last-minute changes that the client requested. — [[3]] —. I'll make sure Jonathan is ready to update Yancey's social media accounts at the appropriate times with the posts I've created.
+
+Finally, while I'll be unavailable during the first week of my leave, please feel free to contact me if necessary during the second. — [[4]] —.
+
+Sincerely,
+Candice Holt
+@end
+Q 161
+S: For what type of business does Ms. Holt most likely work?
+A: An online news platform
+B: An advertising agency
+C: A cosmetics company
+D: A medical clinic
+EV: the list of marketing campaigns that I'm currently working on ... last-minute changes that the client requested
+WHY: เธอดูแลแคมเปญการตลาดหลายแคมเปญ และ Yancey Cosmetic เป็น “ลูกค้า” (the client) → ทำงานที่เอเจนซีโฆษณา
+XA: ไม่ใช่สื่อข่าวออนไลน์
+XC: Yancey Cosmetic คือลูกค้า ไม่ใช่บริษัทของเธอ (กับดัก)
+XD: medical leave คือการลาป่วย ไม่ได้ทำงานที่คลินิก
+VOC: campaign = แคมเปญ; hand over = ส่งมอบ
+
+Q 162
+S: What will Ms. Holt prepare Jonathan to do?
+A: Post on social media
+B: Attend a launch event
+C: Maintain a database
+D: Meet with a client
+EV: I'll make sure Jonathan is ready to update Yancey's social media accounts at the appropriate times with the posts I've created.
+WHY: เธอจะเตรียมให้ Jonathan พร้อมอัปเดตโซเชียลมีเดียของ Yancey ด้วยโพสต์ที่เธอสร้างไว้ = โพสต์บนโซเชียลมีเดีย
+XB: launch คือการเปิดตัวสินค้า แต่ Jonathan ไม่ได้ไปร่วมงาน
+XC: ไม่มีฐานข้อมูล
+XD: Holt จะพบ Jonathan เอง ไม่ใช่ให้ Jonathan พบลูกค้า
+VOC: appropriate = เหมาะสม
+
+Q 163
+S: In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? "Now that they're finished, we've scheduled a meeting for this afternoon."
+A: [1]
+B: [2]
+C: [3]
+D: [4]
+EV: I haven't been able to do that yet because I needed to make some last-minute changes that the client requested. — [3] —
+WHY: they're finished ต้องอ้างถึงสิ่งที่ “เพิ่งทำเสร็จ” = การแก้ไขนาทีสุดท้าย (last-minute changes) และ a meeting = การประชุมกับ Jonathan เพื่อส่งมอบแผน → วางที่ [3] พอดี
+XA: [1] ก่อนหน้าไม่มีพหูพจน์ที่ “เสร็จแล้ว” (มีเพียงเรื่องการลา)
+XB: [2] they อาจเข้าใจผิดว่าเป็นพนักงาน ซึ่ง “finished” ไม่ได้ความ
+XD: [4] พูดเรื่องติดต่อระหว่างลาพัก ไม่เกี่ยวกับการนัดประชุมบ่ายนี้
+GT: Sentence insertion — การหาคำอ้างอิง (they / it / this)
+GR: ประโยคที่ต้องแทรกมักมีสรรพนามหรือคำบ่งชี้ (they, this, such, these) ให้หาคำนามที่สรรพนามนั้นอ้างถึงในประโยคก่อนหน้า
+they're finished ↔ the changes, a meeting ↔ meet with Jonathan
+GE: I had to revise the slides. Now that they're done, I'll send them to you.
+GE: The repairs took a week. Now that they're complete, the gym is open again.
+VOC: last-minute = นาทีสุดท้าย
+
+GROUP 164-167 | Notice
+@passage
+## Notice
+### "The Sounds of Brilliance"
+**Wednesday, May 28 · 4:30 P.M.–9:00 P.M.**
+
+The Rendon University Department of Music invites all members of the campus and local community to attend its yearly recital celebrating excellence among our students. Join us in Steen Music Center's Cho Recital Hall for an afternoon and evening of superb vocal, piano, cello, saxophone, and violin music.
+
+All performers on the program are winners of the department's performance awards. Among the honorees this year is Felicia Logan, who recently reached the semifinal round of the popular singing competition TV show *Top Vocalist*. A full recital program, with details about the performers and pieces, is available at www.rendon.edu/music/soe.
+
+The program will run from 4:30 P.M. to 6:00 P.M. and 7:30 P.M. to 9:00 P.M. There is no fee for admission, and seating is first-come, first-served. Please note that seats cannot be saved during the intermission.
+
+Steen Music Center is located at 640 Millard Avenue. Street parking on campus is free after 4:00 P.M., and paid parking is available in the Camacho Lot directly west of the music center.
+@end
+Q 164
+S: Why was the notice written?
+A: To advertise an annual concert
+B: To attract students for a music class
+C: To announce an upcoming competition
+D: To celebrate the release of an album
+EV: invites all members of the campus and local community to attend its yearly recital
+WHY: ประกาศเชิญชวนมาชมการแสดงดนตรีประจำปี (yearly recital = annual concert)
+XB: ไม่ได้รับสมัครนักเรียน
+XC: การแข่งขันที่พูดถึงคือรายการทีวีที่ผ่านมาแล้ว ไม่ใช่สิ่งที่จะจัด
+XD: ไม่มีอัลบั้ม
+VOC: recital = การแสดงเดี่ยว/คอนเสิร์ตของนักเรียนดนตรี; yearly = ประจำปี
+
+Q 165
+S: What is indicated about the musicians?
+A: They all play the same instrument.
+B: They are visiting from abroad.
+C: They are the recipients of awards.
+D: They will graduate from university this year.
+EV: All performers on the program are winners of the department's performance awards.
+WHY: นักแสดงทุกคนเป็นผู้ชนะรางวัลการแสดงของภาควิชา = ผู้ได้รับรางวัล (recipients of awards)
+XA: มีหลายเครื่องดนตรี: piano, cello, saxophone, violin
+XB: เป็นนักศึกษาของมหาวิทยาลัย ไม่ได้มาจากต่างประเทศ
+XD: ไม่ได้พูดถึงการจบการศึกษา
+VOC: recipient = ผู้ได้รับ; honoree = ผู้ได้รับเกียรติ
+
+Q 166
+S: Why most likely does the notice mention a television program?
+A: To explain the inspiration for an activity
+B: To specify that an event will be filmed
+C: To highlight the ability of a performer
+D: To indicate that a song is well-known
+EV: Felicia Logan, who recently reached the semifinal round of the popular singing competition TV show Top Vocalist
+WHY: พูดถึงรายการทีวีเพื่อชี้ว่า Felicia Logan เข้ารอบรองชนะเลิศรายการประกวดร้องเพลง = เน้นความสามารถของนักแสดง
+XA: งานนี้ไม่ได้ได้รับแรงบันดาลใจจากรายการทีวี
+XB: ไม่ได้บอกว่าจะถ่ายทำ
+XD: ไม่ได้พูดถึงเพลงใดเพลงหนึ่ง
+VOC: semifinal = รอบรองชนะเลิศ; highlight = เน้น
+
+Q 167
+S: What is NOT suggested about the event?
+A: It will be split into two parts.
+B: It will be broadcast over the Internet.
+C: It will take place on campus.
+D: It will be free to attend.
+EV: A full recital program ... is available at www.rendon.edu/music/soe.
+WHY: บนเว็บไซต์มีเพียง “สูจิบัตร/รายละเอียดโปรแกรม” ไม่ได้บอกว่าจะถ่ายทอดสดทางอินเทอร์เน็ต → B ไม่ได้ถูกบอกเป็นนัย
+XA: บอกไว้ — แบ่งเป็น 4:30–6:00 และ 7:30–9:00 มี intermission
+XC: บอกไว้ — Steen Music Center อยู่ใน campus (Street parking on campus)
+XD: บอกไว้ — There is no fee for admission
+VOC: intermission = ช่วงพักครึ่ง; first-come, first-served = มาก่อนได้ก่อน
+
+GROUP 168-171 | Online chat discussion
+@passage
+## Online chat discussion
+**Ellen Chambers [2:17 P.M.]** The president wants to meet on Wednesday to talk about how we can get higher-quality job candidates for openings in our labs. Do you two have any ideas?
+**Arjun Malhotra [2:19 P.M.]** The company could offer a referral bonus to employees. Some other biotechnology firms do that.
+**Juana Amado [2:20 P.M.]** I like that idea. We can take advantage of employees' networks.
+**Ellen Chambers [2:21 P.M.]** Won't that require a lot of effort from the employees? And how would we ensure that they don't refer poor candidates just to get the bonus?
+**Arjun Malhotra [2:22 P.M.]** All the employee would have to do is provide our department with the person's contact information.
+**Juana Amado [2:23 P.M.]** Yes, we would handle the rest, as usual. And maybe the company would only pay the full bonus if the referred person ends up both being hired and staying for a while.
+**Arjun Malhotra [2:24 P.M.]** Precisely. We could pay half upon hiring and the other half after six months of work.
+**Ellen Chambers [2:25 P.M.]** OK. Let's put this plan forward at the meeting.
+@end
+Q 168
+S: What is mainly being discussed?
+A: Expanding into a new industry
+B: Finding skilled workers
+C: Soliciting client referrals
+D: Increasing employee satisfaction
+EV: talk about how we can get higher-quality job candidates for openings in our labs
+WHY: หัวข้อคือหาผู้สมัครงานคุณภาพสูงสำหรับตำแหน่งในแล็บ = หาแรงงานที่มีทักษะ
+XA: ไม่ได้ขยายไปอุตสาหกรรมใหม่
+XC: referral ในที่นี้คือพนักงานแนะนำผู้สมัคร ไม่ใช่ลูกค้าแนะนำ (กับดัก)
+XD: โบนัสเป็นเครื่องมือหาคน ไม่ใช่เพิ่มความพึงพอใจพนักงาน
+VOC: referral bonus = โบนัสแนะนำคน; solicit = ขอ ชักชวน
+
+Q 169
+S: What is most likely true about the writers?
+A: They recently went to a networking event together.
+B: They work in different departments.
+C: They have been given a limited budget.
+D: They oversee a hiring process.
+EV: All the employee would have to do is provide our department with the person's contact information. ... we would handle the rest, as usual.
+WHY: “แผนกของเรา” รับข้อมูลผู้สมัคร และ “เราจัดการส่วนที่เหลือตามปกติ” → พวกเขาดูแลกระบวนการจ้างงาน (น่าจะเป็นฝ่ายบุคคล)
+XA: networks หมายถึงเครือข่ายคนรู้จักของพนักงาน ไม่ใช่งานสัมมนา
+XB: พูดว่า our department (แผนกเดียวกัน)
+XC: ไม่มีการพูดถึงงบประมาณจำกัด
+VOC: oversee = ดูแล; as usual = ตามปกติ
+
+Q 170
+S: At 2:24 P.M., what does Mr. Malhotra most likely mean when he writes, "Precisely"?
+A: Ms. Amado has made a helpful suggestion.
+B: They must follow a company policy carefully.
+C: Some measurements must be accurate.
+D: A project is proceeding on schedule.
+EV: maybe the company would only pay the full bonus if the referred person ends up both being hired and staying for a while. ... Precisely. We could pay half upon hiring and the other half after six months of work.
+WHY: “Precisely” = ใช่เลย/ถูกต้องที่สุด เป็นการเห็นด้วยกับข้อเสนอของ Ms. Amado แล้วขยายต่อ (จ่ายครึ่งหนึ่งตอนจ้าง อีกครึ่งหลัง 6 เดือน)
+XB: ไม่ได้พูดถึงนโยบายบริษัท
+XC: precisely แปลตรงตัวว่า “อย่างแม่นยำ” แต่ไม่ได้พูดถึงการวัด (กับดักความหมายตรงตัว)
+XD: ไม่มีโครงการตามกำหนด
+VOC: precisely = ใช่เลย ถูกต้อง
+
+Q 171
+S: What will the writers most likely do on Wednesday?
+A: Determine the recipient of a bonus
+B: Describe an idea to an executive
+C: Participate in some job interviews
+D: Show some equipment to laboratory staff
+EV: The president wants to meet on Wednesday ... Let's put this plan forward at the meeting.
+WHY: วันพุธจะประชุมกับประธานบริษัท (executive) และจะ “นำเสนอแผนนี้” = อธิบายไอเดียให้ผู้บริหารฟัง
+XA: ยังไม่มีใครได้โบนัส
+XC: ยังไม่มีการสัมภาษณ์งาน
+XD: ไม่มีการแสดงอุปกรณ์
+VOC: put forward = เสนอ; executive = ผู้บริหาร
+
+GROUP 172-175 | E-mail
+@passage
+## E-mail
+**From:** Rosemary Wolfe
+**To:** Orisa Muyiwa
+**Subject:** RRVK care system
+**Date:** 16 July
+**Attachment:** RRVKcs
+
+Dear Ms. Muyiwa,
+
+Thank you for writing to express your interest in the RRVK care system. As you requested, I have attached our brochure detailing the product's features, specifications, and pricing. — [[1]] —.
+
+You mention that your hospital's management wants you to streamline the facility's operations. — [[2]] —. The RRVK care system consists of kiosks loaded with specialized software designed to do just that. Your patients can use the system to check themselves in for appointments instead of waiting in line at the hospital's front desk. This allows your staff to focus on more complex tasks. — [[3]] —.
+
+If you are interested, I would be happy to give a demonstration of the system at our office. — [[4]] —. Simply let me know when you are available.
+
+Sincerely,
+Rosemary Wolfe
+@end
+Q 172
+S: What is one purpose of the e-mail?
+A: To report on an off-site demonstration
+B: To correct some out-of-date information
+C: To share some customer testimonials
+D: To respond to a product inquiry
+EV: Thank you for writing to express your interest in the RRVK care system. As you requested, I have attached our brochure
+WHY: Ms. Muyiwa เขียนมาสอบถาม/แสดงความสนใจในสินค้า และผู้เขียนตอบพร้อมแนบโบรชัวร์ = ตอบการสอบถามสินค้า
+XA: การสาธิตยังไม่เกิด เป็นเพียงข้อเสนอในอนาคต
+XB: ไม่มีข้อมูลที่ต้องแก้ไข
+XC: ไม่มีคำรับรองจากลูกค้า
+VOC: inquiry = การสอบถาม; specification = รายละเอียดคุณสมบัติ
+
+Q 173
+S: What is suggested about Ms. Muyiwa?
+A: She is employed in the healthcare field.
+B: She was asked to research self-service kiosks.
+C: She is usually stationed at a front desk.
+D: She uses customized scheduling software.
+EV: your hospital's management wants you to streamline the facility's operations
+WHY: “your hospital” แสดงว่าเธอทำงานที่โรงพยาบาล = ทำงานด้านสาธารณสุข
+XB: ฝ่ายบริหารให้เธอทำให้การทำงานคล่องตัวขึ้น ไม่ได้สั่งให้ค้นข้อมูลตู้คีออสก์โดยเฉพาะ
+XC: front desk เป็นจุดที่ผู้ป่วยต่อแถว ไม่ได้บอกว่าเธอประจำอยู่ตรงนั้น
+XD: ไม่มีข้อมูลว่าเธอใช้ซอฟต์แวร์จัดตาราง
+VOC: streamline = ทำให้มีประสิทธิภาพ คล่องตัว
+
+Q 174
+S: According to the e-mail, what can the RRVK care system do?
+A: Manage inventory
+B: Send appointment reminders
+C: Track visitors' arrivals
+D: Process payments
+EV: Your patients can use the system to check themselves in for appointments
+WHY: ผู้ป่วยใช้ระบบ “เช็กอิน” ตัวเองเมื่อมาถึงตามนัด = ระบบบันทึกการมาถึงของผู้มาติดต่อ
+XA: ไม่ได้พูดถึงสินค้าคงคลัง
+XB: พูดถึง appointments แต่ไม่ได้ส่งการแจ้งเตือนนัด (กับดักคำ)
+XD: ไม่ได้พูดถึงการชำระเงิน
+VOC: check in = ลงทะเบียนเมื่อมาถึง
+
+Q 175
+S: In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? "Reading over it should make it very clear how the RRVK can help your organization."
+A: [1]
+B: [2]
+C: [3]
+D: [4]
+EV: I have attached our brochure detailing the product's features, specifications, and pricing. — [1] —
+WHY: it ในประโยค = brochure ที่แนบมา (อ่านโบรชัวร์แล้วจะเข้าใจชัดว่า RRVK ช่วยองค์กรได้อย่างไร) จึงต้องวางต่อจากประโยคที่พูดถึงโบรชัวร์ คือ [1]
+XB: [2] ก่อนหน้าพูดเรื่องการบริหารต้องการให้คล่องตัว ไม่มีสิ่งที่ it อ้างถึงให้ “อ่าน”
+XC: [3] ก่อนหน้าพูดเรื่องพนักงานโฟกัสงานซับซ้อน it ไม่มีสิ่งให้อ่าน
+XD: [4] ก่อนหน้าคือ demonstration ซึ่ง “อ่าน” ไม่ได้
+GT: Sentence insertion — สรรพนาม it อ้างถึงคำนามเอกพจน์ที่ “อ่านได้”
+GR: หาคำนามในเนื้อหาที่เข้ากับกริยาในประโยคแทรก (reading over it → brochure/document/report)
+GE: I've attached the report. Reading it will give you a clear picture of our progress.
+GE: Please see the enclosed guide. Following it carefully will prevent errors.
+VOC: read over = อ่านทบทวน

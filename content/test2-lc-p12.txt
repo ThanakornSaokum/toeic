@@ -1,0 +1,224 @@
+# Test 2 — Listening Part 1 & 2
+
+Q 1
+EV: She's hammering a nail.
+WHY: ผู้หญิงสวมหมวกนิรภัยกำลังใช้ค้อนตอกบนหลังคา = hammering a nail (ตอกตะปู) ตรงกับการกระทำในภาพ
+XA: เธออยู่บนหลังคา ไม่ได้กำลังเดินเข้าอาคาร
+XB: ในมือคือค้อน ไม่ใช่กล่องเครื่องมือ
+XD: เธอสวมหมวกอยู่แล้ว putting on = กำลังสวม (การกระทำ) ต่างจาก wearing (สภาพ) — กับดักคลาสสิกของ Part 1
+VOC: hammer (v.) = ตอกด้วยค้อน; hard hat = หมวกนิรภัย
+
+Q 2
+EV: The man is pointing out a window.
+WHY: ผู้ชายยืนข้างหน้าต่างและชี้นิ้วออกไปข้างนอก = pointing out a window
+XB: มองเห็นเมืองและแม่น้ำ แต่เขาไม่ได้ยืนข้างสะพาน
+XC: ไม่ได้เช็ดพื้นผิวใด
+XD: ไม่ได้ดูนาฬิกาข้อมือ
+VOC: point = ชี้; wipe off = เช็ด
+
+Q 3
+EV: The man is staring at a computer.
+WHY: ผู้ชายถือแล็ปท็อปและจ้องมองหน้าจอ = staring at a computer
+XA: ไม่มีใครติดโน้ต
+XC: ผู้หญิงกำลังชี้ที่จอคอมพิวเตอร์ ไม่ได้เอื้อมหยิบเอกสาร
+XD: ผู้ชายใส่แว่นอยู่ แต่ไม่ได้กำลังขยับแว่น (adjust) — มือจับคางอยู่
+VOC: stare at = จ้องมอง; adjust = ปรับ ขยับ
+
+Q 4
+EV: The audience is seated facing a screen.
+WHY: ผู้ฟังนั่งหันหน้าไปทางจอ/ผู้บรรยาย = be seated facing a screen
+XA: ผู้บรรยายยืนชี้ ไม่ได้เขียนบนไวต์บอร์ด
+XB: ไม่มีใครยกมือ
+XC: ไม่มีใครพิงโพเดียม
+VOC: audience = ผู้ชม; podium = แท่นยืนพูด
+
+Q 5
+EV: Some people have gathered on a sidewalk.
+WHY: มีคนกลุ่มหนึ่งยืนรวมกันบนทางเท้าข้างรถบัส = have gathered on a sidewalk
+XB: รถบัสจอดที่ป้าย ไม่ได้หยุดที่ไฟแดง
+XC: being driven = กำลังถูกขับ (มีรถวิ่ง) — ภาพไม่มีรถวิ่งบนถนน
+XD: ไม่ใช่ประตูอาคารที่เปิด (ประตูรถบัสเปิด) กับดักคำว่า door
+VOC: sidewalk = ทางเท้า; gather = รวมตัว
+
+Q 6
+EV: Some produce is displayed for sale.
+WHY: ผักผลไม้ถูกจัดวางในลังเพื่อขาย — produce (n.) = ผลิตผลทางการเกษตร ผัก ผลไม้ เป็นคำศัพท์ที่ออกบ่อย
+XA: ไม่มีผู้คน จึงไม่ใช่ “แออัดด้วยลูกค้า”
+XB: ผักวางขายในลัง ไม่ได้ปลูกอยู่ในสวน
+XC: ลังมีผักเต็ม ไม่ได้ว่างเปล่า
+VOC: produce = ผักผลไม้; crate = ลังไม้
+
+Q 7
+EV: A few hours ago.
+WHY: When did you last restart… (รีสตาร์ตครั้งล่าสุดเมื่อไร) → ตอบเวลาในอดีต “A few hours ago.”
+XB: Because… ตอบคำถาม Why
+XC: last ในคำถามคือ “ครั้งล่าสุด” แต่ตัวเลือกใช้ last day (วันสุดท้าย) เป็นกับดักคำซ้ำ
+VOC: restart = เปิดเครื่องใหม่
+
+Q 8
+EV: Is there a problem with it?
+WHY: Who set up the display… (ใครจัดดิสเพลย์แจ็กเก็ตหนัง) → ย้อนถาม “มีปัญหาอะไรกับมันหรือ” เป็นคำตอบย้อนถามที่สมเหตุสมผล (ผู้ตอบสงสัยว่าทำไมถึงถาม)
+XA: I don't mind (ฉันไม่ว่าอะไร) ไม่ตอบ Who
+XB: ซ้ำคำ jacket หลอก
+VOC: display = การจัดแสดงสินค้า
+
+Q 9
+EV: The gray ones look hard to clean.
+WHY: Which curtains… (ผ้าม่านแบบไหนดีกว่า) → ให้ความเห็นว่า “สีเทาดูทำความสะอาดยาก” = ตัดตัวเลือกหนึ่งออก (บอกเป็นนัยว่าอีกแบบดีกว่า)
+XA: Yes ตอบคำถาม Which ไม่ได้
+XC: She ไม่มีผู้ถูกอ้างถึง และใช้ lobby → waiting หลอก
+VOC: curtain = ผ้าม่าน
+
+Q 10
+EV: No thanks. I've had enough.
+WHY: ข้อเสนอ “รับกาแฟอีกแก้วไหม” → ปฏิเสธอย่างสุภาพ “ไม่ล่ะ ขอบคุณ ดื่มพอแล้ว”
+XA: On the receipt ไม่เกี่ยว
+XC: Yes, it was. ผิดกาล (was) และไม่ตอบข้อเสนอ
+VOC: Would you like…? = ต้องการ…ไหม (ข้อเสนอ)
+
+Q 11
+EV: There's been a shipping delay.
+WHY: “ได้รับชุดยูนิฟอร์มใหม่หรือยัง” → “การจัดส่งล่าช้า” = ยังไม่ได้ (ตอบอ้อม)
+XA: Once every 2 years ตอบความถี่ (How often)
+XC: ตอบทิศทาง/ผู้รับ ไม่ได้ตอบว่าได้รับหรือยัง
+VOC: uniform = ชุดเครื่องแบบ
+
+Q 12
+EV: We've already started interviews.
+WHY: How will resumes be screened? (จะคัดกรองเรซูเม่อย่างไร) → “เราเริ่มสัมภาษณ์ไปแล้ว” = ขั้นคัดกรองผ่านไปแล้ว (ตอบอ้อม)
+XA: ประวัติการศึกษา ใช้ applicant → university หลอก
+XB: ย้อนถามสถานที่ไม่เกี่ยว
+VOC: screen = คัดกรอง; applicant = ผู้สมัคร
+
+Q 13
+EV: Within three business days.
+WHY: When should I expect… to arrive? → ตอบระยะเวลา “ภายใน 3 วันทำการ”
+XB: การตรวจคุณภาพไม่ใช่เวลา
+XC: Yes ตอบ When ไม่ได้ และ comfortable ใช้ sofa หลอก
+VOC: business day = วันทำการ
+
+Q 14
+EV: I just made plans with a friend.
+WHY: ชวนไปกินข้าววันศุกร์ (Why don't you…) → “ฉันเพิ่งนัดเพื่อนไว้” = ปฏิเสธทางอ้อม
+XA: โต๊ะริมหน้าต่างเกี่ยวกับร้านอาหารแต่ไม่ตอบคำชวน
+XC: ร้านอาหารอิตาเลียนไม่ตอบรับ/ปฏิเสธ
+VOC: make plans = นัดหมาย
+
+Q 15
+EV: It seems we'll make a good profit.
+WHY: ประโยคบอกเล่า “ตั๋วโชว์ตลกขายดีมาก” → แสดงความเห็นต่อ “ดูเหมือนเราจะได้กำไรดี” สอดคล้องกัน
+XA: ตำแหน่งที่นั่งไม่ใช่การแสดงความเห็นต่อยอดขาย
+XB: We prefer not to ไม่สัมพันธ์
+VOC: profit = กำไร
+
+Q 16
+EV: I'm visiting some places this week.
+WHY: “หาสถานที่จัดงานเลี้ยงมอบรางวัลได้หรือยัง” → “สัปดาห์นี้จะไปดูหลายที่” = ยังไม่ได้ กำลังหาอยู่
+XB: Congratulations… เชื่อมกับ awards แต่ไม่ตอบ
+XC: The friendly staff ไม่ตอบ
+VOC: venue = สถานที่จัดงาน; banquet = งานเลี้ยง
+
+Q 17
+EV: Yes, that's what he said.
+WHY: Tag question “Nicholas จะทำโอทีวันนี้ใช่ไหม” → “ใช่ เขาบอกอย่างนั้น” ตรงประเด็น
+XA: “ได้ ฉันช่วยคุณได้” ตอบคำขอ ไม่ใช่การยืนยันข้อมูล
+XB: ซ้ำคำ overtime แต่ไม่ได้ความ
+VOC: work overtime = ทำงานล่วงเวลา
+
+Q 18
+EV: They're on the notice board.
+WHY: Where can I find… → “อยู่บนบอร์ดประกาศ” บอกสถานที่โดยตรง
+XA: จะมาสาย ไม่ตอบ Where
+XC: Until 1:00 ตอบเวลา
+VOC: lunch special = เมนูพิเศษมื้อกลางวัน
+
+Q 19
+EV: My travel agent's taking care of that.
+WHY: What airline… → “ตัวแทนท่องเที่ยวของฉันจัดการให้” = ยังไม่รู้/ไม่ได้เลือกเอง (คำตอบแบบโยนให้คนอื่น)
+XA: ซ้ำคำ fly → flew แต่พูดถึง Amy
+XC: ชอบที่นั่งริมหน้าต่าง ไม่ได้ตอบสายการบิน
+VOC: take care of = จัดการ
+
+Q 20
+EV: That was on the fifth floor.
+WHY: “เราซ่อมฮีตเตอร์ตัวนี้ไปแล้วไม่ใช่หรือ” → “นั่นคือตัวที่ชั้น 5” = ไม่ใช่ตัวนี้ (แก้ความเข้าใจ)
+XA: ชิ้นส่วนซับซ้อน ไม่ได้ตอบ
+XB: จำนวนคนงาน ไม่ได้ตอบ
+VOC: heater = เครื่องทำความร้อน
+
+Q 21
+EV: I emailed you the details.
+WHY: “ฉันมีนัดกับธนาคารเรื่องสินเชื่อเมื่อไร” → “ฉันส่งรายละเอียดทางอีเมลให้แล้ว” = ไปดูในอีเมล
+XA: apply ฟังคล้าย application (คนละความหมาย)
+XB: loan ในความหมาย “ยืมหนังสือ” (on loan) เป็นกับดักคำพ้อง
+VOC: loan application = ใบสมัครขอสินเชื่อ
+
+Q 22
+EV: Yes, he's still quite young.
+WHY: “ฉันแปลกใจที่คุณ Seagga ประกาศเกษียณ” → “ใช่ เขายังหนุ่มอยู่เลย” ให้เหตุผลว่าทำไมน่าแปลกใจ
+XA: tired ฟังคล้าย retiring (กับดักเสียง)
+XC: ไม่เกี่ยวกับการประกาศ
+VOC: retire = เกษียณ
+
+Q 23
+EV: Did you see the size of the order?
+WHY: “ทำไมเรียกพนักงานเพิ่มมาที่โรงงาน” → ย้อนถาม “เห็นขนาดออเดอร์หรือยัง” = ออเดอร์ใหญ่มาก จึงต้องใช้คนเพิ่ม
+XB: When ตอบเวลา ไม่ใช่เหตุผล
+XC: Yes ตอบ Why ไม่ได้ และ call ใช้คำซ้ำหลอก
+VOC: order = คำสั่งซื้อ
+
+Q 24
+EV: Yes, it's natural landscapes.
+WHY: “กำหนดธีมการประกวดภาพถ่ายแล้วหรือยัง” → “ใช่ ธีมคือภูมิทัศน์ธรรมชาติ” ตอบตรงและให้ข้อมูล
+XB: We make a good team ไม่เกี่ยว
+XC: certified ไม่เกี่ยวกับธีม
+VOC: theme = หัวข้อ; landscape = ภูมิทัศน์
+
+Q 25
+EV: But it's supposed to be windy.
+WHY: เสนอย้ายงานไปจัดที่ระเบียง (patio) → แย้งว่า “แต่พยากรณ์ว่าลมจะแรง” เป็นการตอบข้อเสนอแบบโต้แย้ง
+XA: ทางเข้าด้านหลัง ไม่ได้ตอบข้อเสนอ
+XB: งานเลี้ยงสำหรับนักการตลาด ไม่ตอบ
+VOC: patio = ลานระเบียงกลางแจ้ง; be supposed to = คาดว่าจะ
+
+Q 26
+EV: You can skip some questions if you're in a hurry.
+WHY: How long does it take…? → “ข้ามบางข้อได้ถ้ารีบ” = ตอบอ้อมว่าทำให้เร็วขึ้นได้
+XB: จำนวนผู้เข้าร่วม (How many)
+XC: ใช้ปากกาสีดำ (How to fill out)
+VOC: survey = แบบสำรวจ; skip = ข้าม
+
+Q 27
+EV: There's space in the storage closet.
+WHY: “เราควรวางกล่องไว้ที่ทางเดิน” → “มีที่ว่างในตู้เก็บของ” = เสนอที่วางที่ดีกว่า
+XB: Yes, by an expert ไม่เข้ากับบริบท
+XC: บอกว่าในกล่องคืออะไร ไม่ได้ตอบเรื่องที่วาง
+VOC: storage closet = ตู้/ห้องเก็บของ
+
+Q 28
+EV: I don't want to get a fine.
+WHY: “จอดค้างคืนที่นี่ได้ใช่ไหม” → “ฉันไม่อยากโดนปรับ” = คิดว่าจอดไม่ได้ (ตอบอ้อม)
+XA: ตอบสถานที่จอดรถ ไม่ได้ตอบว่าได้หรือไม่
+XC: free (ว่าง) ไม่ได้หมายถึงจอดฟรี (กับดักคำ)
+VOC: fine = ค่าปรับ; overnight = ค้างคืน
+
+Q 29
+EV: We'll have plenty of food.
+WHY: “พนักงานพาครอบครัวมาปิกนิกได้ไหม” → “เราจะมีอาหารเหลือเฟือ” = บอกเป็นนัยว่าพามาได้
+XA: ซ้ำคำ allowed แต่ขัดแย้งในตัว
+XB: แนะนำสวนสาธารณะ ไม่ตอบคำถาม
+VOC: plenty of = มากมาย
+
+Q 30
+EV: The building's not there anymore.
+WHY: “ตอนย้ายมา Boston ครั้งแรกคุณอยู่ที่ไหน” → “ตึกนั้นไม่มีแล้ว” = ตอบอ้อม (บอกไปก็หาไม่เจอแล้ว)
+XA: ย้อนถามเรื่องทางเข้าข้าง ไม่เกี่ยว
+XC: About 3 years ago ตอบ When
+VOC: not … anymore = ไม่…อีกต่อไป
+
+Q 31
+EV: Yes, and I made an extra copy.
+WHY: “ได้รับ memo เรื่องเลย์เอาต์เว็บไซต์ใหม่หรือยัง” → “ได้แล้ว และถ่ายสำเนาเผื่อไว้ด้วย”
+XB: นักออกแบบกราฟิก เกี่ยวกับ layout แต่ไม่ตอบ
+XC: notepad เกี่ยวกับ memo (กับดักคำที่เกี่ยวข้อง)
+VOC: memo = บันทึกภายใน; extra copy = สำเนาเพิ่ม
