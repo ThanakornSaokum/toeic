@@ -1,0 +1,395 @@
+# เทาเทา Test 1 — Part 7 single passages (ข้อ 147–175)
+
+GROUP 147-148 | Web page
+@passage
+## https://www.aci.com/childrens-oral-care/availableoptions
+**Toothbrushes | Mouthwash | Other Products**
+### Available Options
+Artemis Consolidated Industries (ACI) is the country's leading manufacturer of a range of oral hygiene products for children and adults. Among our best sellers is Oraglitz, the nation's most popular children's toothpaste. It has won various industry awards, including the Product Excellence Prize. In addition to being available on this Web site, Oraglitz can also be purchased at supermarkets, pharmacies, and health food stores nationwide.
+### Some Basic Facts About Oraglitz
+| Flavor | Designed for Ages | Size |
+| Peach | 18 months to 3 years | 5 and 6 ounce |
+| Strawberry | 3 to 4 years | 4, 5, and 6 ounce |
+| Vanilla | 4 to 7 years | 4 and 5 ounce |
+| Mint | 7 years and up | 4 and 6 ounce |
+@end
+Q 147
+EV: (ไม่มีข้อมูลยอดขายที่เพิ่มขึ้นในข้อความ)
+WHY: ข้อความไม่ได้พูดว่ายอดขายเพิ่มขึ้นล่าสุด (บอกแค่ว่าเป็น best seller / most popular) → NOT stated
+XA: stated — ขายทั้งในซูเปอร์ ร้านยา ทั่วประเทศ (widely available)
+XB: stated — ตารางมีขนาด 4, 5, 6 ounce = 3 ขนาด
+XD: stated — won various industry awards
+VOC: oral hygiene = สุขอนามัยช่องปาก
+
+Q 148
+EV: Mint | 7 years and up
+WHY: เด็ก 8 ขวบอยู่ในช่วง 7 years and up → Mint
+XA: Peach สำหรับ 18 เดือน–3 ปี
+XB: Strawberry สำหรับ 3–4 ปี
+XC: Vanilla สำหรับ 4–7 ปี (ไม่ถึง 8)
+VOC: designed for = ออกแบบมาสำหรับ
+
+GROUP 149-150 | E-mail
+@passage
+**To:** Parsons Road Distribution List
+**From:** Alfredo Moreno
+**Date:** October 12
+**Subject:** Parsons Road project
+
+Dear Parsons Road Businesses:
+
+Beginning in March, Parsons Road will be widened between Memorial Boulevard and Hallam Road. The project will add a center turn lane, bicycle paths, pedestrian paths, and streetlights. In addition, a side gutter will be added to improve water flow.
+
+The Parsons Road project ties into work completed between Hallam Road and Ingraham Avenue earlier this year. This work will improve access to your businesses and increase pedestrian safety on Parsons Road, which can be quite busy. The roadwork is expected to take three months to complete. Please visit www.yorkcity.gov/parsonsroadproject for more information.
+
+Sincerely,
+Alfredo Moreno
+Community Relations Manager
+Bethany Construction and Engineering
+@end
+Q 149
+EV: Dear Parsons Road Businesses: Beginning in March, Parsons Road will be widened
+WHY: แจ้งธุรกิจบนถนนเรื่องงานก่อสร้างขยายถนนที่จะเริ่มเดือนมีนาคม
+XB: ไม่ได้ขอความคิดเห็น
+XC: พูดถึง streetlights ไม่ใช่ไฟจราจรใหม่
+XD: ไม่ได้ขอให้ช่วยกระจายข่าว (Distribution List เป็นแค่ชื่อผู้รับ)
+VOC: widen = ขยายให้กว้าง
+
+Q 150
+EV: This work will ... increase pedestrian safety on Parsons Road
+WHY: เพิ่มความปลอดภัยคนเดินเท้า = walking near the road safer
+XA: ไม่ได้บอกว่าล่าช้า
+XB: ไม่มีเรื่องงบเพิ่ม
+XC: October 12 คือวันที่อีเมล; โครงการเริ่มเดือนมีนาคม
+VOC: pedestrian = คนเดินเท้า; gutter = รางระบายน้ำ
+
+GROUP 151-152 | Text-message chain
+@passage
+**Akim Diallo (10:47 A.M.)** Hi, Nicolette. Is your e-mail working? I just reset my password, and now I'm having trouble connecting to the network. Is it just me? I don't want to miss any important e-mails.
+**Nicolette Kone (10:49 A.M.)** No, mine is down too.
+**Akim Diallo (10:52 A.M.)** Any idea what's going on?
+**Nicolette Kone (10:52 A.M.)** No, but let me see what I can find out.
+**Nicolette Kone (10:58 A.M.)** I just checked with the tech support team. It seems to be a global issue with the provider.
+**Akim Diallo (10:59 A.M.)** Let's hope it gets resolved soon. Our clients don't wait—if we don't respond to their requests immediately, they move on to the next supplier.
+**Nicolette Kone (11:02 A.M.)** That's true. I'll let you know if I get any updates.
+@end
+Q 151
+EV: Is your e-mail working? ... I'm having trouble connecting to the network.
+WHY: เขาเข้าใช้อีเมลไม่ได้ = Access his e-mail account
+XB: provider ถูกพูดถึง แต่ไม่ใช่การหาผู้ให้บริการ
+XC: ไม่มีเรื่องเรซูเม่
+XD: Ms. Kone เป็นคนติดต่อฝ่ายไอทีได้แล้ว
+VOC: reset = ตั้งค่าใหม่
+
+Q 152
+A: She feels that the supplier makes unreasonable requests.
+EV: Our clients don't wait—if we don't respond ... immediately, they move on ... — That's true.
+WHY: เห็นด้วยว่าลูกค้าไม่รอ = เข้าใจว่าลูกค้าใจร้อน
+XA: supplier ในข้อความคือคู่แข่ง ไม่มีใครบอกว่าเรียกร้องเกินไป
+XC: ไม่ได้บอกว่าต้องเปลี่ยนผู้ให้บริการ
+XD: “I'll let you know if I get any updates” เป็นอีกประโยค ไม่ใช่ความหมายของ That's true
+VOC: move on to = เปลี่ยนไปหา
+
+GROUP 153-154 | Sign
+@passage
+## Attention!
+Some park visitors have been intentionally stacking piles of rocks as an art form or for amusement. Please refrain from doing this on park grounds, as these unofficial rock stacks can disrupt sensitive habitats and affect the area's natural beauty.
+
+New rock piles can also endanger hikers who traditionally rely on stacked rock markers as navigational tools. Park officials are the only ones who should be stacking rocks, and they do so strategically on trails where the path may be unclear. If you see rocks that have been stacked, please leave them alone, and do not create confusion by making your own stack.
+@end
+Q 153
+EV: Please refrain from doing this on park grounds
+WHY: ขอให้นักท่องเที่ยวเลิกกองหิน = เปลี่ยนพฤติกรรม
+XA: ไม่ใช่อนุสาวรีย์
+XB: เตือนว่าการกองหินทำให้นักเดินป่าสับสน ไม่ได้เตือนเรื่องเส้นทางอันตราย
+XD: ไม่ใช่การขอความช่วยเหลือ
+VOC: refrain from = งดเว้น; habitat = ถิ่นที่อยู่
+
+Q 154
+S: According to the sign, what do park officials do?
+EV: Park officials are the only ones who should be stacking rocks ... on trails where the path may be unclear
+WHY: เจ้าหน้าที่กองหินเป็นเครื่องหมายนำทาง (navigational markers) = directional markers
+XA: ไม่ได้จัดกิจกรรมกลุ่ม
+XC: ไม่มีใบอนุญาต
+XD: ไม่มีจุดชมวิว
+VOC: navigational = ใช้นำทาง
+
+GROUP 155-157 | Article
+@passage
+## Orinti Explains Web Site Updates
+SAN DIEGO (May 2)—Orinti, Inc., one of North America's largest purveyors of tea, recently added a page to its Web site, listing the sources of all the tea leaves that end up in its final products. The page was created in response to recent public scrutiny over whether the company is justified in claiming that its tea is pesticide-free.
+
+"The rumors being circulated do not reflect reality," Orinti CEO Giovanni Shaw said in a public statement issued on Tuesday. "We procure tea leaves only from producers who meet our strict quality standards. We never settle for anything less."
+
+According to Mr. Shaw, the company also utilizes software that tracks the producer, the processing date, and other pertinent data for each batch of tea leaves.
+
+"This level of detail is not displayed on our packaging for the simple reason that we do not have the space for it," said Mr. Shaw. "As we are committed to transparency, this information can be viewed on our Web site."
+
+The popular blog foodnews.org was the first to call into question Orinti's assertion that its tea leaves are grown without the use of pesticides. The issue has since attracted national attention.
+@end
+Q 155
+EV: added a page to its Web site, listing the sources of all the tea leaves
+WHY: แหล่งที่มาของใบชา = origin of its ingredients
+XB: ไม่ใช่ขั้นตอนการผลิต
+XC: ไม่มีผลการทดสอบ
+XD: ไม่ใช่กระบวนการประเมินผู้ขายใหม่
+VOC: purveyor = ผู้จัดหา/ขาย; source = แหล่งที่มา
+
+Q 156
+EV: "The rumors being circulated do not reflect reality,"
+WHY: ออกแถลงการณ์เพื่อแก้ข่าวลือ = correct some misinformation
+XA: ไม่ได้เปลี่ยนนโยบาย
+XB: ไม่ได้ขอโทษ
+XD: ไม่มีพันธมิตรใหม่
+VOC: scrutiny = การตรวจสอบอย่างละเอียด; procure = จัดหา
+
+Q 157
+EV: the company also utilizes software that tracks the producer, the processing date, and other pertinent data
+WHY: ใช้ซอฟต์แวร์ติดตามข้อมูล = electronic tracking system
+XA: บอกว่าบรรจุภัณฑ์ไม่มีที่ แต่ไม่ได้พิจารณาเปลี่ยน
+XB: ไม่มีการเปลี่ยนผู้บริหาร
+XC: กลับเน้นความโปร่งใส ไม่ใช่เก็บเป็นความลับ
+VOC: pertinent = ที่เกี่ยวข้อง; transparency = ความโปร่งใส
+
+GROUP 158-160 | Notice
+@passage
+## Learn about Woodworking
+Multonia Hardware, Inc., is offering an online video course about basic woodworking. [[1]] The course is fun and can be completed at your own pace, and, best of all, it's free! It is divided into four prerecorded sections. [[2]] Section 1 is an introduction to woodworking equipment, tools, and safety. [[3]] Section 2 describes various types of wood and their appropriate uses. Section 3 introduces the fundamentals of cabinet and furniture repair. [[4]] The final section describes the preparation of wood surfaces and a variety of popular and beautiful finishing techniques.
+
+The course includes a downloadable instruction guide and an online chat feature that can connect participants with an experienced woodworking artisan. Sign up today at multoniahardware.com/tips/basicwoodworking.
+@end
+Q 158
+S: What section most likely covers how to choose wood for a project?
+A: Section 1
+B: Section 2
+C: Section 3
+D: Section 4
+EV: Section 2 describes various types of wood and their appropriate uses.
+WHY: ประเภทไม้และการใช้งานที่เหมาะสม = เลือกไม้ให้เหมาะกับงาน → Section 2
+XA: Section 1 เรื่องอุปกรณ์ เครื่องมือ ความปลอดภัย
+XC: Section 3 เรื่องซ่อมตู้/เฟอร์นิเจอร์
+XD: Section 4 เรื่องเตรียมผิวไม้และการทำสี
+VOC: appropriate = เหมาะสม
+
+Q 159
+S: According to the notice, how can participants find help while taking the course?
+A: By buying a textbook from Multonia Hardware
+B: By reaching out to other course participants
+C: By visiting a Multonia Hardware location
+D: By contacting an expert through the Web site
+EV: an online chat feature that can connect participants with an experienced woodworking artisan
+WHY: แชตออนไลน์กับช่างไม้ผู้มีประสบการณ์ = ติดต่อผู้เชี่ยวชาญผ่านเว็บ
+XA: คู่มือดาวน์โหลดได้ฟรี ไม่ต้องซื้อหนังสือ
+XB: คุยกับช่าง ไม่ใช่ผู้เรียนคนอื่น
+XC: เป็นคอร์สออนไลน์ ไม่ต้องไปที่ร้าน
+VOC: artisan = ช่างฝีมือ
+
+Q 160
+A: [1]
+B: [2]
+C: [3]
+D: [4]
+EV: It is divided into four prerecorded sections. [2] Participants may take and retake as many of the sections as they wish.
+WHY: ประโยคพูดถึง “sections” จึงต้องอยู่หลังประโยคที่แนะนำว่ามี 4 sections และก่อนบรรยายแต่ละ section → [2]
+XA: [1] ยังไม่ได้พูดถึง sections
+XC: [3] คั่นกลางการไล่ Section 1 → 2 ทำให้ลำดับสะดุด
+XD: [4] อยู่ระหว่าง Section 3 กับ section สุดท้าย ไม่ต่อเนื่อง
+VOC: retake = ทำซ้ำ; prerecorded = บันทึกไว้ล่วงหน้า
+
+GROUP 161-164 | E-mail
+@passage
+**To:** Kristen Coetzee <kcoetzee@rhyta.co.za>
+**From:** Anita Ngubane <angubane@clubfreshenup.co.za>
+**Subject:** Welcome to Club Freshen-Up
+**Date:** 12 January
+
+Dear Ms. Coetzee,
+
+Thank you for joining Club Freshen-Up. We are delighted to be a part of your continuing journey to well-being for the next twelve months. Your membership in Club Freshen-Up entitles you to a monthly delivery of six essential health-care and beauty products.
+
+Each shipment will contain a variety of individually packaged items in attractive and reusable containers. Accompanying every shipment will be an itemised receipt listing product numbers. Please refer to these numbers when contacting us with questions about a product. Everything from vitamins to lotions to cosmetics will be chosen just for you based on the eight answers you provided in the personal-preferences questionnaire.
+
+Every item you receive is guaranteed for one full year from the date of shipment. If you wish to return an item, simply send us the unused portion along with a short note describing the reason for your dissatisfaction. Upon receipt, we will send you an alternative of equal value.
+
+Sincerely,
+Anita Ngubane
+Member Services Specialist, Club Freshen-Up
+@end
+Q 161
+EV: a monthly delivery of six essential health-care and beauty products
+WHY: ผลิตภัณฑ์สุขภาพและความงาม = Personal care merchandise
+XA: ไม่ใช่วัตถุดิบทำอาหาร
+XB: ไม่ใช่อุปกรณ์ฟิตเนส
+XC: ไม่ใช่น้ำยาทำความสะอาดบ้าน
+VOC: entitle = ให้สิทธิ์
+
+Q 162
+EV: Every item you receive is guaranteed for one full year
+WHY: รับประกันสินค้า 1 ปี = product guarantee
+XA: แบบสอบถามทำครั้งเดียว ไม่มีปรึกษารายเดือน
+XB: ไม่ได้พูดว่าส่งฟรี
+XD: ไม่มีแคตตาล็อก
+VOC: guarantee = รับประกัน
+
+Q 163
+EV: send us the unused portion along with a short note describing the reason
+WHY: แนบโน้ตสั้นอธิบายเหตุผล = written explanation
+XA: ไม่ต้องใช้บรรจุภัณฑ์เดิม
+XC: ใบเสร็จใช้อ้างเลขสินค้าเวลาสอบถาม ไม่ได้ให้แนบตอนคืน
+XD: แบบสอบถามทำตอนสมัคร
+VOC: dissatisfaction = ความไม่พอใจ
+
+Q 164
+EV: Upon receipt, we will send you an alternative of equal value.
+WHY: ส่งสินค้าอื่นมูลค่าเท่ากันแทน = Replace the item
+XA: ไม่มีส่วนลดค่าสมาชิก
+XB: ไม่คืนเงิน
+XD: ไม่ได้เพิ่มจำนวนสินค้า
+VOC: alternative = สิ่งทดแทน; of equal value = มูลค่าเท่ากัน
+
+GROUP 165-167 | Letter
+@passage
+9 September
+
+Soraya Delgado
+Carrer de Bergara, 2, 08139
+Sant Cugat del Vallès
+Barcelona, Spain
+
+Dear Ms. Delgado,
+
+I am writing to notify you that the board of directors has selected you to receive the Ondae Award for Leadership for the Mediterranean region. Your contributions to Allegrino Travel Agency helped place our company on the radar this year. Due to your relentless work, your direction of the "Find a New Way" marketing initiative, and your strategic development and placement of advertising, our travel agency is now one of the most recognized brands in Europe.
+
+The award ceremony will be held at the next shareholders' meeting of Allegrino Travel Agency in Copenhagen on 19 November. I would like to ask you to consider being a featured speaker at the meeting in addition to accepting your award. I believe your insights into boosting market share and finding new ways to reframe our services would be incredibly valuable for shareholders and other employees to hear. Of course, all the expenses associated with your travel to Copenhagen would be covered by the company.
+
+Please let me know whether you will be available to accept your award and speak about your recent initiatives.
+
+Sincerely,
+Noor Darwish, CEO
+Allegrino Travel Agency
+@end
+Q 165
+EV: our travel agency is now one of the most recognized brands in Europe
+WHY: งานของเธอทำให้แบรนด์เป็นที่รู้จัก = increased public awareness
+XB: ไม่ได้ประเมินผลงานพนักงาน
+XC: ไม่มีแบบสำรวจผู้บริโภค
+XD: เธอได้รับรางวัล ไม่ได้ก่อตั้งรางวัล
+VOC: on the radar = อยู่ในความสนใจ; relentless = ไม่หยุดหย่อน
+
+Q 166
+EV: I would like to ask you to consider being a featured speaker at the meeting
+WHY: ขอให้เป็นผู้บรรยายในการประชุม = Give a speech
+XA: บริษัทจ่ายค่าเดินทาง ไม่ได้ขอแผนการเดินทาง
+XB: เธอเป็นผู้รับรางวัล ไม่ใช่ผู้มอบ
+XC: ไม่ได้ชวนเป็นผู้ถือหุ้น
+VOC: featured speaker = ผู้บรรยายหลัก
+
+Q 167
+EV: all the expenses ... would be covered by the company
+WHY: cover expenses = ออกค่าใช้จ่าย = paid
+XB: hidden = ซ่อน (cover ความหมายปิดคลุม) ไม่เข้ากับ expenses
+XC: insured = ทำประกัน ไม่ใช่ความหมายนี้
+XD: guarded = เฝ้า ไม่เข้า
+VOC: cover = รับผิดชอบค่าใช้จ่าย
+
+GROUP 168-171 | Text-message chain
+@passage
+**Vincent Benedict (9:45 A.M.)** Hello. I was given your contact information by my neighbor, Ms. Ryan. You did some work in her home yesterday. I was wondering if you would be able to move a power outlet in my house.
+**Matt Clayton (9:55 A.M.)** We can help with that. Where is the outlet? By the way, I'm adding my business partner, Denise Bosworth, to this message.
+**Vincent Benedict (9:57 A.M.)** It's in my living room, near the floor. I want to move it up. I am going to have a television screen mounted on my wall, and it will look ugly if there are cords hanging down to the outlet.
+**Matt Clayton (10:00 A.M.)** OK. We can do this type of work for you.
+**Vincent Benedict (10:02 A.M.)** How much would something like that cost?
+**Matt Clayton (10:03 A.M.)** That will probably be between one and two hours of labor. We charge $50 per hour.
+**Denise Bosworth (10:05 A.M.)** However, we might find pipes, insulation, or other wiring in the wall once we open it.
+**Vincent Benedict (10:08 A.M.)** I understand. Thank you for the information. Are you available to come out and see what needs to be done?
+**Matt Clayton (10:12 A.M.)** I will have someone from our office get in touch with you by phone to schedule a visit.
+@end
+Q 168
+EV: I was wondering if you would be able to move a power outlet in my house.
+WHY: ติดต่อเพื่อขอใช้บริการย้ายปลั๊ก
+XA: ไม่ได้สมัครงาน
+XC: ไม่ได้ร้องเรียน
+XD: Ms. Ryan เป็นเพื่อนบ้านที่แนะนำ ไม่ได้ต้อนรับเพื่อนบ้านใหม่
+VOC: power outlet = เต้ารับไฟฟ้า
+
+Q 169
+EV: move a power outlet ... other wiring in the wall
+WHY: ย้ายเต้ารับไฟฟ้า/สายไฟ = ช่างไฟฟ้า
+XB: ไม่ใช่ผู้ตรวจสอบ
+XC: pipes ถูกพูดถึงเป็นอุปสรรค แต่ไม่ใช่งานประปา
+XD: ไม่ใช่พนักงานขาย
+VOC: labor = ค่าแรง
+
+Q 170
+EV: we might find pipes, insulation, or other wiring in the wall ... — I understand.
+WHY: เข้าใจว่าเปิดผนังอาจเจอปัญหา ทำให้ราคาจริงต่างจากที่ประเมิน
+XA: ยังไม่มีการนัด จึงไม่มีการเลื่อน
+XB: ไม่ได้บอกว่าจะติดตามกับ Ms. Bosworth
+XD: ไม่มีการพูดถึงวัสดุที่ต้องซื้อ
+VOC: estimate = การประเมินราคา
+
+Q 171
+S: What should Mr. Benedict expect next?
+A: Delivery of a television
+B: Removal of some wires
+C: A call from Mr. Clayton's office
+D: An invoice for completed work
+EV: I will have someone from our office get in touch with you by phone to schedule a visit.
+WHY: จะมีคนจากออฟฟิศโทรมานัด = A call from Mr. Clayton's office
+XA: ทีวีเขาจัดการเอง ไม่มีการส่ง
+XB: ยังไม่ได้เริ่มงาน
+XD: ยังไม่ได้ทำงาน จึงไม่มีใบแจ้งหนี้
+VOC: get in touch = ติดต่อ
+
+GROUP 172-175 | E-mail
+@passage
+**From:** Sita J. Kumar
+**To:** Homestead Natural Pharmaceuticals Staff
+**Subject:** News
+**Date:** October 10
+
+[[1]] Thank you all for the wonderful fifteen years I have spent with Homestead Natural Pharmaceuticals. I am especially grateful for all the coworkers and mentors I have worked with over the years. Moreover, for those who worked on the projects that I directed, your commitment to developing safe, effective medicines has always been appreciated. [[2]]
+
+I will be returning to India to be near my extended family. [[3]] However, I am not leaving the field. I will be taking a job with Aithal Research, where I will continue the work of making natural pharmaceuticals. [[4]]
+
+I wish you all the best. Keep up the great work!
+
+Sincerely,
+Sita Kumar
+@end
+Q 172
+EV: Thank you all for the wonderful fifteen years ... I will be returning to India
+WHY: แจ้งเพื่อนร่วมงานว่าตัดสินใจลาออก/ย้าย = announce a decision
+XA: ไม่ได้ขอย้ายตำแหน่งภายใน แต่ไปบริษัทอื่น
+XB: ไม่ได้อธิบายผลิตภัณฑ์
+XC: ไม่ได้ขอความช่วยเหลือ
+VOC: extended family = ญาติพี่น้อง
+
+Q 173
+EV: for those who worked on the projects that I directed
+WHY: เธอเป็นคนดูแลโครงการ = Project manager
+XA: ไม่มีหลักฐานว่าเป็นนักบัญชี
+XC: ไม่ใช่ CEO
+XD: ไม่ใช่ผู้ช่วยธุรการ
+VOC: direct (v.) = กำกับดูแล
+
+Q 174
+EV: I will be returning to India to be near my extended family.
+WHY: ย้ายไปอยู่ใกล้ญาติ = relocating to be closer to her relatives
+XA: ไม่ได้เกษียณ (I am not leaving the field)
+XB: ไปทำงานกับ Aithal Research ไม่ได้ตั้งบริษัทเอง
+XD: ไม่ได้ฝึกงานที่ Aithal
+VOC: relocate = ย้ายถิ่น
+
+Q 175
+S: In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? "I am proud that, together, we have made positive advances in our industry."
+A: [1]
+B: [2]
+C: [3]
+D: [4]
+EV: your commitment to developing safe, effective medicines has always been appreciated. [2]
+WHY: ประโยคพูดถึงความสำเร็จร่วมกัน (together) ต่อจากการขอบคุณทีมที่พัฒนายาอย่างปลอดภัย → [2]
+XA: [1] เป็นจุดเริ่มอีเมล ยังไม่มีบริบท together
+XC: [3] อยู่ระหว่างการย้ายประเทศกับ However ไม่ต่อเนื่อง
+XD: [4] หลังพูดถึงงานใหม่ ไม่ใช่ความสำเร็จร่วมกันกับทีมนี้
+VOC: advance = ความก้าวหน้า

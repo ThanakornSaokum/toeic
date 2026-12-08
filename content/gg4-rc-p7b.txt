@@ -1,0 +1,420 @@
+# เทาเทา Test 4 — Part 7 multiple passages (ข้อ 176–200)
+
+GROUP 176-180 | Web page and online review
+@passage
+## https://www.centraluniversity.edu/nutrition/newsletter
+**Home | Customer Service | Subscribe | Account Log In**
+### Central University Health Newsletter—Your Guide to Nutrition and Well-Being
+Tips on healthful eating are available almost everywhere—from TV shows to online cooking forums. It's often difficult to know whether the advice you encounter is based on scientific evidence. That's why the Central University Health Newsletter is indispensable. Each month, it delivers informative, easy-to-understand articles that summarize findings by researchers at the Central University School of Nutrition. For example, last April's issue evaluated nutritional supplements that are sold in supermarkets. The back page features our Ask an Expert column, in which the director of the School of Nutrition answers readers' questions.
+
+A one-year subscription is $20 and includes online access to all previous issues. We also offer a 10 percent discount on your first subscription renewal. What's more, subscribers receive our free weekly "Healthy Living" e-mail update, which includes special reports plus links to videos and podcasts. To get started, simply go to our Subscribe page and follow the instructions.
+---
+## https://www.centraluniversity.edu/nutrition/newsletter/reviews
+**Publication:** Central University Health Newsletter ★★★★☆
+**Reviewed by:** Ari Kipp | **Date posted:** August 4
+
+This is my second year subscribing to the Central University Health Newsletter, which I read cover to cover. I'm particularly impressed with the Ask an Expert column, and I always learn something new. This month, for instance, Dr. Stella Booth gives a surprising answer to the question of which pasta is most nutritious. I didn't know that bean-based pasta even existed, much less how much fiber it contains. I tried it and will never go back to regular pasta. My sole complaint is that the newsletter is only twelve pages long!
+@end
+Q 176
+S: What is the purpose of the Web page?
+A: To explain the reason for a price increase
+B: To increase the size of the audience for a publication
+C: To recruit volunteers for a research project
+D: To sell nutritional supplements
+EV: That's why the Central University Health Newsletter is indispensable ... To get started, simply go to our Subscribe page
+WHY: ชวนให้สมัครสมาชิก = เพิ่มจำนวนผู้อ่าน
+XA: ไม่มีการขึ้นราคา
+XC: ไม่ได้รับอาสาสมัคร
+XD: ประเมินอาหารเสริม แต่ไม่ได้ขาย
+VOC: indispensable = ขาดไม่ได้
+
+Q 177
+S: In the Web page, the word "delivers" in paragraph 1, line 4, is closest in meaning to
+A: presents
+B: transports
+C: guides
+D: claims
+EV: Each month, it delivers informative, easy-to-understand articles
+WHY: delivers articles = นำเสนอบทความ → presents
+XB: transports = ขนส่ง (deliver ความหมายส่งของ)
+XC: guides = นำทาง
+XD: claims = อ้าง
+VOC: informative = ให้ข้อมูล
+
+Q 178
+S: What is true about Mr. Kipp?
+A: He is a health-care professional.
+B: He received a 20 percent discount on a subscription.
+C: He gets nutrition tips from a television program.
+D: He gets a weekly e-mail from Central University.
+EV: (เว็บ) subscribers receive our free weekly "Healthy Living" e-mail / (รีวิว) This is my second year subscribing
+WHY: เป็นสมาชิก → ได้รับอีเมลรายสัปดาห์
+XA: ไม่ได้บอกว่าเป็นบุคลากรการแพทย์
+XB: ส่วนลดต่ออายุคือ 10% ไม่ใช่ 20%
+XC: ไม่ได้บอกว่าดูรายการทีวี
+VOC: cover to cover = ตั้งแต่หน้าแรกจนหน้าสุดท้าย
+
+Q 179
+EV: (เว็บ) the director of the School of Nutrition answers readers' questions / (รีวิว) Dr. Stella Booth gives a surprising answer
+WHY: Dr. Booth ตอบคอลัมน์ → เป็นผู้อำนวยการคณะ
+XA: ไม่มีแผนการสอน
+XC: ไม่มีคลาสทำอาหาร
+XD: ไม่มีตำแหน่งว่าง
+VOC: head (v.) = เป็นหัวหน้า
+
+Q 180
+EV: My sole complaint is that the newsletter is only twelve pages long!
+WHY: ข้อเสียคือความยาว
+XA: ไม่ได้ติเรื่องหัวข้อ
+XB: บทความเข้าใจง่าย
+XC: ไม่ได้พูดถึงรูป
+VOC: sole = เพียงอย่างเดียว
+
+GROUP 181-185 | Invoice and e-mail
+@passage
+## Brit-Revision Editing Services — Invoice
+**Freelance Editor:** Lisa Yamashita | **Invoice Date:** 30 September
+**Address:** 178 Upsala Road, LONDON E16 1DJ | **Contact:** (020) 7946 0612, lisa.yamashita@bluesun.co.uk | **Stashcash ID:** Lisa.Yamashita8
+| Client Name | Project Description | Date Completed | Time |
+| Eddie Kent | University thesis editing | 5 September | 2 hours |
+| Ben Gallagher | Grant proposal editing | 9 September | 10 hours |
+| Lydia Quinn of Hyden Interiors | Marketing copy editing | 17 September | 8.5 hours |
+| Winona Rogers | Journal article editing | 22 September | 2 hours |
+| Tony Withers | CV and cover letter editing | 28 September | 2.5 hours |
+---
+## E-mail
+**To:** Lisa Yamashita <lisa.yamashita@bluesun.co.uk>
+**From:** Claudio Aguilar <caguilar@britrevision.co.uk>
+**Date:** 1 October
+**Subject:** Your recent invoice
+
+Dear Lisa,
+
+Thank you for sending your invoice for services rendered in the month of September. I want to commend you on your superb start as one of our independent freelance editors. Our clients had nothing but positive things to say about your work. As you know, we do not dictate how you structure your workday; instead, Brit-Revision (BRV) guidelines require simply that deadlines be met and that work quality be maintained. You have done both admirably.
+
+Also, we will pay you for an additional 30 minutes of work that you did for Mr. Kent. He reported that you did consulting work for him over the phone on a short oral presentation that he created. As for the work that you did for our long-standing corporate client Lydia Quinn, you will see on your receipt that we have paid you at a higher hourly rate.
+
+I have initiated the transfer of £750 into your Stashcash account. The funds should appear in your account by tomorrow morning.
+
+Sincerely,
+Claudio Aguilar, Accounts Payable
+Brit-Revision Editing Services
+@end
+Q 181
+S: What client of BRV's is most likely seeking new employment?
+A: Mr. Gallagher
+B: Ms. Quinn
+C: Ms. Rogers
+D: Mr. Withers
+EV: Tony Withers | CV and cover letter editing
+WHY: แก้ CV และจดหมายสมัครงาน → กำลังหางานใหม่
+XA: ข้อเสนอขอทุน
+XB: ข้อความการตลาดของบริษัท
+XC: บทความวารสาร
+VOC: CV = ประวัติย่อ
+
+Q 182
+S: What does the e-mail indicate about Ms. Yamashita?
+A: She can set her own hours.
+B: She visits the BRV office every week.
+C: She must find new clients for BRV.
+D: She will be eligible for a job promotion soon.
+EV: we do not dictate how you structure your workday
+WHY: กำหนดเวลาทำงานเองได้
+XB: ไม่ได้ไปออฟฟิศทุกสัปดาห์
+XC: ไม่ต้องหาลูกค้า
+XD: ไม่ได้พูดถึงการเลื่อนตำแหน่ง
+VOC: dictate = สั่งกำหนด
+
+Q 183
+S: According to the e-mail, what did Ms. Yamashita NOT include on the invoice?
+A: A change of address
+B: An additional task
+C: A project end date
+D: An account number
+EV: we will pay you for an additional 30 minutes of work that you did for Mr. Kent
+WHY: งานเพิ่มเติมที่ไม่ได้ใส่ในใบแจ้งหนี้
+XA: ไม่มีการเปลี่ยนที่อยู่
+XC: วันที่เสร็จมีครบ
+XD: มี Stashcash ID แล้ว
+VOC: render = ให้ (บริการ)
+
+Q 184
+EV: Lydia Quinn ... we have paid you at a higher hourly rate (Marketing copy editing)
+WHY: งานของ Lydia Quinn คือ marketing copy → ได้อัตราสูงสุด
+XA: thesis ของ Mr. Kent ได้เงินเพิ่มชั่วโมง ไม่ใช่อัตราสูงขึ้น
+XB: grant proposal อัตราปกติ
+XD: journal article อัตราปกติ
+VOC: hourly rate = อัตรารายชั่วโมง
+
+Q 185
+EV: (อีเมลลงวันที่ 1 October) The funds should appear in your account by tomorrow morning.
+WHY: อีเมลวันที่ 1 ต.ค. + “พรุ่งนี้เช้า” = 2 ต.ค.
+XA: 28 ก.ย. คือวันเสร็จงานสุดท้าย
+XB: 30 ก.ย. คือวันออกใบแจ้งหนี้
+XC: 1 ต.ค. คือวันที่ส่งอีเมล (เพิ่งเริ่มโอน)
+VOC: initiate a transfer = เริ่มการโอน
+
+GROUP 186-190 | E-mails and instructions
+@passage
+## E-mail
+**To:** New Employees
+**From:** Hemi Amos <hamos@motmanmotors.com>
+**Date:** June 8
+**Subject:** Welcome to Motman Motors
+**Attachment:** Information
+
+Dear New Employees,
+
+Welcome! We are thrilled that all of you are joining Motman Motors. New-employee orientation for all is on June 10 from 9:00 A.M. to 12:00 noon. Please report to the proper room in the Pimzler Building on our campus as indicated below. I will come around to each room to meet the new employees briefly.
+• Marketing and Customer Service: both groups report to room 320.
+• Engineering: report to room 215.
+• Technology Services: report to room 158.
+
+I can confirm that the employee paperwork has been finalized for most of you, so at this point we just need to ensure that your Motman Motors portal account is set up using the employee identification number recently sent to you and that your bank account information is entered there. Please follow the attached instructions to complete this final step. It should not take any more than fifteen minutes, and I ask that you do this by June 17. Don't hesitate to reach out if you have any questions.
+
+Welcome aboard!
+Hemi Amos, Human Resources, Motman Motors
+---
+## Instructions
+Please follow these steps to create and activate your new Motman Motors portal account. Go to https://motmanmotors.com/portal/activation to begin.
+1. Go to the "New User Registration" page and enter your employee ID number.
+2. Your name and address will appear. Confirm that this information is correct.
+3. A new screen titled "Bank Account" will appear. Fill in your bank account information.
+4. Finally, you will be asked to select two security questions and provide the answers.
+Once you have created your account, your account will become active, the payroll department will be alerted, and your payment schedule will be set. Please e-mail Mr. Hemi Amos at hamos@motmanmotors.com if you have any difficulties or questions.
+---
+## E-mail
+**To:** Hemi Amos <hamos@motmanmotors.com>
+**From:** Karuna Dimaano <kdimaano@motmanmotors.com>
+**Date:** June 9
+**Subject:** Trouble with Motman Motors portal
+
+Dear Mr. Amos,
+
+Thank you for the kind welcome e-mail yesterday.
+
+I am trying to set up my Motman Motors portal account, but I seem to be having trouble with my employee ID number. Each time I put the information into the system, I get an error message. I might not have the right number. Can you please advise me on how to address this?
+
+I also have another question. Will the orientation include any information for newcomers to San Antonio? I am excited to start exploring everything here that this great city offers.
+
+I look forward to meeting you tomorrow in room 215 in the Pimzler Building.
+
+Thank you,
+Karuna Dimaano
+@end
+Q 186
+EV: the employee identification number recently sent to you
+WHY: ส่งรหัสพนักงานไปแล้ว
+XA: ไม่ใช่โฆษณา
+XB: ไม่ใช่ใบสมัคร
+XD: ไม่ได้ส่งเส้นทาง
+VOC: identification number = หมายเลขประจำตัว
+
+Q 187
+EV: I ask that you do this by June 17
+WHY: กำหนดส่ง 17 มิ.ย.
+XA: 8 มิ.ย. คือวันที่อีเมล
+XB: 10 มิ.ย. คือวันปฐมนิเทศ
+XC: ไม่มีวันที่ 15 (15 คือจำนวนนาที)
+VOC: deadline = กำหนดส่ง
+
+Q 188
+EV: (อีเมล 2) trouble with my employee ID number / (คำแนะนำ) 1. ... enter your employee ID number
+WHY: ปัญหารหัสพนักงาน = ขั้นที่ 1
+XB: ขั้น 2 ยืนยันชื่อที่อยู่
+XC: ขั้น 3 กรอกบัญชีธนาคาร
+XD: ขั้น 4 คำถามความปลอดภัย
+VOC: error message = ข้อความแจ้งข้อผิดพลาด
+
+Q 189
+EV: (อีเมล 2) meeting you tomorrow in room 215 / (อีเมล 1) Engineering: report to room 215
+WHY: ห้อง 215 = ฝ่ายวิศวกรรม
+XA: Marketing ห้อง 320
+XB: Customer Service ห้อง 320
+XD: Technology Services ห้อง 158
+VOC: report to = ไปรายงานตัวที่
+
+Q 190
+EV: Will the orientation include any information for newcomers to San Antonio? I am excited to start exploring
+WHY: เป็นคนเพิ่งมาซานอันโตนิโอ = เพิ่งย้ายมา
+XA: ไม่มีข้อมูลเรียนจบ
+XB: จะพบ Mr. Amos พรุ่งนี้ (ยังไม่เคยเจอ)
+XC: รู้ห้องและอาคารแล้ว
+VOC: newcomer = ผู้มาใหม่
+
+GROUP 191-195 | E-mail, invoice, and memo
+@passage
+## E-mail
+**To:** Felix Herman <felixh@videogenieproductions.com>
+**From:** Sapna Mathai <smathai@thehospitalequipmentco.com>
+**Date:** September 17
+**Subject:** Notes on rough cut of video
+**Attachment:** Information
+
+Dear Mr. Herman,
+
+Thank you for sending the rough version of the informational video for our new Fluorolook Imager. I think that the video looks great so far. It clearly demonstrates why the Fluorolook is the best medical imaging device available. I have just a few notes before you proceed to create the final version.
+• At 20 seconds: Could you insert a short timeline of the history of The Hospital Equipment Company? I have attached the relevant information to this e-mail.
+• At 1 minute: I had a hard time seeing the details of the control panel in this scene. Could you please replace it with a close-up shot?
+• At 2 minutes: The sequence in which the medical technician positions the patient and adjusts the machine moves too quickly. Can this be slowed down?
+
+I look forward to seeing the final version on September 23. As always, thank you and your colleagues at Video Genie Productions for the excellent work.
+
+Sincerely,
+Ms. Sapna Mathai, Project Manager
+The Hospital Equipment Company
+---
+## The Hospital Equipment Company — Invoice 9984
+**Billing date:** October 25 | **Installation date:** October 26
+**Bill to:** All-City Hospital, 3 Shoreline Road, Clear Lake, Minnesota 55319
+| Quantity | Item Number | Description | Unit Price | Total |
+| 2 | 62630 | Fluorolook Imager | $242,300 | $484,600 |
+| | | Delivery and Installation | | $2,350 |
+| | | **Total** | | **$486,950** |
+---
+## Memo
+**To:** All The Hospital Equipment Company Employees
+**From:** Marcia Oliver, Vice President of Sales
+**Date:** October 27
+**Re:** Good work!
+
+Congratulations on the successful launch of the Fluorolook Imager! The Hospital Equipment Company has made its first sale—to a hospital in Clear Lake. And MDP Delivery has informed us that the two devices have been delivered.
+
+I would especially like to commend Ms. Mathai. She was instrumental in getting us to this point. The administrator of the hospital that made the purchase, Mr. Fabrice Lamontagne, credited his decision to the informational video. He remarked that the video effectively demonstrated why the Fluorolook Imager was the right device for his medical institution.
+@end
+Q 191
+EV: Could you insert a short timeline of the history of The Hospital Equipment Company? I have attached the relevant information
+WHY: ไฟล์แนบคือข้อมูลประวัติบริษัท (ทำเป็นไทม์ไลน์กราฟิก)
+XA: ใบแจ้งหนี้ออกเดือนตุลาคม
+XB: ไม่มีรีวิว
+XC: ไม่ใช่ไทม์ไลน์ของโครงการ
+VOC: rough cut = ฉบับตัดต่อเบื้องต้น
+
+Q 192
+S: Why does Ms. Mathai want to replace the scene at 1 minute?
+A: Some content is not clearly visible.
+B: Some equipment is labeled incorrectly.
+C: The video of the scene moves too quickly.
+D: The medical technician speaks too quietly.
+EV: I had a hard time seeing the details of the control panel
+WHY: มองไม่เห็นรายละเอียดชัด
+XB: ไม่มีป้ายผิด
+XC: ฉากที่เร็วไปคือนาทีที่ 2
+XD: ไม่ได้พูดเรื่องเสียง
+VOC: close-up = ภาพระยะใกล้
+
+Q 193
+S: What does the invoice indicate about the Fluorolook Imagers?
+A: They were sold at a discount.
+B: The delivery was free of charge.
+C: The purchaser ordered two of them.
+D: They were installed on October 25.
+EV: Quantity 2 | Fluorolook Imager
+WHY: ซื้อ 2 เครื่อง
+XA: ไม่มีส่วนลด
+XB: ค่าส่งและติดตั้ง $2,350
+XD: ติดตั้ง 26 ต.ค. (25 คือวันออกบิล)
+VOC: unit price = ราคาต่อหน่วย
+
+Q 194
+EV: I would especially like to commend Ms. Mathai (Project Manager)
+WHY: ชมผู้จัดการโครงการ
+XA: ไม่ได้ชมช่างเทคนิค
+XB: ผู้บริหารโรงพยาบาลเป็นผู้ซื้อ
+XD: ไม่ได้ชมผู้ผลิตวิดีโอโดยเฉพาะ
+VOC: commend = ยกย่อง
+
+Q 195
+EV: (บันทึก) The administrator of the hospital that made the purchase / (ใบแจ้งหนี้) Bill to: All-City Hospital
+WHY: โรงพยาบาลผู้ซื้อคือ All-City Hospital
+XA: MDP Delivery เป็นผู้ส่ง
+XB: Video Genie ทำวิดีโอ
+XC: The Hospital Equipment Company เป็นผู้ขาย
+VOC: administrator = ผู้บริหาร
+
+GROUP 196-200 | Packing slip and e-mails
+@passage
+## Packing Slip
+**From:** Reina Olive Oil Company, Calle Tablas 820, 18002 Granada, Spain
+**To:** Best Products Supermarket, 241 Yeonhae-ro, Jung-gu, Incheon 22382, Republic of Korea
+**Order Date:** 28 November | **Order Number:** SK6224
+| Item Number | Description | Quantity |
+| EVO160 | 750-millilitre extra-virgin olive oil standard size glass cruet with handle | 15 cases |
+| EVO161 | 1-litre extra-virgin olive oil family size glass bottle | 20 cases |
+| EVO162 | 1.5-litre extra-virgin olive oil chef size glass bottle | 10 cases |
+| EVO163 | 3-litre extra-virgin olive oil bulk size Reina logo tin | 5 cases |
+| EVO001 | 50-millilitre extra-virgin olive oil December sample size | 2 cases |
+*Celebrate the season with us! Place your next order by 31 January to receive 10 percent off.*
+---
+## E-mail
+**To:** Pablo Nadal <pnadal@reinaoliveoilcompany.es>
+**From:** Min Hae Seong <seongmh@bestproductssupermarket.co.kr>
+**Date:** 12 December
+**Subject:** Order number SK6224
+
+Dear Mr. Nadal:
+
+We appreciate your fulfilling our recent order of extra-virgin olive oil so quickly. Unfortunately, there is a small issue with the shipment, and we need your assistance. While nothing was damaged or missing, the 3-litre bulk size containers were delivered in error. We would like to arrange to send these products back. Please inform us how to proceed.
+
+Thank you,
+Min Hae Seong
+Receiving and Distribution, Best Products Supermarket
+---
+## E-mail
+**To:** Min Hae Seong <seongmh@bestproductssupermarket.co.kr>
+**From:** Pablo Nadal <pnadal@reinaoliveoilcompany.es>
+**Date:** 14 December
+**Subject:** RE: Order number SK6224
+
+Dear Ms. Seong,
+
+I apologise for the error in order number SK6224. We have determined that your order was accidentally combined with another in our electronic database. Unfortunately, we are unable to restock any items that have left our warehouse. Therefore, you may keep the additional olive oil and sell it in your stores. Also, you will receive a refund for the extra charge within the next five to ten business days because of our mistake.
+
+We are currently celebrating peak olive season by offering 10 percent off of your next order. Also, during our Olive Harvest Festival in December, every shipment includes samples of our company's classic olive oil that we encourage you to give to your shoppers with our compliments.
+
+We hope to continue providing Best Products Supermarket with the finest olive oils.
+
+Sincerely yours,
+Pablo Nadal, Export Division Manager
+Reina Olive Oil Company
+@end
+Q 196
+EV: there is a small issue with the shipment ... delivered in error
+WHY: แจ้งความผิดพลาดในการส่ง
+XA: ไม่ได้สั่งซื้อ
+XB: ไม่ได้ถามค่าส่ง
+XD: ไม่ได้ชำระเงิน
+VOC: in error = โดยผิดพลาด
+
+Q 197
+EV: the 3-litre bulk size containers were delivered in error (EVO163 3-litre bulk size)
+WHY: ขนาด 3 ลิตร = EVO163
+XA: EVO160 = 750 มล.
+XB: EVO161 = 1 ลิตร
+XC: EVO162 = 1.5 ลิตร
+VOC: bulk = ขนาดใหญ่
+
+Q 198
+EV: we are unable to restock any items that have left our warehouse
+WHY: รับคืนสินค้าไม่ได้
+XA: ไม่ได้บอกว่าหาลูกค้าใหม่
+XC: เขาเป็นผู้จัดการฝ่ายส่งออก ไม่ใช่เจ้าของ
+XD: ขายแต่น้ำมันมะกอก
+VOC: restock = นำกลับเข้าสต็อก
+
+Q 199
+EV: you will receive a refund for the extra charge within the next five to ten business days
+WHY: คืนเงินส่วนเกิน
+XA: ตรวจสอบสาเหตุแล้ว
+XB: ไม่ได้ส่งโบรชัวร์
+XD: ไม่ได้ส่งบิลใหม่
+VOC: refund = เงินคืน
+
+Q 200
+EV: (อีเมล 2) during our Olive Harvest Festival in December, every shipment includes samples / (ใบส่งของ) EVO001 ... December sample size
+WHY: ตัวอย่างขนาดเล็กใส่มาเพื่อฉลองเทศกาลเก็บเกี่ยวมะกอก
+XB: เป็นน้ำมัน classic ไม่ใช่สินค้าใหม่
+XC: ไม่มีของหมด
+XD: ปัญหาฐานข้อมูลทำให้ได้ของ 3 ลิตร ไม่ใช่ตัวอย่าง
+VOC: with our compliments = ให้ฟรี

@@ -1,0 +1,454 @@
+# เทาเทา Test 2 — Part 7 multiple passages (ข้อ 176–200)
+
+GROUP 176-180 | E-mail and policy
+@passage
+## E-mail
+**From:** efeehan@rossfieldhotels.ie
+**To:** customerservice@parleganispublishing.com
+**Date:** 15 December
+**Subject:** Course books
+
+Dear Customer Service Representative:
+
+In October my company ordered 60 paperback copies of the Food Safety Course Book for our employees so they could study for their mandatory food safety certification. I just learned from one of our managers that you offer this course book in languages other than English. May I send back twenty of the English language versions and get ten Polish and ten Portuguese books instead? Some of our new employees said they would really appreciate being able to read the crucial information in their first language.
+
+The books I wish to return are still in their original packaging. I can have them boxed and shipped quickly, but I will wait for your acknowledgement and instructions regarding paperwork.
+
+Sincerely,
+Ella Feehan, Food Services Director
+Rossfield Hotels Ltd.
+---
+## Parleganis Publishing Returns and Exchanges Policy
+We accept products under the following conditions.
+• Unmarked, unused materials may be returned or exchanged within 90 days of purchase.
+• Items returned or exchanged more than 30 days after purchase are subject to a restocking fee equal to 20% of the cover price.
+• Paperback books come in plastic-wrapped bundles of ten. Unopened bundles may be returned for full credit. Individual paperback books will receive partial credit.
+• Software products and subscription fees are not refundable.
+• No credit will be issued for damaged or out-of-print books.
+@end
+Q 176
+S: Why did Ms. Feehan write to Parleganis Publishing?
+A: She offered feedback on a publication.
+B: She would like to exchange some training materials.
+C: She received an incorrect shipment.
+D: She needs to return some damaged books.
+EV: May I send back twenty of the English language versions and get ten Polish and ten Portuguese books instead?
+WHY: ขอเปลี่ยนหนังสือเรียน (สื่อการอบรม) เป็นภาษาอื่น
+XA: ไม่ได้ให้ความเห็นต่อหนังสือ
+XC: ได้รับของถูกต้องตามที่สั่ง
+XD: หนังสือยังอยู่ในห่อเดิม ไม่ได้เสียหาย
+VOC: exchange = แลกเปลี่ยน
+
+Q 177
+S: What is indicated about Rossfield Hotels Ltd.?
+A: Some of its workers must earn certificates.
+B: It recently hired a food services manager.
+C: It advertises in several European countries.
+D: Some of its guests come from Poland and Portugal.
+EV: their mandatory food safety certification
+WHY: พนักงานต้องได้ใบรับรองความปลอดภัยอาหาร (mandatory)
+XB: Ms. Feehan เป็นผู้อำนวยการ ไม่มีข้อมูลว่าเพิ่งจ้าง
+XC: ไม่มีข้อมูลโฆษณา
+XD: พนักงานใหม่ (ไม่ใช่แขก) ใช้ภาษาโปแลนด์/โปรตุเกส
+VOC: mandatory = บังคับ; certification = การรับรอง
+
+Q 178
+S: In the e-mail, the word "original" in paragraph 2, line 1, is closest in meaning to
+A: odd
+B: initial
+C: ancient
+D: creative
+EV: still in their original packaging
+WHY: original packaging = บรรจุภัณฑ์เดิม/ตั้งแต่แรก → initial
+XA: odd = แปลก
+XC: ancient = โบราณ
+XD: creative = สร้างสรรค์ (original อีกความหมายหนึ่ง)
+VOC: packaging = บรรจุภัณฑ์
+
+Q 179
+S: What will Rossfield Hotels Ltd. most likely pay in December?
+A: A restocking fee
+B: A subscription fee
+C: A past-due invoice
+D: A refund for unused services
+EV: (อีเมล) ordered in October, written 15 December / (นโยบาย) more than 30 days after purchase are subject to a restocking fee
+WHY: ซื้อเดือนตุลาคม ขอเปลี่ยนกลางเดือนธันวาคม = เกิน 30 วัน → ต้องจ่ายค่าธรรมเนียมรับคืน
+XB: ไม่ได้สมัครสมาชิก
+XC: ไม่มีใบแจ้งหนี้ค้างชำระ
+XD: ไม่เกี่ยว
+VOC: restocking fee = ค่าธรรมเนียมรับสินค้าคืน
+
+Q 180
+S: What is stated about the Food Safety Course Book?
+A: It is available in electronic format.
+B: It was published in October.
+C: It will soon be out of print.
+D: It is sold in packs of ten.
+EV: Paperback books come in plastic-wrapped bundles of ten.
+WHY: ขายเป็นแพ็กละ 10 เล่ม (และเธอขอเปลี่ยน 20 เล่มเป็น 10+10)
+XA: ไม่ได้ระบุรูปแบบอิเล็กทรอนิกส์
+XB: ตุลาคมเป็นเดือนที่สั่งซื้อ
+XC: ไม่ได้บอกว่าจะเลิกพิมพ์
+VOC: bundle = มัด/ชุด
+
+GROUP 181-185 | Online review and menu
+@passage
+## Review: Pizza in Bobbingworth
+*Submitted by: Gerard Landis ★★★★☆*
+
+There is a new pizza restaurant in town called Maple Pizza House. Not to my surprise, it offers a number of signature pizzas with maple flavoring, including dessert pizzas. While I personally did not like the maple-flavored pizza at all, the rest of my party enjoyed a large maple-ham pizza as a main course. The others in my group also devoured the maple-walnut dessert pizza, which, to me, tasted like an overly sweet, sticky pie. Fortunately for me, the menu includes some pizzas that do not have maple flavoring. I ordered a traditional cheese pizza. It was served piping hot and was delicious.
+
+Because there were tasty menu options that pleased everyone, I rate the Maple Pizza House 4 stars out of 5, and I would recommend visiting.
+---
+## Maple Pizza House
+Fox Lane, Bobbingworth | 077 5014 0314
+*We now accept credit cards.*
+| Signature Maple Pizzas (with red sauce) | Personal | Large |
+| Chicken maple | £4.5 | £15 |
+| Maple ham | £5 | £17 |
+| Pineapple | £4 | £14 |
+| Traditional Pizzas (select red or white sauce) | | |
+| Cheese | £4 | £13 |
+| Vegetable | £4 | £13 |
+| Meatball | £4 | £13 |
+| Dessert Pizzas (with brown butter sauce) | | |
+| Cinnamon maple | | £11 |
+| Maple walnut | | £11 |
+**ALL BEVERAGES: £2**
+@end
+Q 181
+S: What does Mr. Landis think about the restaurant's menu?
+A: There are too few vegetarian options.
+B: He preferred the restaurant's previous menu.
+C: The dessert pizzas are too expensive.
+D: He does not care for the taste of the signature pizzas.
+EV: I personally did not like the maple-flavored pizza at all
+WHY: เขาไม่ชอบรสพิซซ่าเมเปิล (signature pizzas)
+XA: ไม่ได้พูดเรื่องมังสวิรัติ
+XB: เป็นร้านใหม่ ไม่มีเมนูเก่า
+XC: ไม่ได้ติเรื่องราคา (ติว่าหวานเกินไป)
+VOC: not care for = ไม่ชอบ
+
+Q 182
+S: In the review, the word "sweet" in paragraph 1, line 5, is closest in meaning to
+A: moderate
+B: pleasing
+C: sugary
+D: dear
+EV: tasted like an overly sweet, sticky pie
+WHY: sweet ในที่นี้คือรสหวาน = sugary
+XA: moderate = ปานกลาง
+XB: pleasing = น่าพอใจ (sweet ความหมายเชิงน่ารัก ไม่ใช่บริบทนี้)
+XD: dear = ที่รัก/แพง
+VOC: overly = มากเกินไป
+
+Q 183
+S: How much was the pizza that Mr. Landis' group ordered for their main course?
+A: £5
+B: £11
+C: £13
+D: £17
+EV: (รีวิว) a large maple-ham pizza as a main course / (เมนู) Maple ham Large £17
+WHY: พิซซ่าแฮมเมเปิลถาดใหญ่ = £17
+XA: £5 คือขนาด Personal
+XB: £11 คือพิซซ่าของหวาน
+XC: £13 คือพิซซ่าดั้งเดิมถาดใหญ่ (เช่น cheese ที่เขาสั่งเอง)
+VOC: main course = อาหารจานหลัก
+
+Q 184
+S: Which pizza is available with a white sauce?
+A: Maple ham
+B: Pineapple
+C: Meatball
+D: Cinnamon maple
+EV: Traditional Pizzas (select red or white sauce) — Meatball
+WHY: เฉพาะพิซซ่าแบบดั้งเดิมเลือกซอสขาวได้ → Meatball
+XA: Maple ham เป็น signature ใช้ซอสแดง
+XB: Pineapple เป็น signature ซอสแดง
+XD: Cinnamon maple ใช้ซอสเนยสีน้ำตาล
+VOC: sauce = ซอส
+
+Q 185
+S: What is suggested about the restaurant?
+A: It prepares dessert pizza in only one size.
+B: It accepts payments in cash only.
+C: It makes home deliveries.
+D: It has moved to a larger location.
+EV: Dessert Pizzas — มีราคาเพียงช่องเดียว (£11)
+WHY: พิซซ่าของหวานมีราคาเดียว = มีขนาดเดียว
+XB: ขัดกับ We now accept credit cards
+XC: ไม่ได้พูดถึงการส่งถึงบ้าน
+XD: เป็นร้านใหม่ ไม่ได้ย้าย
+VOC: signature = เมนูเอกลักษณ์
+
+GROUP 186-190 | Web page, contact form, and e-mail
+@passage
+## https://www.northamcarparts.co.uk/home
+**Home | Catalogue | Contact Form | About Us**
+### We Have the Parts You Need
+Northam Car Parts is a leading seller of rare and hard-to-find car parts. We have a huge selection of car transmissions, body and frame parts, and steering-repair kits, just to name a few. Check out our online catalogue page for a detailed list of parts currently available in our warehouse. We specialise in vintage European cars, but we have plenty of parts for American-made and Japanese-made vehicles.
+
+If you do not see what you need in our catalogue, please fill out a contact form—we can help you find the part you need! Please note that our response time is now two to four business days because of a rise in the number of requests we receive.
+
+Parts can be delivered to any address within the United Kingdom, France, Belgium, or Spain.
+---
+## Northam Car Parts Contact Form
+**Name:** Gerald Aldegunde | **E-mail:** carmanga55@saffronmail.de
+**Address:** Kanalstrasse 60, 01067 Dresden, Germany | **Date:** 6 August
+**Manufacturer:** Exceller | **Model:** Dragonfire | **Year:** 1988 | **Transmission:** Manual | **Drive:** 2WD
+**Message:** I've been looking for a part for a transmission in a 1988 Exceller Dragonfire I purchased last year. I have been unable to find this part, so a friend who found a new steering wheel through your company recommended that I contact you. I was wondering how much you would charge for locating a vintage British car part like this. Also, I noticed that Germany is not listed on your Web site as a shipping destination. Do you ever ship to areas other than the countries that are currently listed there? Thanks for your help! Working on this car has been a great experience, but I'm eager to get this thing on the road!
+---
+## E-mail
+**To:** Gerald Aldegunde <carmanga55@saffronmail.de>
+**From:** Bethany Turnhout <bturnhout@northamcarparts.co.uk>
+**Date:** 28 August
+**Subject:** Shipping notification
+
+Dear Mr. Aldegunde:
+
+Your item will arrive on 30 August, no later than 8:00 P.M., at the following address: Kanalstrasse 60, 01067 Dresden, Germany. It will be arriving via the IHE insured delivery service, so you or a designated representative must be present to accept and sign for the package. IHE will contact you in advance of the driver's arrival. Please make sure that the path from the street to your door is clear of obstructions so the driver can have free access.
+
+Thank you for choosing Northam Car Parts to help find your part!
+
+Bethany Turnhout, Sales Representative, Northam Car Parts
+@end
+Q 186
+S: According to the Web page, what has changed recently at Northam Car Parts?
+A: The hours of operation
+B: The number of customer inquiries
+C: The amount of warehouse space
+D: The availability of Japanese car parts
+EV: our response time is now two to four business days because of a rise in the number of requests we receive
+WHY: จำนวนคำขอ (inquiries) เพิ่มขึ้น
+XA: ไม่ได้พูดถึงเวลาทำการ
+XC: ไม่ได้พูดถึงพื้นที่คลัง
+XD: มีอะไหล่ญี่ปุ่นอยู่แล้ว ไม่ได้เปลี่ยน
+VOC: inquiry = คำสอบถาม
+
+Q 187
+S: What is indicated about Mr. Aldegunde on the contact form?
+A: He is eager to finish rebuilding his car.
+B: He needs a new steering wheel.
+C: He has owned his car for many years.
+D: He has a friend who works for Northam Car Parts.
+EV: I'm eager to get this thing on the road!
+WHY: อยากซ่อมรถให้เสร็จเพื่อขับได้
+XB: พวงมาลัยเป็นของที่เพื่อนเคยซื้อ
+XC: ซื้อรถเมื่อปีที่แล้ว
+XD: เพื่อนเป็นลูกค้า ไม่ใช่พนักงาน
+VOC: eager = กระตือรือร้น อยาก
+
+Q 188
+S: What is most likely true about the part that Mr. Aldegunde needs?
+A: It was manufactured in Germany.
+B: It will take four business days to ship.
+C: It is too large to transport internationally.
+D: It is not included in Northam Car Parts' catalog.
+EV: (เว็บ) If you do not see what you need in our catalogue, please fill out a contact form / (ฟอร์ม) I have been unable to find this part
+WHY: เขาต้องกรอกฟอร์มเพราะหาไม่พบ → ชิ้นส่วนไม่อยู่ในแคตตาล็อก
+XA: เขาบอกว่าเป็นชิ้นส่วนรถอังกฤษ
+XB: 2–4 วันคือเวลาตอบกลับ ไม่ใช่การส่ง
+XC: ส่งไปเยอรมนีได้จริง
+VOC: catalogue = แคตตาล็อก
+
+Q 189
+S: According to the e-mail, what service does IHE provide?
+A: It sells car insurance.
+B: It repairs vintage cars.
+C: It transports packages.
+D: It cleans streets.
+EV: arriving via the IHE insured delivery service
+WHY: IHE เป็นบริการขนส่งพัสดุ
+XA: insured = มีประกันการขนส่ง ไม่ได้ขายประกันรถ
+XB: ไม่ได้ซ่อมรถ
+XD: ขอให้ทางเดินโล่ง ไม่ได้ทำความสะอาดถนน
+VOC: insured = มีประกัน
+
+Q 190
+S: What can be concluded about Northam Car Parts?
+A: It was recently purchased by Ms. Turnhout.
+B: It maintains warehouses in several countries.
+C: It ships to countries that are not listed on its Web page.
+D: It does not respond to customer inquiries after 8:00 p.m.
+EV: (เว็บ) UK, France, Belgium, or Spain / (อีเมล) ... Dresden, Germany
+WHY: ส่งไปเยอรมนีซึ่งไม่อยู่ในรายชื่อ → ส่งไปประเทศที่ไม่ได้ระบุไว้ได้
+XA: Ms. Turnhout เป็นพนักงานขาย
+XB: ไม่มีข้อมูลคลังหลายประเทศ
+XD: 8 P.M. คือเวลาส่งของถึง
+VOC: conclude = สรุป
+
+GROUP 191-195 | Press release, Web page, and text message
+@passage
+## RHC Continues to Impress
+FOR IMMEDIATE RELEASE | Contact: Dora Su, +65 0555 1294
+
+SINGAPORE (3 August)—In operation for five years, Rayder Holdings Corporation (RHC) is announcing the completion of its sixth renovation project, Bay Commons. The company, founded by real estate agents Rayna Wong and Derrick Lim, specializes in converting industrial buildings into apartment complexes.
+
+"Turning commercial buildings into residential spaces has its challenges," Ms. Wong said. "However, we are committed to repurposing buildings instead of constructing new ones." This commitment was recently cited in a speech by Yamina Badawi, Singapore's minister of Housing and Urban Development, who applauded RHC's contribution to the nation's housing supply.
+
+RHC completed its first conversion project four years ago—the Kallang Overlook apartment complex. Since then, RHC has completed five more projects: Asten Estates, Tampines Tower, Lakeside Manor, Yishun Terrace, and now Bay Commons.
+
+"Bay Commons represents a departure from our previous projects," Ms. Wong noted. "This housing complex is designed primarily for students at the nearby Changi Technological Institute." Units at Bay Commons are now available for rent or purchase, she added.
+---
+## https://www.rayderholdingscorporation.com.sg/current-listings
+**About Us | Current Listings | News | Careers**
+Rayder Holdings Corporation turns vacant commercial properties into pleasant residential buildings. Below are our current offerings in alphabetical order.
+**Asten Estates:** 14-unit building with pool, fitness centre, and car park
+**Bay Commons:** 60 studio apartments with shared kitchen areas and other common rooms
+**Kallang Overlook:** 40-unit apartment complex situated on the Kallang River
+**Lakeside Manor:** 28-unit building with indoor pool, outdoor tennis and basketball courts, playground, and on-site cafeteria
+**Tampines Tower:** 36-unit apartment complex with pool and fitness room
+**Yishun Terrace:** 55-unit apartment complex with outdoor sports facilities (tennis, basketball, football), indoor swimming pool, catch-and-release fishing pond, and picnic area
+For details and other queries, contact info@rayderholdingscorporation.com.sg.
+---
+## Text message — Today 9:53 A.M.
+Hello, Mr. Goh. A fellow resident found your wallet on the cafeteria counter and dropped it off here at the RHC leasing office. Please stop by to pick it up. We are open until 6:00 P.M. For after-hours service, call 0904 6802, and someone will assist you.
+— Alicia Rajani, Office Manager
+@end
+Q 191
+S: According to the press release, what is true about RHC?
+A: It has an international presence.
+B: It specializes in designing work spaces.
+C: It was founded by two construction engineers.
+D: It has been in business for five years.
+EV: In operation for five years
+WHY: ดำเนินกิจการมา 5 ปี
+XA: ดำเนินงานในสิงคโปร์ ไม่ได้บอกว่าต่างประเทศ
+XB: เปลี่ยนอาคารเป็นที่พักอาศัย ไม่ใช่ออกแบบที่ทำงาน
+XC: ผู้ก่อตั้งเป็นนายหน้าอสังหาฯ
+VOC: in operation = ดำเนินการ
+
+Q 192
+S: What does the press release suggest about Ms. Badawi?
+A: She appreciates RHC's approach to expanding housing.
+B: She owns a unit at one of RHC's properties.
+C: She advises students at Changi Technological Institute.
+D: She has hired Mr. Lim to be one of her advisers.
+EV: applauded RHC's contribution to the nation's housing supply
+WHY: ชื่นชมแนวทางของ RHC ในการเพิ่มที่อยู่อาศัย
+XB: ไม่มีข้อมูลว่าเป็นเจ้าของห้อง
+XC: สถาบันเป็นที่ตั้งใกล้ Bay Commons ไม่เกี่ยวกับเธอ
+XD: ไม่มีข้อมูล
+VOC: applaud = ปรบมือ ชื่นชม; repurpose = เปลี่ยนการใช้งาน
+
+Q 193
+S: How many units does the first housing complex built by RHC have?
+A: 14
+B: 28
+C: 40
+D: 60
+EV: (ข่าว) first conversion project ... Kallang Overlook / (เว็บ) Kallang Overlook: 40-unit
+WHY: โครงการแรกคือ Kallang Overlook มี 40 ห้อง
+XA: 14 คือ Asten Estates
+XB: 28 คือ Lakeside Manor
+XD: 60 คือ Bay Commons (โครงการล่าสุด)
+VOC: unit = ห้องชุด
+
+Q 194
+S: Why did Ms. Rajani send a text message to Mr. Goh?
+A: To introduce him to a new neighbor
+B: To notify him that his wallet was found
+C: To respond to his request for information
+D: To provide the leasing office's hours of operation
+EV: A fellow resident found your wallet ... Please stop by to pick it up.
+WHY: แจ้งว่าพบกระเป๋าสตางค์
+XA: เพื่อนผู้พักอาศัยไม่ได้ถูกแนะนำตัว
+XC: เขาไม่ได้ขอข้อมูล
+XD: เวลาทำการเป็นข้อมูลประกอบ ไม่ใช่จุดประสงค์หลัก
+VOC: drop off = นำมาส่ง
+
+Q 195
+S: Where does Mr. Goh most likely live?
+A: At Asten Estates
+B: At Lakeside Manor
+C: At Tampines Tower
+D: At Yishun Terrace
+EV: (ข้อความ) found your wallet on the cafeteria counter / (เว็บ) Lakeside Manor: ... on-site cafeteria
+WHY: อาคารเดียวที่มีโรงอาหารคือ Lakeside Manor
+XA: Asten Estates ไม่มีโรงอาหาร
+XC: Tampines Tower ไม่มีโรงอาหาร
+XD: Yishun Terrace มีพื้นที่ปิกนิก แต่ไม่มีโรงอาหาร
+VOC: on-site = ในพื้นที่
+
+GROUP 196-200 | Web page, text-message chain, and online review
+@passage
+## https://www.camsfurniture.ca/about_us
+**About Us | Catalogue | Reviews | Contact Us**
+Cam's Furniture has been a fixture in Ottawa for more than 50 years. With our focus on exceptional customer service, we guarantee that your time in our store will be both pleasant and worthwhile! Our daily business operations are overseen by George Meara, the eldest son of founder Cam Meara. George is joined by his sister, Elise Meara, and an enthusiastic team of sales associates who will help you choose the best furniture for your needs.
+
+Our enormous showroom features a broad selection of high-quality furniture arranged in different types of residential rooms and office spaces. And, along with all the top brands of furniture, we are proud to carry unique and environmentally friendly items sourced from the Green Directions Trade Fair. Our head buyer, Debbie Sarno, attends this event annually to choose fantastic new products for our store.
+
+We offer complimentary delivery and setup for all customers whose home or business is within the boundaries of the city of Ottawa.
+---
+## Text-message chain
+**Linda Fei (1:57 P.M.)** Toby, I'm at Cam's Furniture. The items you chose for our reception area look great! The salesperson told me the bill is going to be a little more than expected because there will be a charge for delivery and setup. The crew can come out to our office on Friday, so we'll definitely be able to have everything in place before our clients arrive on Monday.
+**Toby Pesenti (1:59 P.M.)** Great! The slightly higher cost shouldn't be a problem. We have enough in our budget.
+---
+## Online Reviews
+*Customer review posted by Linda Fei on 23 July at 5:32 P.M.*
+The staff at Cam's Furniture is extraordinarily helpful and professional. I was pleased that we could get eco-friendly pieces for our company's reception area. The furniture is beautiful—we've been receiving many compliments. Cam's delivery team spent extra time at our new office space to make sure that the furniture was arranged in exactly the right way. We look forward to shopping at Cam's again!
+@end
+Q 196
+S: What does the Web page indicate about Cam's Furniture?
+A: It is currently hiring new staff.
+B: It has two store locations.
+C: It is a family business.
+D: It specializes in used furniture.
+EV: overseen by George Meara, the eldest son of founder Cam Meara. George is joined by his sister
+WHY: ลูกชายและลูกสาวของผู้ก่อตั้งบริหาร = ธุรกิจครอบครัว
+XA: ไม่ได้ประกาศรับสมัคร
+XB: มีโชว์รูมเดียว
+XD: ขายเฟอร์นิเจอร์ใหม่คุณภาพสูง
+VOC: founder = ผู้ก่อตั้ง
+
+Q 197
+S: In her text message, what does Ms. Fei mention will happen on Monday?
+A: Some furniture will be delivered.
+B: Some clients will visit.
+C: A bill will be paid in full.
+D: A reception area will be closed for remodeling.
+EV: before our clients arrive on Monday
+WHY: ลูกค้าจะมาวันจันทร์
+XA: ส่งเฟอร์นิเจอร์วันศุกร์
+XC: ไม่ได้พูดเรื่องจ่ายเต็มจำนวน
+XD: ไม่มีการปิดปรับปรุง
+VOC: in place = อยู่ในที่ทาง
+
+Q 198
+S: What is suggested about Ms. Fei's company?
+A: It raised its prices.
+B: It is located outside Ottawa.
+C: It is an interior design firm.
+D: It recently merged with another organization.
+EV: (เว็บ) complimentary delivery ... within the boundaries of the city of Ottawa / (ข้อความ) there will be a charge for delivery and setup
+WHY: ต้องเสียค่าส่ง แปลว่าบริษัทอยู่นอกเขตเมืองออตตาวา
+XA: ไม่มีการขึ้นราคา
+XC: ไม่ได้บอกประเภทธุรกิจ
+XD: ไม่มีการควบรวม
+VOC: complimentary = ฟรี
+
+Q 199
+S: What can be concluded about the new furniture purchased by Ms. Fei's company?
+A: It was sourced by Ms. Sarno.
+B: It comes with a money-back guarantee.
+C: It can be used indoors or outdoors.
+D: It was purchased from Ms. Fei.
+EV: (รีวิว) eco-friendly pieces / (เว็บ) environmentally friendly items sourced from the Green Directions Trade Fair. Our head buyer, Debbie Sarno
+WHY: สินค้ารักษ์โลกคัดเลือกโดย Ms. Sarno
+XB: ไม่ได้พูดถึงการคืนเงิน
+XC: ไม่ได้พูดว่าใช้กลางแจ้งได้
+XD: Ms. Fei เป็นผู้ซื้อ ไม่ใช่ผู้ขาย
+VOC: source (v.) = จัดหา
+
+Q 200
+S: In the online review, what does Ms. Fei indicate about the members of the delivery team?
+A: They used custom-made equipment.
+B: They arranged the new furniture incorrectly.
+C: They offered to haul away the old furniture.
+D: They stayed for longer than expected.
+EV: Cam's delivery team spent extra time at our new office space
+WHY: ใช้เวลาเพิ่มเพื่อจัดวางให้ถูก = อยู่นานกว่าที่คาด
+XA: ไม่มีอุปกรณ์สั่งทำพิเศษ
+XB: กลับจัดได้ถูกต้องพอดี
+XC: ไม่ได้พูดถึงการขนของเก่า
+VOC: haul away = ขนออกไป

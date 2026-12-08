@@ -1,0 +1,258 @@
+# เทาเทา Test 1 — Part 4 (ข้อ 71–100)
+
+GROUP 71-73 | Talk
+Q 71
+EV: we've been wanting to do some renovation work ... work on city offices and courtrooms
+WHY: บริษัทรับงานปรับปรุงอาคาร (renovation) และต้องเพิ่ม workers → บริษัทก่อสร้าง
+XA: ไม่ใช่ที่ปรึกษาเทคโนโลยี
+XB: ไม่ใช่งานจัดสวน
+XD: courtrooms เป็นแค่สถานที่ที่จะไปปรับปรุง ไม่ใช่สำนักงานกฎหมาย (กับดักคำ)
+VOC: renovation = การปรับปรุง; bidding process = กระบวนการประมูล
+
+Q 72
+EV: our firm has been awarded a large contract for work on city offices
+WHY: ได้สัญญางานจากเมือง = It won a city contract
+XB: ไม่ได้ขยายสำนักงานใหญ่
+XC: awarded a contract ไม่ใช่ได้รางวัลอุตสาหกรรม (กับดักคำว่า award)
+XD: ไม่ได้พูดถึงกำไร
+VOC: be awarded a contract = ได้รับสัญญา
+
+Q 73
+EV: I will be posting job listings on the company website later this week.
+WHY: จะประกาศรับสมัครงาน = Post some job openings
+XA: ไม่ได้ซื้ออุปกรณ์
+XB: ไม่ได้อัปเดตซอฟต์แวร์
+XC: ประกาศบนเว็บบริษัทเอง ไม่ได้ติดต่อเอเจนซีโฆษณา
+VOC: job listing = ประกาศรับสมัครงาน; in anticipation of = เพื่อรองรับ
+
+GROUP 74-76 | Talk
+Q 74
+EV: this year's Games Fest event. Thanks for stopping by our booth for this product demo.
+WHY: มีบูธและสาธิตสินค้าในงาน Games Fest = งานแสดงสินค้า (trade show)
+XA: ไม่ใช่การแถลงข่าว
+XC: ไม่มีการมอบรางวัล
+XD: Games ในที่นี้คือวิดีโอเกม ไม่ใช่การแข่งกีฬา
+VOC: booth = บูธ; demo = การสาธิต
+
+Q 75
+EV: we redesigned Lively Pilot so that it's compatible with your smartphone
+WHY: ใช้งานบนสมาร์ทโฟนได้ = smartphone compatibility
+XA: ไม่ได้พูดเรื่องกราฟิก
+XB: พูดว่าดาวน์โหลดได้ แต่ไม่ได้บอกว่าเร็ว
+XC: ไม่ได้พูดเรื่องเสียง
+VOC: compatible = ใช้ร่วมกันได้
+
+Q 76
+EV: following this presentation, you can download the new version ... for a limited time free trial
+WHY: หลังการนำเสนอ ดาวน์โหลดทดลองใช้ฟรีได้
+XB: ไม่ได้ให้ไปคุยกับตัวแทน
+XC: ไม่มีของว่าง
+XD: ไม่มีการประกวด
+VOC: free trial = ทดลองใช้ฟรี; access code = รหัสเข้าใช้
+
+GROUP 77-79 | Talk
+Q 77
+EV: forklift operators and shipping clerks ... warehouse employees
+WHY: พนักงานขับรถยก พนักงานส่งของ = คลังสินค้า
+XA: ไม่ใช่ฟาร์ม
+XB: พูดถึงเวลาพัก แต่ไม่ได้ประชุมในโรงอาหาร
+XD: ไม่ใช่ร้านขายของชำ
+VOC: forklift = รถยก; clerk = พนักงาน
+
+Q 78
+EV: always wear the mandatory attire while at work, including gloves and non-slip shoes
+WHY: mandatory attire = เครื่องแต่งกายที่บังคับ → Wearing the appropriate clothing
+XA: ไม่มีเรื่องลาพักร้อน
+XB: ไม่มีเรื่องข้อมูลติดต่อ
+XD: ไม่ได้บังคับเข้าอบรม
+VOC: mandatory = บังคับ; attire = เครื่องแต่งกาย
+
+Q 79
+D: Workers have been taking extended breaks.
+EV: some of you are taking breaks that are longer than scheduled
+WHY: พนักงานพักนานเกินกำหนด = extended breaks
+XA: กลับพูดว่างานยุ่ง (hectic)
+XB: ไม่ได้พูดถึงสต็อก
+XC: ไม่ได้พูดว่าขาดประชุม
+VOC: promptly = ตรงเวลา ทันที; hectic = วุ่นวาย
+
+GROUP 80-82 | Broadcast
+Q 80
+EV: Electronics manufacturer Chaelin Systems ... will be opening a new manufacturing facility
+WHY: ผู้ผลิตอิเล็กทรอนิกส์มาเปิดโรงงาน
+XA: ไม่ใช่ศูนย์วิจัย
+XB: ไม่ใช่บริการจัดส่ง
+XC: ไม่ใช่ร้านซ่อมคอม
+VOC: facility = สถานที่/โรงงาน
+
+Q 81
+EV: chose the area due to its proximity to the local technical school
+WHY: อยู่ใกล้โรงเรียนเทคนิค = near an educational institution
+XA: ไม่ได้พูดถึงขนส่งสาธารณะ
+XB: ไม่ได้พูดเรื่องราคา
+XD: ไม่ได้พูดถึงลูกค้า
+VOC: proximity = ความใกล้
+
+Q 82
+EV: An information session ... is scheduled to take place at the Front Street Hotel
+WHY: เข้าร่วมงานชี้แจงข้อมูล = attending an event
+XB: ไม่ได้ให้เข้าเว็บไซต์
+XC: ไม่ได้ให้ติดต่อเจ้าหน้าที่เมือง
+XD: ไม่มีจดหมายข่าว
+VOC: information session = งานชี้แจงข้อมูล
+
+GROUP 83-85 | Broadcast
+Q 83
+EV: The ... Tunnel Building Project is scheduled for completion today
+WHY: อุโมงค์สร้างเสร็จ = completion of a construction project
+XA: เทศกาลดนตรีถูกพูดถึงเพียงผ่าน ๆ ไม่ใช่การแข่งกีฬา
+XC: ไม่มีธุรกิจปิดตัว
+XD: ไม่มีการเลือกตั้ง
+VOC: completion = การเสร็จสมบูรณ์; mainland = แผ่นดินใหญ่
+
+Q 84
+EV: more people to attend the yearly island musical festival. Good news for local tourism
+WHY: เทศกาลดนตรีที่คนมาเพิ่ม → ดีต่อการท่องเที่ยว
+XA: ไม่เกี่ยวกับเทคโนโลยี
+XB: ไม่เกี่ยวกับการผลิต
+XC: เป็นเกาะ แต่ไม่ได้พูดถึงการประมง
+VOC: tourism = การท่องเที่ยว
+
+Q 85
+EV: Now that may seem like a steep price, but remember that's less than taking the ferry.
+WHY: ยอมรับว่าค่าผ่าน $15 ดูแพง แต่โต้แย้งว่าถูกกว่าเรือเฟอร์รี่ = เสนอข้อโต้แย้ง (counterargument)
+XA: ไม่ได้แสดงความประหลาดใจ
+XB: กลับเป็นการลบข้อเสีย ไม่ใช่เน้นข้อเสีย
+XC: ไม่ได้ยอมรับความผิดพลาด
+VOC: steep = (ราคา) แพง; counterargument = ข้อโต้แย้ง
+
+GROUP 86-88 | Talk
+Q 86
+EV: plastic shopping bags will no longer be used in grocery stores like ours
+WHY: like ours = ร้านขายของชำของเรา
+XA: พูดถึง publicity แค่เป็นผลพลอยได้
+XB: ร้านเลิกใช้ถุงพลาสติก ไม่ได้ผลิตถุง
+XC: ไม่ใช่สำนักงานบัญชี
+VOC: phase out = ค่อย ๆ ยกเลิก
+
+Q 87
+EV: as a new regulation takes effect nationwide. We need to come up with a plan to phase them out.
+WHY: เตรียมรับกฎระเบียบใหม่ = Preparing for a new regulation
+XA: ไม่เกี่ยวกับระบบบัญชี
+XC: จะใส่โลโก้บนถุง ไม่ได้แก้โลโก้
+XD: ไม่ได้พูดถึงโฆษณาออนไลน์
+VOC: regulation = กฎระเบียบ; take effect = มีผลบังคับใช้
+
+Q 88
+EV: Who would like to reach out to our marketing department
+WHY: ต้องการให้คนหนึ่งติดต่อฝ่ายการตลาด = Contact another department
+XB: ไม่มีการร่างไทม์ไลน์
+XC: ไม่ได้หาผู้จัดหาใหม่
+XD: ฝ่ายการตลาดจะออกแบบถุง ไม่ใช่ผังโชว์รูม
+VOC: tote bag = ถุงผ้า; publicity = การประชาสัมพันธ์
+
+GROUP 89-91 | Telephone message
+Q 89
+EV: I've created a spreadsheet to help you track the monthly expenses ... staying within your budget
+WHY: ทำสเปรดชีตติดตามค่าใช้จ่ายและงบ → นักบัญชี
+XA: ไม่ใช่นักข่าว
+XC: ผู้ฟังเป็นเจ้าของธุรกิจจัดเลี้ยง ไม่ใช่ผู้พูด
+XD: ไม่ใช่พนักงานบริการลูกค้า
+VOC: expenditure = รายจ่าย
+
+Q 90
+EV: If you can scan all of the receipts of your company's expenditures
+WHY: สแกนใบเสร็จ = Scan some information
+XA: ไม่ได้ให้ติดต่อลูกค้า
+XB: ไม่มีรายการสต็อก
+XC: ไม่ใช่แคมเปญการตลาด
+VOC: receipt = ใบเสร็จ
+
+Q 91
+EV: you ... wanted to know the best way to learn more. Well, we're offering a workshop on that topic next month.
+WHY: ผู้ฟังอยากเรียนเรื่อง cash flow forecasting → บอกว่ามีเวิร์กช็อป = แนะนำให้เข้าร่วม
+XA: ไม่ได้ปฏิเสธคำเชิญ
+XB: ไม่ได้อธิบายความล่าช้า
+XD: ไม่ได้ขอความช่วยเหลือ
+VOC: cash flow forecasting = การพยากรณ์กระแสเงินสด
+
+GROUP 92-94 | Talk
+Q 92
+EV: We're in the process of ordering supplies we'll need for the next fiscal year.
+WHY: กำลังสั่งซื้ออุปกรณ์ = Purchasing supplies
+XA: ไม่ใช่ฐานข้อมูล
+XB: ไม่ได้จ้างคนเพิ่ม
+XC: บ่นเรื่องการระบายอากาศ แต่ไม่ได้แก้แนวทางความปลอดภัย
+VOC: fiscal year = ปีงบประมาณ
+
+Q 93
+EV: members have complained about poor ventilation by the treadmills ... exercise mats and balance balls
+WHY: สมาชิก ลู่วิ่ง เสื่อออกกำลังกาย → ฟิตเนส
+XA: ไม่ใช่คลังสินค้า
+XC: ไม่ใช่ร้านวัสดุก่อสร้าง
+XD: ไม่ใช่บริการทำความสะอาด
+VOC: ventilation = การระบายอากาศ; treadmill = ลู่วิ่ง
+
+Q 94
+A: Tunji should complete the task.
+B: Tunji can attend the client meeting.
+C: Tunji's schedule needs to be corrected.
+D: Tunji can leave work early.
+EV: We need to place that order soon. Tunji, I think you have a free hour tomorrow morning.
+WHY: ต้องสั่งของเร็ว ๆ แล้วบอกว่า Tunji ว่างพรุ่งนี้เช้า → อยากให้ Tunji เป็นคนสั่ง
+XB: ไม่มีการประชุมลูกค้า
+XC: ไม่ได้บอกว่าตารางผิด
+XD: เวลาว่างใช้ทำงาน ไม่ใช่กลับก่อน
+VOC: place an order = สั่งซื้อ
+
+GROUP 95-97 | Telephone message with graphic
+IMG gg1-g95.jpg
+Q 95
+EV: I'm calling from Baxter's car repair.
+WHY: โทรจากอู่ซ่อมรถ
+XA: ไม่ใช่ศูนย์ชุมชน
+XC: ไม่ใช่ซูเปอร์มาร์เก็ต
+XD: ไม่ใช่ห้าง
+VOC: vending machine = ตู้หยอดเหรียญ
+
+Q 96
+EV: order a box of toy cars. We'd like to get the mixed colors this time instead of all red cars.
+WHY: รถของเล่น สีคละ (Mixed colors) = $17 ต่อกล่อง
+XA: $15 คือรถสีแดง ซึ่งไม่เอาครั้งนี้
+XC: $18 คือเครื่องประดับพลาสติก
+XD: $14 คือพวงกุญแจ ซึ่งจะสั่งครั้งหน้า
+VOC: instead of = แทนที่จะ
+
+Q 97
+EV: We're thinking of installing a cold drink machine next to the toy machines.
+WHY: ตู้เครื่องดื่มเย็น = beverage vending machine
+XB: cold drink ไม่ใช่แอร์ (กับดักคำว่า cold)
+XC: ไม่มีกล้องวงจรปิด
+XD: ไม่มีพรม
+VOC: beverage = เครื่องดื่ม
+
+GROUP 98-100 | Talk with graphic
+IMG gg1-g98.jpg
+Q 98
+EV: I sent out an email this morning with detailed information about the fitness program
+WHY: ผู้พูดส่งอีเมลเรื่องโปรแกรมฟิตเนส → ในกล่องอีเมลคือ “Create your fitness plan” จาก Ivan Stepanov
+XA: Takanori Kimura ส่งเรื่องบัญชีลูกค้าใหม่
+XB: Ozan Demir ส่งเรื่องงานเลี้ยงเกษียณ
+XC: Robert Wilson ส่งเรื่องเทคนิคการขาย
+VOC: initiative = โครงการริเริ่ม
+
+Q 99
+EV: will get two extra days off work this year with pay
+WHY: ได้วันหยุดเพิ่มแบบได้รับเงิน = paid time off
+XA: ไม่มีของว่าง
+XC: ไม่ใช่ขึ้นเงินเดือน
+XD: ไม่ใช่ทริปฟรี
+VOC: with pay = ได้รับค่าจ้าง
+
+Q 100
+EV: let's go over a few examples of goals that you can set for yourself
+WHY: ถัดไปจะยกตัวอย่างเป้าหมาย
+XA: ไม่ได้แนะนำกรรมการ
+XB: ไม่ได้ทบทวนยอดขาย
+XC: ไม่มีตั๋ว
+VOC: go over = ทบทวน อธิบาย

@@ -1,0 +1,225 @@
+# เทาเทา Test 1 — Part 1 & 2 (ตัวเลือกจากการถอดเสียงอัตโนมัติ)
+
+Q 1
+EV: The woman is unloading some bags.
+WHY: ผู้หญิงกำลังหยิบถุง/กระเป๋าออกจากท้ายรถ = unloading some bags
+XA: ไม่ได้ผูกเชือกรองเท้า
+XB: ไม่ได้กำลังสวมแว่นกันแดด (putting on = การกระทำ)
+XC: ไม่ได้ขัดรถ (polish = ขัดเงา)
+VOC: unload = ขนของลง; polish = ขัดเงา
+
+Q 2
+EV: Some artwork is mounted on a wall.
+WHY: ผนังห้องมีภาพใส่กรอบแขวนอยู่ = artwork is mounted on a wall (บรรยายสภาพ)
+XB: ไม่มีลิ้นชักตู้ที่เปิดค้าง
+XC: เก้าอี้วางเรียงแถว ไม่ได้ซ้อนกันที่มุมห้อง
+XD: นิตยสารวางเรียงบนโต๊ะ ไม่ได้กระจัดกระจายบนพื้น
+VOC: mounted = ติด แขวน; scattered = กระจัดกระจาย
+
+Q 3
+EV: She's pulling some wheeled luggage.
+WHY: ผู้หญิงกำลังลากกระเป๋าเดินทางมีล้อ
+XA: ไม่ใช่รถบัส แต่เป็นลิฟต์/ประตู
+XB: มือจับกระเป๋า ไม่ได้จับลูกบิดประตู
+XD: ไม่ได้อยู่ทางเข้าสวนสาธารณะกลางแจ้ง
+VOC: wheeled luggage = กระเป๋าล้อลาก; grasp = จับแน่น
+
+Q 4
+EV: One of the men is reading in front of a shelf.
+WHY: ผู้ชายคนหนึ่งนั่งอ่านหนังสืออยู่หน้าชั้นหนังสือ
+XA: ไม่ได้นั่งใต้หน้าต่าง
+XC: ไม่มีไวต์บอร์ด
+XD: ไม่มีใครใช้แล็ปท็อป
+VOC: underneath = ใต้
+
+Q 5
+EV: Some umbrellas have been opened.
+WHY: ร่มกันแดดหลายคันถูกกางไว้แล้ว (have been opened = สภาพที่เสร็จแล้ว)
+XA: ไม่มีใครก้มเก็บของจากพื้น
+XC: เป็นพื้นที่กลางแจ้ง ไม่ใช่ล็อบบี้โรงแรม
+XD: มีไฟประดับอยู่แล้ว ไม่มีใครกำลังแขวน
+VOC: umbrella = ร่ม (กันแดด)
+
+Q 6
+EV: A road is being dug up by some workers.
+WHY: คนงานกำลังขุดถนน = is being dug up (มีคนทำอยู่ในภาพ จึงใช้ being ได้)
+XA: กรวยจราจรไม่ได้กำลังถูกเก็บ
+XB: คนงานสวมหมวกอยู่ ไม่ได้วางบนพื้น
+XC: ไม่ได้โบกรถ/ควบคุมการจราจร
+VOC: dig up = ขุด; safety cone = กรวยจราจร
+
+Q 7
+EV: Tuesday morning.
+WHY: When will the office be open…? → ตอบเวลา “เช้าวันอังคาร”
+XB: ตอบเรื่องการควบคุมสินค้า ไม่ใช่เวลา
+XC: ใส่สูทธุรกิจ ไม่เกี่ยว
+VOC: renovation = การปรับปรุง
+
+Q 8
+EV: Because we haven't sold many lately.
+WHY: Why didn't we order more watches? → “เพราะช่วงนี้ขายได้ไม่มาก” ให้เหตุผลตรง
+XB: watch (ดูแล) เป็นกับดักคำพ้องกับ watches (นาฬิกา)
+XC: order (ลำดับ) เป็นกับดักคำพ้องกับ order (สั่งซื้อ)
+VOC: lately = ช่วงนี้
+
+Q 9
+EV: I'd prefer the one on leadership skills.
+WHY: Which workshop…? → “ฉันอยากเข้าหัวข้อทักษะการเป็นผู้นำ” เลือกตรง
+XB: His office ไม่เกี่ยว
+XC: Sure ใช้ตอบคำขอ ไม่ใช่คำถาม Which
+VOC: leadership = ภาวะผู้นำ
+
+Q 10
+EV: I'm waiting for a call from our marketing department.
+WHY: “ใครต้องอนุมัติโลโก้อีก” → “ฉันกำลังรอสายจากฝ่ายการตลาด” = ฝ่ายการตลาดยังต้องอนุมัติ (ตอบอ้อม)
+XA: page is numbered ไม่เกี่ยว
+XB: Yes ตอบ Who ไม่ได้
+VOC: approve = อนุมัติ
+
+Q 11
+EV: Sure, no problem.
+WHY: ขอให้เปิดไฟสว่างขึ้นเพื่อถ่ายรูป → ตอบรับ “ได้เลย”
+XA: heavy ไม่เกี่ยว (turn up ≠ ยก)
+XC: turn up ใช้กับเสียงได้ จึงใช้ music หลอก
+VOC: turn up = เพิ่ม (ไฟ/เสียง)
+
+Q 12
+EV: There's a list of locations online.
+WHY: Where…? → “มีรายชื่อสถานที่ทางออนไลน์” = บอกวิธีหาสถานที่
+XA: ตอบระยะเวลา
+XC: Yes ตอบ Where ไม่ได้
+VOC: renew = ต่ออายุ
+
+Q 13
+EV: By advertising on social media.
+WHY: How…? → By + V-ing บอกวิธี (โฆษณาบนโซเชียลมีเดีย)
+XA: He ไม่มีผู้ถูกอ้างถึง
+XB: Yes ตอบ How ไม่ได้
+VOC: increase sales = เพิ่มยอดขาย
+
+Q 14
+EV: There was a sale.
+WHY: Why did you replace the coffee machine? → “มีลดราคา” เป็นเหตุผล
+XA: She ไม่มีผู้ถูกอ้างถึง
+XB: บัตรเครดิตบริษัท ตอบวิธีจ่าย
+VOC: replace = เปลี่ยนใหม่
+
+Q 15
+EV: Didn't you get the memo?
+WHY: Where…? → ย้อนถาม “ไม่ได้รับ memo หรือ” = ข้อมูลอยู่ใน memo แล้ว
+XA: ใช้ workshops เกี่ยวกับ interns หลอก
+XB: met ฟังคล้าย meeting (กับดักเสียง)
+VOC: intern = นักศึกษาฝึกงาน
+
+Q 16
+EV: We scheduled to do that this afternoon.
+WHY: When…? → “นัดเซ็นไว้บ่ายนี้” บอกเวลา
+XA: No ตอบ When ไม่ได้ และ contract → solid wood ไม่เกี่ยว
+XC: จำนวนพนักงานใหม่ ไม่เกี่ยว
+VOC: sign a contract = เซ็นสัญญา
+
+Q 17
+EV: The kitchen closed an hour ago.
+WHY: “สั่งของหวานได้ไหม” → “ครัวปิดไปชั่วโมงหนึ่งแล้ว” = ปฏิเสธทางอ้อม
+XB: เริ่มมื้ออาหาร ไม่ใช่ของหวาน (ลำดับผิด)
+XC: She ไม่มีผู้ถูกอ้างถึง
+VOC: dessert = ของหวาน
+
+Q 18
+EV: No, he's working with a different team.
+WHY: “คุณ Romero ดูแลสต๊อกห้องเก็บของไม่ใช่หรือ” → “ไม่ เขาทำงานกับอีกทีม”
+XB: ตอบสถานที่
+XC: ตอบเหมือนถูกเรียก ไม่เกี่ยว
+VOC: inventory = สินค้าคงคลัง
+
+Q 19
+EV: Your computer is already fully updated.
+WHY: คำถามเลือก (คืนนี้หรือพรุ่งนี้) → “คอมพิวเตอร์ของคุณอัปเดตครบแล้ว” = ไม่ต้องติดตั้งอีก (ตอบอ้อม)
+XB: รหัสผ่านเป็นความลับ ไม่เกี่ยว
+XC: ตอบระยะเวลา
+VOC: install = ติดตั้ง
+
+Q 20
+EV: By the end of the week.
+WHY: When…? → by + เวลา = ภายในสิ้นสัปดาห์
+XA: ตอบสถานที่
+XB: บอกทาง
+VOC: projector = เครื่องฉาย
+
+Q 21
+B: We'll take the large shirts, please.
+EV: Only 10 people registered.
+WHY: “คิดว่าไม่ต้องใช้ห้องประชุมใหญ่” → “ลงทะเบียนแค่ 10 คน” = เห็นด้วยพร้อมเหตุผล
+XB: large ซ้ำคำ แต่พูดเรื่องเสื้อ
+XC: ไปมิลานไม่เกี่ยว
+VOC: register = ลงทะเบียน
+
+Q 22
+EV: It is a six-hour conference.
+WHY: “จะมีพักกาแฟใช่ไหม” → “เป็นการประชุมหกชั่วโมง” = ต้องมีพักแน่นอน (ตอบอ้อม)
+XA: break (แตก) กับดักคำพ้อง
+XB: directory ไม่เกี่ยว
+VOC: conference = การประชุม
+
+Q 23
+EV: It's still being reviewed.
+WHY: “งบไตรมาสหน้าอนุมัติหรือยัง” → “ยังอยู่ระหว่างพิจารณา”
+XA: ไม่เกี่ยว
+XB: ตอบระยะทาง
+VOC: quarter = ไตรมาส; review = พิจารณา
+
+Q 24
+EV: No, not at all.
+WHY: “ชอบพรมใหม่ในล็อบบี้ไหม” → “ไม่ชอบเลย” ตอบ Yes/No ตรง
+XA: car ฟังคล้าย carpet
+XC: hobbies ฟังคล้าย lobby
+VOC: carpet = พรม
+
+Q 25
+EV: I have a dentist appointment at noon.
+WHY: ชวนไปกินข้าวกลางวัน → “ฉันมีนัดหมอฟันตอนเที่ยง” = ปฏิเสธอ้อม
+XA: approach ไม่เกี่ยว
+XB: ซื้อรองเท้าลดราคา ไม่เกี่ยว
+VOC: appointment = นัดหมาย
+
+Q 26
+EV: Definitely. How much is it?
+WHY: “สนใจสมัครสมาชิกนิตยสารไหม” → “สนใจแน่นอน ราคาเท่าไร”
+XB: โฆษณาเต็มหน้า เกี่ยวกับนิตยสารแต่ไม่ตอบ
+XC: recipe ไม่เกี่ยว
+VOC: subscription = การสมัครรับ
+
+Q 27
+EV: You don't think so?
+WHY: “ไม่คิดว่าคุณ Beck จะชอบแผนการผลิตใหม่” → ย้อนถามแสดงความประหลาดใจ “คุณไม่คิดอย่างนั้นหรือ”
+XB: plant (โรงงาน) เกี่ยวกับ production หลอก
+XC: ตอบระยะเวลา
+VOC: production plan = แผนการผลิต
+
+Q 28
+EV: No, we have other priorities.
+WHY: “เราควรคุยเรื่องแคมเปญโฆษณาตอนนี้ไม่ใช่หรือ” → “ไม่ เรามีเรื่องสำคัญกว่า”
+XA: ช่องทางโฆษณา ไม่ตอบ
+XB: discussion ซ้ำรากคำ discuss
+VOC: priority = เรื่องสำคัญอันดับต้น
+
+Q 29
+EV: The cabinet in my office is full.
+WHY: “จะวางกล่องแฟ้มนี้ที่ไหน” → “ตู้ในห้องฉันเต็มแล้ว” = บอกที่ที่วางไม่ได้ (ตอบอ้อม)
+XA: รถส่งของมาสาย ไม่เกี่ยว
+XB: ซ้ำคำ report
+VOC: binder = แฟ้ม; cabinet = ตู้
+
+Q 30
+EV: Yes, I watched it this morning.
+WHY: “ดูวิดีโอปฐมนิเทศหรือยัง” → “ดูแล้วเมื่อเช้า”
+XA: ซ้ำคำ new employees
+XC: met ไม่เกี่ยว
+VOC: orientation = การปฐมนิเทศ
+
+Q 31
+EV: I'm working on three projects.
+WHY: “วางแผนลาพักร้อนเมื่อไร” → “ฉันทำ 3 โปรเจกต์อยู่” = ยังลาไม่ได้ (ตอบอ้อม)
+XA: planned ซ้ำรากคำ และ She ไม่มีผู้ถูกอ้างถึง
+XC: take ซ้ำคำ (take a vacation vs take a picture)
+VOC: take a vacation = ลาพักร้อน

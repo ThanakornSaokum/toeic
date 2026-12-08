@@ -1,0 +1,355 @@
+# เทาเทา Test 1 — Part 5 (ข้อ 101–130)
+
+Q 101
+S: The Sandville Community Center received ------- of art supplies.
+WHY: หลังกริยา received ต้องการคำนาม (กรรม) และมี of ตามหลัง → donations (การบริจาค/ของบริจาค)
+XA: donating เป็น V-ing ใช้เป็นกรรมแบบนี้ไม่ได้ในความหมาย “ได้รับ...”
+XB: donated เป็น V2/V3 ไม่ใช่คำนาม
+XD: donate เป็นกริยา
+GT: Word form — ตำแหน่งคำนามหลังกริยา
+GR: กริยาแท้ (receive, need, offer) + คำนาม (กรรม)
+โครงสร้าง ___ of + คำนาม → ช่องว่างต้องเป็นคำนาม
+GE: The library received donations of old books.
+GE: We need approval of the budget before Friday.
+VOC: donation = การบริจาค; art supplies = อุปกรณ์ศิลปะ
+
+Q 102
+WHY: ประธาน The sales associates เป็นพหูพจน์ + often (เกิดเป็นประจำ) → Present simple รูปพหูพจน์ discuss
+XA: discusses ใช้กับประธานเอกพจน์
+XC: discussion เป็นคำนาม ต้องการกริยาแท้
+XD: discussing ไม่มี be นำหน้าจึงเป็นกริยาแท้ไม่ได้
+GT: Subject–verb agreement
+GR: ประธานพหูพจน์ → กริยาไม่เติม s
+ประธานเอกพจน์บุรุษที่ 3 → กริยาเติม s/es
+GE: The managers often review the budget on Mondays.
+GE: The manager often reviews the budget on Mondays.
+VOC: sales associate = พนักงานขาย; potential = ที่มีศักยภาพ/อาจเป็น
+
+Q 103
+WHY: สร้างโรงแรม “ถัดจาก” ห้าง → next to (บุพบทบอกตำแหน่ง)
+XA: up to = มากถึง/จนถึง ไม่ใช่ตำแหน่ง
+XB: since ใช้กับเวลา
+XD: throughout = ทั่วทั้ง สร้างโรงแรมทั่วทั้งห้างไม่สมเหตุผล
+GT: Prepositions of place
+GR: next to / beside = ข้าง ๆ; across from = ตรงข้าม; throughout = ทั่วทั้ง (เวลา/สถานที่)
+GE: The bank is next to the post office.
+GE: Free Wi-Fi is available throughout the hotel.
+VOC: mall = ห้างสรรพสินค้า
+
+Q 104
+S: Starting this Thursday, all Tenacore employees will be required to wear ------- official uniforms.
+WHY: ช่องว่างอยู่หน้าคำนาม official uniforms → ต้องใช้คำคุณศัพท์แสดงความเป็นเจ้าของ their
+XB: themselves เป็นสรรพนามสะท้อนกลับ ไม่ขยายคำนาม
+XC: they เป็นประธาน
+XD: them เป็นกรรม ไม่วางหน้าคำนาม
+GT: Pronouns — possessive adjective
+GR: หน้าคำนามใช้ my/your/his/her/its/our/their
+they (ประธาน) / them (กรรม) / themselves (สะท้อนกลับ)
+GE: Employees must bring their ID cards.
+GE: The staff organized the event themselves.
+VOC: be required to = ถูกกำหนดให้ต้อง
+
+Q 105
+WHY: ช่องว่างขยายกริยา guided → ต้องเป็นคำวิเศษณ์ skillfully (อย่างชำนาญ)
+XA: skillful เป็นคำคุณศัพท์ ขยายคำนาม
+XB: skilled เป็นคำคุณศัพท์
+XC: skill เป็นคำนาม
+GT: Word form — adverb ขยายกริยา
+GR: ประธาน + ___ + กริยา → ตำแหน่ง adverb (มัก -ly)
+GE: She carefully reviewed the contract.
+GE: The team quickly solved the problem.
+VOC: approval process = ขั้นตอนการอนุมัติ
+
+Q 106
+WHY: encourage + กรรม + to V = สนับสนุนให้ทำ → encourages its staff to work remotely
+XA: understand ไม่ใช้ + กรรม + to V ในความหมายนี้
+XB: participate เป็นอกรรมกริยา ใช้ participate in
+XD: remember + กรรม + to V ไม่สื่อความหมาย
+GT: Verb patterns — V + object + to V
+GR: encourage/allow/ask/require/invite + sb + to V
+GE: The company allows employees to work from home.
+GE: Our manager asked us to submit the report.
+VOC: remotely = ทำงานทางไกล
+
+Q 107
+WHY: “มาก่อน 10 นาทีเพื่อให้มีเวลาพอ” กรอกเอกสาร → enough time
+XB: staff ไม่เกี่ยวกับการมาก่อนนัด
+XC: seats ไม่เกี่ยวกับการกรอกเอกสาร
+XD: funds = เงินทุน ไม่เข้าความหมาย
+GT: Vocabulary — collocation
+GR: allow enough time to V = เผื่อเวลาให้พอสำหรับ...
+GE: Please allow enough time to get through security.
+GE: Allow two days for delivery.
+VOC: fill out = กรอก (แบบฟอร์ม); paperwork = เอกสาร
+
+Q 108
+S: ------- you have any questions about the updated contract, please contact Human Resources.
+WHY: ประโยคเงื่อนไข “ถ้ามีคำถาม...โปรดติดต่อ” → If
+XB: Though = แม้ว่า ความหมายขัดแย้ง ไม่เข้า
+XC: Either ใช้คู่กับ or
+XD: Beyond เป็นบุพบท ตามด้วยคำนาม ไม่ใช่อนุประโยค
+GT: Conjunctions — conditional
+GR: If + ประโยค, (please) + V ... = ใช้บ่อยในประกาศ/อีเมล
+GE: If you need assistance, please call our help desk.
+GE: If the item is damaged, return it within 30 days.
+VOC: updated = ฉบับปรับปรุง
+
+Q 109
+WHY: หลัง The printed (คุณศัพท์) ต้องเป็นคำนามพหูพจน์ (กริยา are) → advertisements
+XB: advertises เป็นกริยา
+XC: advertised เป็นกริยา/คุณศัพท์
+XD: advertise เป็นกริยา
+GT: Word form — noun after adjective
+GR: the + adjective + noun; กริยา are บอกว่าประธานพหูพจน์
+GE: The printed brochures are in the lobby.
+GE: The new advertisements are very colorful.
+VOC: upcoming = ที่กำลังจะมาถึง
+
+Q 110
+WHY: no higher than eye level = ไม่สูงกว่าระดับสายตา (สอดคล้องกับ never on top of a tall cabinet)
+XA: upper ไม่ใช้รูป than
+XB: further = ไกลกว่า (ระยะทาง) ไม่ใช่ความสูง
+XC: longer = ยาวกว่า ไม่เกี่ยวกับระดับ
+GT: Comparatives
+GR: no + comparative + than = ไม่...กว่า
+high → higher (ความสูง)
+GE: The box should weigh no more than 20 kilograms.
+GE: Keep the temperature no higher than 25°C.
+VOC: store = เก็บ; eye level = ระดับสายตา
+
+Q 111
+S: According to Reilly's vehicle fleet manager, ------- company delivery vans will be serviced in August.
+WHY: all + คำนามพหูพจน์ (vans) = รถส่งของ “ทั้งหมด”
+XA: much ใช้กับนามนับไม่ได้
+XB: total เป็นคุณศัพท์/คำนาม แต่ total company vans ไม่ถูกหลัก (ใช้ the total number of)
+XD: highly เป็นคำวิเศษณ์
+GT: Quantifiers
+GR: all/many/several + นามนับได้พหูพจน์
+much/little + นามนับไม่ได้
+GE: All employees must attend the meeting.
+GE: We don't have much time.
+VOC: fleet = กลุ่มยานพาหนะ; service (v.) = ซ่อมบำรุง
+
+Q 112
+WHY: ขยายกริยา revise → คำวิเศษณ์ occasionally (เป็นครั้งคราว)
+XA: occasion เป็นคำนาม
+XB: occasional เป็นคุณศัพท์
+XC: occasions เป็นคำนามพหูพจน์
+GT: Word form — adverb ระหว่างประธานกับกริยา
+GR: Subject + adverb + verb (often/always/occasionally/regularly)
+GE: Prices occasionally change without notice.
+GE: The committee regularly meets on Fridays.
+VOC: revise = ปรับปรุง; baggage-check = การโหลดกระเป๋า
+
+Q 113
+WHY: an ___ stack → ต้องเป็นคุณศัพท์ขยายคำนาม; “กองที่จัดไว้เป็นระเบียบ” = organized (V3 ใช้เป็นคุณศัพท์ความหมาย passive)
+XA: organize เป็นกริยา
+XB: organizer เป็นคำนาม (ผู้จัด)
+XD: organizing (V-ing) ความหมาย “ที่กำลังจัด” กองเอกสารจัดเองไม่ได้
+GT: Participial adjectives (-ed vs -ing)
+GR: V3/-ed = ถูกกระทำ (an organized stack = กองที่ถูกจัด)
+V-ing = เป็นผู้กระทำ (an organizing committee = คณะกรรมการที่จัดงาน)
+GE: Please keep the files in an organized folder.
+GE: The organizing committee met yesterday.
+VOC: stack = กอง
+
+Q 114
+WHY: suspect that... = สงสัย/คาดว่า... → กรรมการ “สงสัยว่า” การคาดการณ์ยอดขายมองโลกในแง่ดีเกินไป
+XA: need that ไม่ใช้ในความหมายนี้
+XB: pause ไม่ตามด้วย that-clause
+XC: refuse ตามด้วย to V ไม่ใช่ that-clause
+GT: Vocabulary — verbs + that-clause
+GR: suspect/believe/think/expect + that + ประโยค
+refuse + to V
+GE: We suspect that the figures are incorrect.
+GE: She refused to sign the contract.
+VOC: forecast = การคาดการณ์; optimistic = มองโลกในแง่ดี
+
+Q 115
+WHY: be confident that + ประโยค = มั่นใจว่า... (the new manager will improve ...)
+XA: confident in + คำนาม ไม่ใช่ประโยคเต็ม
+XB: well ไม่เชื่อมประโยค
+XD: both ต้องใช้คู่ both A and B
+GT: Adjective + that-clause
+GR: be sure/confident/aware/certain + that + S + V
+be confident in + noun
+GE: I am confident that we will meet the deadline.
+GE: She is confident in her abilities.
+VOC: productivity = ผลิตภาพ
+
+Q 116
+S: The wooden barn on the Eastwood property is so ------- deteriorated that it is unlikely to be salvaged.
+WHY: so + adv/adj + that = มากเสียจน... → badly deteriorated = ผุพังอย่างหนัก
+XA: formerly = เมื่อก่อน ไม่เข้ากับ so...that
+XC: briefly = สั้น ๆ ไม่เข้าความหมาย
+XD: exactly = อย่างแม่นยำ ไม่เข้า
+GT: so ... that
+GR: so + adjective/adverb + that + ผลลัพธ์
+badly damaged/deteriorated = เสียหายหนัก
+GE: The road was so badly damaged that it was closed.
+GE: He spoke so quickly that no one understood him.
+VOC: deteriorate = เสื่อมสภาพ; salvage = กอบกู้
+
+Q 117
+WHY: during + ช่วงเวลา (its first month) = ในระหว่างเดือนแรก
+XB: among = ท่ามกลาง (กลุ่มคน/สิ่งของ)
+XC: in front of = ข้างหน้า (สถานที่)
+XD: away from = ห่างจาก
+GT: Prepositions of time
+GR: during + คำนามช่วงเวลา; while + ประโยค
+GE: Prices are lower during the off-season.
+GE: Please turn off your phone during the performance.
+VOC: accommodations = ที่พัก; operation = การดำเนินการ
+
+Q 118
+S: Although the look of the new mobile phone model is ------- the previous one, the call quality is much improved.
+WHY: similar to = คล้ายกับ → หน้าตาคล้ายรุ่นก่อน แต่คุณภาพเสียงดีขึ้น (Although = ขัดแย้ง)
+XB: involved in = มีส่วนร่วมใน ไม่เข้า
+XC: happy with ใช้กับคน
+XD: occupied by = ถูกครอบครองโดย ไม่เข้า
+GT: Adjective + preposition
+GR: similar to / different from / identical to
+GE: This model is similar to last year's version.
+GE: The new design is very different from the old one.
+VOC: previous = ก่อนหน้า
+
+Q 119
+WHY: Dr. Beaumont เป็นผู้ “ถูกเลื่อนตำแหน่ง” + last week → past passive was promoted
+XA: promoted (active) แปลว่าเธอเลื่อนตำแหน่งให้คนอื่น ต้องมีกรรม
+XC: promotes เป็นปัจจุบัน ขัดกับ last week
+XD: is promoting เป็นปัจจุบันกาลต่อเนื่อง active
+GT: Passive voice — past simple
+GR: be promoted to + ตำแหน่ง = ได้เลื่อนเป็น...
+was/were + V3 เมื่อมีคำบอกอดีต
+GE: Mr. Lee was promoted to sales manager in May.
+GE: The new policy was announced yesterday.
+VOC: head of = หัวหน้า
+
+Q 120
+WHY: ขยายคุณศัพท์ safe → คำวิเศษณ์ environmentally (environmentally safe = ปลอดภัยต่อสิ่งแวดล้อม)
+XA: environmentalist = นักอนุรักษ์ (คำนาม)
+XB: environments เป็นคำนามพหูพจน์
+XC: environmental เป็นคุณศัพท์ ขยายคุณศัพท์ไม่ได้
+GT: Adverb + adjective
+GR: adverb ขยาย adjective: highly effective, environmentally friendly, extremely safe
+GE: We use environmentally friendly packaging.
+GE: The software is highly reliable.
+VOC: refine = กลั่น/ทำให้บริสุทธิ์; lithium = ลิเทียม
+
+Q 121
+S: Before starting the motor, make sure the brake is -------.
+WHY: is + V3 (passive/สภาพ) → the brake is engaged = เบรกถูกล็อก/ทำงานอยู่
+XA: engage เป็นกริยารูปพื้นฐาน ใช้หลัง is ไม่ได้
+XB: engages เป็นกริยาผัน
+XC: engagement เป็นคำนาม ความหมาย “เบรกคือการผูกมัด” ไม่สมเหตุผล
+GT: be + past participle (สภาพ)
+GR: be + V3 บรรยายสภาพหรือการถูกกระทำ: is locked, is closed, is engaged
+GE: Make sure the door is locked.
+GE: Check that the power cord is connected.
+VOC: engage (brake) = ใช้งาน/ล็อกเบรก
+
+Q 122
+WHY: introductory computer lessons = บทเรียนคอมพิวเตอร์เบื้องต้น ที่วิทยาลัยเปิดสอนฟรี
+XA: purchases = การซื้อ ไม่ใช่สิ่งที่วิทยาลัยมอบ
+XC: graphics ไม่เข้ากับ introductory ... for free to community members
+XD: users = ผู้ใช้ ไม่ใช่สิ่งที่ “offer”
+GT: Vocabulary — collocation
+GR: offer courses/lessons/classes; introductory = ระดับเบื้องต้น
+GE: The center offers free English lessons.
+GE: She took an introductory course in accounting.
+VOC: introductory = เบื้องต้น
+
+Q 123
+WHY: the time (that) the agency takes to search = เวลาที่หน่วยงาน “ใช้” ในการค้น → take + เวลา + to V
+XA: looks ไม่มีโครงสร้าง look + เวลา + to V
+XB: examines = ตรวจ ไม่ใช้กับเวลา
+XD: inspects = ตรวจสอบ ไม่ใช้กับเวลา
+GT: take + time + to V
+GR: It takes (sb) + เวลา + to V = ใช้เวลา...ในการ
+GE: It takes about an hour to process the request.
+GE: The time it takes to repair the machine varies.
+VOC: agency = หน่วยงาน; records = เอกสารบันทึก
+
+Q 124
+WHY: หลังลูกน้ำขยาย The Durand Concert Hall (สิ่งของ) และตามด้วยกริยา was built → relative pronoun which
+XA: where ต้องตามด้วยประโยคครบ (ประธาน+กริยา) แต่ที่นี่ไม่มีประธาน
+XB: each ไม่ใช่ relative pronoun
+XC: there ไม่เชื่อมอนุประโยค
+GT: Relative clauses (non-defining)
+GR: , which + V = ขยายสิ่งของ (ใช้ that หลังลูกน้ำไม่ได้)
+, where + S + V = ขยายสถานที่
+GE: The museum, which opened in 1950, is closed for repairs.
+GE: This is the hall where the concert was held.
+VOC: undergo = ผ่าน/ได้รับ (การปรับปรุง)
+
+Q 125
+WHY: not ... yet = ยังไม่... → ข้อบกพร่องที่เรา “ยังไม่” รู้
+XB: soon = เร็ว ๆ นี้ ไม่ใช้กับ not aware of
+XC: far ไม่เข้าความหมาย
+XD: lately = ช่วงนี้ ใช้กับ present perfect
+GT: Adverbs — yet
+GR: yet ใช้ในประโยคปฏิเสธ/คำถาม = ยัง; already ใช้บอกว่าแล้ว
+GE: We have not received the payment yet.
+GE: The results are not yet available.
+VOC: flaw = ข้อบกพร่อง
+
+Q 126
+S: ------- who wishes to make a monetary gift to the Voltra Museum should fill out the form at the back of the brochure.
+WHY: Anyone who + กริยาเอกพจน์ (wishes) = ใครก็ตามที่...
+XB: Whichever ใช้กับสิ่งของ/ตัวเลือก ไม่ตามด้วย who
+XC: Each other = กันและกัน เป็นกรรม ไม่ใช่ประธาน
+XD: Those who ต้องใช้กริยาพหูพจน์ (wish) แต่ประโยคใช้ wishes
+GT: Indefinite pronouns + who
+GR: Anyone/Everyone/Someone who + V(s) (เอกพจน์)
+Those who + V (พหูพจน์)
+GE: Anyone who needs help should contact the front desk.
+GE: Those who registered early will receive a discount.
+VOC: monetary gift = เงินบริจาค
+
+Q 127
+WHY: employee retention = การรักษาพนักงานไว้ ซึ่งคู่กับ recruitment และ stable workforce
+XA: agents = ตัวแทน ไม่เข้า
+XB: coverage = ความคุ้มครอง ไม่ตรงความหมาย
+XD: authentication = การยืนยันตัวตน ไม่เกี่ยว
+GT: Vocabulary — business collocations
+GR: employee retention / recruitment / turnover
+stable workforce = แรงงานที่มั่นคง (ไม่ลาออกบ่อย)
+GE: Good benefits help with employee retention.
+GE: High turnover increases recruitment costs.
+VOC: workforce = กำลังแรงงาน; recruitment = การสรรหา
+
+Q 128
+WHY: Owing to + คำนาม = เนื่องจาก → เพราะหน้าเว็บใหม่ที่ใช้ง่าย ลูกค้าจึงพอใจมากขึ้น
+XA: Furthermore เป็นคำเชื่อมประโยค ไม่ตามด้วยคำนามแล้วต่อประโยคหลักแบบนี้
+XC: Subsequently = ต่อมา เป็นคำวิเศษณ์ ไม่ตามด้วยนามวลี
+XD: At one time = ครั้งหนึ่ง ไม่แสดงเหตุผล
+GT: Prepositions of cause
+GR: Owing to / Due to / Because of + คำนาม
+Because + ประโยค
+GE: Owing to heavy rain, the event was canceled.
+GE: Because of the delay, we missed the train.
+VOC: user-friendly = ใช้งานง่าย; interface = หน้าจอการใช้งาน
+
+Q 129
+S: Chef Wingert is reluctant to open a second location of Antoine's Pizza ------- interest from many of his customers.
+WHY: despite + คำนาม = ทั้ง ๆ ที่ → ลังเลจะเปิดสาขา ทั้ง ๆ ที่ลูกค้าสนใจ (ขัดแย้ง)
+XA: overall = โดยรวม ไม่ใช่บุพบท
+XB: in addition to = นอกจาก... ความหมายไม่ขัดแย้ง
+XD: on the whole = โดยรวม ไม่ใช่บุพบท
+GT: Contrast — despite / in spite of
+GR: despite / in spite of + คำนาม/V-ing
+although / even though + ประโยค
+GE: Despite the high cost, the project was approved.
+GE: Although it was expensive, they bought it.
+VOC: reluctant = ลังเล ไม่เต็มใจ
+
+Q 130
+WHY: Creative thinking = ความคิดสร้างสรรค์ ช่วยเพิ่มยอดขาย
+XA: Relative thinking ไม่ใช่วลีที่ใช้
+XB: Potential thinking ไม่เข้าความหมาย
+XC: Distant thinking ไม่มีความหมายนี้
+GT: Vocabulary — adjective + noun collocation
+GR: creative thinking / critical thinking / strategic planning
+GE: Creative thinking is important in advertising.
+GE: The course develops critical thinking skills.
+VOC: marketing team = ทีมการตลาด

@@ -1,0 +1,450 @@
+# เทาเทา Test 3 — Part 7 single passages (ข้อ 147–175)
+
+GROUP 147-148 | E-mail
+@passage
+**To:** Jeanne Vasseur
+**From:** Milo Bailey
+**Date:** 4 February
+**Subject:** Information
+
+Dear Jeanne,
+
+I think we made the right decision in hiring Carol. She has some excellent ideas about design and content for our Web site. The new site she created will help us attract new clients and help our current clients get the information they need. In addition to the minor changes you suggested earlier, we could have a blog on the Web site to post accounting tips and share some anecdotes.
+
+We need to sit down with Carol to share our thoughts. Her schedule is open tomorrow morning—will you be free?
+
+Sincerely,
+Milo
+@end
+Q 147
+S: Why did Mr. Bailey send the e-mail to Ms. Vasseur?
+EV: In addition to the minor changes you suggested earlier, we could have a blog on the Web site
+WHY: คุยเรื่องการปรับปรุงเว็บไซต์ (เพิ่มบล็อก)
+XA: ไม่ได้สอบถามสินค้า
+XB: ไม่ได้อธิบายกระบวนการใหม่
+XD: ไม่ได้ให้ติดต่อลูกค้าใหม่
+VOC: anecdote = เรื่องเล่าสั้น ๆ
+
+Q 148
+EV: We need to sit down with Carol to share our thoughts. Her schedule is open tomorrow morning
+WHY: Carol เป็นพนักงานที่เพิ่งจ้าง → อยากนัดคุยกับพนักงานใหม่
+XA: ไม่ได้ทบทวนตาราง (ถามว่าว่างไหมเท่านั้น)
+XB: จ้าง Carol ไปแล้ว ไม่ได้จะจ้างเพิ่ม
+XC: ไม่ได้เปิดบัญชี
+VOC: sit down with = นั่งคุยกับ
+
+GROUP 149-150 | Receipt
+@passage
+## Green's Athletic Shoes
+18502 Oriole Avenue, Chicago, IL 60800 | (312) 555-0132
+August 5, 11:27 A.M. | Receipt number: 5926
+| Item | Price |
+| Lunarwave running shoes — Style: Fleetfoot, men's size 10 | $119.00 |
+| Suresocks cotton running socks — men's size large | $4.99 |
+| Coolbreeze T-shirt — men's size medium (Regularly $14.00, now 15% off) | $11.90 |
+| Subtotal | $135.89 |
+| Sales tax (6.25%) | $8.49 |
+| **Total** | **$144.38** |
+Thank you for shopping at Green's Athletic Shoes!
+Please fill out a customer survey at www.greensathletic.com. All returns must be made within 30 days. A receipt is required to make a return.
+@end
+Q 149
+EV: Regularly $14.00, now 15% off
+WHY: เสื้อยืดลดราคา 15%
+XA: Lunarwave คือยี่ห้อรองเท้า
+XB: เสื้อไซซ์ M (L คือถุงเท้า)
+XC: cotton คือถุงเท้า
+VOC: regularly = ราคาปกติ
+
+Q 150
+EV: A receipt is required to make a return.
+WHY: ต้องแสดงใบเสร็จ
+XA: แบบสำรวจออนไลน์ไม่เกี่ยวกับการคืนของ
+XB: ต้องคืนภายใน 30 วัน ไม่ใช่ 6 เดือน
+XD: ไม่ต้องส่งไปผู้ผลิต
+VOC: return = คืนสินค้า
+
+GROUP 151-152 | Text-message chain
+@passage
+**Monica Blanco (10:43 A.M.)** Hi, Carrie. Are you working this Friday? I'm working a half shift, and I was wondering if you could cover it. My brother's birthday party is that day.
+**Carrie Morgan (11:25 A.M.)** I'm working a half shift too. What time are you scheduled?
+**Monica Blanco (11:37 A.M.)** 8 A.M. to noon.
+**Carrie Morgan (11:39 A.M.)** I might be able to. I could do a full day, actually. I'm scheduled after you.
+**Monica Blanco (11:40 A.M.)** OK.
+**Carrie Morgan (11:41 A.M.)** I'm at work right now. When I see Mr. Cho, I'll ask him if it is OK to do your shift as well as mine.
+**Monica Blanco (11:50 A.M.)** Thank you! I appreciate it.
+@end
+Q 151
+EV: I was wondering if you could cover it ... — I might be able to. I could do a full day
+WHY: อาจทำกะของ Ms. Blanco วันศุกร์แทนได้
+XA: ไม่ใช่งานสุดสัปดาห์
+XC: ไม่ได้ซื้ออาหารงานเลี้ยง
+XD: ไม่ได้นัดเจอช่วงพัก
+VOC: cover a shift = ทำกะแทน
+
+Q 152
+EV: I'll ask him if it is OK to do your shift as well as mine.
+WHY: ต้องขออนุญาต Mr. Cho เรื่องกะงาน → หัวหน้างาน
+XA: ไม่ใช่ลูกจ้างชั่วคราว
+XB: ไม่ใช่ผู้จัดงานเลี้ยง
+XD: ไม่ใช่เพื่อนของ Ms. Blanco
+VOC: supervisor = หัวหน้างาน
+
+GROUP 153-154 | Memo
+@passage
+**To:** All Avisomark Employees
+**From:** Eugenia Bajorek, Assistant Communications Director
+**Date:** January 30
+**Re:** Our company newsletter
+
+As part of a company-wide effort to reduce waste, we will be discontinuing the print version of our weekly company newsletter, effective March 1. From that date forward, the newsletter will be published in its online format only.
+
+In addition, beginning in March, the submission deadline for the Employee News section of the newsletter will be changed from the third Friday of each month to the second Friday of each month. This change will give Markus Quimby the time he needs to process and edit submissions. The submission process remains the same: simply e-mail Markus directly at mquimby@avisomark.com.
+@end
+Q 153
+EV: we will be discontinuing the print version
+WHY: ประกาศการตัดสินใจเลิกพิมพ์จดหมายข่าว
+XB: Markus ไม่ใช่พนักงานใหม่
+XC: ไม่ใช่งานอาสา
+XD: ไม่ได้ขอความเห็น
+VOC: discontinue = ยกเลิก
+
+Q 154
+S: According to the memo, why would employees e-mail Mr. Quimby?
+A: To update their personal information
+B: To request a copy of a newsletter
+C: To express their opinion on the newsletter format
+D: To send in their latest news
+EV: The submission process remains the same: simply e-mail Markus directly
+WHY: ส่งข่าวพนักงาน (Employee News) ให้ Markus
+XA: ไม่ใช่อัปเดตข้อมูลส่วนตัว
+XB: ไม่ได้ขอสำเนา
+XC: ไม่ได้ขอความเห็นเรื่องรูปแบบ
+VOC: submission = การส่ง (ผลงาน/ข้อมูล)
+
+GROUP 155-157 | Article
+@passage
+## Driverless Buses in Swansea?
+SWANSEA (12 May)—A consortium of city government officials and local business leaders is considering the purchase of driverless buses for some city routes. Commissioned with exploring options to improve transportation in Swansea and surrounding areas, the group recently sent three members to Malaga, Spain, where driverless buses run an eight-kilometre loop several times a day.
+
+Consortium member Gareth Elias was impressed by what he learned. Despite concerns about safety and traffic regulations, Mr. Elias could see driverless buses becoming a reality before long, but only in specific cases. "I believe they would be particularly useful during festivals and special events," he said. "I can't imagine them being on the roads every day."
+
+Anisha Deepak, an engineer specialising in transportation innovation, served as a technical consultant on the trip. She was struck by the complexity of the buses' artificial intelligence system, which allows them to learn as they collect data on every trip.
+
+"Artificial intelligence makes these buses very safe in real-world situations," she said. "Nevertheless, it's best to have a human operator on board at all times in case of emergencies."
+
+A public community forum is scheduled for 2 June to discuss the benefits and drawbacks of driverless buses. Visit the Swansea Town Council's Web site at www.swanseatowncouncil.gov.uk to learn more.
+@end
+Q 155
+EV: the group recently sent three members to Malaga, Spain
+WHY: รายงานกิจกรรมล่าสุดของกลุ่ม (ไปดูงานที่มาลากา)
+XA: ไม่ได้อธิบายการทำงานของเทคโนโลยีเป็นหลัก
+XC: เวทีสาธารณะไม่ใช่การรับสมัครคนร่วมทริป
+XD: ไม่มีการเปลี่ยนตารางรถ
+VOC: consortium = กลุ่มความร่วมมือ
+
+Q 156
+EV: only in specific cases ... particularly useful during festivals and special events
+WHY: เหมาะกับการใช้งานเฉพาะกิจ = limited purposes
+XA: ไม่ได้บอกว่าไม่ปลอดภัยเลย
+XB: ไม่ได้บอกว่าต้องแก้กฎจราจร
+XD: ไม่ได้เปรียบเทียบสองเมือง
+VOC: practical = ใช้ได้จริง
+
+Q 157
+EV: served as a technical consultant on the trip
+WHY: ไปมาลากาในฐานะที่ปรึกษา
+XA: ไม่ได้เป็นสมาชิกสภา
+XB: ระบบ AI เก็บข้อมูล ไม่ใช่เธอ
+XC: ไม่มีประชุมฉุกเฉิน
+VOC: consultant = ที่ปรึกษา
+
+GROUP 158-161 | Job posting
+@passage
+Morves Laboratories of Seoul is seeking an associate research scientist who will work collaboratively with a team of other scientists within the Research and Development Division.
+
+Morves Laboratories has more than 85,000 employees in offices and laboratories in Asia, Europe, and North America who are involved in developing, manufacturing, and selling cutting-edge medicines. The Research and Development Division is responsible for achieving the company's primary goal of creating new and effective medications for worldwide use.
+
+### Primary Job Functions:
+• Design and conduct laboratory experiments
+• Perform rigorous data analysis
+• Collaborate to write detailed reports
+• Present research findings internally and externally to clients at specific meetings
+
+### Position Requirements:
+• A master's degree in biology
+• At least five years of laboratory experience
+• Excellent oral and written communication skills
+
+To apply, submit a résumé and cover letter to www.morveslaboratories.co.kr/careers by November 10.
+@end
+Q 158
+S: What does the job posting indicate about Morves Laboratories?
+A: It offers excellent employee benefits.
+B: Its workforce is primarily based in Europe.
+C: Its main purpose is to develop new medicines.
+D: It partners with another company for product distribution.
+EV: the company's primary goal of creating new and effective medications
+WHY: เป้าหมายหลักคือพัฒนายาใหม่
+XA: ไม่ได้พูดถึงสวัสดิการ
+XB: มีพนักงานในเอเชีย ยุโรป อเมริกาเหนือ ไม่ได้อยู่ยุโรปเป็นหลัก
+XD: ขายเอง ไม่ได้พูดถึงพาร์ทเนอร์
+VOC: cutting-edge = ล้ำสมัย
+
+Q 159
+S: What is one responsibility of the position?
+A: Analyzing information from experiments
+B: Designing safe packaging materials
+C: Operating manufacturing equipment
+D: Responding to patient inquiries
+EV: Perform rigorous data analysis
+WHY: วิเคราะห์ข้อมูลจากการทดลอง
+XB: ไม่ใช่ออกแบบบรรจุภัณฑ์
+XC: ไม่ใช่ควบคุมเครื่องจักรผลิต
+XD: ไม่ได้ตอบคำถามผู้ป่วย
+VOC: rigorous = เข้มงวด ละเอียด
+
+Q 160
+S: According to the job posting, what should an applicant possess?
+A: Knowledge of medical regulations
+B: Expertise in editing medical journals
+C: A background in teaching biology
+D: Experience working in a laboratory
+EV: At least five years of laboratory experience
+WHY: ประสบการณ์ในห้องแล็บ
+XA: ไม่ได้ระบุความรู้กฎระเบียบ
+XB: ไม่ต้องเป็นบรรณาธิการวารสาร
+XC: ต้องมีปริญญาชีววิทยา ไม่ใช่ประสบการณ์สอน
+VOC: possess = มี ครอบครอง
+
+Q 161
+EV: submit a résumé and cover letter to www.morveslaboratories.co.kr/careers
+WHY: ส่งเรซูเม่ออนไลน์
+XA: ไม่ต้องไปสำนักงาน
+XC: ไม่ต้องโทร
+XD: ไม่ต้องอีเมลพนักงาน
+VOC: cover letter = จดหมายสมัครงาน
+
+GROUP 162-164 | E-mail
+@passage
+**To:** team@rosettipasta.com.au
+**From:** valentina_rosetti@rosettipasta.com.au
+**Date:** 20 August
+**Subject:** Update
+
+Dear Team,
+
+The past several years have been fast-paced. [[1]] Five years ago, when I began selling my homemade pasta, I never expected to need a space larger than the kitchen in my own house. How things have changed! This week, the business won a contract to supply a regional food distributor here in Eastern Australia.
+
+This achievement certainly would not have been possible without you. [[2]] You have all worked hard to keep pace with such tremendous growth, and it was not always easy. To show my appreciation, I have decided that each of you will receive a bonus. [[3]]
+
+With our solid team and our streamlined production process, I am optimistic that we will see our product placed on even more supermarket shelves soon. [[4]] The future looks bright.
+
+Sincerely,
+Valentina Rosetti
+Chief Executive Officer, Rosetti Pasta Company Ltd.
+@end
+Q 162
+S: Why did Ms. Rosetti send the e-mail?
+A: To thank employees
+B: To present a business plan
+C: To announce a postponement
+D: To request assistance with a project
+EV: This achievement certainly would not have been possible without you ... To show my appreciation
+WHY: ขอบคุณพนักงาน
+XB: ไม่ใช่แผนธุรกิจ
+XC: ไม่มีการเลื่อน
+XD: ไม่ได้ขอความช่วยเหลือ
+VOC: appreciation = ความซาบซึ้ง
+
+Q 163
+S: What does Ms. Rosetti express confidence about?
+A: The development of a new product line
+B: The potential for more company growth
+C: The success of an advertising campaign
+D: The possibility of replacing old machinery
+EV: I am optimistic that we will see our product placed on even more supermarket shelves soon
+WHY: มั่นใจว่าบริษัทจะเติบโตอีก
+XA: ไม่มีผลิตภัณฑ์ใหม่
+XC: ไม่มีแคมเปญโฆษณา
+XD: ไม่ได้พูดเรื่องเปลี่ยนเครื่องจักร
+VOC: optimistic = มองโลกในแง่ดี
+
+Q 164
+S: In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? "It will appear in your accounts on Friday."
+A: [1]
+B: [2]
+C: [3]
+D: [4]
+EV: each of you will receive a bonus. [3] It will appear in your accounts on Friday.
+WHY: It = โบนัส → เข้าบัญชีวันศุกร์ ต้องอยู่หลังการพูดถึงโบนัส
+XA: [1] ยังไม่มีสิ่งที่ It อ้างถึง
+XB: [2] ยังไม่พูดถึงโบนัส
+XD: [4] It จะอ้างถึง product ซึ่งไม่เข้าความหมาย
+VOC: streamlined = กระชับมีประสิทธิภาพ
+
+GROUP 165-167 | E-mail
+@passage
+**To:** Sid Shepard
+**From:** Corporate Security
+**Date:** July 2
+**Subject:** Your ID badge
+
+Dear Mr. Shepard:
+
+We received your request this morning for assistance in acquiring a new physical identification badge. As your current badge was misplaced, it has been deactivated. To receive a replacement, visit the corporate security office in Paulsen Hall between 7 A.M. and 5:30 P.M. You will be required to show a form of government-issued identification.
+
+In the meantime, you can take advantage of a new corporate initiative. The company app installed on all employees' mobile devices now includes a digital identification card that can be used to gain entry to the corporate parking garage and campus buildings. To access the digital ID card in the app, look for the "ID Card" tab. You can then scan your digital ID to enter all secure areas.
+
+If you have questions or need additional help, please call corporate security at 863-555-0171.
+
+Thank you,
+Hopper Technology Corporate Security
+@end
+Q 165
+EV: We received your request this morning for assistance
+WHY: ตอบกลับคำขอความช่วยเหลือ
+XB: ไม่ได้ขายสินค้า
+XC: ไม่ได้แจ้งเจ้าหน้าที่รัฐ
+XD: ข้อมูลแอปเป็นส่วนเสริม ไม่ใช่จุดประสงค์หลัก
+VOC: deactivate = ระงับการใช้งาน
+
+Q 166
+EV: The company app installed on all employees' mobile devices
+WHY: แอปติดตั้งในอุปกรณ์ของพนักงานทุกคน → เขามีแอปด้วย
+XA: ส่งคำขอเมื่อเช้านี้ ไม่ใช่สองวันก่อน
+XB: ไม่มีข้อมูล
+XC: ไม่มีข้อมูล
+VOC: initiative = โครงการริเริ่ม
+
+Q 167
+EV: can be used to gain entry to the corporate parking garage
+WHY: gain entry = ได้รับสิทธิ์เข้า → obtain
+XA: win = ชนะ
+XC: collect = เก็บรวบรวม
+XD: increase = เพิ่ม (gain weight)
+VOC: entry = การเข้า
+
+GROUP 168-171 | Online chat discussion
+@passage
+**Margo Basset [9:16 A.M.]** Hi, All. Where are we with the schedule for the weekly New Assets lunch series for our new hires?
+**Stephan Ruess [9:18 A.M.]** We've finalized the session topics. I believe we have confirmed one speaker.
+**Alban Mithat [9:20 A.M.]** That is correct. Salima Abubakar from our north suburban office agreed to take on the first session of the series.
+**Margo Basset [9:24 A.M.]** Fantastic. Is she able to present on June 10 as we planned?
+**Alban Mithat [9:26 A.M.]** She is, and she suggested that a panel discussion might be more engaging for her topic, renewable resources. She will moderate the discussion. I've e-mailed the three employees she suggested as panelists.
+**Margo Basset [9:27 A.M.]** That sounds good. And the other sessions?
+**Stephan Ruess [9:28 A.M.]** So, the topics for the other six sessions will be cryptocurrencies, commodities, investments, start-ups, real estate, and virtual interfaces. I hope to have speakers for those sessions lined up by the end of this week.
+**Margo Basset [9:31 A.M.]** And they'll all be held at the midtown office.
+**Stephan Ruess [9:32 A.M.]** Correct. Four of our seven new hires are permanently assigned to the midtown office. The other new hires will be there on session days for required training.
+@end
+Q 168
+S: What is suggested about the New Assets lunch session on June 10?
+A: It will be led by Ms. Abubakar.
+B: It will be introduced by Mr. Mithat.
+C: It will feature Ms. Basset.
+D: It will include information about cryptocurrencies.
+EV: Salima Abubakar ... agreed to take on the first session ... She will moderate the discussion.
+WHY: Ms. Abubakar เป็นผู้นำเซสชันวันที่ 10 มิ.ย.
+XB: Mr. Mithat แค่ประสานงาน
+XC: Ms. Basset ไม่ได้ร่วมนำ
+XD: หัวข้อคือพลังงานหมุนเวียน ไม่ใช่คริปโต
+VOC: moderate = ดำเนินรายการ
+
+Q 169
+S: At 9:27 a.m., what does Ms. Basset mean when she writes, "That sounds good"?
+A: She is eager to attend the New Assets lunch series.
+B: She approves of Ms. Abubakar's idea.
+C: She is pleased with all the session topics.
+D: She looks forward to meeting the recently hired employees.
+EV: she suggested that a panel discussion might be more engaging ... — That sounds good.
+WHY: เห็นด้วยกับไอเดียของ Ms. Abubakar
+XA: ไม่ได้พูดว่าอยากเข้าร่วม
+XC: หัวข้ออื่นยังไม่ได้พูดถึงตอนนั้น
+XD: ไม่ได้พูดถึงพนักงานใหม่
+VOC: engaging = น่าสนใจ ดึงดูด
+
+Q 170
+EV: the other six sessions ... I hope to have speakers for those sessions lined up
+WHY: อีก 6 เซสชันยังไม่มีผู้บรรยาย
+XA: ไม่ใช่ 1
+XB: 3 คือจำนวนผู้ร่วมเสวนา
+XC: 4 คือพนักงานใหม่ที่ประจำ midtown
+VOC: line up = จัดหาไว้
+
+Q 171
+S: What is true about the New Assets lunch series?
+A: It is the main component of employee training.
+B: It will be held in the same location every week.
+C: It will consist exclusively of panel discussions.
+D: It will include presenters from outside the company.
+EV: And they'll all be held at the midtown office. — Correct.
+WHY: จัดที่เดียวกันทุกสัปดาห์
+XA: training เป็นส่วนอื่น (required training)
+XC: มีแค่ครั้งแรกเป็นเสวนา
+XD: Ms. Abubakar มาจากออฟฟิศอื่นของบริษัทเดียวกัน
+VOC: new hire = พนักงานใหม่
+
+GROUP 172-175 | Article
+@passage
+## Research Findings Presented
+GALWAY (1 July)—Eva Urban and her research team at the Ireland Agronomy Association presented their findings to the Galway Department of Transportation on Thursday. During their three-year study, the team was tasked with researching ways to improve the success of tree and shrub plantings along roadways. [[1]]
+
+"The ground next to newly paved roads is often compacted by heavy machinery associated with construction," Ms. Urban said. "As a result, the soil can't absorb water or nutrients well, which makes it difficult for new growth to establish itself. [[2]] My team set up different experimental plots alongside highways and tried various combinations of planting, tilling, and amending soils to determine what worked."
+
+The final results of the government-sponsored research project were compiled into a 50-page handbook. Although the handbook was written specifically for the Galway Department of Transportation, its recommendations can be applied by municipal agencies throughout the country. [[3]]
+
+"Each chapter explores one of the ten best practices identified by the team," said Ms. Urban. "These basic techniques are relevant regardless of where they are implemented. The only site-specific variable is plant selection, as that will depend upon the particular geographic region."
+
+Another point conveyed by the study is that successful plant establishment requires an integrated approach. [[4]] Improving roadside planting requires a thorough assessment of a site's existing conditions as well as a wide variety of management practices to address the specific issues involved.
+@end
+Q 172
+S: What is the subject of the research discussed in the article?
+A: Keeping vegetation alive along roadways
+B: Preventing damage to highway surfaces
+C: Advocating for the use of native plants
+D: Improving roadside visibility for drivers
+EV: researching ways to improve the success of tree and shrub plantings along roadways
+WHY: ทำให้ต้นไม้ริมถนนอยู่รอด
+XB: ไม่ใช่ป้องกันผิวถนน
+XC: ไม่ได้รณรงค์พืชพื้นเมือง
+XD: ไม่ได้เกี่ยวกับทัศนวิสัย
+VOC: vegetation = พืชพรรณ
+
+Q 173
+S: Why does Ms. Urban mention heavy machinery?
+A: To explain why plants may grow poorly in some soil
+B: To argue that roads can be built more efficiently
+C: To suggest that road maintenance crews should be careful with young plants
+D: To describe equipment used by her research team
+EV: compacted by heavy machinery ... the soil can't absorb water or nutrients well
+WHY: เครื่องจักรอัดดินแน่น → พืชโตยาก
+XB: ไม่ได้พูดเรื่องสร้างถนนให้มีประสิทธิภาพ
+XC: ไม่ได้เตือนทีมซ่อมถนน
+XD: ไม่ใช่อุปกรณ์ของทีมวิจัย
+VOC: compact (v.) = อัดแน่น
+
+Q 174
+S: In the article, what is indicated about a handbook?
+A: It is only ten pages long.
+B: It will be distributed to the public.
+C: It was the subject of a local dispute.
+D: It is appropriate for use in other parts of the country.
+EV: its recommendations can be applied by municipal agencies throughout the country
+WHY: ใช้ได้ในพื้นที่อื่นทั่วประเทศ
+XA: หนา 50 หน้า (10 คือจำนวนแนวปฏิบัติ)
+XB: ไม่ได้บอกว่าแจกประชาชน
+XC: ไม่มีข้อพิพาท
+VOC: municipal = เทศบาล
+
+Q 175
+S: In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? "In other words, one action is not enough."
+A: [1]
+B: [2]
+C: [3]
+D: [4]
+EV: successful plant establishment requires an integrated approach. [4] In other words, one action is not enough.
+WHY: “กล่าวอีกนัยหนึ่ง” อธิบาย integrated approach = ต้องทำหลายอย่างร่วมกัน
+XA: [1] ยังไม่พูดถึงแนวทาง
+XB: [2] อยู่ในคำพูดเรื่องดินอัดแน่น
+XC: [3] เกี่ยวกับการใช้คู่มือทั่วประเทศ
+VOC: integrated = บูรณาการ

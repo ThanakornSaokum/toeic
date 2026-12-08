@@ -1,0 +1,341 @@
+# เทาเทา Test 3 — Part 5 (ข้อ 101–130)
+
+Q 101
+S: Edison Delivery's trucks leave the warehouse promptly ------- 6:00 a.m. each morning.
+WHY: at + เวลาที่ระบุนาฬิกา (at 6:00 a.m.)
+XB: on ใช้กับวัน/วันที่
+XC: for ใช้กับระยะเวลา (for two hours)
+XD: with ไม่ใช้กับเวลา
+GT: Prepositions of time — at / on / in
+GR: at + เวลา (at 6:00, at noon); on + วัน (on Monday); in + เดือน/ปี (in May)
+GE: The meeting starts at 9:30 a.m.
+GE: The store opens on Sunday.
+VOC: promptly = ตรงเวลาเป๊ะ
+
+Q 102
+WHY: ช่องว่างหน้าคำนาม copy ต้องเป็นคุณศัพท์ → signed (ที่ถูกเซ็นแล้ว)
+XA: signature เป็นคำนาม (a signature copy ไม่ถูก)
+XB: sign เป็นกริยา/คำนาม
+XC: signs เป็นกริยาผัน/นามพหูพจน์
+GT: Participial adjective (-ed)
+GR: V3 ใช้เป็นคุณศัพท์ความหมาย “ถูกกระทำ”: a signed contract, a completed form
+GE: Please return the signed form.
+GE: We received the completed application.
+VOC: rental agreement = สัญญาเช่า
+
+Q 103
+WHY: ตำแหน่งประธานต้องเป็นคำนาม + can be made (passive) → Reservations (การจอง)
+XA: Reserve เป็นกริยา
+XB: Reserved เป็นคุณศัพท์/V3
+XD: Reservable เป็นคุณศัพท์
+GT: Word form — noun as subject
+GR: ประธานของประโยค = คำนาม; make a reservation = จอง
+GE: Reservations are required for groups.
+GE: Payments can be made online.
+VOC: customer service = ฝ่ายบริการลูกค้า
+
+Q 104
+WHY: ขยายกริยา rose → คำวิเศษณ์ quickly
+XA: quick เป็นคุณศัพท์
+XB: quicken เป็นกริยา
+XD: quickening เป็น V-ing
+GT: Adverb after verb phrase
+GR: V + (object/phrase) + adverb: rose through the ranks quickly
+GE: She learned the system quickly.
+GE: He finished the task carefully.
+VOC: rise through the ranks = ไต่เต้าตำแหน่ง
+
+Q 105
+S: The Highland Museum of Robotics will be ------- for renovations until further notice.
+A: bought
+B: closed
+C: stopped
+D: held
+WHY: will be closed for renovations = ปิดปรับปรุง
+XA: bought ไม่เกี่ยวกับการปรับปรุง
+XC: stopped ไม่ใช้กับสถานที่ในความหมายปิดทำการ
+XD: held ใช้กับงาน/การประชุม
+GT: Vocabulary — passive collocation
+GR: be closed for renovations/repairs = ปิดเพื่อปรับปรุง/ซ่อม
+GE: The pool will be closed for repairs.
+GE: The road is closed until further notice.
+VOC: until further notice = จนกว่าจะแจ้งเปลี่ยนแปลง
+
+Q 106
+WHY: their ___ athletes → คุณศัพท์ favorite (คนโปรด)
+XB: favoritism = การเลือกที่รักมักที่ชัง (คำนาม)
+XC: favorites เป็นคำนาม
+XD: favoring เป็น V-ing
+GT: Possessive + adjective + noun
+GR: my/their + adjective + noun
+GE: Meet your favorite authors at the book fair.
+GE: She bought her favorite snacks.
+VOC: designate = กำหนด
+
+Q 107
+WHY: in business districts = ในย่านธุรกิจ (บริเวณ)
+XA: from = จาก
+XB: down ไม่ใช้นำสถานที่แบบนี้
+XC: of ไม่บอกตำแหน่ง
+GT: Prepositions of place — in
+GR: in + พื้นที่/ย่าน/เมือง
+GE: Our office is in the financial district.
+GE: Prices are higher in downtown areas.
+VOC: billboard = ป้ายโฆษณาขนาดใหญ่
+
+Q 108
+WHY: be pleased with = พอใจกับ (ราคาส่ง)
+XA: advised with ไม่ใช้
+XB: true with ไม่ใช้ (true to)
+XD: strong with ไม่เข้าความหมาย
+GT: Adjective + preposition
+GR: pleased/satisfied/happy with + สิ่งของ
+GE: We are pleased with the results.
+GE: The client was satisfied with our service.
+VOC: wholesale = ขายส่ง
+
+Q 109
+S: Geology Monthly is a professional journal with articles written ------- for experts in the field.
+WHY: ขยาย written for experts → specifically (เขียนสำหรับผู้เชี่ยวชาญโดยเฉพาะ)
+XA: specify เป็นกริยา
+XB: had specified เป็นกริยาแท้
+XC: specifics เป็นคำนาม
+GT: Adverb modifying participle
+GR: V3 + adverb + prepositional phrase: designed specifically for...
+GE: This course is designed specifically for beginners.
+GE: The product was made especially for children.
+VOC: journal = วารสาร
+
+Q 110
+WHY: During + คำนาม (the year-end sale) = ในระหว่าง
+XB: Although ต้องตามด้วยประโยค
+XC: As long as ต้องตามด้วยประโยค
+XD: In addition ต้องตามด้วย to
+GT: Preposition vs conjunction
+GR: during + noun; while + clause
+GE: During the sale, all items are 20% off.
+GE: While the sale lasts, prices are lower.
+VOC: discount = ลดราคา
+
+Q 111
+S: In the ------- future, a hardware store will open on the corner of Oak Boulevard and Primrose Avenue.
+WHY: in the near future = ในอนาคตอันใกล้ (คุณศัพท์ near ขยาย future)
+XA: nears เป็นกริยา
+XB: nearly เป็นคำวิเศษณ์ = เกือบ
+XC: nearness เป็นคำนาม
+GT: Fixed expression
+GR: in the near future / in the distant future
+GE: We plan to hire more staff in the near future.
+GE: Prices may rise in the near future.
+VOC: hardware store = ร้านวัสดุ/เครื่องมือ
+
+Q 112
+WHY: requested that + ประธาน + V → someone (ใครสักคน) from the team
+XA: who ไม่ใช่ประธานของประโยค that
+XC: which ไม่ใช้แทนคน
+XD: themselves ใช้เป็นประธานไม่ได้
+GT: Indefinite pronouns
+GR: someone/anyone + from + กลุ่ม
+request that + S + V (base form)
+GE: Please ask someone from IT to help.
+GE: They requested that he arrive early.
+VOC: technical support = ฝ่ายสนับสนุนด้านเทคนิค
+
+Q 113
+WHY: briefly unavailable = ใช้งานไม่ได้ชั่วครู่ (สอดคล้องกับ functioning normally now)
+XA: directly ไม่เข้า
+XB: urgently ไม่ขยาย unavailable
+XC: precisely ไม่เข้า
+GT: Adverb meaning
+GR: briefly = ช่วงสั้น ๆ; temporarily = ชั่วคราว
+GE: The site was briefly down this morning.
+GE: The road is temporarily closed.
+VOC: time-entry system = ระบบลงเวลา
+
+Q 114
+WHY: งานแสดงตำแหน่งงาน “ถูกเข้าร่วม” โดยนายจ้าง + upcoming (อนาคต) → will be attended
+XA: attend เป็นกริยารูปพื้นฐาน
+XB: were attended ไม่ตรงประธานเอกพจน์และเป็นอดีต
+XC: was attending เป็น active อดีต
+GT: Future passive
+GR: will be + V3 (+ by ...)
+GE: The conference will be attended by 500 people.
+GE: The winners will be announced tomorrow.
+VOC: career fair = งานนัดพบแรงงาน
+
+Q 115
+WHY: Each + นามเอกพจน์ (theater) + is = แต่ละโรง
+XA: Even ไม่ใช่ตัวกำหนดคำนาม
+XB: Much ใช้กับนามนับไม่ได้
+XD: All ต้องใช้กับนามพหูพจน์ (all theaters are)
+GT: Each vs All
+GR: each + singular noun + singular verb; all + plural noun + plural verb
+GE: Each room has a view of the sea.
+GE: All rooms have air conditioning.
+VOC: theme = ธีม
+
+Q 116
+WHY: while + ประโยค = ในระหว่างที่ (หยุดแก้หลักสูตรขณะเปลี่ยนแพลตฟอร์ม)
+XB: though = แม้ว่า (ขัดแย้ง)
+XC: regarding เป็นบุพบท
+XD: whether = ไม่ว่า/หรือไม่
+GT: Conjunctions of time — while
+GR: while + S + V = ขณะที่
+GE: Please wait while we process your order.
+GE: The office is closed while it is being painted.
+VOC: halt = หยุด
+
+Q 117
+WHY: will + ___ + help → คำวิเศษณ์ personally (ด้วยตัวเอง)
+XA: personal เป็นคุณศัพท์
+XB: personalize เป็นกริยา
+XD: personality เป็นคำนาม
+GT: Adverb between modal and verb
+GR: will + adverb + V: will personally greet, will soon open
+GE: The CEO will personally welcome the guests.
+GE: We will soon announce the results.
+VOC: mayor = นายกเทศมนตรี
+
+Q 118
+WHY: updated pages = หน้าที่ปรับปรุงแล้ว (ใช้แทนหน้าเดิม)
+XA: careful ใช้กับคน
+XC: consistent ไม่เข้าความหมาย
+XD: sizable = ขนาดใหญ่ ไม่เข้า
+GT: Vocabulary — adjective
+GR: updated/revised version = ฉบับปรับปรุง
+GE: Please use the updated form.
+GE: The revised schedule is attached.
+VOC: handbook = คู่มือ
+
+Q 119
+WHY: Since = เพราะ (เหตุ) → เพราะเพิ่มความเร็วเน็ต จึงดาวน์โหลดได้เร็วขึ้น
+XB: Provided = ถ้า (เงื่อนไข) ไม่เข้ากับอดีต
+XC: Yet ไม่ขึ้นต้นประโยคแบบนี้
+XD: Instead ไม่ใช่คำเชื่อมอนุประโยค
+GT: Since = because
+GR: Since/As/Because + ประโยคเหตุ, ประโยคผล
+GE: Since it was raining, we stayed inside.
+GE: As the store was closed, we went home.
+VOC: download = ดาวน์โหลด
+
+Q 120
+WHY: which photographs ___ to the director → รูปถ่าย “ควรถูกส่ง” (passive + modal)
+XA: are sending เป็น active (รูปส่งเองไม่ได้)
+XB: sender เป็นคำนาม
+XD: send เป็น active
+GT: Modal passive
+GR: should/must/can + be + V3
+GE: The documents should be signed by Friday.
+GE: All requests must be approved by a manager.
+VOC: freelancer = ผู้รับจ้างอิสระ
+
+Q 121
+WHY: Whenever = ทุกครั้งที่ (มาโรงแรม พนักงานต้อนรับดี)
+XB: Whichever = อันไหนก็ตาม ต้องตามด้วยตัวเลือก
+XC: Nevertheless เป็นคำเชื่อมประโยคแสดงขัดแย้ง
+XD: Altogether = ทั้งหมด
+GT: Conjunctions — whenever
+GR: whenever + S + V = ทุกครั้งที่
+GE: Whenever I call, she answers right away.
+GE: Visit us whenever you are in town.
+VOC: cheerful = ร่าเริง
+
+Q 122
+WHY: ultimately deciding = ในที่สุดตัดสินใจ
+XA: strictly ไม่เข้า
+XB: politely ไม่เข้า
+XD: slightly ไม่เข้า
+GT: Adverbs — ultimately
+GR: before + adverb + V-ing; ultimately/finally/eventually = ในที่สุด
+GE: He ultimately chose the cheaper option.
+GE: She eventually moved to Tokyo.
+VOC: consider = พิจารณา
+
+Q 123
+WHY: a + ___ → คำนามเอกพจน์ tradition (ประเพณี)
+XA: traditional เป็นคุณศัพท์ (ไม่มีคำนามตาม)
+XC: traditionalist = ผู้ยึดถือประเพณี (คน) ไม่เข้า
+XD: traditions พหูพจน์ ใช้กับ a ไม่ได้
+GT: Word form — noun after article
+GR: a + noun (+ modifier): a tradition dating back...
+GE: It is a tradition dating back 200 years.
+GE: The festival is a local tradition.
+VOC: patron = ผู้อุปถัมภ์/ลูกค้า
+
+Q 124
+WHY: abandon shopping carts = ทิ้งตะกร้าสินค้า (เมื่อเห็นค่าส่ง)
+XA: eject = ดีดออก
+XC: resign = ลาออก
+XD: discourage = ทำให้ท้อ
+GT: Vocabulary — verbs
+GR: abandon = ละทิ้ง; abandoned cart = ตะกร้าที่ถูกทิ้ง
+GE: Many shoppers abandon their carts at checkout.
+GE: The project was abandoned due to cost.
+VOC: shipping charge = ค่าส่ง
+
+Q 125
+S: The state's tourism Web site provides information on many of the area's popular -------.
+WHY: popular attractions = สถานที่ท่องเที่ยวยอดนิยม
+XA: situations ไม่เข้า
+XB: appeals = คำร้อง/ความน่าสนใจ ไม่เข้า
+XC: demands ไม่เข้า
+GT: Vocabulary — tourism
+GR: tourist attraction = สถานที่ท่องเที่ยว
+GE: The museum is a popular attraction.
+GE: Visit the city's top attractions.
+VOC: tourism = การท่องเที่ยว
+
+Q 126
+WHY: Those interested in... = ผู้ที่สนใจ... (those = people) + should attend
+XA: Enough ไม่ใช้เป็นประธานแบบนี้
+XB: Whoever ต้องตามด้วยกริยา (Whoever is interested)
+XC: Each other เป็นกรรม
+GT: Those + adjective/participle
+GR: those (who are) interested / those attending = ผู้ที่...
+GE: Those interested should contact Ms. Lee.
+GE: Those attending must register.
+VOC: sculpture = ประติมากรรม
+
+Q 127
+WHY: finally settled following months of negotiations = ตกลงกันได้ในที่สุด
+XA: exactly ไม่เข้า
+XB: instantly ขัดกับ months
+XD: easily ขัดกับ tough negotiations
+GT: Adverb meaning in context
+GR: finally/eventually = ในที่สุด (หลังจากใช้เวลานาน)
+GE: The deal was finally signed.
+GE: After hours of waiting, the flight finally left.
+VOC: merger = การควบรวม
+
+Q 128
+WHY: within + ระยะเวลา = ภายใน 2–3 วัน
+XB: here ไม่ใช่บุพบท
+XC: afterward ไม่ตามด้วยคำนาม
+XD: perhaps ไม่เข้า
+GT: Prepositions — within
+GR: within + time period
+GE: Items are delivered within five days.
+GE: Please reply within 24 hours.
+VOC: expedited delivery = การส่งด่วน
+
+Q 129
+WHY: intense colors = สีจัด สีเข้ม
+XA: massive = ใหญ่โต ไม่ใช้กับสี
+XC: direct ไม่ใช้กับสี
+XD: sudden ไม่ใช้กับสี
+GT: Collocation — adjective + noun
+GR: intense/bright/vivid colors; soft/pale colors
+GE: The painting uses intense colors.
+GE: We chose soft colors for the bedroom.
+VOC: interior designer = นักออกแบบภายใน
+
+Q 130
+WHY: at regular intervals = เป็นระยะ ๆ สม่ำเสมอ
+XA: expanses = พื้นที่กว้าง
+XC: classifications = การจำแนก
+XD: detachments = การแยกออก
+GT: Fixed expression
+GR: at regular intervals = เป็นช่วงเวลาสม่ำเสมอ; recommend that + S + (be) V3 (subjunctive)
+GE: Check the filter at regular intervals.
+GE: Buses run at 10-minute intervals.
+VOC: interval = ช่วงห่าง

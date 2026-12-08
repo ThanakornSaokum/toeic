@@ -1,0 +1,404 @@
+# เทาเทา Test 5 — Part 7 single passages (ข้อ 147–175)
+
+GROUP 147-148 | Notice
+@passage
+## STATON GRILL CORPORATE HEADQUARTERS — UPCOMING WEBINAR
+**Topic:** Customer Satisfaction
+**Presenter:** Manuel Rios, founder of Rios Restaurant Consulting and author of *Front of House: The Importance of Hospitality in Restaurants*
+**Date:** 19 September, 10:00 A.M.
+**Venue:** www.v-meet.co.uk (Event ID: 093 657 893)
+This Webinar is mandatory for Staton Grill employees who interact directly with patrons. Computer access is required. Please join by 9:55 to prevent delays.
+@end
+Q 147
+EV: mandatory for Staton Grill employees who interact directly with patrons
+WHY: พนักงานที่พบลูกค้าโดยตรง = พนักงานเสิร์ฟและแคชเชียร์
+XA: พนักงานครัวไม่ได้พบลูกค้าโดยตรง
+XB: ไม่ใช่ผู้พัฒนาเมนู
+XD: ไม่ใช่ผู้สนใจแฟรนไชส์
+VOC: patron = ลูกค้า
+
+Q 148
+EV: Please join by 9:55 to prevent delays.
+WHY: เข้าระบบก่อนเวลา
+XA: ต้องมีคอม แต่ไม่ได้บังคับคอมบริษัท
+XB: ไม่ได้ให้อ่านหนังสือก่อน
+XC: Event ID ไม่ใช่รหัสส่วนตัว
+VOC: mandatory = บังคับ
+
+GROUP 149-150 | E-mail
+@passage
+**From:** Niran Chaiya
+**To:** Rebecca Briggs
+**Subject:** Information
+**Date:** January 25
+**Attachment:** List
+
+Dear Ms. Briggs,
+
+As I promised in our phone conversation, attached you will find a list of available houses and apartments in Bangkok. All of the properties fit the criteria you provided and are priced within your company's rental allowance for relocated executives. I have included details such as square footage and amenities, as well as interior photos and neighborhood maps.
+
+Please review the list and tell me which property you prefer so that I can begin preparing the necessary paperwork. Some of these places are quite desirable, so I recommend acting quickly. Please call me if any questions come up.
+
+Sincerely,
+Niran Chaiya
+Corporate Relocation Specialist, Chao Phraya Services
+@end
+Q 149
+EV: attached you will find a list of available houses and apartments in Bangkok
+WHY: ให้ข้อมูลที่พักอาศัย
+XA: ไม่ได้บรรยายความยากของการย้าย
+XB: ไม่ได้โปรโมตสวัสดิการใหม่
+XC: ไม่ได้จัดการจ่ายเบี้ยเลี้ยง
+VOC: rental allowance = ค่าเช่าที่บริษัทให้
+
+Q 150
+EV: tell me which property you prefer
+WHY: แจ้งความชอบ
+XA: ไม่ได้ยืนยันไทม์ไลน์
+XC: ไม่ได้ให้ไปดู
+XD: ไม่ได้ให้รวบรวมเอกสาร
+VOC: desirable = เป็นที่ต้องการ
+
+GROUP 151-152 | Instructions
+@passage
+## SONGMIN HEALTH
+Don't have time to go to your local Songmin clinic for a minor medical issue? E-visits are a convenient way to get help wherever you are. Simply follow these steps:
+1. Go to our Web site (www.songminhealth.com) and sign in.
+2. Hover your mouse over the "E-visits" tab and select "Start an E-visit" from the drop-down menu.
+3. Answer the questions on the resulting form about your symptoms and concerns. Be as clear and specific as possible. Submit the form.
+4. Check your e-mail inbox for the response from a Songmin doctor. It may include advice, a referral for testing, or a prescription for medication.
+5. If you do not receive a response within two business hours, or if there is a change in your symptoms, please call our assistance line at 1-800-555-0138.
+@end
+Q 151
+EV: Don't have time to go to your local Songmin clinic for a minor medical issue?
+WHY: สำหรับผู้ป่วย
+XB: แพทย์เป็นผู้ตอบ
+XC: ไม่ใช่เจ้าหน้าที่เวชระเบียน
+XD: ไม่ใช่ฝ่ายซัพพอร์ต
+VOC: e-visit = การพบแพทย์ออนไลน์
+
+Q 152
+S: What is the reader asked to do?
+EV: Answer the questions on the resulting form ... Submit the form.
+WHY: กรอกแบบฟอร์มออนไลน์
+XA: ผู้ป่วยต้องอธิบายอาการชัดเจน ไม่ใช่ให้คำแนะนำ
+XB: ให้ตรวจอีเมล ไม่ใช่ตอบกลับ
+XD: ไม่ต้องนัดล่วงหน้า
+VOC: symptom = อาการ
+
+GROUP 153-154 | Text-message chain
+@passage
+**Yi-Seul Kwak [1:16 P.M.]** Stacy, are you back from lunch yet?
+**Stacy Ulrich [1:17 P.M.]** Yes, I'm at my desk. What's up?
+**Yi-Seul Kwak [1:18 P.M.]** I'm at the store picking up supplies for the office, and I need a favor. You know those yellow notepads that the lawyers like to use? I just realized I'm not sure how many of them we have left.
+**Stacy Ulrich [1:19 P.M.]** OK, I'll find out. Where should I look?
+**Yi-Seul Kwak [1:20 P.M.]** They're in a box in the supply room.
+**Stacy Ulrich [1:22 P.M.]** The supply room is full of boxes.
+**Yi-Seul Kwak [1:23 P.M.]** Oh, right. It's on a bottom shelf near the door, and "Bynum, Inc." is printed on the sides.
+**Stacy Ulrich [1:24 P.M.]** I found it. There's only one notepad in here.
+**Yi-Seul Kwak [1:25 P.M.]** That's definitely not enough! I'm glad I checked. Thank you, Stacy!
+@end
+Q 153
+EV: I'm not sure how many of them we have left.
+WHY: ไม่แน่ใจจำนวนสต็อก
+XA: ไม่มีการรับของ
+XC: ของอยู่ห้องเก็บของ เธอรู้ที่
+XD: ไม่มีปัญหาโต๊ะ
+VOC: inventory level = ระดับสินค้าคงคลัง
+
+Q 154
+EV: They're in a box in the supply room. — The supply room is full of boxes.
+WHY: ต้องการคำอธิบายละเอียดขึ้นว่ากล่องไหน
+XB: ไม่ได้ห้ามซื้อ
+XC: ไม่ได้หาที่วาง
+XD: ไม่ได้ให้จัดห้อง
+VOC: supply room = ห้องเก็บอุปกรณ์
+
+GROUP 155-157 | Job posting
+@passage
+## Trail Ride Associate Needed
+Morris Falls Guest Ranch is seeking a horseback riding enthusiast to assist with our popular trail ride program for guests. Duties of this full-time position include teaching guests how to prepare horses for rides, leading small groups of riders along trails on and near the ranch, and handling general horse-care tasks in our barn.
+
+Applicants must be able to demonstrate high-level horseback riding skills. Other qualifications include having done at least six months of paid or volunteer work in a horse barn and possession of a cheerful, friendly personality. Weekend availability is a must, and the successful candidate should expect to be scheduled for at least one weekend shift per week.
+
+To apply, send an e-mail entitled "Trail Ride Associate Application — (your name)" to contact@morrisfalls.com with your résumé and a short cover letter attached. For details and photographs of our horse barn and horseback-riding trails, visit www.morrisfalls.com/riding.
+@end
+Q 155
+EV: handling general horse-care tasks
+WHY: handling tasks = ปฏิบัติงาน → performing
+XA: touching = สัมผัส (handle ความหมายจับ)
+XC: training ไม่เข้า
+XD: selling ไม่เข้า
+VOC: barn = โรงนา/คอก
+
+Q 156
+S: What is NOT mentioned as a requirement for the job?
+A: A special physical ability
+B: Familiarity with a certain region
+C: Experience with some of its duties
+D: Specific character traits
+EV: (ข้อกำหนด: ทักษะขี่ม้า / ประสบการณ์ 6 เดือน / บุคลิกร่าเริง)
+WHY: ไม่ได้กำหนดว่าต้องรู้จักพื้นที่ → NOT mentioned
+XA: mentioned — high-level horseback riding skills
+XC: mentioned — six months of work in a horse barn
+XD: mentioned — cheerful, friendly personality
+VOC: enthusiast = ผู้ชื่นชอบ
+
+Q 157
+EV: For details and photographs of our horse barn and horseback-riding trails, visit www.morrisfalls.com/riding
+WHY: ดูสิ่งอำนวยความสะดวก (คอกม้า เส้นทาง)
+XB: สมัครทางอีเมล
+XC: ไม่มีตำแหน่งอื่น
+XD: ไม่มีประวัติ
+VOC: facility = สิ่งอำนวยความสะดวก
+
+GROUP 158-160 | Form
+@passage
+## RESERVATION CONFIRMATION
+AUTRY CAR RENTAL — 1200 Weaver Street, Stolton | www.autrycarrental.com | Customer Service Line: 1-800-555-0176
+**Customer:** Russell Lam | **Mobile Phone:** 1-314-555-0141 | **Address:** 450 Spring Drive, Huntley
+### Rental Details
+| Vehicle | Clavince C70 Sedan |
+| Rental Branch / Date | Branham / December 8 |
+| Return Branch / Date | Lucasville / December 10 |
+| Mileage Cap | 450 miles (150 miles/day) |
+| Driver | Russell Lam |
+### Charges
+| Description | Amount |
+| Vehicle rental | $168.72 ($56.24/day x 3 days) |
+| Delivery of vehicle to customer's home | $30.00 |
+| **Total** | **$198.72** |
+| Deposit Paid Upon Reservation | $59.62 |
+| Balance Due Upon Vehicle Return | $139.10 |
+@end
+Q 158
+S: What is indicated about the rental terms?
+A: The price per day varies.
+B: Two customers are allowed to drive.
+C: There is a limit on the driving distance.
+D: There is a charge for last-minute reservations.
+EV: Mileage Cap: 450 miles (150 miles/day)
+WHY: จำกัดระยะทาง
+XA: ราคาต่อวันเท่ากัน ($56.24)
+XB: มีผู้ขับคนเดียว
+XD: ไม่มีค่าจองกะทันหัน
+VOC: mileage cap = เพดานระยะทาง
+
+Q 159
+S: Where will a customer begin driving the vehicle?
+A: In Stolton
+B: In Huntley
+C: In Branham
+D: In Lucasville
+EV: Delivery of vehicle to customer's home ... Address: 450 Spring Drive, Huntley
+WHY: รถส่งถึงบ้านลูกค้าที่ Huntley
+XA: Stolton คือที่ตั้งสำนักงาน
+XC: Branham คือสาขาที่เช่า (แต่ส่งรถไปที่บ้าน)
+XD: Lucasville คือสาขาคืนรถ
+VOC: branch = สาขา
+
+Q 160
+EV: Return ... December 10 / Balance Due Upon Vehicle Return: $139.10
+WHY: คืนรถ 10 ธ.ค. → จ่ายยอดคงเหลือ $139.10
+XA: $59.62 คือเงินมัดจำตอนจอง
+XC: $168.72 คือค่าเช่ารถ
+XD: $198.72 คือยอดรวม
+VOC: balance due = ยอดค้างชำระ
+
+GROUP 161-163 | Press release
+@passage
+**FOR IMMEDIATE RELEASE** | Contact: Alberto Gutierrez, a.gutierrez@viga.com
+
+VANCOUVER (13 July)—VIGA is proud to announce the purchase of eight Noonan N250 airplanes. [[1]] The planes' delivery in approximately two years will bring the company's total fleet size to 156 aircraft, the third largest among Canadian carriers.
+
+The deal is the latest in VIGA's long and successful relationship with Noonan. [[2]] At the same time, it marks the addition of a new and exciting model to the carrier's fleet, as well as a step towards its sustainability goals. The Noonan N250 features the sophisticated TF8 turbofan engine, which provides excellent fuel efficiency and emits little carbon dioxide. The TF8 also has a lower noise footprint than other engines, affording travelers a peaceful in-cabin experience. [[3]]
+
+A single-aisle plane, each N250 can carry a total of 130 passengers. VIGA intends to use the planes to add new international service routes between its hub in Vancouver and airports in the United States. [[4]] Depending on demand, it may also increase the frequency of existing flights.
+@end
+Q 161
+EV: the third largest among Canadian carriers ... add new international service routes
+WHY: สายการบินพาณิชย์
+XB: Noonan เป็นผู้ผลิต
+XC: ไม่ใช่บริษัทบริหารสนามบิน
+XD: ไม่ใช่โรงเรียนการบิน
+VOC: carrier = สายการบิน; fleet = ฝูงบิน
+
+Q 162
+S: What is indicated about the airplanes?
+A: They are built in overseas plants.
+B: They were recently delivered to the buyer.
+C: They are relatively quiet in flight.
+D: They use a particular type of fuel.
+EV: The TF8 also has a lower noise footprint ... a peaceful in-cabin experience
+WHY: เครื่องบินเงียบกว่า
+XA: ไม่มีข้อมูลโรงงาน
+XB: จะส่งมอบในอีก 2 ปี
+XD: ประหยัดเชื้อเพลิง ไม่ได้บอกว่าใช้เชื้อเพลิงพิเศษ
+VOC: noise footprint = ระดับเสียงรบกวน
+
+Q 163
+S: In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? "The specific destinations to be involved have not yet been determined."
+A: [1]
+B: [2]
+C: [3]
+D: [4]
+EV: add new international service routes ... airports in the United States. [4] The specific destinations ... have not yet been determined.
+WHY: destinations ต่อจากเส้นทางบินใหม่ไปสหรัฐฯ
+XA: [1] ยังไม่พูดถึงเส้นทาง
+XB: [2] พูดถึงความสัมพันธ์กับ Noonan
+XC: [3] พูดถึงเครื่องยนต์
+VOC: determine = กำหนด
+
+GROUP 164-167 | Article
+@passage
+## The Power of Solar Canopies
+*By Leslie Rodgers*
+
+Solar canopies are arrays of solar panels that rise high enough above the ground to allow people and vehicles to pass beneath them. They are most commonly built over parking areas, and are suitable for any type of place with such a facility, from universities to shopping malls. [[1]] Installing a solar canopy brings advantages such as lower electricity bills and a reputation for being environmentally conscious, in addition to making the parking area more pleasant for drivers by providing shade and shelter from rain.
+
+Those who are interested in adding a solar canopy to their parking area will need to start by determining a few conditions. [[2]] These include the budget for the project, the ideal area the canopy would cover, and the height at which it must be set.
+
+Next, decisions must be made about the particular solar technologies that will be used. [[3]] A solar energy consultant can explain the advantages and disadvantages of the options available. In addition, anyone considering investing in a solar canopy should check a database of renewable energy incentives for helpful public policies such as sales tax exemptions or installation subsidies. [[4]]
+@end
+Q 164
+EV: Those who are interested in adding a solar canopy to their parking area
+WHY: สำหรับเจ้าของสถานที่ที่มีลานจอดรถ
+XA: ไม่ได้เน้นผู้ประกอบการใหม่
+XB: นโยบายสาธารณะเป็นเพียงข้อมูลประกอบ
+XD: ไม่ใช่สถาปนิกภูมิทัศน์
+VOC: canopy = หลังคาคลุม
+
+Q 165
+S: What is NOT a stated benefit of solar canopies?
+A: They offer protection from weather conditions.
+B: They reduce consumption of fossil fuels.
+C: They decrease energy expenses.
+D: They positively affect an establishment's reputation.
+EV: lower electricity bills ... reputation ... shade and shelter from rain
+WHY: ไม่ได้พูดถึงการลดการใช้เชื้อเพลิงฟอสซิล
+XA: stated — shelter from rain
+XC: stated — lower electricity bills
+XD: stated — environmentally conscious reputation
+VOC: fossil fuel = เชื้อเพลิงฟอสซิล
+
+Q 166
+EV: A solar energy consultant can explain the advantages and disadvantages of the options available.
+WHY: อธิบายคุณสมบัติของเทคโนโลยีต่าง ๆ
+XA: ไม่ได้พูดถึงขั้นตอนติดตั้ง
+XB: ฐานข้อมูลเป็นอีกเรื่อง
+XC: ไม่ได้พูดเรื่องตำแหน่ง
+VOC: consultant = ที่ปรึกษา
+
+Q 167
+S: In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? "For example, buyers currently have a choice of three types of battery for storing the captured energy."
+A: [1]
+B: [2]
+C: [3]
+D: [4]
+EV: decisions must be made about the particular solar technologies that will be used. [3] For example, buyers currently have a choice of three types of battery
+WHY: ยกตัวอย่างการเลือกเทคโนโลยี
+XA: [1] ยังไม่พูดถึงการเลือก
+XB: [2] เกี่ยวกับเงื่อนไขงบ/พื้นที่
+XD: [4] หลังเรื่องฐานข้อมูลสิทธิประโยชน์
+VOC: capture = กักเก็บ
+
+GROUP 168-171 | E-mail
+@passage
+Hello everyone,
+
+I am sorry to announce that this week's branch visit from our CEO, Mr. Saito, has been shortened to just one day, Wednesday. It seems an urgent matter has come up that will require him to stay at headquarters tomorrow. Obviously, this means I've had to make adjustments to the itinerary for the visit; see the highlighted sections of the attachment.
+
+Most notably, the on-site reception for Mr. Saito will be held at 5 P.M. instead of during working hours. Please make an effort to attend, even if it means rescheduling an after-work commitment. Additionally, several of our planned presentations will need to be condensed, and the one on the market for staffing services in the hospitality industry has been cancelled altogether.
+
+I apologize for the difficulties arising from these last-minute changes. Still, let's make a good impression on Mr. Saito by accepting them with professionalism and flexibility.
+
+Sherry Cohen
+Director, Averton Branch
+Dunstad
+@end
+Q 168
+EV: an urgent matter has come up that will require him to stay at headquarters tomorrow
+WHY: เดิมจะเริ่มพรุ่งนี้ แต่ต้องอยู่สำนักงานใหญ่ → เหลือแค่วันพุธ
+XA: ไม่ได้บอกว่าเป็นครั้งแรก
+XC: เรื่องด่วนเป็นเหตุให้สั้นลง ไม่ใช่เหตุผลของการมา
+XD: ไม่ได้บอกว่าประกาศกะทันหัน
+VOC: itinerary = กำหนดการ
+
+Q 169
+EV: the on-site reception ... at 5 P.M. instead of during working hours. Please make an effort to attend
+WHY: อยู่เลยเวลาเลิกงาน
+XB: ไม่มีประชุมเตรียมงาน
+XC: ไม่ได้ให้จัดสถานที่
+XD: ไม่ได้ให้นำเสนอ
+VOC: commitment = ภาระ/นัดหมาย
+
+Q 170
+EV: see the highlighted sections of the attachment
+WHY: ไฟล์แนบเป็นกำหนดการที่อัปเดต
+XB: ไม่ใช่ประวัติผู้บริหาร
+XC: ไม่ใช่สไลด์
+XD: ไม่ใช่รายการอาหาร
+VOC: highlighted = ไฮไลต์
+
+Q 171
+EV: the market for staffing services in the hospitality industry
+WHY: บริการจัดหาพนักงาน → บริษัทจัดหางาน
+XA: hospitality เป็นลูกค้า ไม่ใช่ธุรกิจของ Dunstad
+XB: ไม่ใช่คลินิก
+XC: ไม่ใช่ประกันภัย
+VOC: staffing = การจัดหาบุคลากร
+
+GROUP 172-175 | Online chat discussion
+@passage
+**Malik Hassan [10:00 A.M.]** Good morning, everyone! I know we're meeting later to plan out the March issue, but I wanted to share some good news with you now: Lila Bernardi has agreed to film a "10 Questions for a Star" video for the magazine's Web site.
+**Amanda Qiu [10:01 A.M.]** Wow, that's great! Judging from other interviews she's given, I'm sure that she'll have fun answers to the questions.
+**Brian Cook [10:01 A.M.]** Wonderful! That should really increase awareness of the Web site.
+**Amanda Qiu [10:02 A.M.]** Definitely. She has fans in countries all over the world.
+**Malik Hassan [10:03 A.M.]** I hope this leads her recording company to consider collaborating on features for the magazine, too.
+**Brian Cook [10:04 A.M.]** Regalement has so many great performers on its roster.
+**Malik Hassan [10:06 A.M.]** You know, the band High Tide has an album coming out in the summer that they'll want to promote. If the Bernardi video goes well, I may be able to convince Regalement to let us do a print interview with High Tide's members.
+**Amanda Qiu [10:07 A.M.]** Great idea, Malik.
+**Malik Hassan [10:07 A.M.]** OK, I'll let you both get back to work. I'm looking forward to hearing some exciting article proposals this afternoon, though.
+**Brian Cook [10:08 A.M.]** You certainly will! I just received a very interesting one from Sonya Aguilar, the freelance journalist we worked with a couple times last year.
+@end
+Q 172
+S: What does Mr. Hassan announce to the other writers?
+A: The theme for a magazine issue
+B: A change to a meeting agenda
+C: Some feedback on a recent project
+D: A positive development for their business
+EV: I wanted to share some good news ... Lila Bernardi has agreed to film a ... video
+WHY: ข่าวดีสำหรับธุรกิจ
+XA: ธีมฉบับมีนาคมยังไม่ได้วางแผน
+XB: ไม่ได้เปลี่ยนวาระ
+XC: ไม่ใช่ความเห็นต่อโปรเจกต์
+VOC: development = ความคืบหน้า
+
+Q 173
+S: At 10:02 a.m., what does Ms. Qiu mean when she writes, "Definitely"?
+A: Some content should be translated into other languages.
+B: The Web site is a valuable marketing tool for the magazine.
+C: A celebrity's past interviews were entertaining.
+D: The Web site will achieve greater fame.
+EV: That should really increase awareness of the Web site. — Definitely. She has fans in countries all over the world.
+WHY: เห็นด้วยว่าเว็บจะเป็นที่รู้จักมากขึ้น
+XA: ไม่ได้พูดเรื่องแปลภาษา
+XB: ไม่ได้พูดว่าเว็บเป็นเครื่องมือการตลาด
+XC: ความสนุกของสัมภาษณ์คือข้อความก่อนหน้า
+VOC: awareness = การรับรู้
+
+Q 174
+EV: her recording company ... Regalement has so many great performers on its roster
+WHY: ค่ายเพลง = อุตสาหกรรมดนตรี
+XA: ไม่ใช่สำนักพิมพ์ (นิตยสารคือบริษัทของผู้พูด)
+XB: ไม่ใช่ออกแบบเว็บ
+XD: ไม่ใช่แฟชั่น
+VOC: roster = รายชื่อ (ศิลปินในสังกัด)
+
+Q 175
+EV: looking forward to hearing some exciting article proposals this afternoon — You certainly will! I just received a very interesting one from Sonya Aguilar
+WHY: บ่ายนี้จะนำเสนอไอเดียของนักข่าวอิสระ
+XA: ไม่ได้ส่งอีเมลหาผู้ร่วมงานเก่า
+XB: ไม่ได้คุมการถ่ายทำ
+XD: ไม่ได้พิสูจน์อักษร
+VOC: proposal = ข้อเสนอ

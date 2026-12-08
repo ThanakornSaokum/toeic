@@ -1,0 +1,260 @@
+# เทาเทา Test 5 — Part 4 (ข้อ 71–100)
+
+GROUP 71-73 | Telephone message
+Q 71
+S: What is the main purpose of the message?
+EV: Terence Hill ... won't be able to attend the next two sessions
+WHY: แจ้งเรื่องการขาดเรียน
+XA: ไม่มีผลสอบ
+XB: ไม่ใช่โอกาสงาน
+XD: ไม่ใช่กิจกรรมในชั้น
+VOC: attendance = การเข้าเรียน
+
+Q 72
+EV: He phoned this morning and notified me
+WHY: นักเรียนโทรมาเมื่อเช้า
+XA: ไม่ได้ดูการสาธิต
+XB: ไม่ได้ตรวจประวัติ
+XC: ไม่ได้สั่งอุปกรณ์
+VOC: notify = แจ้ง
+
+Q 73
+EV: Could you email him any slides or handouts you'll be using
+WHY: ส่งสื่อการสอน
+XA: ไม่ได้ให้เลื่อนคลาส
+XC: ไม่มีเว็บไซต์
+XD: ไม่ได้ให้พบหัวหน้า
+VOC: handout = เอกสารแจก
+
+GROUP 74-76 | Broadcast
+Q 74
+EV: plans to update and expand its downtown home. The renovation...
+WHY: การปรับปรุงอาคารพิพิธภัณฑ์
+XA: ไม่ใช่ชาวเมืองที่มีชื่อเสียง
+XC: ไม่ใช่การสร้างงานศิลปะสาธารณะ
+XD: ไม่ใช่โครงการการศึกษา
+VOC: expand = ขยาย
+
+Q 75
+EV: since his appointment as the Mayhew's director earlier this year
+WHY: ผู้อำนวยการพิพิธภัณฑ์
+XA: ไม่ใช่จิตรกร
+XB: ไม่ใช่สถาปนิก
+XD: ไม่ใช่นักประวัติศาสตร์
+VOC: appointment = การแต่งตั้ง
+
+Q 76
+S: What is the Eddix Foundation planning to do?
+A: Fund an exhibition
+B: Hire more personnel
+C: Purchase a piece of land
+D: Host an outdoor celebration
+EV: The Eddix Foundation has already agreed to sponsor the first show in the new space
+WHY: สนับสนุนเงินนิทรรศการ
+XB: ไม่ได้จ้างคน
+XC: ไม่ได้ซื้อที่ดิน
+XD: ไม่ได้จัดงานกลางแจ้ง
+VOC: sponsor = ให้การสนับสนุน
+
+GROUP 77-79 | Talk
+Q 77
+S: What kind of equipment has been purchased?
+EV: our station has bought new portable news cameras
+WHY: กล้องวิดีโอ
+XA: จอแสดงผลเกินงบ ไม่ได้ซื้อ
+XB: ไม่ใช่ไมโครโฟน
+XC: ไม่ใช่ไฟ
+VOC: portable = พกพาได้
+
+Q 78
+EV: the new cameras ... aren't heavy like our current ones
+WHY: น้ำหนักเบา
+XA: ไม่ได้เน้นฟีเจอร์
+XC: ไม่ได้พูดว่าถูก
+XD: ไม่ได้พูดถึงความทนทาน
+VOC: lightweight = น้ำหนักเบา
+
+Q 79
+EV: Omar is familiar with this model, but he'll be out in the field when they arrive. I'll make sure you each get a user manual
+WHY: คนที่ใช้เป็นไม่อยู่ → ไม่มีการสอนใช้ (จึงให้คู่มือแทน)
+XB: ไม่ได้ตั้งคำถามการจัดคน
+XC: ไม่ได้ขอให้ช่วยขนของ
+XD: ไม่มีความล่าช้า
+VOC: out in the field = ออกไปทำงานนอกสถานที่
+
+GROUP 80-82 | Recorded message
+Q 80
+EV: Kevin Greco, senior business analyst at Dorsey Electric Company ... renewable energy projects
+WHY: บริษัทไฟฟ้า = สาธารณูปโภค
+XA: ไม่ใช่ตัวแทนขายรถ
+XC: ไม่ใช่บริษัทจัดหางาน
+XD: ไม่ใช่หนังสือพิมพ์
+VOC: utility company = บริษัทสาธารณูปโภค
+
+Q 81
+EV: due to a shift in my duties ... I no longer manage our vendor invoices
+WHY: หน้าที่งานเปลี่ยน
+XA: ไม่ได้ย้ายออฟฟิศ
+XB: ไม่ได้ไปทริป
+XC: ไม่ได้เตรียมเอกสาร
+VOC: shift = การเปลี่ยน
+
+Q 82
+EV: please leave a message after the tone
+WHY: ฝากข้อความเสียง
+XA: ไม่ได้ให้โทรหาคนอื่น
+XB: ไม่มีรายการคำแนะนำ
+XD: ไม่มีแบบฟอร์มออนไลน์
+VOC: tone = สัญญาณเสียง
+
+GROUP 83-85 | Meeting
+Q 83
+EV: the volume of books that we publish
+WHY: สำนักพิมพ์
+XA: ไม่ใช่การเงิน
+XB: ไม่ใช่การตลาด
+XC: ไม่ใช่การโรงแรม
+VOC: outsource = จ้างภายนอก
+
+Q 84
+EV: we're now seeking to hire someone for a full-time position
+WHY: ตำแหน่งงานว่าง
+XB: ไม่ใช่งานฉลอง
+XC: ไม่ใช่อัปเกรดเทคโนโลยี
+XD: ไม่ใช่ผลสำรวจ
+VOC: full-time = งานประจำเต็มเวลา
+
+Q 85
+EV: Please send it around to anyone you think might be interested.
+WHY: ช่วยแชร์ประกาศ
+XB: ไม่ได้ให้ร่วมเขียนรายงาน
+XC: ไม่ได้ให้แก้งบ
+XD: ไม่ได้ขอให้แสดงความชอบ
+VOC: send around = ส่งต่อ
+
+GROUP 86-88 | Talk
+Q 86
+EV: how our gym expects you to format your client workout plans
+WHY: แผนออกกำลังกายลูกค้าในยิม → เทรนเนอร์ส่วนตัว
+XA: ไม่ใช่ซัพพอร์ตไอที
+XC: ไม่ใช่คนงานโรงงาน
+XD: ไม่ใช่หัวหน้างานก่อสร้าง
+VOC: implement = นำไปใช้
+
+Q 87
+EV: many people are not familiar with this equipment. You may even want to demonstrate how to use it yourself.
+WHY: ต้องอธิบาย/สาธิตให้ชัด
+XA: ไม่ใช่ความสำเร็จ
+XB: ไม่ได้พูดเรื่องหาคน
+XD: ไม่ได้บอกว่าไม่ต้องมีเครื่อง
+VOC: demonstrate = สาธิต
+
+Q 88
+EV: It will make them want to keep scheduling sessions with you, which is your main goal.
+WHY: รักษาลูกค้าไว้
+XB: ไม่ใช่โครงการ
+XC: ไม่ใช่ความปลอดภัย
+XD: ไม่ใช่ทำให้ง่าย
+VOC: retain = รักษาไว้
+
+GROUP 89-91 | Talk
+Q 89
+EV: customer engagement with our athletic shoe line
+WHY: บริษัทรองเท้า
+XB: ไม่ใช่เกม
+XC: ไม่ใช่เครื่องดื่ม
+XD: นักกีฬาบาสเป็นพรีเซนเตอร์ ไม่ใช่ทีมกีฬา
+VOC: footwear = รองเท้า
+
+Q 90
+EV: encourage visitors to subscribe to our mailing list
+WHY: สมัครรับอีเมล
+XA: ไม่ใช่โปรแกรมสะสมแต้ม
+XC: ไม่ใช่รีวิว
+XD: ไม่ใช่โซเชียล
+VOC: subscribe = สมัครรับ
+
+Q 91
+EV: the giveaway poster of our spokesperson
+WHY: โปสเตอร์โปรโมชัน
+XA: ไม่ใช่โค้ดส่วนลด
+XB: ไม่ใช่ชิงรางวัล
+XC: ไม่ใช่ตั๋วงานเสมือน
+VOC: incentive = สิ่งจูงใจ
+
+GROUP 92-94 | Announcement
+Q 92
+EV: patient samples to perform tests on ... the lab offers its workers
+WHY: ห้องแล็บทางการแพทย์
+XA: ไม่ใช่อสังหาฯ
+XB: ไม่ใช่ศูนย์ชุมชน
+XD: ไม่ใช่โรงเรียนธุรกิจ
+VOC: sample = ตัวอย่าง
+
+Q 93
+EV: Several of you have expressed frustration ... Now, there's a single file on our shared network.
+WHY: แก้ปัญหาที่พนักงานบ่นแล้ว
+XA: งานเสร็จแล้ว
+XB: ไม่ได้พูดถึงพื้นที่เก็บข้อมูล
+XD: ไม่มีกฎความปลอดภัย
+VOC: address (v.) = จัดการ
+
+Q 94
+EV: I promise to provide a prompt response to any questions
+WHY: ตอบคำถามอย่างรวดเร็ว
+XA: ไม่ได้ร่างไทม์ไลน์
+XC: ไม่ได้อัปเดตซอฟต์แวร์
+XD: ไม่ได้ออกรหัสผ่าน
+VOC: prompt = รวดเร็ว
+
+GROUP 95-97 | Instructions with graphic
+IMG gg5-g95.jpg
+Q 95
+EV: your first job today is taking a shipment of desks to Augustine Industries
+WHY: ขนส่งโต๊ะ → บริษัทขนส่ง
+XA: ระวังพื้น แต่ไม่ใช่ผู้รับเหมาพื้น
+XB: ไม่ใช่งานประปา
+XD: ไม่ใช่อินเทอร์เน็ต
+VOC: protective mat = แผ่นรองกันรอย
+
+Q 96
+EV: the spot at the bottom of the ramp, so you won't have to navigate the stairs
+WHY: ช่องจอดที่อยู่ปลายทางลาด = Space 1
+XB: Space 2 ไม่ใช่ปลายทางลาด
+XC: Space 3 ใกล้ทางเข้า/บันได
+XD: Space 4 อยู่ฝั่งบันได
+VOC: ramp = ทางลาด
+
+Q 97
+EV: you have another job scheduled for 11am, so come straight back here when you're done
+WHY: กลับมาที่บริษัททันที
+XB: ไม่ได้ส่งข้อความ
+XC: ไม่ได้ตรวจตาราง
+XD: ไม่ได้พักกินข้าว
+VOC: come straight back = กลับมาทันที
+
+GROUP 98-100 | Telephone message with graphic
+IMG gg5-g98.jpg
+Q 98
+EV: the initial floor plan you designed for my flower shop
+WHY: ผู้ฟังออกแบบแผนผังร้าน → นักออกแบบภายใน
+XB: ไม่ใช่ผู้จัดงาน
+XC: ไม่ใช่คนส่งของ
+XD: ไม่ใช่พนักงานทำความสะอาด
+VOC: floor plan = แผนผังห้อง
+
+Q 99
+EV: That will let us feature a wide assortment of our floral arrangements
+WHY: มีดอกไม้หลากหลาย
+XA: ไม่ได้บอกว่าเพิ่งส่งมา
+XB: ไม่ได้บอกว่าดูแลยาก
+XD: ไม่ได้บอกว่าย้ายได้
+VOC: assortment = ความหลากหลาย
+
+Q 100
+EV: The staff workbench in the back room will have to be shortened
+WHY: Staff Workbench = Feature 4
+XA: Feature 1 = Display Shelving
+XB: Feature 2 = Customer Seating
+XC: Feature 3 = Shop Counter
+VOC: workbench = โต๊ะทำงาน

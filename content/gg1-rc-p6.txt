@@ -1,0 +1,222 @@
+# เทาเทา Test 1 — Part 6 (ข้อ 131–146)
+
+GROUP 131-134 | Web page
+@passage
+## Slipcovers
+Glen and Meadows Home Goods now sells a variety of practical covers [131] your chairs and sofas. Our slipcovers are available in a wide selection of sizes and colors. We have many options for your most heavily used [132]. There are many beautiful stain-resistant fabrics to choose from. [133] If the use of synthetic materials is a concern, you can select from our Naturals Collection. Whatever your interior design plans, you can [134] change the look of any room with Glen and Meadows slipcovers.
+@end
+Q 131
+EV: practical covers to protect your chairs and sofas
+WHY: ต้องการ to V แสดงจุดประสงค์ขยายคำนาม covers = ผ้าคลุม “เพื่อปกป้อง” เก้าอี้และโซฟา
+XA: protect เป็นกริยาแท้ ประโยคมีกริยาแท้ (sells) แล้ว
+XC: are protecting ต้องมีประธาน ใช้ขยายคำนามไม่ได้
+XD: protected (V3) = ที่ถูกปกป้อง ความหมายกลับด้าน
+GT: Infinitive of purpose
+GR: noun + to V = ...ที่ใช้เพื่อ... / to V = เพื่อจะ
+GE: We sell boxes to store your documents.
+GE: She called to confirm the appointment.
+VOC: slipcover = ผ้าคลุมเฟอร์นิเจอร์; practical = ใช้งานได้จริง
+
+Q 132
+EV: covers ... your chairs and sofas ... your most heavily used furniture
+WHY: เก้าอี้และโซฟา = furniture ที่ใช้บ่อยที่สุด
+XB: systems ไม่ใช่สิ่งที่ใช้ผ้าคลุม
+XC: appliances = เครื่องใช้ไฟฟ้า ไม่ใช่เก้าอี้/โซฟา
+XD: routes = เส้นทาง ไม่เกี่ยว
+GT: Vocabulary in context
+GR: ดูคำที่พูดถึงก่อนหน้า (chairs and sofas) แล้วหาคำรวม (furniture)
+GE: The furniture in the lobby is new.
+GE: Kitchen appliances are on sale.
+VOC: heavily used = ใช้งานหนัก
+
+Q 133
+EV: There are many beautiful stain-resistant fabrics to choose from. And we are adding more options every week.
+WHY: ประโยคก่อนพูดถึงผ้ามีให้เลือกมาก → ต่อด้วย “และเรากำลังเพิ่มตัวเลือกทุกสัปดาห์” สอดคล้อง
+XA: บอกว่าไม่ทนการใช้งานบ่อย ขัดกับการโฆษณาขาย
+XB: บอกว่าไม่มีขายแล้ว ขัดกับ now sells
+XD: wear ใช้กับเสื้อผ้า ไม่ใช่ผ้าคลุมเฟอร์นิเจอร์
+GT: Sentence insertion
+GR: เลือกประโยคที่ต่อเนื่องกับประโยคก่อน/หลัง และไม่ขัดจุดประสงค์ของข้อความ (โฆษณา → พูดเชิงบวก)
+GE: Our menu has many dishes. And we add new ones every month.
+GE: We offer free delivery. Orders arrive within two days.
+VOC: stain-resistant = กันคราบ; synthetic = สังเคราะห์
+
+Q 134
+EV: you can quickly change the look of any room
+WHY: ขยายกริยา change → คำวิเศษณ์ quickly
+XA: quicken เป็นกริยา (can + V มีแล้ว)
+XC: quicker เป็นคุณศัพท์ขั้นกว่า
+XD: quick เป็นคุณศัพท์
+GT: Word form — adverb
+GR: can + adverb + V: can easily/quickly/simply + V
+GE: You can easily update your profile online.
+GE: We can quickly repair your phone.
+VOC: interior design = การออกแบบภายใน
+
+GROUP 135-138 | E-mail
+@passage
+**To:** All Staff <staff@kelseytech.co.uk>
+**From:** Kosei Masutani <kmasutani@kelseytech.co.uk>
+**Subject:** Information
+**Date:** 26 January
+
+Some of you may have felt a bit [135] while sitting at your desk this morning. That's because one of the heating units in our building is broken. Unfortunately, the repair crew cannot come to fix the problem until Thursday. The open office space on the lower level is the most affected area, with only some heat. Our interns are [136] there, so they will be assigned temporary office spaces on other floors. [137] upon arrival tomorrow morning, interns will need to check in with Ms. Connor to receive their alternative work-space assignments. [138] In the meantime, be assured we will ensure everyone's safety and resolve this quickly.
+
+Kosei Masutani, Facilities Manager
+@end
+Q 135
+EV: felt a bit uncomfortable ... one of the heating units in our building is broken
+WHY: เครื่องทำความร้อนเสีย → รู้สึก “ไม่สบายตัว” (หนาว)
+XB: lonely = เหงา ไม่เกี่ยวกับความร้อน
+XC: prompt = ตรงเวลา ไม่ใช่ความรู้สึก
+XD: overwhelmed = ท่วมท้น/รับมือไม่ไหว เกินเหตุ
+GT: Vocabulary in context
+GR: ดูเหตุผลประโยคถัดไป (That's because...) เพื่อเดาความหมายช่องว่าง
+GE: The chairs are uncomfortable after an hour.
+GE: I felt overwhelmed by the amount of work.
+VOC: heating unit = เครื่องทำความร้อน
+
+Q 136
+EV: Our interns are located there
+WHY: be located = ตั้งอยู่/ประจำอยู่ (passive) → นักศึกษาฝึกงานประจำอยู่ที่นั่น
+XA: a location (คำนาม) ทำให้ประโยคแปลว่า “นักศึกษาฝึกงานเป็นสถานที่”
+XB: to locate = เพื่อค้นหา ไม่เข้า
+XC: locating = กำลังค้นหา (active) ผิดความหมาย
+GT: be located (passive form)
+GR: be located in/at/there = ตั้งอยู่ที่
+GE: Our office is located on the third floor.
+GE: The hotel is located near the station.
+VOC: temporary = ชั่วคราว; assign = มอบหมาย
+
+Q 137
+EV: they will be assigned temporary office spaces ... Consequently, upon arrival tomorrow morning, interns will need to check in
+WHY: เป็นผลจากการย้ายที่นั่ง → Consequently (ดังนั้น)
+XA: However แสดงความขัดแย้ง ไม่มีความขัดแย้ง
+XB: Likewise = ในทำนองเดียวกัน ไม่ใช่เหตุ-ผล
+XD: Otherwise = มิฉะนั้น ไม่เข้า
+GT: Conjunctive adverbs
+GR: ผลลัพธ์: Consequently/Therefore/As a result
+ขัดแย้ง: However/Nevertheless
+เพิ่มเติม: Likewise/Moreover
+GE: The flight was canceled. Consequently, we stayed another night.
+GE: The price is high. However, the quality is excellent.
+VOC: upon arrival = เมื่อมาถึง; alternative = ทางเลือกอื่น
+
+Q 138
+EV: I apologize for the inconvenience. In the meantime, be assured we will ensure everyone's safety
+WHY: อีเมลแจ้งปัญหาที่ทำให้พนักงานลำบาก → ขอโทษสำหรับความไม่สะดวก เหมาะก่อนประโยคปลอบใจ
+XA: ขัดกับ upon arrival tomorrow morning (มาพรุ่งนี้)
+XC: ไม่มีเรื่องรีโนเวต
+XD: ไม่เกี่ยวกับเนื้อหา ไม่ได้พูดถึงค่าใช้จ่าย
+GT: Sentence insertion
+GR: ข้อความแจ้งปัญหา มักมีประโยคขอโทษ (I apologize for the inconvenience.) ก่อนประโยคปิดท้าย
+GE: The elevator is out of service. We apologize for the inconvenience.
+GE: The site will be down tonight. Thank you for your patience.
+VOC: in the meantime = ระหว่างนี้; inconvenience = ความไม่สะดวก
+
+GROUP 139-142 | Brochure
+@passage
+## Southerby Designs
+Southerby Designs is the leading firm in designing retail spaces and product displays in the greater Chennington area. For nearly three decades, Southerby Designs has collaborated with countless stores, [139] beautiful designs for their retail spaces. We have [140] worked with several museums and event production companies to create captivating, streamlined, and inviting visitor experiences. [141] designing retail displays to completing projects for leading cultural institutions, Southerby Designs can partner with your organization to develop the perfect design solution to fit your needs. [142] We are confident that we can develop a solution to help you!
+@end
+Q 139
+EV: has collaborated with countless stores, producing beautiful designs
+WHY: หลังลูกน้ำเป็นวลี participle ขยายประโยคหลัก (ทำงานร่วมกัน...โดยสร้างงานออกแบบ) → producing
+XA: produced เป็นกริยาแท้/V3 ไม่มีตัวเชื่อม และ V3 ความหมาย passive
+XB: have produced เป็นกริยาแท้ ต้องมีคำเชื่อม
+XC: was producing ต้องมีประธานและคำเชื่อม
+GT: Participle phrase (V-ing)
+GR: ประโยคครบ + , + V-ing ... = แสดงการกระทำที่เกิดควบคู่/ผลลัพธ์ (ประธานเดียวกัน)
+GE: The company expanded quickly, opening ten new stores.
+GE: She worked late, finishing the report.
+VOC: collaborate = ร่วมงาน; countless = นับไม่ถ้วน
+
+Q 140
+EV: We have even worked with several museums
+WHY: even = แม้กระทั่ง → เน้นว่าไม่ใช่แค่ร้านค้า แต่ยังทำงานกับพิพิธภัณฑ์ด้วย
+XB: instead = แทนที่ ขัดกับการทำทั้งสองอย่าง
+XC: therefore = ดังนั้น ไม่มีเหตุผล
+XD: nevertheless = อย่างไรก็ตาม ไม่มีความขัดแย้ง
+GT: Adverbs — even (เน้น)
+GR: have + even + V3 = ถึงขั้น...ด้วย
+GE: We have even shipped products overseas.
+GE: She even offered to help on the weekend.
+VOC: captivating = ดึงดูดใจ; streamlined = กระชับ ลื่นไหล
+
+Q 141
+EV: From designing retail displays to completing projects for leading cultural institutions
+WHY: from A to B = ตั้งแต่ A จนถึง B (มี to ตามมาในประโยค)
+XA: By ไม่คู่กับ to
+XB: Over ไม่คู่กับ to แบบนี้
+XC: After ไม่คู่กับ to
+GT: Paired expressions — from ... to
+GR: from + N/V-ing + to + N/V-ing = ครอบคลุมตั้งแต่...ถึง...
+GE: From planning to delivery, we handle everything.
+GE: Prices range from $10 to $50.
+VOC: cultural institution = สถาบันทางวัฒนธรรม
+
+Q 142
+EV: Contact us today and let us know what design challenges you are facing. We are confident that we can develop a solution to help you!
+WHY: ชวนให้ติดต่อ เข้ากับประโยคถัดไปที่มั่นใจว่าช่วยแก้ปัญหาได้ (ปิดท้ายโบรชัวร์)
+XA: at that time ไม่มีเวลาอ้างถึง
+XC: การขึ้นราคาไม่เหมาะในโบรชัวร์และไม่เชื่อมกับประโยคถัดไป
+XD: In contrast ไม่มีอะไรขัดแย้ง
+GT: Sentence insertion — call to action
+GR: ท้ายโฆษณา/โบรชัวร์ มักเป็นคำเชิญชวน (Contact us / Call today / Visit our Web site)
+GE: Call us today for a free estimate.
+GE: Visit our Web site to learn more.
+VOC: challenge = ความท้าทาย ปัญหา
+
+GROUP 143-146 | Web page
+@passage
+Central Train Service makes it [143] than ever to give the gift of travel. Our gift cards are the perfect way to give someone special an unforgettable journey. Traveling by train can provide passengers with a worry-free experience. [144] Enjoy visiting amazing cities and beautiful national parks.
+
+Central Train Service gift cards never [145]. They can be redeemed online or at any major train station. Cards can be purchased in amounts up to $500. There are no additional [146]. The full value of the gift card can be applied to any ticket purchase.
+@end
+Q 143
+EV: makes it easier than ever
+WHY: than ever ต้องการคุณศัพท์ขั้นกว่า และ make it + adj → easier
+XA: easily เป็นคำวิเศษณ์
+XC: easy ไม่ใช่ขั้นกว่า ใช้กับ than ไม่ได้
+XD: ease เป็นคำนาม/กริยา
+GT: Comparatives + make it + adj
+GR: make it + adjective + to V; adjective-er + than ever = ...กว่าที่เคย
+GE: The app makes it easier to pay bills.
+GE: Prices are lower than ever.
+VOC: unforgettable = น่าจดจำ
+
+Q 144
+EV: Traveling by train can provide passengers with a worry-free experience. Travelers are free to relax and enjoy the adventure.
+WHY: ต่อจาก worry-free experience → ผู้เดินทางผ่อนคลายได้ สอดคล้องกัน
+XA: เจาะจงปารีส/ลอนดอนโดยไม่มีบริบท
+XB: การเปลี่ยนที่นั่งไม่เกี่ยวกับบัตรของขวัญ
+XD: เรื่องบัตรประชาชน ขัดกับบรรยากาศ worry-free
+GT: Sentence insertion
+GR: ประโยคที่เลือกควรขยายความประโยคก่อนหน้า (worry-free → relax)
+GE: The hotel is quiet. Guests can relax and enjoy the view.
+GE: Our software is simple. Anyone can use it.
+VOC: worry-free = ไร้กังวล
+
+Q 145
+EV: gift cards never expire
+WHY: หลัง never (adverb) ต้องการกริยาแท้รูปปัจจุบันพหูพจน์ → expire (บัตรไม่มีวันหมดอายุ)
+XB: expiring ไม่ใช่กริยาแท้
+XC: expired = อดีต/V3 ขัดกับความหมายทั่วไปปัจจุบัน
+XD: expiration เป็นคำนาม
+GT: Present simple (ข้อเท็จจริงทั่วไป)
+GR: ประธาน + never + V1 = ไม่เคย... (ข้อเท็จจริง)
+GE: Our points never expire.
+GE: The store never closes on holidays.
+VOC: redeem = แลกใช้; expire = หมดอายุ
+
+Q 146
+EV: There are no additional fees. The full value of the gift card can be applied to any ticket purchase.
+WHY: ใช้ได้เต็มมูลค่า = ไม่มีค่าธรรมเนียมเพิ่ม (fees)
+XA: comments ไม่สัมพันธ์กับมูลค่าบัตร
+XB: instructions ไม่สัมพันธ์
+XC: dates ไม่สัมพันธ์กับ full value
+GT: Vocabulary in context
+GR: no additional fees/charges = ไม่มีค่าใช้จ่ายเพิ่มเติม
+GE: There are no additional charges for delivery.
+GE: Additional fees may apply.
+VOC: full value = มูลค่าเต็ม

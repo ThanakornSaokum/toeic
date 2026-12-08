@@ -4,22 +4,28 @@ import { useRouter } from "next/navigation";
 import Link from "next/link";
 import { useTest } from "@/lib/data";
 import type { Attempt, Choice, Group, Mode, PartNo } from "@/lib/types";
-import { LC_SECONDS, RC_SECONDS, fmtTime, partInfo, MODE_LABEL } from "@/lib/toeic";
+import { LC_SECONDS, RC_SECONDS, fmtTime, partInfo } from "@/lib/toeic";
+import { useLang } from "@/lib/i18n";
+import { testTitle } from "@/lib/books";
+import LangToggle from "./LangToggle";
 import { selectQuestions, grade } from "@/lib/scoring";
 import { storage, draftKey, newId, type Draft } from "@/lib/storage";
+import { useAuth } from "@/lib/auth";
 import GroupView from "./GroupView";
 import AudioBar, { type AudioBarHandle } from "./AudioBar";
 
 interface Props {
-  testId: number;
+  testId: string;
   mode: Mode;
   part?: PartNo;
 }
 
 export default function Runner({ testId, mode, part }: Props) {
   const router = useRouter();
+  const { t, lang } = useLang();
   const { data: test, error } = useTest(testId);
   const key = draftKey(testId, mode, part);
+  const { hydrated } = useAuth();
 
   const [answers, setAnswers] = useState<Record<number, Choice | null>>({});
   const [flagged, setFlagged] = useState<number[]>([]);
@@ -47,14 +53,14 @@ export default function Runner({ testId, mode, part }: Props) {
   const timeLimit = mode === "full" ? LC_SECONDS + RC_SECONDS : mode === "lc" ? LC_SECONDS : mode === "rc" ? RC_SECONDS : 0;
   const examAudio = (mode === "full" || mode === "lc") && hasLC;
 
-  // โหลด draft
+  // โหลด draft (รอ sync รอบแรกก่อน เพื่อให้ทำต่อจากเครื่องอื่นได้)
   useEffect(() => {
-    if (!test) return;
+    if (!test || !hydrated || ready || resumeDraft) return;
     const d = storage.getDraft(key);
     if (d && Object.keys(d.answers).length > 0) setResumeDraft(d);
     else start();
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [test]);
+  }, [test, hydrated]);
 
   const start = (d?: Draft) => {
     if (d) {
@@ -132,11 +138,11 @@ export default function Runner({ testId, mode, part }: Props) {
   };
 
   if (error) return <div className="p-8 text-center text-red-600">{error}</div>;
-  if (!test) return <div className="p-8 text-center text-gray-500">กำลังโหลดข้อสอบ…</div>;
+  if (!test) return <div className="p-8 text-center text-gray-500">{t("run.loading")}</div>;
   if (!questions.length)
     return (
       <div className="p-8 text-center">
-        ชุดนี้ไม่มีข้อสอบในโหมดที่เลือก · <Link href="/" className="text-brand-600 underline">กลับหน้าแรก</Link>
+        {t("run.none")} · <Link href="/" className="text-brand-600 underline">{t("run.backHome")}</Link>
       </div>
     );
 
@@ -144,15 +150,15 @@ export default function Runner({ testId, mode, part }: Props) {
     return (
       <div className="mx-auto mt-16 max-w-md px-4">
         <div className="card p-6 text-center">
-          <h2 className="text-lg font-bold">มีการทำข้อสอบค้างไว้</h2>
+          <h2 className="text-lg font-bold">{t("run.resumeTitle")}</h2>
           <p className="mt-1 text-sm text-ink-soft">
-            ตอบไปแล้ว {Object.values(resumeDraft.answers).filter(Boolean).length} ข้อ · ใช้เวลา {fmtTime(resumeDraft.elapsedSec)}
+            {t("run.resumeInfo")} {Object.values(resumeDraft.answers).filter(Boolean).length} · {t("run.time")} {fmtTime(resumeDraft.elapsedSec)}
           </p>
           <div className="mt-5 grid grid-cols-2 gap-2">
-            <button className="btn-ghost" onClick={() => start()}>เริ่มใหม่</button>
-            <button className="btn-primary" onClick={() => start(resumeDraft)}>ทำต่อ</button>
+            <button className="btn-ghost" onClick={() => start()}>{t("run.restart")}</button>
+            <button className="btn-primary" onClick={() => start(resumeDraft)}>{t("run.resume")}</button>
           </div>
-          {examAudio && <p className="mt-3 text-xs text-gray-500">* เสียงจะเริ่มจากต้นไฟล์ — ปิด “ตามเสียงอัตโนมัติ” แล้วเลือกข้อเองได้</p>}
+          {examAudio && <p className="mt-3 text-xs text-gray-500">{t("run.resumeNote")}</p>}
         </div>
       </div>
     );
@@ -170,27 +176,28 @@ export default function Runner({ testId, mode, part }: Props) {
       {/* Header */}
       <header className="sticky top-0 z-30 border-b border-black/5 bg-white/95 backdrop-blur">
         <div className="mx-auto flex max-w-6xl items-center gap-2 px-3 py-2">
-          <Link href="/" className="rounded-lg px-2 py-1 text-lg text-gray-500 hover:bg-gray-100" aria-label="ออก">
+          <Link href={`/book/${test.book}`} className="rounded-lg px-2 py-1 text-lg text-gray-500 hover:bg-gray-100" aria-label="Exit">
             ✕
           </Link>
           <div className="min-w-0 flex-1">
             <div className="truncate text-sm font-bold">
-              {test.title} · {mode === "part" ? `Part ${part} ${partInfo(part!).name}` : MODE_LABEL[mode]}
+              {testTitle(testId, lang)} · {mode === "part" ? `Part ${part} ${partInfo(part!).name}` : t(`mode.${mode}` as "mode.full")}
             </div>
             <div className="text-xs text-gray-500">
-              ตอบแล้ว {answered}/{qNums.length}
+              {t("run.answered")} {answered}/{qNums.length}
             </div>
           </div>
           <div
             className={`rounded-lg px-2.5 py-1 font-mono text-sm font-bold tabular-nums ${
               timeLimit && remaining < 300 ? "bg-red-100 text-red-700" : "bg-gray-100"
             }`}
-            title={timeLimit ? "เวลาที่เหลือ" : "เวลาที่ใช้"}
+            title={timeLimit ? t("run.remaining") : t("run.elapsed")}
           >
             ⏱ {fmtTime(timeLimit ? remaining : elapsed)}
           </div>
+          <div className="hidden sm:block"><LangToggle compact /></div>
           <button className="btn-primary px-3 py-1.5" onClick={() => setConfirmSubmit(true)}>
-            ส่ง
+            {t("run.submit")}
           </button>
         </div>
         <div className="h-1 bg-gray-100">
@@ -204,27 +211,27 @@ export default function Runner({ testId, mode, part }: Props) {
         {/* ตัวเลือกโหมด */}
         <div className="mb-3 flex flex-wrap items-center gap-2 text-xs">
           <span className={`chip ${g.part <= 4 ? "bg-lc-50 text-lc-600" : "bg-rc-50 text-rc-600"}`}>
-            Part {g.part} · {partInfo(g.part).th}
+            Part {g.part} · {lang === "en" ? partInfo(g.part).name : partInfo(g.part).th}
           </span>
           <span className="chip bg-gray-100 text-gray-600">
-            ข้อ {g.questionNumbers[0]}
+            {t("run.questions")} {g.questionNumbers[0]}
             {g.questionNumbers.length > 1 ? `–${g.questionNumbers[g.questionNumbers.length - 1]}` : ""}
           </span>
           {examAudio && g.part <= 4 && (
             <label className="ml-auto flex items-center gap-1.5 text-gray-600">
               <input type="checkbox" checked={follow} onChange={(e) => setFollow(e.target.checked)} />
-              ตามเสียงอัตโนมัติ
+              {t("run.follow")}
             </label>
           )}
           {mode === "part" && (
             <label className="ml-auto flex items-center gap-1.5 text-gray-600">
               <input type="checkbox" checked={instant} onChange={(e) => setInstant(e.target.checked)} />
-              เฉลยทันทีหลังเลือก
+              {t("run.instant")}
             </label>
           )}
           {lcLeft && firstRC > 0 && g.part <= 4 && (
             <button onClick={() => go(firstRC)} className="rounded-lg px-2 py-1 text-rc-600 ring-1 ring-rc-500/30">
-              ข้ามไป Reading →
+              {t("run.skipToRC")}
             </button>
           )}
         </div>
@@ -253,24 +260,24 @@ export default function Runner({ testId, mode, part }: Props) {
               src={test.audio}
               variant="practice"
               segment={g.audio}
-              label={`เสียงข้อ ${g.questionNumbers.join(", ")}`}
+              label={`${t("run.audioFor")} ${g.questionNumbers.join(", ")}`}
               compact
             />
           )}
           <div className="flex items-center gap-2">
             <button className="btn-ghost flex-1" onClick={() => go(screen - 1)} disabled={screen === 0}>
-              ← ก่อนหน้า
+              {t("run.prev")}
             </button>
-            <button className="btn-ghost px-3" onClick={() => setShowGrid(true)} aria-label="รายการข้อ">
+            <button className="btn-ghost px-3" onClick={() => setShowGrid(true)} aria-label="Questions">
               ☷ {screen + 1}/{groups.length}
             </button>
             {isLastScreen ? (
               <button className="btn-primary flex-1" onClick={() => setConfirmSubmit(true)}>
-                ส่งคำตอบ ✓
+                {t("run.submitAnswers")}
               </button>
             ) : (
               <button className="btn-primary flex-1" onClick={() => go(screen + 1)}>
-                ถัดไป →
+                {t("run.next")}
               </button>
             )}
           </div>
@@ -282,10 +289,10 @@ export default function Runner({ testId, mode, part }: Props) {
         <div className="fixed inset-0 z-40 flex items-end bg-black/40 sm:items-center sm:justify-center" onClick={() => setShowGrid(false)}>
           <div className="max-h-[80vh] w-full overflow-y-auto rounded-t-3xl bg-white p-4 sm:max-w-2xl sm:rounded-3xl" onClick={(e) => e.stopPropagation()}>
             <div className="mb-3 flex items-center justify-between">
-              <h3 className="font-bold">เลือกข้อ</h3>
+              <h3 className="font-bold">{t("run.pick")}</h3>
               <div className="flex gap-3 text-xs text-gray-500">
-                <span>■ <span className="text-brand-500">ตอบแล้ว</span></span>
-                <span>⚑ ทำเครื่องหมาย</span>
+                <span>■ <span className="text-brand-500">{t("run.legendAnswered")}</span></span>
+                <span>⚑ {t("run.legendFlag")}</span>
               </div>
             </div>
             <div className="grid grid-cols-8 gap-1.5 sm:grid-cols-10">
@@ -313,14 +320,14 @@ export default function Runner({ testId, mode, part }: Props) {
       {confirmSubmit && (
         <div className="fixed inset-0 z-50 grid place-items-center bg-black/40 p-4" onClick={() => setConfirmSubmit(false)}>
           <div className="card w-full max-w-sm p-6 text-center" onClick={(e) => e.stopPropagation()}>
-            <h3 className="text-lg font-bold">ส่งคำตอบ?</h3>
+            <h3 className="text-lg font-bold">{t("run.confirmTitle")}</h3>
             <p className="mt-1 text-sm text-ink-soft">
-              ตอบแล้ว {answered} จาก {qNums.length} ข้อ
-              {answered < qNums.length && <span className="block text-amber-600">ยังไม่ได้ตอบ {qNums.length - answered} ข้อ</span>}
+              {t("run.answered")} {answered} {t("run.confirmBody")} {qNums.length}
+              {answered < qNums.length && <span className="block text-amber-600">{qNums.length - answered} {t("run.unanswered")}</span>}
             </p>
             <div className="mt-5 grid grid-cols-2 gap-2">
-              <button className="btn-ghost" onClick={() => setConfirmSubmit(false)}>ทำต่อ</button>
-              <button className="btn-primary" onClick={submit}>ส่งและดูเฉลย</button>
+              <button className="btn-ghost" onClick={() => setConfirmSubmit(false)}>{t("run.keepGoing")}</button>
+              <button className="btn-primary" onClick={submit}>{t("run.submitView")}</button>
             </div>
           </div>
         </div>

@@ -1,0 +1,250 @@
+# เทาเทา Test 5 — Part 6 (ข้อ 131–146)
+
+GROUP 131-134 | Article
+@passage
+(May 19)—Meat substitutes, which are plant-based foods with meat-like tastes and textures, are currently enjoying a boom nationwide. The market for such products grew nearly 50% in the past year, and they can now be found in a [131] range of settings, from supermarket shelves to fast-food restaurants.
+
+A major reason for this trend is changing consumer [132] affected by concern about the environmental impact of livestock farming. According to Ivan Ortega, spokesperson for the Plant Based Food Association, the lower prices and better taste of newer meat substitutes have contributed [133].
+
+Mr. Ortega believes that this sector of the industry will only continue to grow in the future. [134]
+@end
+Q 131
+EV: they can now be found in a broad range of settings, from supermarket shelves to fast-food restaurants
+WHY: a broad range of = หลากหลาย กว้างขวาง
+XA: total range ไม่ใช้ในความหมายนี้
+XC: constant range ไม่เข้า
+XD: numerous ใช้กับนามพหูพจน์ (numerous settings) ไม่ใช่ a ... range
+GT: Collocation — a broad/wide range of
+GR: a broad/wide range of + plural noun
+GE: We offer a wide range of services.
+GE: The store sells a broad range of products.
+VOC: substitute = สิ่งทดแทน
+
+Q 132
+EV: changing consumer preferences affected by concern
+WHY: consumer + คำนาม (compound noun) → preferences (ความชอบของผู้บริโภค)
+XA: to prefer เป็น infinitive
+XB: preferably เป็นคำวิเศษณ์
+XC: preferring เป็น V-ing
+GT: Word form — noun (compound)
+GR: consumer preferences/behavior/demand
+GE: Consumer preferences are shifting toward healthy foods.
+GE: Customer demand has increased.
+VOC: livestock = ปศุสัตว์
+
+Q 133
+EV: the lower prices and better taste ... have contributed as well
+WHY: นอกจากเหตุผลด้านสิ่งแวดล้อม ราคาและรสชาติก็มีส่วนด้วย → as well
+XB: already ไม่เข้าความหมายการเพิ่มเหตุผล
+XC: so far ไม่เข้า
+XD: mainly ขัดกับประโยคก่อนที่บอกเหตุผลหลักแล้ว
+GT: as well (เพิ่มเติม)
+GR: as well = ด้วย (ท้ายประโยค)
+GE: Price matters, and quality matters as well.
+GE: She speaks Spanish as well.
+VOC: contribute = มีส่วนช่วย
+
+Q 134
+EV: this sector of the industry will only continue to grow in the future. In fact, he predicts that substitutes will equal meat in popularity within 15 years.
+WHY: In fact ขยายความคาดการณ์การเติบโต
+XA: ไม่มีเรื่องสุขภาพของเขา
+XB: ไม่เกี่ยวกับการเติบโต
+XC: ขัดแย้งกับความเห็นเชิงบวก
+GT: Sentence insertion
+GR: In fact = ที่จริงแล้ว ใช้เสริมให้หนักแน่นขึ้น
+GE: Sales are growing. In fact, they doubled last year.
+GE: He likes the city. In fact, he plans to move there.
+VOC: sector = ภาคส่วน
+
+GROUP 135-138 | Letter
+@passage
+5 February
+
+Lou Spellman
+Senior Project Manager
+North Perth Developers
+349 Doyle Street, North Perth WA 6006
+
+Dear Mr. Spellman,
+
+Thank you for your invitation to bid for the contract for Stonefield Apartments. Enclosed you will find our bid, which [135] the price for which we could install the desired plumbing and a prospective timeline. I believe you will find it to be a very attractive [136].
+
+[137] We are currently finishing up the installation of all plumbing in the four-story Nowlin Hotel on schedule and under budget. [138] that, we equipped all 32 restrooms of the Rishley Center with reliable touchless sinks and toilets.
+
+It would be my pleasure to speak with you about our bid or the Packard & Bowers crew. I can be reached at 9291 4998.
+
+Sincerely,
+Bella Packard
+Packard & Bowers Plumbing
+Encl.
+@end
+Q 135
+EV: our bid, which specifies the price
+WHY: which แทน our bid (เอกพจน์) + ข้อเท็จจริงปัจจุบัน → specifies
+XA: specify ไม่ตรงกับประธานเอกพจน์
+XB: specified ไม่สอดคล้องกับเอกสารที่แนบอยู่ตอนนี้
+XD: is specifying ไม่ใช้กับกริยาบอกสภาพแบบนี้
+GT: Relative clause — subject-verb agreement
+GR: which + V (ตามคำนามที่อ้างถึง)
+GE: The report, which includes all data, is attached.
+GE: The form, which lists the fees, is online.
+VOC: bid = การเสนอราคา
+
+Q 136
+EV: I believe you will find it to be a very attractive proposal.
+WHY: it = bid → ข้อเสนอที่น่าสนใจ
+XA: design ไม่ใช่สิ่งที่ส่ง
+XC: building ไม่เข้า
+XD: appliance ไม่เข้า
+GT: Vocabulary in context
+GR: attractive proposal/offer
+GE: It is an attractive offer.
+GE: We received an interesting proposal.
+VOC: prospective = ที่คาดไว้
+
+Q 137
+EV: I would also like to highlight our recent work on similar projects. We are currently finishing up ... Nowlin Hotel
+WHY: นำเข้าสู่การยกตัวอย่างผลงานล่าสุด
+XA: ไม่เกี่ยวกับเส้นตาย
+XB: ไม่ต่อกับเนื้อหาผลงาน
+XD: ไม่ต่อกับผลงาน
+GT: Sentence insertion
+GR: ประโยคแทรกควรนำเข้าสู่เนื้อหาย่อหน้า (ผลงาน)
+GE: Let me describe our past projects. Last year we built...
+GE: We have experience. For example, ...
+VOC: highlight = เน้น
+
+Q 138
+EV: Prior to that, we equipped all 32 restrooms of the Rishley Center
+WHY: ก่อนงานปัจจุบัน → Prior to that
+XB: After that ขัดกับลำดับ (งานปัจจุบันยังไม่เสร็จ)
+XC: Instead of ไม่เข้า
+XD: Concerning ไม่เข้า
+GT: Time transitions
+GR: Prior to / Before + noun = ก่อน
+GE: Prior to joining us, she worked in Tokyo.
+GE: Before that, he was a teacher.
+VOC: touchless = ไม่ต้องสัมผัส
+
+GROUP 139-142 | E-mail
+@passage
+**To:** Nate Hopkins <nate.hopkins@genmail.com>
+**From:** Akari Kaneko <a.kaneko@flurry.com>
+**Date:** July 27
+**Subject:** Announcement
+
+Dear Mr. Hopkins,
+
+I am sorry to announce that the Flurry app will cease [139] on September 1. From that date, it will not be possible to stream, download, or listen to podcasts through Flurry. Also, you will no longer have access to data associated with [140] Flurry account, such as downloaded episodes, lists of favorite shows, and listening preferences.
+
+If you would like to save this information and export it to another podcast app, please [141] the instructions at www.flurry.com/help/394. [142]
+
+Questions may be directed to the Flurry customer service center, which will remain open through September 1. We apologize again, and thank you for using Flurry until now.
+
+Sincerely,
+Akari Kaneko
+President, Flurry, Inc.
+@end
+Q 139
+EV: will cease operations on September 1
+WHY: cease + คำนาม → operations (ยุติการดำเนินงาน)
+XA: operate เป็นกริยา
+XB: operated เป็นกริยา
+XC: operative เป็นคุณศัพท์
+GT: Word form — noun as object
+GR: cease/stop operations
+GE: The factory will cease operations next year.
+GE: The airline suspended operations.
+VOC: cease = หยุด
+
+Q 140
+EV: data associated with your Flurry account
+WHY: พูดกับผู้รับ → your account
+XA: my ไม่ใช่บัญชีผู้เขียน
+XB: their ไม่มีผู้ถูกอ้างถึง
+XD: our ไม่ใช่ เพราะเป็นบัญชีของผู้ใช้
+GT: Possessive adjectives
+GR: เลือกสรรพนามตามเจ้าของ (ผู้รับอีเมล = you)
+GE: Please update your password.
+GE: Your account will be closed.
+VOC: associated with = ที่เกี่ยวข้องกับ
+
+Q 141
+EV: please consult the instructions
+WHY: consult instructions = ดูคำแนะนำ
+XA: unveil = เปิดเผย
+XC: refer ต้องใช้ refer to
+XD: contact ใช้กับคน
+GT: Vocabulary — verb
+GR: consult a manual/instructions/a doctor
+GE: Consult the manual for details.
+GE: Please refer to the attached guide.
+VOC: export = ส่งออก (ข้อมูล)
+
+Q 142
+EV: If you would like to save this information ... please consult the instructions. Otherwise, no action is necessary on your part.
+WHY: ถ้าไม่ต้องการเก็บข้อมูล ก็ไม่ต้องทำอะไร
+XB: ขัดกับการปิดแอป
+XC: ไม่มีข้อมูลบริษัทแม่
+XD: ไม่เกี่ยวกับการปิดบริการ
+GT: Sentence insertion — Otherwise
+GR: Otherwise = มิฉะนั้น/ถ้าไม่เช่นนั้น
+GE: Reply if you want a copy. Otherwise, no action is needed.
+GE: Bring an ID. Otherwise, you cannot enter.
+VOC: on your part = ในส่วนของคุณ
+
+GROUP 143-146 | Article
+@passage
+OAKRIDGE (November 22)—Oakridge authorities were notified yesterday that intercity express bus operator Swiftbus [143] service to its stop in the city. The company specified December 1 as the effective date of the change.
+
+Located in front of Oakridge Plaza, the soon-to-be-[144] stop was added to the line running between Bealett and Knappton earlier this year. [145]
+
+In the notice, Swiftbus cited low ridership as the reason for the decision. [146] also expressed a willingness to reestablish service to the city if there is an increase in demand in the future.
+@end
+Q 143
+EV: Swiftbus will be halting service ... December 1 as the effective date
+WHY: มีผล 1 ธ.ค. (อนาคต) → will be halting
+XB: has been halting ไม่เข้า
+XC: has halted = หยุดไปแล้ว ขัดกับอนาคต
+XD: is halted เป็น passive ต้องมีกรรม service ซึ่งตามหลังแล้ว
+GT: Future continuous
+GR: will be + V-ing = จะกำลัง... (ใช้กับแผนที่กำหนดไว้)
+GE: We will be closing the store next month.
+GE: The airline will be adding new routes.
+VOC: halt = หยุด
+
+Q 144
+EV: the soon-to-be-discontinued stop
+WHY: ป้ายที่จะถูกยกเลิกเร็ว ๆ นี้
+XA: granted ไม่เข้า
+XB: inspected ไม่เข้า
+XC: expanded ขัดกับการหยุดบริการ
+GT: Vocabulary — participial adjective
+GR: soon-to-be + V3 = ที่กำลังจะถูก...
+GE: The soon-to-be-opened mall is downtown.
+GE: The discontinued model is on sale.
+VOC: discontinue = ยกเลิก
+
+Q 145
+EV: the stop was added to the line ... earlier this year. The route has been served up to twice daily, depending on the day.
+WHY: ให้ข้อมูลความถี่บริการของเส้นทางนี้ สอดคล้องกับเหตุผลผู้โดยสารน้อย
+XB: its ไม่ชัดเจนและไม่เกี่ยวกับ Swiftbus
+XC: ไม่เกี่ยวกับป้ายรถ
+XD: ไม่เกี่ยวกับการยกเลิก
+GT: Sentence insertion
+GR: ประโยคแทรกควรให้ข้อมูลเกี่ยวกับเส้นทางที่พูดถึง
+GE: The route opened in May. Buses run hourly.
+GE: The line was added last year. It operates daily.
+VOC: route = เส้นทาง
+
+Q 146
+EV: Swiftbus cited low ridership ... It also expressed a willingness to reestablish service
+WHY: It แทนบริษัท Swiftbus
+XA: He ไม่ใช่คน
+XC: Some ไม่ชัดเจน
+XD: We ไม่ใช่มุมมองบทความ
+GT: Pronoun reference — company = it
+GR: บริษัท/องค์กร (เอกพจน์) → it
+GE: The company said it will hire 50 people.
+GE: The store announced it would close.
+VOC: ridership = จำนวนผู้โดยสาร

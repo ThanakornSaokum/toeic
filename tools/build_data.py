@@ -13,7 +13,17 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "tools", "src"))
 from parse_script import parse  # noqa: E402
 
-TITLES = {1: "Test 1 · เขียวฟ้า", 2: "Test 2 · เขียวฟ้า", 3: "Test 3 · เขียวฟ้า"}
+from asr_parse import parse_asr  # noqa: E402
+
+# รายการข้อสอบทั้งหมด: id, หมวด (book), ลำดับ, prefix ของไฟล์ content, คีย์, แหล่ง script
+TESTS = [
+    {"id": "gb1", "book": "green-blue", "num": 1, "content": "test1-", "img": "t1-", "keyL": "L1", "keyR": "R1", "script": "script1.txt", "timing": "1"},
+    {"id": "gb2", "book": "green-blue", "num": 2, "content": "test2-", "img": "t2-", "keyL": "L2", "keyR": "R2", "script": "script2.txt", "timing": "2"},
+    {"id": "gb3", "book": "green-blue", "num": 3, "content": "test3-", "img": "t3-", "keyL": "L3", "keyR": None, "script": "script3.txt", "timing": "3"},
+] + [
+    {"id": f"gg{i}", "book": "grey-grey", "num": i, "content": f"gg{i}-", "img": f"gg{i}-", "keyL": f"GL{i}", "keyR": f"GR{i}", "asr": f"asr/gg{i}.jsonl"}
+    for i in range(1, 6)
+]
 PART_RANGES = [(1, 1, 6), (2, 7, 31), (3, 32, 70), (4, 71, 100), (5, 101, 130), (6, 131, 146), (7, 147, 200)]
 LETTERS = "ABCD"
 TAGS = {"S", "A", "B", "C", "D", "ANS", "EV", "WHY", "XA", "XB", "XC", "XD", "GT", "GR", "GE", "VOC"}
@@ -112,8 +122,9 @@ def turns_to_text(turns):
     return turns
 
 
-def build(tid):
-    files = sorted(glob.glob(os.path.join(ROOT, "content", f"test{tid}-*.txt")))
+def build(cfg):
+    tid = cfg["id"]
+    files = sorted(glob.glob(os.path.join(ROOT, "content", f"{cfg['content']}*.txt")))
     if not files:
         return None
     dsl_groups, dsl_qs = [], {}
@@ -123,10 +134,28 @@ def build(tid):
         for n, v in q.items():
             dsl_qs.setdefault(n, {}).update(v)
 
-    script_path = os.path.join(ROOT, "tools", "src", f"script{tid}.txt")
-    sc = parse(script_path) if os.path.exists(script_path) else {"p12": {}, "sets": []}
-    timing = json.load(open(os.path.join(ROOT, "tools", "src", "timing.json"))).get(str(tid))
-    keyL, keyR = load_key(f"L{tid}"), load_key(f"R{tid}")
+    # OCR fallback: stems/options extracted from the book scan
+    for part in ("lc", "rc"):
+        of = os.path.join(ROOT, "tools", "src", "ocr", f"{tid}-{part}.json")
+        if os.path.exists(of):
+            for k, v in json.load(open(of)).items():
+                n = int(k)
+                if n in dsl_qs:
+                    for kk, vv in v.items():
+                        dsl_qs[n].setdefault(kk, vv)
+
+    src_dir = os.path.join(ROOT, "tools", "src")
+    timing = None
+    if cfg.get("script") and os.path.exists(os.path.join(src_dir, cfg["script"])):
+        sc = parse(os.path.join(src_dir, cfg["script"]))
+        timing = json.load(open(os.path.join(src_dir, "timing.json"))).get(cfg["timing"])
+    elif cfg.get("asr") and os.path.exists(os.path.join(src_dir, cfg["asr"])):
+        sc = parse_asr(os.path.join(src_dir, cfg["asr"]))
+        timing = sc["timing"]
+    else:
+        sc = {"p12": {}, "sets": []}
+    keyL = load_key(cfg["keyL"]) if cfg.get("keyL") else {}
+    keyR = load_key(cfg["keyR"]) if cfg.get("keyR") else {}
     key = {**keyL, **keyR}
 
     has_lc = any(n <= 100 for n in dsl_qs)
@@ -155,7 +184,7 @@ def build(tid):
             if g and g.get("title"):
                 go["title"] = g["title"]
             if p == 1:
-                go["image"] = f"/images/t{tid}-p{n}.jpg"
+                go["image"] = f"/images/{cfg['img']}p{n}.jpg"
             if g and g.get("image"):
                 go["image"] = "/images/" + g["image"]
             if p in (1, 2):
@@ -168,7 +197,7 @@ def build(tid):
                     if v:
                         lines.append(f"**({L})** {v}")
                 go["transcript"] = lines
-                if timing:
+                if timing and str(n) in timing["q"]:
                     go["audio"] = timing["q"][str(n)]
             if p in (3, 4):
                 st = set_idx.get(rng[0])
@@ -176,8 +205,8 @@ def build(tid):
                     go["transcript"] = [x for x in g["transcript"].split("\n") if x.strip()]
                 elif st:
                     go["transcript"] = st["turns"]
-                if timing:
-                    k = (rng[0] - 32) // 3
+                k = (rng[0] - 32) // 3
+                if timing and k < len(timing["sets"]):
                     go["audio"] = timing["sets"][k]
             if g:
                 for k in ("graphic", "passage"):
@@ -192,7 +221,7 @@ def build(tid):
         if not stem and p in (3, 4):
             for s in sc["sets"]:
                 if n in s["stems"] or str(n) in s["stems"]:
-                    stem = s["stems"].get(n) or s["stems"].get(str(n))
+                    stem = s["stems"].get(n) or s["stems"].get(str(n)) or ""
         if not src.get("S") and stem:
             stem = fix_stem(stem, p)
         opts = {}
@@ -238,8 +267,8 @@ def build(tid):
         problems.append(f"missing questions: {missing[:15]}{'…' if len(missing) > 15 else ''} ({len(missing)})")
 
     data = {
-        "id": tid, "title": TITLES.get(tid, f"Test {tid}"),
-        "audio": f"/audio/test{tid}.mp3" if has_lc else None,
+        "id": tid, "book": cfg["book"], "number": cfg["num"], "title": f"Test {cfg['num']}",
+        "audio": f"/audio/{tid}.mp3" if has_lc else None,
         "hasListening": has_lc, "hasReading": has_rc,
         "groups": groups_out, "questions": questions_out,
     }
@@ -249,17 +278,24 @@ def build(tid):
 def main():
     metas = []
     os.makedirs(os.path.join(ROOT, "public", "data"), exist_ok=True)
-    for tid in (1, 2, 3):
-        r = build(tid)
+    only = sys.argv[1:]
+    for cfg in TESTS:
+        tid = cfg["id"]
+        r = build(cfg)
         if not r:
             continue
         data, problems = r
-        out = os.path.join(ROOT, "public", "data", f"test{tid}.json")
+        out = os.path.join(ROOT, "public", "data", f"{tid}.json")
         json.dump(data, open(out, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
         parts = sorted({q["part"] for q in data["questions"]})
-        metas.append({"id": tid, "title": data["title"], "hasListening": data["hasListening"],
+        if any(pr.startswith("missing questions") for pr in problems):
+            print(f"{tid}: incomplete ({len(data['questions'])} questions) — not listed yet")
+            continue
+        metas.append({"id": tid, "book": cfg["book"], "number": cfg["num"], "title": data["title"], "hasListening": data["hasListening"],
                       "hasReading": data["hasReading"], "questionCount": len(data["questions"]), "parts": parts})
-        print(f"test{tid}: {len(data['questions'])} questions, {len(data['groups'])} groups, {os.path.getsize(out)//1024} KB")
+        print(f"{tid}: {len(data['questions'])} questions, {len(data['groups'])} groups, {os.path.getsize(out)//1024} KB")
+        if only and tid not in only:
+            problems = problems[:3]
         for p in problems[:40]:
             print("   -", p)
         if len(problems) > 40:

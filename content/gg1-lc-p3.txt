@@ -1,0 +1,329 @@
+# เทาเทา Test 1 — Part 3 (ข้อ 32–70) | โจทย์/ตัวเลือกจากหนังสือ, transcript จากการถอดเสียง
+
+GROUP 32-34 | Conversation
+Q 32
+EV: we were hoping to have the walls in the office repainted next month
+WHY: บทสนทนาพูดถึงการทาสีผนังออฟฟิศใหม่ (repainted the walls) = Painting some walls
+XA: ไม่ได้ย้ายออฟฟิศ แค่ทาสีที่เดิม
+XC: ไม่มีการซื้อเฟอร์นิเจอร์
+XD: ไม่มีเรื่องขึ้นเงินเดือน
+VOC: repaint = ทาสีใหม่; disruption = การรบกวน
+
+Q 33
+EV: I asked the team when they'd like to work from home the next few months.
+WHY: ผู้หญิงถามทีมว่าอยากทำงานที่บ้าน (work from home) วันไหน → Work-from-home dates
+XA: ไม่ได้ถามเรื่องการแบ่งงานกลุ่ม
+XB: ไม่ได้ถามเรื่องวันลาพักร้อน
+XC: ไม่เกี่ยวกับซอฟต์แวร์
+VOC: prefer = ชอบมากกว่า
+
+Q 34
+EV: I'll reach out to some companies to see who's available to do the work.
+WHY: ผู้ชายเสนอจะติดต่อบริษัททาสี (reach out to some companies) = Contact some businesses
+XB: ไม่ได้พูดถึงการขออนุมัติจากผู้จัดการ
+XC: ไม่ได้เสนอคำนวณค่าใช้จ่าย
+XD: ไม่ได้บอกว่าจะส่งอีเมลแจ้ง
+VOC: reach out to = ติดต่อ
+
+GROUP 35-37 | Conversation
+Q 35
+EV: the customers at Table 23 ... enjoyed their meal ... We won't have enough cooks
+WHY: มีโต๊ะลูกค้า อาหาร (vegetable stew) และพ่อครัว (cooks) → ทำงานในร้านอาหาร
+XA: ไม่มีการขายเครื่องใช้ไฟฟ้า
+XC: เป็นการเสิร์ฟลูกค้าที่โต๊ะ ไม่ใช่โรงงานผลิตอาหาร
+XD: ไม่ใช่โรงเรียนสอนทำอาหาร แม้จะมีคำว่า cooks
+VOC: evening rush = ช่วงคนแน่นตอนเย็น
+
+Q 36
+EV: Rajiv ... has to leave early. We won't have enough cooks to cover the evening rush.
+WHY: พ่อครัวต้องกลับก่อน ทำให้คนไม่พอ = A business will be understaffed (ขาดพนักงาน)
+XA: ไม่มีเรื่องชุดยูนิฟอร์ม
+XB: ไม่มีเรื่องเอกสารผิดที่
+XD: ไม่มีเรื่องใบอนุญาต
+VOC: understaffed = พนักงานไม่พอ
+
+Q 37
+EV: I'll let the customers know that some of their food might take longer than usual
+WHY: ผู้หญิงจะบอกลูกค้าว่าอาหารอาจช้า = Inform customers of a potential delay
+XA: ไม่มีเรื่องการอบรม
+XC: เธอไม่ได้เสนอทำงานเพิ่มกะ
+XD: ไม่ได้ติดต่อผู้ขาย (vendor)
+VOC: potential delay = ความล่าช้าที่อาจเกิด
+
+GROUP 38-40 | Conversation
+Q 38
+EV: we're excited for you to play it and let us know what you think
+WHY: เชิญเธอมาเล่นเกมทดสอบแล้วบอกความเห็น = Provide feedback
+XB: ไม่ได้จ้างมาทำแอนิเมชัน
+XC: ไม่ได้แต่งเพลงประกอบ
+XD: ไม่ได้เขียนบท
+VOC: feedback = ความคิดเห็น; in development = กำลังพัฒนา
+
+Q 39
+EV: this game was designed to be used as a training tool for delivery drivers
+WHY: เกมออกแบบมาฝึกคนขับรถส่งของ = Delivery drivers
+XA: ไม่ใช่บุคลากรการแพทย์
+XB: ไม่ใช่ฝ่ายบุคคล (แม้จะเป็น training tool)
+XD: ไม่ใช่คนงานสายการผลิต
+VOC: efficient route = เส้นทางที่มีประสิทธิภาพ
+
+Q 40
+EV: Would you like me to take you over to the cafeteria ... All the food is complimentary.
+WHY: ชวนไปโรงอาหาร อาหารฟรี = Get some food
+XA: ไม่มีพูดถึงล็อกเกอร์
+XB: พาไปโรงอาหาร ไม่ใช่ทัวร์อาคาร
+XC: ไม่ได้ให้เลือกที่นั่งทำงาน
+VOC: complimentary = ฟรี (ให้บริการโดยไม่คิดเงิน)
+
+GROUP 41-43 | Conversation
+Q 41
+EV: I really appreciate you coming to my office to help fix my printer
+WHY: ผู้ชายมาซ่อมเครื่องพิมพ์ = To make a repair
+XA: รายงานงบประมาณเป็นแค่เอกสารที่ใช้พิมพ์ทดสอบ (กับดัก report)
+XB: ไม่ได้มาส่งเครื่องมือ
+XC: ไม่เกี่ยวกับใบสมัครงาน
+VOC: troubleshooting = การแก้ปัญหาเบื้องต้น; jam = (กระดาษ) ติด
+
+Q 42
+EV: Can you try printing a test document for me
+WHY: ขอให้เธอพิมพ์เอกสารทดสอบ = Print a document
+XA: ไม่ได้ขอลายเซ็น
+XB: ไม่ได้ให้ยืนยันงบประมาณ (budget report แค่ใช้ทดสอบพิมพ์)
+XD: ไม่ได้ขอให้เคลียร์โต๊ะ
+VOC: double-sided = สองหน้า
+
+Q 43
+EV: It looks like you're using paper that's a non-standard size.
+WHY: สังเกตว่ากระดาษเป็นขนาดไม่มาตรฐาน = An item is not a standard size
+XB: ไม่มีข้อมูลขาดหาย
+XC: ไม่ได้พูดถึงสายไฟหลุด
+XD: ไม่ได้พูดว่าคู่มือผิด
+VOC: non-standard = ไม่ได้มาตรฐาน
+
+GROUP 44-46 | Conversation
+Q 44
+EV: I'm calling because I received an electricity bill ... but I don't understand why
+WHY: โทรมาสอบถามเรื่องบิลค่าไฟ = To inquire about a bill
+XA: ไฟไม่ได้ดับ
+XC: ไม่ได้ขอคำแนะนำประหยัดพลังงาน
+XD: ไม่ได้ย้ายบริการไปที่อยู่ใหม่
+VOC: inquire about = สอบถามเกี่ยวกับ
+
+Q 45
+EV: I changed banks about a month ago
+WHY: เธอเปลี่ยนธนาคารเมื่อเดือนก่อน
+XA: ไม่มีแผงโซลาร์เซลล์
+XC: ไม่ได้ไปเที่ยว
+XD: ไม่ได้เปิดธุรกิจ
+VOC: automatically = โดยอัตโนมัติ
+
+Q 46
+EV: I'll need you to update your bank account information on our website. I'll send you the link to the form.
+WHY: ต้องกรอกแบบฟอร์มออนไลน์บนเว็บไซต์ = Complete an online form
+XA: ไม่ต้องนัดตรวจ
+XB: ไม่ต้องคุยกับผู้จัดการอาคาร
+XD: ไม่มีค่าธรรมเนียมเพิ่ม
+VOC: update = ปรับปรุงข้อมูล
+
+GROUP 47-49 | Conversation
+Q 47
+EV: my dental practice has been growing ... my dental patients
+WHY: เธอเป็นเจ้าของคลินิกทันตกรรม มีคนไข้ทำฟัน = A dentist
+XA: ไม่ใช่นักวิจัย
+XB: ไม่ใช่ผู้บริหารโฆษณา
+XC: ไม่ใช่วิศวกรซอฟต์แวร์
+VOC: dental practice = คลินิกทันตกรรม
+
+Q 48
+EV: I've decided to purchase the latest carbon dioxide dental laser
+WHY: ตัดสินใจซื้อเครื่องเลเซอร์ทำฟัน = Purchase some equipment
+XA: ไม่ได้รับข้อเสนองาน
+XC: ไม่ได้ย้ายออฟฟิศ
+XD: ไม่ได้ลงเรียนคอร์ส
+VOC: financial commitment = ภาระทางการเงิน
+
+Q 49
+EV: Do you offer any payment plans? — Yes, and Mr. Kim here can help you with that.
+WHY: ฝ่ายผู้ชายยืนยันว่ามีแผนผ่อนชำระ = Payment plans
+XA: ไม่มีภาพร่าง
+XB: เป็นการประชุมครั้งที่สอง แต่ไม่ได้เสนอบริการให้คำปรึกษา
+XD: ไม่ได้พูดถึงคู่มือ
+VOC: payment plan = แผนผ่อนชำระ
+
+GROUP 50-52 | Conversation
+Q 50
+EV: I've had a chance to look at your commercial dishwasher ... the drain pump needs to be replaced
+WHY: ผู้ชายตรวจเครื่องล้างจานและพูดถึงการเปลี่ยนอะไหล่/ซ่อม = ช่างซ่อม
+XA: ไม่ได้ขายของ
+XB: ผู้หญิงเป็นฝั่งร้านอาหาร ผู้ชายไม่ใช่เชฟ
+XD: ไม่ใช่เจ้าหน้าที่ตรวจสุขอนามัย
+VOC: drain pump = ปั๊มน้ำทิ้ง; on hand = มีอยู่ในมือ
+
+Q 51
+EV: I'll request that the replacement part be sent by express shipping
+WHY: ขอส่งอะไหล่แบบด่วน = Expedite an order (เร่งคำสั่งซื้อ)
+XA: ไม่ได้ลดราคา
+XC: ไม่ได้ประกาศออนไลน์
+XD: ไม่ได้ถ่ายรูป
+VOC: expedite = เร่งให้เร็วขึ้น
+
+Q 52
+EV: I'm concerned we won't have enough tableware to last the whole evening
+WHY: กังวลว่าจาน-ช้อน (tableware) จะไม่พอ = Some supplies may run out
+XA: ไม่ได้พูดว่ากำไรลด
+XB: ไม่มีคู่แข่งเปิดใหม่
+XD: ไม่มีเรื่องเว็บไซต์ล่ม
+VOC: tableware = ภาชนะบนโต๊ะอาหาร; run out = หมด
+
+GROUP 53-55 | Conversation
+Q 53
+EV: The waiting room. We want patients to relax ... healthcare facilities
+WHY: มีห้องรอ คนไข้ (patients) สถานพยาบาล → คลินิก
+XA: ไม่มีนักเรียน
+XB: พูดถึงปลา/ตู้ปลาเพื่อตกแต่ง ไม่ใช่ร้านสัตว์เลี้ยง (กับดัก)
+XD: ไม่ใช่ห้างสรรพสินค้า
+VOC: soothing = ช่วยให้ผ่อนคลาย
+
+Q 54
+EV: one thing that's been very popular in healthcare facilities is aquariums
+WHY: แนะนำตู้ปลา (aquarium = fish tank)
+XA: ไม่มีเรื่องเครื่องเสียง
+XC: สีโทนนุ่มเป็นความต้องการของผู้หญิงเอง ไม่ใช่สิ่งที่ผู้ชายเสนอ
+XD: ไม่ได้พูดถึงพื้น
+VOC: aquarium = ตู้ปลา
+
+Q 55
+EV: We'll need to know the size of the space before we can tell you how much it'll cost.
+WHY: วัดห้องเพื่อประเมินราคา = To draft a cost estimate
+XB: ไม่มีชั้นหนังสือ
+XC: ไม่ได้บอกว่าใช้เลือกวัสดุ
+XD: ไม่มีใบอนุญาตก่อสร้าง
+VOC: cost estimate = ใบประเมินราคา
+
+GROUP 56-58 | Conversation
+Q 56
+EV: Welcome to our career fair booth.
+WHY: career fair = job fair งานหางาน
+XA: ไม่ใช่งานแสดงรถ
+XC: ไม่ใช่เวิร์กช็อปอบรม
+XD: ไม่ใช่งานเปิดตัวสินค้า
+VOC: booth = บูธ; career fair = งานนัดพบแรงงาน
+
+Q 57
+EV: Do you have a background in graphic design? — Um, I'm very interested in learning.
+WHY: ตอบเลี่ยงว่า “สนใจอยากเรียนรู้” แทนที่จะบอกว่ามีพื้นฐาน → สื่อว่าไม่มีประสบการณ์; ผู้หญิงจึงแนะนำตำแหน่ง entry-level
+XA: ไม่มีเรื่องเส้นตาย
+XB: ไม่ได้ขอข้อมูลสินค้า
+XC: ไม่ได้พูดถึงงานอดิเรก
+VOC: entry-level = ระดับเริ่มต้น; tuition = ค่าเล่าเรียน
+
+Q 58
+EV: Here's a brochure with some information about our company.
+WHY: ให้แผ่นพับ (brochure)
+XB: ไม่ใช่นามบัตร
+XC: ไม่มีเสื้อยืด
+XD: ไม่ใช่ตารางงาน
+VOC: brochure = แผ่นพับ
+
+GROUP 59-61 | Conversation
+Q 59
+EV: I'd like to inquire about hosting a company gathering at your lakeside resort
+WHY: จัดงานรวมพนักงานบริษัทที่รีสอร์ต = A company outing
+XA: ผู้เข้าร่วมคือพนักงาน 50 คน ไม่ใช่ลูกค้า
+XB: ไม่ใช่งานแสดงสินค้า
+XC: ไม่มีการมอบรางวัล
+VOC: gathering = งานพบปะ; outing = การออกไปเที่ยว/กิจกรรมนอกสถานที่
+
+Q 60
+EV: I specifically selected your venue because I saw that you've received excellent reviews.
+WHY: เลือกเพราะรีวิวดี = Positive reviews
+XA: ไม่ได้พูดเรื่องราคาถูก
+XB: ไม่ได้บอกว่าอยู่ใกล้
+XD: ไม่ได้พูดเรื่องอาหาร
+VOC: venue = สถานที่จัดงาน
+
+Q 61
+EV: Maybe the first week of April? — Ah, that could be a problem. We book at least six months in advance.
+WHY: ต้องจองล่วงหน้า 6 เดือน แต่ขอวันที่ใกล้เกินไป → คำขออาจรองรับไม่ได้
+XA: ไม่มีเพื่อนร่วมงานเข้าใจวันผิด
+XC: ไม่ได้เร่งให้ตัดสินใจ
+XD: ไม่เกี่ยวกับการยกเลิก
+VOC: accommodate = รองรับ; in advance = ล่วงหน้า
+
+GROUP 62-64 | Conversation with graphic
+IMG gg1-g62.jpg
+Q 62
+EV: I'm not sure if you clean on the weekends.
+WHY: เธอไม่แน่ใจว่าทำความสะอาดวันหยุดสุดสัปดาห์ไหม = Weekend availability
+XA: ไม่ถามค่าเดินทาง
+XC: เพื่อนบอกว่าดีที่สุด เธอไม่ได้สงสัยชื่อเสียง
+XD: ไม่มีค่าสมาชิก
+VOC: availability = การมีเวลาว่าง/ให้บริการ
+
+Q 63
+EV: my store is about 300 square metres
+WHY: ร้าน 300 ตร.ม. → ตามตาราง 300 square meters = $200
+XA: $70 คือ 100 ตร.ม.
+XB: $140 คือ 200 ตร.ม.
+XD: $300 คือ 400 ตร.ม.
+VOC: square meter = ตารางเมตร
+
+Q 64
+EV: You'll have to get a specialist for the outside of your windows. I'd recommend Star Services.
+WHY: แนะนำ Star Services ให้ล้างกระจกหน้าต่างด้านนอก
+XA: ไม่เกี่ยวกับเงินเดือน
+XB: กระจกเงา (mirrors) ทางร้านทำความสะอาดเอง ไม่ใช่ติดตั้ง
+XC: ไม่มีพรม
+VOC: exterior = ภายนอก; specialist = ผู้เชี่ยวชาญ
+
+GROUP 65-67 | Conversation with graphic
+IMG gg1-g65.jpg
+Q 65
+EV: I'd like to have a frame made for a vintage family photograph.
+WHY: ใส่กรอบรูปถ่ายครอบครัวเก่า = A photograph
+XA: ไม่ใช่บัตรเชิญ
+XC: ไม่ใช่ประกาศนียบัตร
+XD: ไม่ใช่ภาพวาด
+VOC: vintage = เก่า/วินเทจ
+
+Q 66
+EV: it's not very often that we see this type of round shape
+WHY: รูปเป็นทรงกลม → กรอบทรงกลมคือ Frame 2
+XA: Frame 1 เป็นสี่เหลี่ยม
+XC: Frame 3 เป็นทรงโค้งหยัก
+XD: Frame 4 เป็นข้าวหลามตัด
+VOC: round = กลม
+
+Q 67
+EV: Since it's a birthday present, I can wrap it for you free of charge.
+WHY: ห่อของขวัญให้ฟรี = Gift wrapping รวมในราคา
+XA: ไม่มีพูดถึงการจัดส่ง
+XB: ไม่ได้พูดค่าแรง
+XD: ไม่มีกระจกกัน UV
+VOC: free of charge = ไม่คิดค่าบริการ
+
+GROUP 68-70 | Conversation with graphic
+IMG gg1-g68.jpg
+Q 68
+EV: I was busy leading the new employee training.
+WHY: เธอนำการอบรมพนักงานใหม่ = training new employees
+XA: ไม่ได้ลาพักร้อน
+XB: ไม่ได้ประชุมกับลูกค้า
+XD: ไม่ได้ไปหาหมอ
+VOC: miss = พลาด
+
+Q 69
+EV: our newest air conditioner model was this month's top seller
+WHY: รุ่นขายดีที่สุดในกราฟคือ ZQ-C (38%)
+XB: HL-B 29% เป็นอันดับสอง
+XC: SN-V 12% น้อยที่สุด
+XD: CL-G 21% ไม่ใช่สูงสุด
+VOC: top seller = สินค้าขายดีที่สุด
+
+Q 70
+EV: customers have mentioned they prefer that model because it's affordable
+WHY: affordable = ราคาไม่แพง = inexpensive
+XA: ไม่ได้พูดว่าเงียบ
+XB: ไม่ได้พูดถึงการติดตั้ง
+XC: ไม่ได้พูดเรื่องประหยัดไฟ
+VOC: affordable = ราคาย่อมเยา

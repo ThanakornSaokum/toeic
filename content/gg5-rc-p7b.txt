@@ -1,0 +1,443 @@
+# เทาเทา Test 5 — Part 7 multiple passages (ข้อ 176–200)
+
+GROUP 176-180 | Information and e-mail
+@passage
+## AIM — The Staley Foundation
+The Staley Foundation is proud to support the growth of small businesses through AIM, its mentorship program for small business owners. Mentees in the program are matched with volunteer mentors who then give ongoing expert advice at no cost. This advice focuses on general matters such as business planning and human resources, though efforts are made to find mentors with insight into the mentee's specific field, whether it be technology or food service. Mentees are also eligible to participate in AIM's frequent educational events and access its library of resources.
+
+Applications to receive mentorship through AIM are accepted on a rolling basis. Applicants must reside in the Hamrick City metropolitan area and have launched their business within the past 12 months. Visit www.staleyfoundation.org/aim to learn how to apply.
+
+### About the Staley Foundation
+The Staley Foundation was established in honor of Rosaline Staley by her daughter, Emily Barrett. Ms. Staley was a groundbreaking economist and author whose works are still frequently read in university classrooms today. The foundation's mission is to improve the quality of life of Hamrick citizens through economic empowerment.
+---
+## E-mail
+Dear Ms. Williams,
+
+I am sorry to hear that you are having trouble arranging your first meeting with your AIM mentor. Keep in mind that spring is a busy time for landscapers. Still, one of our staff members will speak to Mr. Finn about the issue, and if necessary, we will assign you another, more responsive mentor.
+
+Whatever happens, I hope you will attend a workshop on brand-building that we just scheduled for May 1. The leader, Molly Tate, ran a successful interior design firm for years. Of course, the workshop itself is intended for a general audience, but you could approach Ms. Tate afterwards about providing some extra guidance specific to your field. Let me know if you are interested.
+
+Sincerely,
+Min-Woo Ma
+The Staley Foundation
+@end
+Q 176
+S: What is the purpose of the information?
+A: To publicize a local opportunity for mentorship
+B: To seek donations for a charitable cause
+C: To report on the success of an economic initiative
+D: To recruit volunteer workers for an organization
+EV: support the growth of small businesses through AIM, its mentorship program ... Visit ... to learn how to apply
+WHY: ประชาสัมพันธ์โครงการพี่เลี้ยงในท้องถิ่น
+XB: ไม่ได้ขอรับบริจาค
+XC: ไม่ได้รายงานความสำเร็จ
+XD: ไม่ได้รับสมัครอาสาสมัคร (ชวนผู้ประกอบการสมัครรับคำปรึกษา)
+VOC: mentorship = การเป็นพี่เลี้ยง
+
+Q 177
+S: Who is Ms. Barrett?
+A: The writer of a textbook
+B: The founder of an organization
+C: A previous participant in a program
+D: An economics professor
+EV: The Staley Foundation was established ... by her daughter, Emily Barrett.
+WHY: ผู้ก่อตั้งมูลนิธิ
+XA: แม่ของเธอเป็นนักเขียน
+XC: ไม่ได้เป็นผู้เข้าร่วม
+XD: แม่เป็นนักเศรษฐศาสตร์
+VOC: establish = ก่อตั้ง
+
+Q 178
+S: What is one reason Mr. Ma sent the e-mail?
+A: To ask for details about a problem
+B: To give his opinion on some branding
+C: To refuse a request for reassignment
+D: To issue an invitation to an event
+EV: I hope you will attend a workshop on brand-building that we just scheduled for May 1
+WHY: เชิญเข้าร่วมเวิร์กช็อป
+XA: ไม่ได้ขอรายละเอียดปัญหา
+XB: ไม่ได้ให้ความเห็นแบรนด์
+XC: กลับบอกว่าอาจหาพี่เลี้ยงใหม่ให้
+VOC: responsive = ตอบสนองดี
+
+Q 179
+S: What can be concluded about Ms. Williams?
+A: She inquired about Ms. Tate's qualifications.
+B: She has been unable to reach Mr. Ma by phone.
+C: She started a business less than a year ago.
+D: She will have more free time next month.
+EV: (ข้อมูล) Applicants must ... have launched their business within the past 12 months / (อีเมล) your AIM mentor
+WHY: เธอเป็นผู้รับคำปรึกษาใน AIM → ตั้งธุรกิจไม่เกิน 1 ปี
+XA: ไม่ได้ถามคุณสมบัติ Ms. Tate
+XB: ปัญหาคือติดต่อพี่เลี้ยง (Mr. Finn)
+XD: ไม่มีข้อมูล
+VOC: launch = เริ่ม
+
+Q 180
+S: In what industry does Ms. Williams most likely work?
+A: Technology
+B: Food service
+C: Landscaping
+D: Interior design
+EV: The leader, Molly Tate, ran a successful interior design firm ... you could approach Ms. Tate afterwards about providing some extra guidance specific to your field
+WHY: แนะนำให้ขอคำแนะนำเฉพาะสายงานจาก Ms. Tate (นักออกแบบภายใน) → Ms. Williams ทำธุรกิจออกแบบภายใน (พี่เลี้ยง Mr. Finn เป็นนักจัดสวน จึงไม่ตรงสาย)
+XA: technology เป็นแค่ตัวอย่างในเอกสาร
+XB: food service เป็นแค่ตัวอย่างในเอกสาร
+XC: landscapers คืออาชีพของพี่เลี้ยง Mr. Finn (กับดัก)
+VOC: interior design = การออกแบบภายใน
+
+GROUP 181-185 | Web page and review
+@passage
+## https://www.crowdview.com/search
+**User:** Gwyneth Lim | **Best Providers of Laundry Services Near Me** | **My Location:** 680 Central Avenue, Lanham | **Distance Limit:** 10 miles
+| Business | Address | Rating | Special services | Distance |
+| Greenworld Cleaners | 180 Pruitt Street, Embryville, OK | 4.5 (18 reviews) | dry cleaning; pickup/delivery | 4.5 miles |
+| Champion Cleaning | 455 First Street, Lanham, OK | 4.5 (23 reviews) | dry cleaning; clothing alteration/repair | 1.4 miles |
+| Barger Family Cleaners | 2400 Oak Avenue, Chisholt, OK | 4.0 (16 reviews) | dry cleaning; household linens | 5.2 miles |
+| Greenworld Cleaners Lanham | 48 Pearl Road, Lanham, OK | 3.5 (27 reviews) | dry cleaning; pickup/delivery | 0.8 miles |
+| Milburn Laundry Services | Embryville, OK | 3 (9 reviews) | dry cleaning; next-day turnaround; clothing alteration/repair | 3.9 miles |
+---
+## User: Gwyneth Lim — My Latest Reviews
+**Category:** Laundry Services | **Posted:** January 14
+
+I recently inherited a beautiful ivory silk dress from my grandmother that had become yellowed with age in some areas and had a small tear in the skirt. Another Crowdview user's detailed review said that Champion Cleaning had fixed similar issues with one of her silk items, so I brought my dress there. I am glad I did! They were able to remove the discoloration and mend the tear so delicately that you can only notice the stitches from a few inches away. The staff member at the counter also took the time to explain how to store the dress properly in the future.
+
+My only complaint about Champion Cleaning is that their excellent work comes at a high price. I would not be willing to pay that much for care of an item that was less precious to me.
+@end
+Q 181
+S: How are the first two businesses in the list similar?
+A: They are part of the same corporate chain.
+B: They are located in the same town.
+C: They share the same average rating.
+D: They have received the same number of reviews.
+EV: Greenworld Cleaners 4.5 / Champion Cleaning 4.5
+WHY: คะแนนเฉลี่ยเท่ากัน 4.5
+XA: คนละบริษัท
+XB: Embryville กับ Lanham
+XD: 18 กับ 23 รีวิว
+VOC: average rating = คะแนนเฉลี่ย
+
+Q 182
+S: According to the Web page, what could Barger Family Cleaners most likely do?
+A: Dry clean some clothing within 24 hours
+B: Wash a set of window curtains
+C: Transport cleaned items to a customer's house
+D: Shorten the sleeves of a shirt
+EV: Special services: dry cleaning; household linens
+WHY: ซักผ้าใช้ในบ้าน (household linens) เช่นผ้าม่าน
+XA: next-day คือ Milburn
+XC: pickup/delivery คือ Greenworld
+XD: alteration คือ Champion/Milburn
+VOC: household linens = ผ้าใช้ในบ้าน
+
+Q 183
+S: What does Ms. Lim say about her dress?
+A: Its color is the result of a special dyeing technique.
+B: It has been stored in her closet for a long time.
+C: Some of its original stitching was done by hand.
+D: It used to belong to one of her relatives.
+EV: I recently inherited a beautiful ivory silk dress from my grandmother
+WHY: เคยเป็นของคุณยาย
+XA: สีเหลืองเกิดจากอายุ ไม่ใช่การย้อม
+XB: ไม่ได้บอกว่าเก็บในตู้นาน
+XC: ไม่ได้พูดถึงการเย็บมือเดิม
+VOC: inherit = ได้รับมรดก
+
+Q 184
+S: How far from Ms. Lim's location is the business she chose?
+A: 0.8 miles
+B: 1.4 miles
+C: 3.9 miles
+D: 4.5 miles
+EV: (รีวิว) I brought my dress there (Champion Cleaning) / (เว็บ) Champion Cleaning ... 1.4 miles
+WHY: Champion Cleaning ห่าง 1.4 ไมล์
+XA: 0.8 คือ Greenworld Lanham
+XC: 3.9 คือ Milburn
+XD: 4.5 คือ Greenworld Embryville
+VOC: distance = ระยะทาง
+
+Q 185
+S: According to the review, what disappointed Ms. Lim?
+A: The prices that were charged for some services
+B: The advice provided by an employee
+C: The accuracy of a review on Crowdview
+D: The persistence of a problem after a cleaning
+EV: My only complaint ... is that their excellent work comes at a high price.
+WHY: ราคาแพง
+XB: พนักงานให้คำแนะนำดี
+XC: รีวิวที่อ่านถูกต้อง
+XD: ปัญหาแก้ได้
+VOC: mend = ซ่อม
+
+GROUP 186-190 | Article, schedule, and e-mail
+@passage
+## Improvements to Bellamy Parkway Scheduled
+(March 10)—Over the next several weeks, the Grovert Department of Transportation will oversee improvements to some of Bellamy Parkway's major intersections between Colwell Street and Hines Creek Drive. The parkway will be widened around each intersection to create turn lanes for both left and right turns, and dedicated stoplights will be added to control the left-turn lanes.
+
+"Separate turn lanes will allow traffic to flow smoothly instead of building up behind cars that are waiting to make a turn," explained Rod Thornton, the department's director. "As the city's population has grown, this has become a problem, particularly during rush hour and near Rock Hills Elementary School." Frustrated Grovert voters approved a short-term increase in the city's property taxes to pay for the $1.8 million project.
+
+During the improvements to each intersection, two of the parkway's four lanes will be closed to traffic in the relevant area to provide space for work crews and equipment. Drivers who take Bellamy Parkway frequently should visit the Department of Transportation's Web site to check the roadwork schedule.
+---
+## BELLAMY PARKWAY IMPROVEMENTS SCHEDULE
+• March 14–March 25: Colwell Street intersection
+• March 28–April 8: Hines Creek Drive intersection
+• April 11–April 22: Newton Street intersection
+• April 25–May 6: Silva Boulevard intersection
+Delays or other changes to this schedule will be announced on the homepage of the Department of Transportation's Web site.
+---
+## E-mail
+**To:** Lillian Magano
+**From:** Yuriko Fujita
+**Subject:** Roadwork reminder
+
+Hi Lillian,
+
+I was just looking over the school calendar and noticed that the roadwork on the turnoff to our street starts next Monday, the eleventh. Before you leave work today, could you send out an additional reminder to parents about it? Since it will be taking place so close by, I think it will cause more inconvenience to the school than the upgrades to other sections of the parkway have. We should warn the parents that school buses may be a little behind schedule in the afternoons, and that those who drive may see delays during pick-up and drop-off.
+
+Thanks,
+Yuriko Fujita, Vice Principal
+@end
+Q 186
+S: According to the article, what is true about the planned improvements?
+A: They are part of a pilot program.
+B: They include repairs of some damage.
+C: They will relieve traffic congestion.
+D: They are required by new safety laws.
+EV: Separate turn lanes will allow traffic to flow smoothly instead of building up
+WHY: ลดการจราจรติดขัด
+XA: ไม่ใช่โครงการนำร่อง
+XB: ไม่ใช่การซ่อมความเสียหาย
+XD: ไม่ใช่กฎหมายใหม่
+VOC: congestion = ความแออัด
+
+Q 187
+S: What does the article mention about the cost of the project?
+A: It will be covered by tax revenue.
+B: It will be higher than initially expected.
+C: It has not been made public.
+D: It is reasonable.
+EV: voters approved a short-term increase in the city's property taxes to pay for the $1.8 million project
+WHY: ใช้เงินภาษี
+XB: ไม่ได้บอกว่าแพงกว่าคาด
+XC: เปิดเผยตัวเลขแล้ว ($1.8 ล้าน)
+XD: ไม่ได้ประเมินความเหมาะสมของราคา
+VOC: revenue = รายได้
+
+Q 188
+S: What will happen on March 14?
+A: Citizens will vote on a proposal.
+B: Some lanes of a street will be closed.
+C: Revisions to a schedule will be announced.
+D: A city department will host an information session.
+EV: (ตาราง) March 14–March 25: Colwell Street / (บทความ) two of the parkway's four lanes will be closed
+WHY: เริ่มงานที่แยก Colwell → ปิดช่องทาง
+XA: ลงคะแนนไปแล้ว
+XC: การเปลี่ยนตารางจะประกาศเมื่อมี
+XD: ไม่มีงานชี้แจง
+VOC: lane = ช่องทางเดินรถ
+
+Q 189
+EV: could you send out an additional reminder to parents about it?
+WHY: มอบหมายงานแจ้งผู้ปกครอง
+XA: ไม่ได้อธิบายปฏิทิน
+XB: ไม่ได้เสนอทางเลือกการเดินทาง
+XD: ไม่ได้เสนอเลื่อนเวลารับ
+VOC: assign = มอบหมาย
+
+Q 190
+S: What is implied about Ms. Magano?
+A: She subscribed to a mailing list.
+B: She will meet with Ms. Fujita next week.
+C: Her child attends elementary school.
+D: Her workplace is on Newton Street.
+EV: (อีเมล) the roadwork on the turnoff to our street starts next Monday, the eleventh / (ตาราง) April 11–April 22: Newton Street intersection
+WHY: โรงเรียน (ที่ทำงานของเธอ) อยู่ถนน Newton
+XA: ไม่มีรายชื่ออีเมล
+XB: ไม่มีนัด
+XC: เธอเป็นเจ้าหน้าที่โรงเรียน ไม่ได้ระบุว่ามีลูก
+VOC: turnoff = ทางแยกเลี้ยว
+
+GROUP 191-195 | Brochure and e-mails
+@passage
+## The Egmont
+Situated in Wellington's Central Business District, The Egmont is one of the city's most popular venues for private celebrations, corporate meetings, fund-raisers, and more. Its convenient location is just a short walk away from numerous hotels, several bus stops, and a train station.
+
+The Egmont offers two spacious multi-purpose event rooms. The Manuka Room is best for groups of between 100 and 200, while our grandest space, the Kauri Room, can hold up to 300 guests comfortably. We also have two dedicated conference rooms, the Rata Room and the Pikao Room, which have maximum capacities of 35 and 70 people, respectively.
+
+State-of-the-art projectors, speakers, and other multimedia equipment are available for all of our rooms, supported by convenient in-house technical assistance. In addition, The Egmont's catering service can make delicious, custom fare for a variety of situations, from light refreshments to multiple-course dinners.
+
+First-time clients who reserve rooms for certain days and times are eligible for a 10% discount. Visit www.theegmont.co.nz for details.
+---
+## E-mail
+**To:** Aaron Jones
+**From:** Ruth Henare
+**Date:** 12 October
+**Subject:** Awards dinner venue
+
+Hi Aaron,
+
+This morning I called The Egmont about hosting our annual awards dinner. They do have the space and catering capacity to accommodate our entire guest list, which has grown beyond 200 people. However, the room we'd need is already booked for every Saturday evening in November, so 11 November is no longer an option. That Sunday, 12 November, is open, though, as is Friday, 17 November. Also, Thursday, 16 November is available at a discounted rate. I think we should take it. Our attendees will understand the date change if we explain that our original venue shut down unexpectedly.
+
+I hope you'll let me know your decision soon, as all of these dates are approaching quickly and there are many preparations still to be made.
+
+Thanks,
+Ruth
+---
+## E-mail
+**To:** Ruth Henare
+**From:** Aaron Jones
+**Date:** 12 October
+**Subject:** Awards dinner venue
+
+Hi Ruth,
+
+I agree with you that The Egmont is a good choice. With our budget in mind, I've decided that I'd like you to make the reservation for the discounted date. Thank you.
+
+Aaron Jones
+President, Wellington Commerce Council
+@end
+Q 191
+S: What does the brochure suggest about The Egmont?
+A: It is a short train ride from Wellington.
+B: Its staff includes an audiovisual technician.
+C: It recently added a second restaurant.
+D: It is the site of a large yearly fund-raiser.
+EV: multimedia equipment ... supported by convenient in-house technical assistance
+WHY: มีช่างเทคนิคโสตทัศนูปกรณ์ประจำ
+XA: อยู่ในเวลลิงตันเอง
+XC: ไม่มีร้านอาหารใหม่
+XD: รับจัดงานระดมทุน แต่ไม่ได้ระบุงานประจำปีใหญ่
+VOC: in-house = ภายในองค์กร
+
+Q 192
+S: What does Ms. Henare indicate about the awards dinner?
+A: It will feature a buffet meal.
+B: It will honor a hotel manager.
+C: She will be unable to attend it.
+D: She is seeking a new location for it.
+EV: our original venue shut down unexpectedly
+WHY: สถานที่เดิมปิด จึงหาที่ใหม่
+XA: ไม่ได้ระบุบุฟเฟต์
+XB: ไม่มีข้อมูล
+XC: ไม่มีข้อมูล
+VOC: venue = สถานที่จัดงาน
+
+Q 193
+S: Where will the organization most likely hold its awards dinner?
+A: In the Manuka Room
+B: In the Kauri Room
+C: In the Rata Room
+D: In the Pikao Room
+EV: (อีเมล) our entire guest list, which has grown beyond 200 people / (โบรชัวร์) the Kauri Room, can hold up to 300 guests
+WHY: เกิน 200 คน → Kauri Room
+XA: Manuka 100–200 คน ไม่พอ
+XC: Rata 35 คน
+XD: Pikao 70 คน
+VOC: capacity = ความจุ
+
+Q 194
+S: Why is Ms. Henare concerned?
+A: Many people have declined an invitation.
+B: There is not much time to prepare for an event.
+C: A catering service is more expensive than expected.
+D: She has never seen a venue in person.
+EV: all of these dates are approaching quickly and there are many preparations still to be made
+WHY: เวลาเตรียมงานไม่มาก
+XA: ไม่มีคนปฏิเสธ
+XC: ไม่ได้พูดเรื่องราคาจัดเลี้ยง
+XD: ไม่มีข้อมูล
+VOC: approach = ใกล้เข้ามา
+
+Q 195
+EV: (อีเมล 2) make the reservation for the discounted date / (อีเมล 1) Thursday, 16 November is available at a discounted rate
+WHY: วันลดราคา = 16 พฤศจิกายน
+XA: 11 ถูกจองแล้ว
+XB: 12 ไม่ใช่วันลดราคา
+XD: 17 ไม่ใช่วันลดราคา
+VOC: discounted rate = อัตราลดราคา
+
+GROUP 196-200 | E-mails and survey excerpt
+@passage
+## E-mail
+**From:** Slide Ace <contact@slideace.com>
+**To:** Roy Thornton <roy.thornton@gannitt.com>
+**Subject:** Opportunity
+**Date:** July 10
+
+Dear Mr. Thornton,
+
+As valued users of Slide Ace 2.2, you and your staff are invited to participate in beta testing of Slide Ace 2.3. This new version of Slide Ace, which we hope to release widely by the end of the year, features ReadyGo, a library of sophisticated slide templates created by design professionals. Other major changes include dashboard reporting of helpful statistics on your team's use of stored slides and a brand management tool that enables easy updating of your logo and preferred color schemes and fonts across all of your presentations.
+
+Slide Ace 2.3 can be downloaded here. We hope you will agree to be part of this exciting step forward for the platform.
+
+Sincerely,
+Slide Ace
+---
+## Survey excerpt
+**User:** Roy Thornton
+This is the final page of the survey. Please add any comments here that could help explain your answers to previous questions.
+
+I gave the dashboard a "2" because it feels too cluttered. Perhaps you could make it possible to customize the types of data that are shown on the dashboard. The new brand management tool is a great idea that will be really helpful for our company as a quickly-evolving startup. The only reason I didn't give it a perfect score is that Slide Ace crashed the first time I tried it.
+
+Thank you for your participation!
+---
+## E-mail
+**From:** Miriam Cassidy <miriam.cassidy@slideace.com>
+**To:** Nicole Liu <nicole.liu@slideace.com>
+**Subject:** News
+**Date:** August 2
+**Attachment:** Aug 2 Feedback
+
+Hi Nicole,
+
+The latest batch of feedback on Slide Ace 2.3 has confirmed that ReadyGo is a big hit! I've attached a breakdown of the numbers to this e-mail. Take a look and let me know if you have any questions about the data.
+
+I think it's now clear that it would be wise for us to invest further in ReadyGo. Specifically, we should make plans to add to it consistently over the long term. Can we meet this week to talk about the staffing that this would require?
+
+Thanks,
+Miriam
+@end
+Q 196
+S: What is the purpose of the first e-mail?
+A: To issue invitations to a demonstration
+B: To explain the reasons for planned updates
+C: To solicit suggestions for potential services
+D: To recruit a group of product testers
+EV: you and your staff are invited to participate in beta testing of Slide Ace 2.3
+WHY: ชวนเป็นผู้ทดสอบเวอร์ชันเบต้า
+XA: ไม่ใช่การสาธิต
+XB: ไม่ได้อธิบายเหตุผลการอัปเดต
+XC: ไม่ได้ขอไอเดียบริการใหม่
+VOC: beta testing = การทดสอบก่อนปล่อยจริง
+
+Q 197
+EV: I gave the dashboard a "2" ... I didn't give it a perfect score
+WHY: แบบสำรวจให้คะแนนเป็นตัวเลข
+XA: ไม่ได้พูดถึงรูปแบบหลายแบบ
+XB: ไม่ได้พูดเรื่องค่าตอบแทน
+XC: ไม่ได้พูดถึงบริษัทภายนอก
+VOC: numerical = เป็นตัวเลข
+
+Q 198
+EV: (อีเมล 1) a brand management tool ... easy updating of your logo and preferred color schemes and fonts / (แบบสำรวจ) helpful for our company as a quickly-evolving startup
+WHY: บริษัทเปลี่ยนแปลงเร็ว → มักปรับสไตล์องค์กร
+XA: ไม่มีข้อมูลการวิเคราะห์ข้อมูลให้ลูกค้า
+XB: ไม่มีข้อมูลจำนวนสไลด์
+XD: ไม่ได้พูดถึงโซเชียล
+VOC: evolve = พัฒนา เปลี่ยนแปลง
+
+Q 199
+EV: invest further in ReadyGo ... add to it consistently over the long term (ReadyGo = a library of slide templates)
+WHY: เพิ่มคลังเทมเพลต
+XB: ไม่ใช่กราฟิกปรับแต่ง
+XC: แดชบอร์ดเป็นความเห็นของผู้ใช้ ไม่ใช่สิ่งที่เธอแนะนำ
+XD: ไม่ได้พูดถึงการปล่อยเวอร์ชัน
+VOC: template = แม่แบบ
+
+Q 200
+EV: Can we meet this week to talk about the staffing that this would require?
+WHY: คุยเรื่องบุคลากรที่ต้องใช้
+XA: ไม่ใช่ไทม์ไลน์
+XC: ไม่มีประชุมลูกค้า
+XD: ผลตอบรับเป็นบวก
+VOC: staffing = การจัดคน

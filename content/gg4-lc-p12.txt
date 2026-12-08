@@ -1,0 +1,215 @@
+# เทาเทา Test 4 — Part 1 & 2 (ตัวเลือกจากการถอดเสียงอัตโนมัติ)
+
+Q 1
+C: The man is lounging in a shaded area.
+EV: The man is wearing a backpack.
+WHY: ผู้ชายเดินบนโขดหินโดยสะพายเป้
+XA: ไม่มีบันได
+XC: เขากำลังเดิน ไม่ได้นั่งพักในที่ร่ม
+XD: ไม่ได้ก้มหยิบหิน
+VOC: lounge = นั่ง/นอนพักผ่อน
+
+Q 2
+EV: The man is measuring a board.
+WHY: ผู้ชายวัดแผ่นไม้บนขาตั้ง
+XA: ไม่ได้ตัดต้นไม้
+XB: ไม่ได้ซ่อมเครื่องจักร
+XD: มีใบไม้บนพื้น แต่เขาไม่ได้กวาด
+VOC: rake = คราด กวาด (ใบไม้)
+
+Q 3
+EV: They're seated across from one another.
+WHY: ผู้หญิงสองคนนั่งตรงข้ามกันที่โต๊ะ
+XA: ไม่มีใครกำลังเขียน
+XB: ไม่ได้ปิดแฟ้ม (กำลังดูแฟ้มตัวอย่าง)
+XC: ดูตัวอย่างสี ไม่ใช่รูปถ่าย
+VOC: across from = ตรงข้าม
+
+Q 4
+EV: Some people are seated outdoors.
+WHY: มีคนนั่งที่โต๊ะกลางแจ้ง
+XA: ไม่มีคนงานลงจากรถตู้
+XB: ไม่มีต้นไม้ล้มขวางถนน
+XC: ไม่มีใครรดน้ำต้นไม้
+VOC: potted plant = ต้นไม้ในกระถาง
+
+Q 5
+EV: Some chairs are facing a television screen.
+WHY: โซฟา/เก้าอี้หันไปทางจอทีวีบนผนัง
+XA: เธอไม่ได้ปรับสายนาฬิกา
+XB: ไม่ได้จัดแสดงภาพวาด
+XC: ไม่มีใครวัดผนังอิฐ
+VOC: face (v.) = หันหน้าไปทาง
+
+Q 6
+EV: Some vehicles are parked in front of a fence.
+WHY: รถจอดเรียงหน้ารั้ว
+XA: ไม่ใช่สี่แยก
+XC: ไม่มีหินใหญ่ขวางทาง
+XD: ไม่มีกองกิ่งไม้
+VOC: vehicle = ยานพาหนะ
+
+Q 7
+S: Which theater did you go to?
+A: No, it wasn't.
+B: The one on Oak Ridge Road.
+C: At six o'clock.
+WHY: Which ถามว่าโรงไหน → โรงที่ถนน Oak Ridge
+XA: ตอบ No กับคำถาม Wh-
+XC: ตอบเวลา
+VOC: theater = โรงละคร/โรงหนัง
+
+Q 8
+S: What's the last day to complete the survey?
+A: The customer service number.
+B: We have a new supplier.
+C: Wednesday.
+WHY: ถามวันสุดท้าย → วันพุธ
+XA: ไม่ใช่วัน
+XB: ไม่เกี่ยว
+VOC: survey = แบบสำรวจ
+
+Q 9
+WHY: When ถามเวลา → ปลายเดือนหน้า
+XA: กับดัก move
+XC: กับดัก apartment–floor plan
+VOC: move out = ย้ายออก
+
+Q 10
+WHY: When → อีกหนึ่งชั่วโมง
+XA: ตอบ Yes กับ Wh- (กับดัก show–showed)
+XB: ตอบที่นั่ง
+VOC: begin = เริ่ม
+
+Q 11
+WHY: Who → Thomas ได้รับเลือก
+XB: กับดัก new–news
+XC: กับดัก new
+VOC: lead = นำ
+
+Q 12
+A: Because there was bad weather.
+B: We can reschedule the electrician's visit.
+C: At the municipal airport.
+WHY: Why → เพราะสภาพอากาศไม่ดี
+XB: ไม่เกี่ยว
+XC: ตอบสถานที่ (กับดัก flight–airport)
+VOC: delay = ล่าช้า
+
+Q 13
+WHY: Where → ใกล้ใจกลางเมือง
+XA: ตอบเวลา
+XB: ตอบ Yes กับ Wh-
+VOC: city centre = ใจกลางเมือง
+
+Q 14
+WHY: Who → บริษัทในชิคาโก
+XA: กับดัก designed–sign
+XB: ตอบ Yes กับ Wh-
+VOC: uniform = เครื่องแบบ
+
+Q 15
+A: Okay, I'll have that.
+WHY: แนะนำเมนู → ตกลง จะสั่งอันนั้น
+XB: ไม่เกี่ยว
+XC: ตอบสถานที่
+VOC: dinner special = เมนูพิเศษมื้อเย็น
+
+Q 16
+A: Would you like soup or salad?
+B: Maria goes there too.
+C: We'll have to work extra hours.
+WHY: How ถามวิธี → ต้องทำงานล่วงเวลา
+XA: กับดัก order (สั่งอาหาร)
+XB: ไม่เกี่ยว
+VOC: fill an order = จัดคำสั่งซื้อให้ครบ
+
+Q 17
+WHY: ถามว่ามีรหัสประตูไหม → มีเลขอยู่แล้ว
+XA: กับดัก gate–painted
+XC: ไม่เกี่ยว
+VOC: gate code = รหัสประตู
+
+Q 18
+WHY: เลือกสัปดาห์นี้หรือหน้า → สัปดาห์หน้าจะอยู่สำนักงานใหญ่ (นัยว่าสัปดาห์นี้)
+XB: กับดัก warehouse–space
+XC: กับดัก visit–visitor
+VOC: headquarters = สำนักงานใหญ่
+
+Q 19
+WHY: ถามว่าไม่อยากไปงานเลี้ยงหรือ → ไป รอคอยอยู่
+XB: ตอบสถานที่
+XC: ตอบเมนู
+VOC: luncheon = งานเลี้ยงอาหารกลางวัน
+
+Q 20
+WHY: ขอคำแนะนำร้านทำผม → มีช่างดีที่ถนน 14
+XA: ไม่เกี่ยว
+XB: ไม่เกี่ยว
+VOC: stylist = ช่างทำผม
+
+Q 21
+WHY: มีเอกสารให้เซ็น → ได้ ขอดูก่อน
+XA: ตอบเวลา
+XB: กับดัก sign–design
+VOC: sign = ลงนาม
+
+Q 22
+WHY: ทานที่ร้านหรือห่อกลับ → ควรกลับออฟฟิศ (นัยว่าห่อกลับ)
+XA: ตอบอดีต
+XB: ไม่เกี่ยว
+VOC: dine in = ทานที่ร้าน
+
+Q 23
+WHY: ถามว่าพรมขนาดพอดีไหม → วัดมาสามรอบแล้ว (มั่นใจว่าพอดี)
+XA: ไม่เกี่ยว
+XC: ตอบสถานที่
+VOC: measure = วัด
+
+Q 24
+WHY: ทักว่า 6 เดือนแล้วไม่ได้ตรวจสต็อก → ใช่ ตอนนี้ทำปีละครั้ง
+XA: ไม่เกี่ยว
+XB: กับดัก inventory–shelf
+VOC: inventory = การตรวจนับสต็อก
+
+Q 25
+WHY: อยากรู้รายชื่อผู้เข้าร่วม → ยังไม่ถึงกำหนดลงทะเบียน (วันศุกร์)
+XA: ไม่เกี่ยว
+XC: กับดัก exposition–booth
+VOC: exposition = งานนิทรรศการ
+
+Q 26
+WHY: บ่นคอมช้า → ใช้เครื่องฉันได้
+XA: กับดัก slow
+XB: กับดัก computer
+VOC: slow = ช้า
+
+Q 27
+WHY: ถามว่าผ้าขนหนูเป็นฝ้าย 100% ไหม → ดูป้ายที่เย็บไว้ขอบ
+XA: กับดัก cotton–t-shirts
+XB: กับดัก 100%–80%
+VOC: label = ป้ายฉลาก
+
+Q 28
+WHY: ถามว่าไม่ควรส่งต้นฉบับให้บรรณาธิการหรือ → ส่งอีเมลไปแล้ว
+XA: ตอบจำนวนหน้า
+XC: ไม่เกี่ยว
+VOC: manuscript = ต้นฉบับ
+
+Q 29
+WHY: คิดว่า Mr. Chen ยังไม่กลับ → เพิ่งเห็นเมื่อวานที่ซูเปอร์ (กลับแล้ว)
+XA: ไม่เกี่ยว
+XB: กับดัก trip–checkout
+VOC: business trip = การเดินทางเพื่อธุรกิจ
+
+Q 30
+WHY: ถามห้อง Barbara → ทีมขายย้ายไปชั้นล่าง (บอกอ้อม)
+XA: กับดัก office
+XC: ไม่เกี่ยว
+VOC: downstairs = ชั้นล่าง
+
+Q 31
+WHY: ถามว่าทางเข้าเวทีย้ายไปถนน 14 ใช่ไหม → รู้ว่าเพิ่งมีการปรับปรุง (สนับสนุนว่าน่าจะใช่)
+XA: กับดัก theater–director
+XB: กับดัก theater–programs
+VOC: renovation = การปรับปรุง

@@ -1,5 +1,6 @@
 "use client";
 import type { Choice, Question } from "@/lib/types";
+import { useLang } from "@/lib/i18n";
 
 const LETTERS: Choice[] = ["A", "B", "C", "D"];
 
@@ -13,6 +14,7 @@ export default function Explanation({
   showOptions?: boolean;
 }) {
   const e = q.explanation;
+  const { t, lang } = useLang();
   const letters = LETTERS.filter((l) => q.options[l] !== undefined);
   const correct = picked === q.answer;
   return (
@@ -20,10 +22,11 @@ export default function Explanation({
       <div className="flex flex-wrap items-center gap-2">
         {picked !== undefined && (
           <span className={`chip ${correct ? "bg-green-100 text-green-700" : picked ? "bg-red-100 text-red-700" : "bg-gray-100 text-gray-600"}`}>
-            {correct ? "✓ ตอบถูก" : picked ? `✗ คุณตอบ (${picked})` : "ไม่ได้ตอบ"}
+            {correct ? t("exp.correct") : picked ? `${t("exp.youChose")} (${picked})` : t("exp.blank")}
           </span>
         )}
-        <span className="chip bg-green-600 text-white">คำตอบที่ถูก: ({q.answer})</span>
+        <span className="chip bg-green-600 text-white">{t("exp.key")}: ({q.answer})</span>
+        {lang === "en" && <span className="chip bg-slate-100 text-slate-500">🇹🇭 {t("exp.thaiNote")}</span>}
       </div>
 
       {showOptions && (
@@ -62,7 +65,7 @@ export default function Explanation({
 
       {e.evidence && (
         <div className="rounded-xl bg-yellow-50 p-3 ring-1 ring-yellow-200">
-          <div className="mb-1 text-xs font-bold uppercase tracking-wide text-yellow-800">หลักฐาน / จุดที่ตอบคำถาม</div>
+          <div className="mb-1 text-xs font-bold uppercase tracking-wide text-yellow-800">{t("exp.evidence")}</div>
           <p className="italic text-ink">“{e.evidence}”</p>
         </div>
       )}
@@ -70,12 +73,12 @@ export default function Explanation({
       {e.grammar && (
         <div className="rounded-xl bg-brand-50 p-3 ring-1 ring-brand-100">
           <div className="mb-1 text-xs font-bold uppercase tracking-wide text-brand-700">
-            ไวยากรณ์: {e.grammar.topic}
+            {t("exp.grammar")}: {e.grammar.topic}
           </div>
           <p className="whitespace-pre-line">{e.grammar.rule}</p>
           {e.grammar.examples.length > 0 && (
             <div className="mt-2">
-              <div className="text-xs font-bold text-brand-700">ประโยคตัวอย่าง</div>
+              <div className="text-xs font-bold text-brand-700">{t("exp.examples")}</div>
               <ul className="mt-1 list-disc space-y-1 pl-5">
                 {e.grammar.examples.map((x, i) => (
                   <li key={i}>{x}</li>
@@ -88,7 +91,7 @@ export default function Explanation({
 
       {e.vocab && e.vocab.length > 0 && (
         <div className="rounded-xl bg-gray-50 p-3 ring-1 ring-black/5">
-          <div className="mb-1 text-xs font-bold uppercase tracking-wide text-gray-600">คำศัพท์</div>
+          <div className="mb-1 text-xs font-bold uppercase tracking-wide text-gray-600">{t("exp.vocab")}</div>
           <ul className="flex flex-wrap gap-x-4 gap-y-1">
             {e.vocab.map((v, i) => (
               <li key={i}>{v}</li>

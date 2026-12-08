@@ -1,0 +1,410 @@
+# เทาเทา Test 4 — Part 7 single passages (ข้อ 147–175)
+
+GROUP 147-148 | Notice
+@passage
+## Cardinal Street Project—Update
+Because of unusually wet and cold weather conditions, the road closure on Cardinal Street between Lee Drive and Petunia Lane will be extended until late spring. Construction will continue; however, final paving on Cardinal Street cannot occur until the weather conditions improve. Workers will begin the pavement work once construction of the bridge on Cardinal Street has been completed.
+
+If you have questions or comments, please contact Vy Nguyen in the city planning office at 615-555-0184.
+@end
+Q 147
+EV: the road closure ... will be extended until late spring ... final paving ... cannot occur until the weather conditions improve
+WHY: อธิบายการเปลี่ยนแผนงานถนน (ขยายเวลาปิดถนน)
+XA: สภาพอากาศเป็นเหตุผล ไม่ใช่จุดประสงค์
+XB: ไม่มีเส้นทางเลี่ยงใหม่
+XD: ไม่ได้พูดถึงสาเหตุถนนเสื่อม
+VOC: paving = การลาดผิวถนน
+
+Q 148
+EV: once construction of the bridge on Cardinal Street has been completed
+WHY: โครงการรวมการสร้างสะพาน
+XB: Ms. Nguyen อยู่ฝ่ายวางผังเมือง ไม่ใช่บริษัทของเธอ
+XC: มีการลาดยางถนน
+XD: ปัญหาคืออากาศเปียกและหนาว ไม่ใช่ร้อน
+VOC: road closure = การปิดถนน
+
+GROUP 149-150 | Sign
+@passage
+## George's Orchard Farm
+2232 Alpine Lane
+Pick your own! Select from five varieties of juicy peaches in our orchard! Buckets provided at no cost.
+Stop by our market to purchase jams, pies, and sauces made from farm-fresh fruit. We sell lunches to enjoy in our picnic area.
+Follow the signs ahead for designated parking areas.
+Wednesday to Friday, 12 noon to 5:00 P.M. | Saturday and Sunday, 10:00 A.M. to 6:00 P.M.
+@end
+Q 149
+EV: Buckets provided at no cost.
+WHY: มีถังให้ใช้ฟรี
+XB: ขายอาหารกลางวัน ไม่ได้จัดตะกร้าปิกนิกเฉพาะ
+XC: ขายพาย/แยม ไม่ได้แจกชิม
+XD: ไม่มีทัวร์ฟาร์ม
+VOC: orchard = สวนผลไม้
+
+Q 150
+EV: jams, pies, and sauces made from farm-fresh fruit (ฟาร์มลูกพีช)
+WHY: ขายผลิตภัณฑ์ที่ทำจากลูกพีช
+XA: ไม่ได้บอกว่าที่จอดรถใหม่
+XC: ไม่ได้พูดถึงผู้บริหารใหม่
+XD: เปิดพุธ–อาทิตย์ ไม่ใช่ทุกวัน
+VOC: variety = พันธุ์ ชนิด
+
+GROUP 151-152 | E-mail
+@passage
+**To:** Thandiwe Ngxongo <tngxongo@fancyandformal.co.uk>
+**From:** Customer Service <service@homethings.co.uk>
+**Date:** 26 October
+**Subject:** Performa lint roller (Model PL293)
+
+Dear Ms. Ngxongo,
+
+I am sorry to inform you that the Performa lint roller you selected is on back order because of a shortage of its ultra-strong adhesive. We expect a new shipment within three to four weeks. However, if you prefer not to wait, Home Things will be glad to ship the Extreme2 lint roller to you at no extra charge.
+
+The Extreme2 model includes a perforated sticky tape for ease of use and comes with two refills. Like the Performa model, it has a strong adhesive that effectively removes hair, fuzz, lint, and dust from most fabrics. You can request this similar product to be shipped to you in place of the one you ordered, as long as you make the change to your order before the original item ships.
+
+Thank you for your understanding.
+
+Sincerely,
+Glen McCraine, Customer Service Specialist
+Home Things
+@end
+Q 151
+EV: I am sorry to inform you that the Performa lint roller ... is on back order
+WHY: ขอโทษที่สินค้าล่าช้า (ค้างส่ง)
+XA: เสนอสินค้าทดแทน แต่ไม่ใช่จุดประสงค์หลัก
+XC: ลูกค้าไม่ได้ถามคำถาม
+XD: ไม่มีการคืนสินค้า
+VOC: back order = สินค้าค้างส่ง
+
+Q 152
+S: What is indicated about the Extreme2 lint roller?
+EV: comes with two refills
+WHY: มีเทปรีฟิลเพิ่ม 2 ม้วน
+XA: ไม่ได้บอกว่าถูกกว่า (ส่งให้โดยไม่เพิ่มเงิน)
+XC: กาวแรงเหมือนกัน ไม่ได้ดีกว่า
+XD: ไม่ได้พูดถึงรีวิว
+VOC: refill = ไส้เปลี่ยน; adhesive = กาว
+
+GROUP 153-154 | Text-message chain
+@passage
+**Sen Chai (6:51 P.M.)** We're on a dinner break from the negotiation meeting. Mr. Geraci did not accept our offer.
+**Mateo Michelacci (6:52 P.M.)** That's frustrating. Do you think if we offered another €10,000 he would sell? You and I have agreed that this is the right facility: it's in a convenient location for customers, the access from the highway is perfect for incoming and outgoing deliveries, and potential tenants have already expressed interest.
+**Sen Chai (6:53 P.M.)** I can't see that happening. But I'll try again. How high can I go?
+**Mateo Michelacci (6:54 P.M.)** The bank approved us for another €20,000. Offer Mr. Geraci €10,000 more, plus we will fix any building code violations at our expense. Go up to the full €20,000 only if necessary.
+**Sen Chai (6:55 P.M.)** I'll do my best.
+@end
+Q 153
+EV: Do you think if we offered another €10,000 he would sell? ... this is the right facility
+WHY: เจรจาซื้ออาคารจาก Mr. Geraci → เขาเป็นเจ้าของอาคาร
+XB: ไม่ได้ปรับปรุง (ผู้ซื้อจะแก้ไขเอง)
+XC: ธนาคารเป็นผู้อนุมัติเงินกู้
+XD: ประชุมกับ Ms. Chai
+VOC: negotiation = การเจรจา
+
+Q 154
+EV: Do you think if we offered another €10,000 he would sell? — I can't see that happening.
+WHY: คิดว่าข้อเสนอจะยังถูกปฏิเสธ
+XA: ผู้เช่าสนใจแล้ว
+XC: ไม่ได้พูดเรื่องการขนส่ง
+XD: ทำเลสะดวกสำหรับลูกค้า
+VOC: building code = ข้อบังคับอาคาร
+
+GROUP 155-157 | Advertisement
+@passage
+## Blossom Sales Systems
+Blossom Sales Systems (BSS) makes running your business a breeze with its sleek, intuitive point-of-sale devices. As a small business owner, you have many responsibilities and a reputation to build. BSS has all the tools needed to make transactions safe, seamless, and hassle-free.
+
+Enjoy the convenience of a system that has you covered wherever you conduct your business. Whether you sell in a store, over the phone, or online, BSS simplifies the transaction process while backing you with 24-7 technical expertise. Our innovative devices enable you to accept a variety of payment types—from magnetic-stripe and chip readers for credit cards to digital scanners for checks to popular mobile app payment services—ensuring that no potential sales are missed.
+
+Sign up for BSS today and enjoy a free ten-day trial. Registration takes just fifteen minutes to complete. Once approved, save $50 on the purchase of any BSS device that connects to your phone or tablet. Call 931-555-0148 to schedule a demonstration and see how BSS can make your sales bloom!
+@end
+Q 155
+EV: while backing you with 24-7 technical expertise
+WHY: backing = สนับสนุน → supporting
+XA: favoring = เข้าข้าง
+XB: reversing = ถอยหลัง (back อีกความหมาย)
+XD: establishing = ก่อตั้ง
+VOC: point-of-sale = ระบบขายหน้าร้าน
+
+Q 156
+EV: credit cards ... checks ... mobile app payment services
+WHY: ไม่ได้พูดถึงเงินสด
+XB: mentioned — checks
+XC: mentioned — credit cards
+XD: mentioned — mobile app
+VOC: seamless = ราบรื่น
+
+Q 157
+EV: save $50 on the purchase of any BSS device
+WHY: ส่วนลดอุปกรณ์ $50
+XA: ไม่ได้แจกโทรศัพท์
+XB: ทดลองฟรี 10 วัน (15 คือนาทีลงทะเบียน)
+XC: ลดราคา ไม่ใช่ให้ฟรี
+VOC: demonstration = การสาธิต
+
+GROUP 158-160 | E-mail
+@passage
+**To:** cbrandt@prebleevents.com
+**From:** chsiao@yanvillefestival.com
+**Date:** May 15
+**Subject:** Festival support
+
+Dear Mr. Brandt,
+
+Thank you for contacting us regarding the Yanville Festival. [[1]] We have already contracted with Breemer's Staging to provide lighting equipment for our main stages. [[2]] Do you provide catering services? [[3]] We do not have anyone yet to manage the food for our actors and stage crews. Would you be interested in this work? Please let me know. [[4]]
+
+Best regards,
+Cecily Hsiao
+Vice-Chair, Yanville Festival
+@end
+Q 158
+A: To confirm an order
+B: To request a price
+C: To provide a report
+D: To make an offer
+EV: Would you be interested in this work?
+WHY: เสนองานจัดเลี้ยงให้
+XA: ไม่ได้ยืนยันคำสั่งซื้อ
+XB: ไม่ได้ขอราคา
+XC: ไม่ได้ส่งรายงาน
+VOC: contract with = ทำสัญญากับ
+
+Q 159
+EV: manage the food for our actors and stage crews ... our main stages
+WHY: นักแสดงและทีมงานเวที → ละครเวที
+XA: ไม่ได้พูดถึงดนตรี
+XB: ไม่ใช่หนังสือ
+XD: ไม่ใช่แฟชั่น
+VOC: stage crew = ทีมงานเวที
+
+Q 160
+EV: We have already contracted with Breemer's Staging ... [2] However, we have heard good reports about your company
+WHY: ได้ผู้ให้บริการไฟแล้ว (ปฏิเสธเรื่องนั้น) → However แต่ได้ยินชื่อเสียงดี จึงถามเรื่องอื่น
+XA: [1] ยังไม่มีอะไรขัดแย้งให้ใช้ However
+XC: [3] คั่นระหว่างคำถามจัดเลี้ยงกับคำอธิบาย
+XD: [4] หลังการเสนองานแล้ว ไม่เข้า
+VOC: partner = หุ้นส่วน
+
+GROUP 161-163 | Advertisement
+@passage
+## Kramer's Emporium
+2323 Raleigh Street • Houston, TX 77021
+After 25 years in business, our store is closing. Everything must go! From refrigerators to washing machines, we have hundreds of brand-new appliances for your home or office. Most items have been marked down by 30 percent. Delivery is available within 60 miles of our store for a flat fee of $50.00. We are open daily from 9:00 A.M. to 7:00 P.M. Don't wait! Merchandise is selling fast!
+@end
+Q 161
+S: What most likely can be purchased at Kramer's Emporium?
+A: Computers
+B: Sofas
+C: Dishwashers
+D: Food
+EV: From refrigerators to washing machines ... brand-new appliances
+WHY: ขายเครื่องใช้ไฟฟ้า → เครื่องล้างจานน่าจะมีขาย
+XA: คอมพิวเตอร์ไม่ใช่ appliances ในบริบทนี้
+XB: โซฟาไม่ใช่เครื่องใช้ไฟฟ้า
+XD: ไม่ขายอาหาร
+VOC: appliance = เครื่องใช้ไฟฟ้า
+
+Q 162
+S: Why is Kramer's Emporium selling merchandise at a discount?
+A: It will soon move to a new location.
+B: It wants to promote a specific brand.
+C: It needs to make room for new items.
+D: It will soon go out of business.
+EV: After 25 years in business, our store is closing.
+WHY: ร้านจะปิดกิจการ
+XA: ไม่ได้ย้าย
+XB: ไม่ได้โปรโมตแบรนด์
+XC: ไม่ได้เคลียร์ที่ให้สินค้าใหม่
+VOC: mark down = ลดราคา
+
+Q 163
+EV: Delivery is available within 60 miles of our store
+WHY: ส่งได้เฉพาะในรัศมี 60 ไมล์
+XA: คิดค่าส่ง $50
+XC: ไม่ได้จำกัดเฉพาะของใหญ่
+XD: ต้องจ่ายแยก
+VOC: flat fee = อัตราเดียว
+
+GROUP 164-167 | E-mail
+@passage
+**To:** Bruce Holt
+**From:** Shamonica Walker
+**Date:** April 9
+**Subject:** Immediate and confidential
+
+Dear Bruce,
+
+Beginning with the new fiscal year, a change in retirement benefits will be applied for all full-time employees here at Blanen Industries. They will no longer be given their matching retirement funds in the form of cash. Instead, their retirement funds will be provided in the form of company stock to be deposited in their retirement portfolios.
+
+Our current retirement management firm, Proxave Futures, has been informed of this change in retirement benefits. The firm will manage the transition and will continue to provide customer support to Blanen Industries employees. Questions should be directed to Pierre Dehaene at Proxave Futures rather than our human resources department.
+
+Please work with Yua Suzuki, head of human resources, to provide her with the information she should include in her all-staff communication about this important change in employee benefits. Our president notified me that he would like to receive all reports about the transition. Also, please continue to send me daily financial reports.
+
+Best,
+Shamonica Walker, CFO
+Blanen Industries
+@end
+Q 164
+EV: Please work with Yua Suzuki ... Also, please continue to send me daily financial reports.
+WHY: ให้คำสั่งงานแก่ Bruce
+XA: ไม่ได้สอบถามธุรกรรม
+XB: ไม่มีวาระประชุม
+XD: ไม่ได้ขอความเห็น
+VOC: confidential = ลับ
+
+Q 165
+EV: a change in retirement benefits will be applied for all full-time employees
+WHY: applied = นำมาใช้ → implemented
+XA: requested = ร้องขอ (apply for)
+XB: delayed = ล่าช้า
+XC: discussed = หารือ
+VOC: implement = นำไปปฏิบัติ
+
+Q 166
+EV: The firm will ... continue to provide customer support ... Questions should be directed to Pierre Dehaene at Proxave Futures
+WHY: Proxave จะตอบข้อสงสัยของพนักงาน
+XA: ไม่ได้ให้โบนัส
+XB: หุ้นเป็นของ Blanen ไม่ใช่ Proxave
+XD: ไม่มีการควบรวม
+VOC: transition = การเปลี่ยนผ่าน
+
+Q 167
+EV: Yua Suzuki ... her all-staff communication about this important change
+WHY: Ms. Suzuki จะแจ้งพนักงานทุกคน
+XA: Mr. Holt เตรียมข้อมูลให้
+XB: Ms. Walker สั่งงาน
+XC: Mr. Dehaene ตอบคำถาม
+VOC: notify = แจ้ง
+
+GROUP 168-171 | Online chat discussion
+@passage
+**Monica Zia (8:27 A.M.)** Hi, Yuji and Sung-ho. I wonder if one of you could help me later today. Dejani Jones was going to help, but she's going to be out of the office today.
+**Yuji Saito (8:28 A.M.)** That's too bad. Did she say why?
+**Monica Zia (8:28 A.M.)** She said she had a slight cold but that she should be able to work from home on the data analyses for her clients.
+**Sung-ho Suh (8:29 A.M.)** So, she won't be coming in at all today?
+**Monica Zia (8:31 A.M.)** No. And Dejani and I were going to go to Willi's Market to buy food and beverages for tomorrow's office picnic. You remember, right? Saturday at noon at City Park. Anyhow, Dejani has a car and was going to drive us to the store and use her credit card to purchase the supplies. I know that both of you drive to work, so I thought one of you could help.
+**Sung-ho Suh (8:32 A.M.)** When were you thinking of going?
+**Yuji Saito (8:32 A.M.)** Sure. I can help, and we can use my credit card.
+**Monica Zia (8:33 A.M.)** Around two.
+**Yuji Saito (8:34 A.M.)** No problem. Just stop by my cubicle, and we can take my car to go to the store.
+**Sung-ho Suh (8:35 A.M.)** That's great, Yuji. I have several meetings this afternoon, so I wouldn't be able to get away.
+**Monica Zia (8:35 A.M.)** Thanks, Yuji. I'll see you this afternoon.
+@end
+Q 168
+S: Why is Ms. Jones going to be out of the office today?
+A: She is feeling ill.
+B: She works from home every Friday.
+C: She is meeting with clients.
+D: She is having car trouble.
+EV: She said she had a slight cold
+WHY: เป็นหวัด = ไม่สบาย
+XB: ทำงานจากบ้านวันนี้เพราะป่วย ไม่ใช่ทุกวันศุกร์
+XC: ทำงานวิเคราะห์ให้ลูกค้า ไม่ได้ไปพบ
+XD: ไม่มีปัญหารถ
+VOC: slight cold = หวัดเล็กน้อย
+
+Q 169
+S: What had Ms. Jones previously agreed to do?
+A: Drive Ms. Zia to work
+B: Choose a location for a picnic
+C: Move to a new office cubicle
+D: Help with some shopping
+EV: Dejani and I were going to go to Willi's Market to buy food and beverages
+WHY: เคยตกลงช่วยซื้อของ
+XA: ขับไปร้าน ไม่ใช่ไปทำงาน
+XB: สถานที่กำหนดแล้ว
+XC: ไม่มีการย้ายโต๊ะ
+VOC: beverage = เครื่องดื่ม
+
+Q 170
+S: Who most likely will purchase food and beverages for the picnic?
+A: Ms. Zia
+B: Ms. Jones
+C: Mr. Saito
+D: Mr. Suh
+EV: Sure. I can help, and we can use my credit card.
+WHY: Mr. Saito จะจ่ายด้วยบัตรเครดิตของเขา
+XA: Ms. Zia ไปด้วย แต่ใช้บัตรของ Saito
+XB: Ms. Jones ป่วย
+XD: Mr. Suh มีประชุม
+VOC: purchase = ซื้อ
+
+Q 171
+S: At 8:33 a.m., what does Ms. Zia mean when she writes, "Around two"?
+A: She needs at least two people to help her at Willi's Market.
+B: She has reserved two tickets for an event at City Park.
+C: She plans to meet with Mr. Suh in about two hours.
+D: She wants to leave the office this afternoon at about two o'clock.
+EV: When were you thinking of going? — Around two.
+WHY: ตอบคำถามเวลา → ออกไปราวบ่ายสอง
+XA: ไม่ใช่จำนวนคน
+XB: ไม่มีตั๋ว
+XC: ไม่ได้นัด Mr. Suh
+VOC: cubicle = โต๊ะทำงานแบบมีฉากกั้น
+
+GROUP 172-175 | E-mail
+@passage
+**To:** Dorota Kucharski <dkucharski@internationaltechnologicalsociety.org>
+**From:** Luciano Moretti <lmoretti@internationaltechnologicalsociety.org>
+**Date:** 8 August
+**Subject:** Research results
+
+Ms. Kucharski,
+
+The following is a summary of what I have learned in my research about where to hold our next annual technology conference in June of next year.
+
+In Rome, the best option I have found is Hotel al Ponte. The total cost for conference events there would be €31,500. [[1]] Individual hotel rooms would cost €80 per night for participants. In the event that attendance is high, we could also house participants in the nearby Hotel Milvio at €120 per night. [[2]]
+
+I also looked into hotels in Genoa and Florence, but I could not find any that would be much cheaper in overall conference costs. [[3]] More importantly, I am concerned that the greater cost of flights to those smaller cities could discourage some attendees. Rome, on the other hand, has affordable direct flights from most European cities. [[4]] It will also be more affordable for our colleagues coming from Buenos Aires.
+
+If you would like to pursue the Hotel al Ponte option, I will provide a detailed write-up of the anticipated costs and of the amenities offered by the hotel.
+
+Best,
+Luciano Moretti
+Secretary, International Technological Society
+@end
+Q 172
+S: What is the main purpose of the e-mail?
+A: To book travel for a conference
+B: To compare possible venues for a conference
+C: To request a budget increase for organizing a conference
+D: To inquire about the cost of attending a conference
+EV: a summary of what I have learned ... about where to hold our next annual technology conference
+WHY: เปรียบเทียบสถานที่จัดประชุม
+XA: ยังไม่ได้จองการเดินทาง
+XC: ไม่ได้ขอเพิ่มงบ
+XD: ไม่ได้ถามค่าเข้าร่วม
+VOC: venue = สถานที่จัดงาน
+
+Q 173
+S: What is indicated about the conference?
+A: It is for professionals in the travel industry.
+B: It takes place every year.
+C: It is usually held in Buenos Aires.
+D: It will occur in August.
+EV: our next annual technology conference
+WHY: จัดทุกปี (annual)
+XA: เป็นงานด้านเทคโนโลยี
+XC: บางคนมาจาก Buenos Aires แต่ไม่ได้จัดที่นั่น
+XD: จัดเดือนมิถุนายน (สิงหาคมคือวันที่อีเมล)
+VOC: annual = ประจำปี
+
+Q 174
+EV: Individual hotel rooms would cost €80 ... Hotel Milvio at €120 per night
+WHY: Milvio แพงกว่า al Ponte
+XB: ไม่ได้บอกว่าเต็มเสมอ
+XC: ไม่มีสาขาเจนัว/ฟลอเรนซ์
+XD: ไม่มีข้อมูลจำนวนห้อง
+VOC: house (v.) = จัดที่พัก
+
+Q 175
+S: In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? "The savings to host the conference in one of those cities would be €500 at most."
+A: [1]
+B: [2]
+C: [3]
+D: [4]
+EV: hotels in Genoa and Florence, but I could not find any that would be much cheaper ... [3] The savings ... would be €500 at most.
+WHY: those cities = Genoa และ Florence; ขยายว่าประหยัดได้ไม่มาก
+XA: [1] ยังไม่พูดถึงเมืองอื่น
+XB: [2] ยังไม่พูดถึงเมืองอื่น
+XD: [4] อยู่หลังเรื่องโรม
+VOC: at most = อย่างมากที่สุด

@@ -3,3 +3,13 @@ node_modules
 out
 *.tsbuildinfo
 .vercel
+
+# ไฟล์เสียงต้นฉบับ (168 MB) — ใช้ไฟล์บีบอัดใน public/audio แทน
+audio-original/
+
+# secrets
+.env
+.env*.local
+
+__pycache__/
+*.pyc

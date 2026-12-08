@@ -1,0 +1,334 @@
+# เทาเทา Test 4 — Part 3 (ข้อ 32–70)
+
+GROUP 32-34 | Conversation
+Q 32
+EV: We need them for the floral arrangements that we're supposed to create for the Corkle Hotel.
+WHY: ทำช่อ/จัดดอกไม้ให้โรงแรม → คนจัดดอกไม้
+XA: โรงแรมเป็นลูกค้า ไม่ใช่เชฟ
+XC: ไม่ใช่พนักงานธนาคาร
+XD: ไม่ใช่นักออกแบบแฟชั่น
+VOC: floral arrangement = การจัดดอกไม้
+
+Q 33
+EV: I'll find another source for the flowers.
+WHY: หาแหล่งดอกไม้ใหม่ = Find another supplier
+XA: ไม่มีการจ่ายเงิน
+XB: ไม่ได้นัดประชุม
+XD: ไม่มีรายการตรวจสอบ
+VOC: source = แหล่ง
+
+Q 34
+EV: I will need to leave early today to go to the doctor.
+WHY: ไปหาหมอ = medical appointment
+XA: ไม่ได้ไปพักร้อน
+XB: ไม่ได้ซ่อมรถ
+XC: ไม่ใช่งานครอบครัว
+VOC: cover a shift = ทำกะแทน
+
+GROUP 35-37 | Conversation
+Q 35
+EV: I'm calling about my appointment with Dr. Kapoor. — I have you down for a regular check-up at 10:30.
+WHY: ดูแลนัดหมายคนไข้ → พนักงานต้อนรับ
+XB: ไม่ใช่ รปภ.
+XC: ไม่ใช่ผู้ช่วยแล็บ
+XD: ไม่ใช่แคชเชียร์
+VOC: check-up = การตรวจสุขภาพ
+
+Q 36
+EV: I'm going to be about 20 minutes late. I'm stuck in some slow traffic
+WHY: จะมาสาย
+XA: ไม่ได้ทำบัตรหาย
+XB: ไม่มีจดหมายตกหล่น
+XD: ไม่มีอุปกรณ์เสีย
+VOC: stuck = ติดอยู่
+
+Q 37
+EV: we've moved to a larger office ... We're on the second floor now.
+WHY: เตือนเรื่องย้ายที่ตั้ง
+XA: ไม่ใช่วิธีชำระเงิน
+XC: ไม่ใช่เอกสาร
+XD: ไม่ใช่สมุดรายชื่อออนไลน์
+VOC: medical building = อาคารการแพทย์
+
+GROUP 38-40 | Conversation
+Q 38
+B: Recreating a scene
+EV: the actor we were interested in for our film's leading role ... doesn't think she'll be taking the part
+WHY: คุยเรื่องการจ้างนักแสดงนำ
+XB: ไม่ได้ถ่ายฉากใหม่
+XC: ไม่ใช่เปลี่ยนกล้อง
+XD: ไม่ใช่ซื้อชุด
+VOC: leading role = บทนำ
+
+Q 39
+EV: Maybe I can offer her more money for the role.
+WHY: เสนอค่าตัวเพิ่ม = ต่อรองค่าจ้าง
+XA: ไม่ได้เลื่อนวันเริ่ม
+XB: ไม่ได้ค้นคว้า
+XC: ไม่ได้แก้บท
+VOC: agent = ตัวแทน (ผู้จัดการนักแสดง)
+
+Q 40
+EV: don't forget to look over the hotel options
+WHY: ตัวเลือกโรงแรม = ที่พัก (lodging)
+XA: ไม่ใช่สัญญาจัดเลี้ยง
+XB: ไม่ใช่ตั๋วเครื่องบิน
+XC: ไม่ใช่กฎหมายแรงงาน
+VOC: lodging = ที่พัก
+
+GROUP 41-43 | Conversation
+Q 41
+EV: I'm John Miller, the director of the city's environmental department
+WHY: ผู้อำนวยการฝ่ายสิ่งแวดล้อมของเมือง = เจ้าหน้าที่เมือง
+XA: ไม่ใช่เกษตรกร
+XB: ไม่ใช่นายธนาคาร
+XC: ไม่ใช่เจ้าของร้านอาหาร
+VOC: official = เจ้าหน้าที่
+
+Q 42
+EV: your firm is being given the annual Environmental Sustainability Award
+WHY: แจ้งเรื่องรางวัล
+XA: ไม่ได้ขอให้อาสา
+XB: ไม่ได้จ้างเป็นที่ปรึกษา
+XD: ไม่ได้เก็บข้อมูล
+VOC: sustainability = ความยั่งยืน
+
+Q 43
+C: It reduces paper waste.
+EV: we're careful to use only native plants that don't require much watering
+WHY: ใช้พืชพื้นเมือง = native species
+XA: ไม่ได้พูดเรื่องสต็อก
+XC: ไม่ได้พูดเรื่องกระดาษ
+XD: ไม่ได้พูดเรื่องลูกค้าสัมพันธ์
+VOC: native = พื้นเมือง
+
+GROUP 44-46 | Conversation
+Q 44
+EV: there's going to be continuous heavy rain throughout the week
+WHY: สภาพอากาศ (ฝนตกหนัก) ทำให้เปลี่ยนแผน
+XA: ไม่มีตารางชนกัน
+XB: ไม่มีทริปกะทันหัน
+XC: ไม่มีการตัดงบ
+VOC: drenched = เปียกโชก
+
+Q 45
+EV: the employee picnic
+WHY: งานปิกนิกพนักงาน
+XA: ไม่ใช่เจ้าหน้าที่เมือง
+XB: ไม่ใช่ลูกค้า
+XC: ไม่ใช่นักลงทุน
+VOC: team building = กิจกรรมสร้างทีม
+
+Q 46
+EV: booking the largest conference room is my next step
+WHY: จองห้องประชุม
+XB: ไม่ได้เขียนอีเมล
+XC: ไม่ได้จองวงดนตรี
+XD: ไม่ได้ขอคืนเงินค่าเต็นท์
+VOC: book = จอง
+
+GROUP 47-49 | Conversation
+Q 47
+EV: since you injured your ankle ... Hi Dr. Smith
+WHY: เป็นหมอ = healthcare
+XB: ไม่ใช่การเงิน
+XC: ไม่ใช่การโรงแรม
+XD: ไม่ใช่ขนส่ง
+VOC: injure = บาดเจ็บ
+
+Q 48
+EV: My coach and I are wondering if I'll be able to play in the championship game
+WHY: มีโค้ชและแข่งชิงแชมป์ → นักกีฬา
+XA: ไม่ใช่นักวิเคราะห์ข้อมูล
+XC: ไม่ใช่นักข่าว
+XD: ไม่ใช่คนส่งของ
+VOC: championship = การชิงแชมป์
+
+Q 49
+A: A revised report
+EV: you'll need to be evaluated again ... Could you come back sometime next week?
+WHY: ต้องกลับมาตรวจอีกครั้ง
+XA: ไม่มีรายงาน
+XB: ไม่มีการจ่ายบิล
+XD: ไม่มีสัญญารักษาความลับ
+VOC: evaluate = ประเมิน
+
+GROUP 50-52 | Conversation
+Q 50
+EV: My manager is turning 40 years old.
+WHY: ฉลองวันเกิด
+XB: ไม่ใช่เกษียณ
+XC: ไม่ใช่เลื่อนตำแหน่ง
+XD: ไม่ใช่เปิดร้าน
+VOC: turn (age) = อายุครบ
+
+Q 51
+EV: For an extra $5 we can deliver the cake. Would you be interested? — Well, our budget is limited.
+WHY: ปฏิเสธบริการส่งอย่างสุภาพ
+XA: ไม่ได้ขอเงินทุนเพิ่ม
+XB: ไม่ได้ตั้งคำถามการตัดสินใจ
+XC: ไม่ได้บ่นเรื่องราคาเค้ก
+VOC: decline = ปฏิเสธ
+
+Q 52
+EV: I have a colleague who is allergic to nuts. That won't be a problem, will it?
+WHY: ถามเรื่องส่วนผสม (ถั่ว)
+XA: เทียนมีแล้ว ไม่ได้ถามของตกแต่ง
+XC: ไม่ได้ถามจุดรับ
+XD: ไม่ได้ถามเวลาเปิดร้าน
+VOC: ingredient = ส่วนผสม
+
+GROUP 53-55 | Conversation
+Q 53
+D: At a printing company
+EV: They want 3,000 full-color brochures and booklets printed by Friday.
+WHY: รับงานพิมพ์ → โรงพิมพ์
+XA: ไม่ใช่ธนาคาร
+XB: พิมพ์โบรชัวร์ แต่ไม่ได้ออกแบบโฆษณา
+XC: ไม่ใช่บริษัทจัดหางาน
+VOC: rush request = คำสั่งด่วน
+
+Q 54
+EV: a rush request ... by Friday. — Four of our people are on vacation. — We really need to do this.
+WHY: คนลาพักร้อน 4 คน → กังวลว่าจะทำออเดอร์ด่วนไม่ทัน (หมายเหตุ: เฉลยต้นฉบับระบุ D แต่บริบทชี้ไปที่ B ชัดเจน จึงใช้ B)
+XA: ไม่มีความผิดพลาดให้ขอโทษ
+XC: ไม่มีการประชุม
+XD: ไม่ได้อธิบายนโยบายบริษัท
+VOC: on vacation = ลาพักร้อน
+
+Q 55
+EV: What about increasing the rate we pay for overtime just for this job?
+WHY: เพิ่มค่าล่วงเวลา = extra pay
+XA: ไม่ใช่วันหยุดเพิ่ม
+XB: ไม่ใช่อาหารฟรี
+XC: ไม่ใช่ปรับปรุงที่ทำงาน
+VOC: overtime = ล่วงเวลา
+
+GROUP 56-58 | Conversation
+Q 56
+EV: we started this initiative with the aim of increasing energy efficiency in the office
+WHY: โครงการประหยัดพลังงาน
+XA: ไม่ใช่ปรับโครงสร้างผู้นำ
+XB: ไม่ได้ย้ายออฟฟิศ
+XD: ไม่ใช่แผนเกษียณ
+VOC: initiative = โครงการริเริ่ม
+
+Q 57
+EV: everyone seems motivated by the monthly challenge ... responding positively to the contest
+WHY: การแข่งขันรายเดือน
+XA: ไม่ได้ย้ายสำนักงาน
+XB: ไม่เกี่ยวกับนโยบายลา
+XD: ไม่มีแบบสำรวจ
+VOC: gift certificate = บัตรของขวัญ
+
+Q 58
+EV: I'm going to hire a contractor to help with that.
+WHY: จะจ้างผู้รับเหมา
+XA: ไม่ได้เช่าอุปกรณ์
+XC: ไม่ได้หยุดการผลิต
+XD: ไม่ได้ศึกษาคู่แข่ง
+VOC: overhaul = ปรับปรุงครั้งใหญ่; bid = ใบเสนอราคา
+
+GROUP 59-61 | Conversation
+Q 59
+EV: expand my vegetable crops ... drive my tractor across the water
+WHY: พืชผักและรถแทรกเตอร์ → ฟาร์ม
+XA: ไม่ใช่สวนสัตว์
+XB: แม่น้ำ ไม่ใช่ชายหาด
+XC: ไม่ใช่สวนสาธารณะ
+VOC: crop = พืชผล
+
+Q 60
+EV: We'll start today by measuring the span of the river and the height and slope of the riverbank.
+WHY: วัดขนาดพื้นที่
+XB: ยังไม่ได้เทคอนกรีต
+XC: ไม่ได้คำนวณราคา
+XD: ไม่ได้ตัดต้นไม้
+VOC: slope = ความลาดชัน
+
+Q 61
+EV: That area by the oak tree looks nice and flat.
+WHY: พื้นที่ราบเรียบ
+XA: ไม่ได้บอกว่าแห้ง
+XC: ไม่ได้บอกว่าเป็นทราย
+XD: ไม่มีรั้ว
+VOC: flat = ราบ
+
+GROUP 62-64 | Conversation with graphic
+IMG gg4-g62.jpg
+Q 62
+S: Why is the man traveling?
+EV: I'm supposed to be in Chicago to deliver a lecture tonight.
+WHY: ไปบรรยาย = give a talk
+XA: ไม่ได้ไปดูอสังหาฯ
+XB: ไม่ได้ไปสัมภาษณ์
+XD: ไม่ได้ไปเยี่ยมครอบครัว
+VOC: deliver a lecture = บรรยาย
+
+Q 63
+EV: your flight is delayed by an hour
+WHY: เที่ยวบินที่ล่าช้า (Delayed) คือ Flight 105
+XB: 451 ตรงเวลา
+XC: 57 ถูกยกเลิก
+XD: 23 กำลังขึ้นเครื่อง
+VOC: delayed = ล่าช้า
+
+Q 64
+EV: the airline's offering all passengers ... a free meal voucher ... — Oh, that's a nice surprise!
+WHY: จะได้คูปองอาหารฟรี
+XA: ไม่มีการคืนเงิน
+XB: ประตูไม่ได้เปลี่ยน
+XC: ไม่เกี่ยวกับอาหารบนเครื่อง
+VOC: voucher = คูปอง/บัตรกำนัล
+
+GROUP 65-67 | Conversation with graphic
+IMG gg4-g65.jpg
+Q 65
+EV: sales of our pet food aren't as good as we'd hoped
+WHY: สินค้าขายไม่ดี
+XA: ไม่มีคู่แข่งแก้ต้นแบบ
+XB: ค่าโฆษณาโซเชียลถูก ไม่ใช่แพงเกิน
+XC: ไม่มีโครงการล่าช้า
+VOC: breakdown = รายละเอียดแยกย่อย
+
+Q 66
+EV: I think we're better off spending $16 per thousand people.
+WHY: $16 ต่อพันคนในกราฟ = Newspaper
+XA: Television $28
+XC: Radio $10
+XD: Social media $2.50 ที่ใช้อยู่แล้วแต่ขายไม่ได้
+VOC: pricier = แพงกว่า
+
+Q 67
+EV: Please ask Paul to start drafting a new ad.
+WHY: ไปบอก Paul (เพื่อนร่วมงาน)
+XA: ไม่ได้จ้างพนักงานเพิ่ม
+XB: ไม่ได้ทำแบบสำรวจ
+XC: ไม่ได้ทำสไลด์
+VOC: draft = ร่าง
+
+GROUP 68-70 | Conversation with graphic
+IMG gg4-g68.jpg
+Q 68
+EV: So many visitors to the area are coming in to ask us about things to do here ... The food map we're making
+WHY: ให้ข้อมูลนักท่องเที่ยวและทำแผนที่ → สำนักงานการท่องเที่ยว
+XA: รายการทีวีเป็นเพียงเหตุผล ไม่ใช่ที่ทำงาน
+XB: ไม่ใช่โรงเรียนสอนทำอาหาร
+XC: ไม่ใช่สถานีรถไฟ
+VOC: premiere = ออกอากาศครั้งแรก
+
+Q 69
+EV: Ever since that cooking show premiered on television last year
+WHY: รายการทีวีออกอากาศครั้งแรกปีที่แล้ว
+XB: ไม่มีแคมเปญโฆษณา
+XC: ไม่มีสวนชุมชน
+XD: ไม่มีเทศกาลถูกยกเลิก
+VOC: feature (v.) = นำเสนอ
+
+Q 70
+EV: The place at the corner of Second and Fielding Streets has moved ... I'll take it off.
+WHY: หัวมุม Fielding St กับ Second Ave ในแผนที่ = Diaz Family Restaurant
+XA: Tokyo Café อยู่มุม Fielding กับ First Ave
+XC: Yang Bistro อยู่ฝั่ง First Ave
+XD: Fontana's Desserts อยู่ถนน Jones Ave
+VOC: corner = หัวมุม

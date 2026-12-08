@@ -1,0 +1,335 @@
+# เทาเทา Test 5 — Part 3 (ข้อ 32–70)
+
+GROUP 32-34 | Conversation
+Q 32
+EV: I was supposed to show him these sales figures for our new tablet computer
+WHY: จะไปแสดงข้อมูลยอดขาย = present some data
+XA: ไม่ได้ซ่อมคอม (tablet เป็นสินค้า)
+XB: ไม่ใช่ส่งพัสดุ
+XC: ไม่ได้ต่อรองเส้นตาย
+VOC: sales figures = ตัวเลขยอดขาย
+
+Q 33
+D: He is leading a facility tour.
+EV: He's at a doctor's appointment
+WHY: ไปหาหมอ
+XA: ไม่ได้ไปกินข้าว
+XC: ไม่ได้ไปงานแสดงสินค้า
+XD: ไม่ได้นำทัวร์
+VOC: unavailable = ไม่ว่าง
+
+Q 34
+EV: I'll be conducting job interviews all day tomorrow.
+WHY: พรุ่งนี้สัมภาษณ์งานทั้งวัน
+XB: ไม่ได้ทำงานที่อื่น
+XC: ไม่ได้ติดตั้งอุปกรณ์
+XD: ไม่ได้ทำรายงานยอดขาย
+VOC: conduct = ดำเนินการ
+
+GROUP 35-37 | Conversation
+Q 35
+EV: I have tickets for the August 8th performance ... but I'd like to go on a later date
+WHY: ต้องการเปลี่ยนตั๋ว
+XA: ไม่ได้ยืนยันข้อกำหนด
+XC: ปฏิเสธการสมัครสมาชิก
+XD: ไม่ได้ถามเรื่องอาสา
+VOC: exchange = แลกเปลี่ยน
+
+Q 36
+S: What does the woman explain to the man?
+EV: Actually, that policy only applies to theater members.
+WHY: นโยบายเปลี่ยนตั๋วฟรีใช้กับสมาชิกเท่านั้น
+XA: ไม่ได้บอกว่าขายหมด
+XB: ระบบไม่ได้ล่ม
+XC: ไม่ได้พูดถึงย่าน
+VOC: apply to = ใช้กับ
+
+Q 37
+EV: the exchanges will cost you $8 per ticket ... — Thanks, but I'll just take the exchanges.
+WHY: ยอมจ่ายค่าธรรมเนียมเปลี่ยนตั๋ว
+XB: ไม่ได้ไปถึงเร็ว
+XC: ไม่ได้ลงชื่อในรายการ
+XD: ไม่ได้ขอความเห็นคนอื่น
+VOC: waive = ยกเว้น
+
+GROUP 38-40 | Conversation
+Q 38
+EV: I need a photograph of myself for a travel visa application
+WHY: ถ่ายรูปติดวีซ่า
+XA: ไม่ได้ซื้อหนังสือนำเที่ยว
+XB: ไม่ได้ฝากกระเป๋า
+XD: ไม่ได้มารับใบสมัคร
+VOC: visa = วีซ่า
+
+Q 39
+EV: It's supposed to be a certain size. I forgot to bring that information
+WHY: ลืมข้อมูลขนาดรูป
+XA: ไม่ใช่แผนการเดินทาง
+XB: ไม่ใช่ถุง
+XC: ไม่ใช่เสื้อผ้า
+VOC: requirement = ข้อกำหนด
+
+Q 40
+C: Consult with a manager
+EV: I can look it up online for you on this computer.
+WHY: เสนอค้นหาออนไลน์
+XB: ไม่ต้องให้กลับมาใหม่
+XC: ไม่ได้ปรึกษาผู้จัดการ
+XD: ไม่ได้ให้ยืมของ
+VOC: look up = ค้นหา
+
+GROUP 41-43 | Conversation
+Q 41
+EV: your announcement about the company moving offices
+WHY: การย้ายสำนักงาน = business relocation
+XA: ไม่ใช่โฆษณา
+XB: ไม่ใช่ออกแบบสินค้า
+XC: พูดถึงการขยายพนักงาน แต่ไม่ใช่คณะกรรมการจ้างงาน
+VOC: square footage = พื้นที่ (ตร.ฟุต)
+
+Q 42
+EV: Couldn't you postpone it by a few weeks? — I mean, that was the president's decision.
+WHY: ประธานตัดสินแล้ว → เปลี่ยนแผนไม่ได้
+XB: ไม่มีสัญญา
+XC: ไม่มีผู้บริหารกลับจากทริป
+XD: ไม่ได้บอกว่าประกาศผิด
+VOC: postpone = เลื่อน
+
+Q 43
+EV: I'll discuss the problem with the team
+WHY: จะคุยกับพนักงานในทีม
+XA: ไม่ได้ไปไซต์ก่อสร้าง
+XB: ไม่ได้เก็บเอกสาร
+XC: ไม่ได้ทำใบเสนอราคา
+VOC: rearrange = จัดใหม่
+
+GROUP 44-46 | Conversation
+Q 44
+EV: prepare the soil in the carrot field for planting
+WHY: ไร่แครอท → ฟาร์มผัก
+XA: ไม่ใช่ซูเปอร์มาร์เก็ต
+XB: ไม่ใช่ร้านอาหาร
+XD: ไม่ใช่บริษัทจัดเลี้ยง
+VOC: fertilizer = ปุ๋ย
+
+Q 45
+EV: The special fertilizer we ordered hasn't arrived.
+WHY: ของที่สั่งยังไม่มา
+XA: ไม่มีเครื่องเสีย
+XB: ไม่มีงานถูกยกเลิก
+XC: ไม่มีอาหารเสีย
+VOC: supplier = ผู้จัดส่ง
+
+Q 46
+EV: Why don't you take the truck over to pick up fertilizer from the local farm supply store?
+WHY: แนะนำให้ขับรถไปร้าน
+XA: ไม่มีเมนู
+XC: ไม่ได้ติดป้าย
+XD: ไม่ได้ให้เลื่อนงาน (ต้องปลูกเลย)
+VOC: pick up = ไปรับ/ซื้อ
+
+GROUP 47-49 | Conversation
+Q 47
+EV: we've figured out what's wrong with your car
+WHY: ซ่อมรถ → อู่ซ่อมรถ
+XA: ไม่ใช่ตลาดกลางแจ้ง
+XC: ไม่ใช่สถานีรถไฟใต้ดิน
+XD: ไม่ใช่ลานจอดรถ
+VOC: fuel filter = ไส้กรองน้ำมัน
+
+Q 48
+EV: Could I ... handle the replacement myself? — With the way your car is designed, it wouldn't be an easy job. There are a lot of steps.
+WHY: กระบวนการซับซ้อน
+XA: ไม่ได้พูดถึงอากาศ
+XB: ไม่ได้พูดถึงระยะทาง
+XD: ไม่ได้พูดถึงประกัน
+VOC: complicated = ซับซ้อน
+
+Q 49
+EV: I'll go out and get something to eat ... I've never been to this area before. — There's a great diner over that way.
+WHY: บอกว่าไม่เคยมาแถวนี้ → ขอคำแนะนำร้านอาหาร
+XA: ไม่ได้แสดงความตื่นเต้น
+XC: ไม่ได้ปฏิเสธงาน
+XD: ไม่ได้อธิบายความผิดพลาด
+VOC: diner = ร้านอาหารเล็ก ๆ
+
+GROUP 50-52 | Conversation
+Q 50
+EV: I won a prize for streamlining our customer support processes
+WHY: ปรับปรุงขั้นตอนงานบริการ = workflow
+XB: ไม่ได้พูดถึงคะแนนลูกค้า
+XC: ไม่ใช่ครบรอบการทำงาน
+XD: ไม่ใช่การนำของเสียมาใช้
+VOC: streamline = ทำให้กระชับ
+
+Q 51
+EV: I got most of them from a workshop I went to earlier this year
+WHY: เข้าเวิร์กช็อปต้นปี
+XA: ไม่ได้อ่านหนังสือ
+XB: ไม่ได้แจกแบบสำรวจ
+XD: ไม่ได้เริ่มงานอดิเรก
+VOC: deserve credit = สมควรได้รับเครดิต
+
+Q 52
+EV: I'm going to set it aside for now. I'd like to make a down payment on a house someday.
+WHY: เก็บเงินไว้ = เพิ่มเงินออม
+XA: ไม่ได้ไปเที่ยว
+XC: ไม่ได้เลี้ยงเพื่อน
+XD: ไม่ได้บริจาค
+VOC: down payment = เงินดาวน์
+
+GROUP 53-55 | Conversation
+Q 53
+EV: can we talk for a minute about the summer internships?
+WHY: โครงการฝึกงาน
+XA: ไม่ใช่เฟอร์นิเจอร์
+XB: ไม่ใช่การจัดสรรงบ
+XD: ไม่ใช่การปรับโครงสร้าง
+VOC: intern = นักศึกษาฝึกงาน
+
+Q 54
+EV: managing the two of them is interfering with our team's regular duties. We've been spending hours each day on it.
+WHY: ใช้เวลามาก = time-consuming
+XA: ไม่ได้พูดเรื่องที่นั่ง
+XB: ไม่ได้พูดว่าไม่มีคุณสมบัติ
+XC: ไม่มีการประเมินราคาผิด
+VOC: interfere with = รบกวน
+
+Q 55
+EV: let's include this issue on the agenda for tomorrow's staff meeting
+WHY: เพิ่มเรื่องในวาระประชุม
+XA: ไม่ได้แจกแบบสอบถาม
+XB: ไม่ได้ใช้เงินเพิ่ม
+XD: ไม่ได้เคลียร์ห้อง
+VOC: agenda = วาระ
+
+GROUP 56-58 | Conversation
+Q 56
+EV: Thank you for coming in to talk about our proposal to acquire your game studio.
+WHY: คุยข้อตกลงทางธุรกิจ (การซื้อกิจการ)
+XA: ไม่ใช่การให้คำปรึกษาลูกค้า
+XB: ไม่ใช่การเขียนบทความ
+XC: ไม่ได้ดูอสังหาฯ
+VOC: acquire = ซื้อกิจการ
+
+Q 57
+D: It has an experienced management team.
+EV: Browder's customer base is so large.
+WHY: ฐานลูกค้าใหญ่
+XB: ไม่ได้พูดว่าก่อตั้งนาน
+XC: ไม่ได้พูดถึงชุมชน
+XD: ไม่ได้พูดถึงผู้บริหาร
+VOC: customer base = ฐานลูกค้า
+
+Q 58
+EV: the more important goal is coming up with unique ideas for games. We spend a lot of time and effort on that.
+WHY: ทุ่มเทการคิดไอเดียสร้างสรรค์
+XA: ประสิทธิภาพเป็นสิ่งที่อีกฝ่ายให้ความสำคัญ
+XB: ไม่ได้พูดเรื่องภาพลักษณ์
+XD: ไม่ได้พูดเรื่องกฎระเบียบ
+VOC: unique = ไม่ซ้ำใคร
+
+GROUP 59-61 | Conversation
+Q 59
+EV: The assembly line is about to finish making the mountain bikes
+WHY: สายการผลิตจักรยาน → อุตสาหกรรมการผลิต
+XB: ไม่ใช่ท่องเที่ยว
+XC: ไม่ใช่การแพทย์
+XD: ไม่ใช่ไอที
+VOC: assembly line = สายการประกอบ
+
+Q 60
+EV: What do you think about shutting down early and giving them the afternoon off?
+WHY: เสนอปิดเร็ว
+XA: ไม่ได้สั่งวัสดุ
+XC: ไม่ได้เตือนความปลอดภัย
+XD: ไม่ได้ตรวจสเปก
+VOC: shut down = ปิด
+
+Q 61
+EV: I'll make an announcement over the loudspeakers now.
+WHY: ประกาศผ่านลำโพง = ระบบเสียงตามสาย
+XA: ไม่ได้พิมพ์เอกสาร
+XB: ไม่ได้ส่งงบ
+XC: ไม่ได้ยกเลิกนัด
+VOC: public address system = ระบบประกาศ
+
+GROUP 62-64 | Conversation with graphic
+IMG gg5-g62.jpg
+Q 62
+D: It has new cast members.
+EV: We wanted to catch the production one more time before it goes on tour next month.
+WHY: กำลังจะออกทัวร์
+XA: ไม่ได้พูดว่าตั๋วหายาก
+XC: ทัวร์เดือนหน้า ไม่ใช่แสดงมาแล้ว 1 เดือน
+XD: มีตัวแทนเพียงคืนนี้ ไม่ใช่นักแสดงใหม่
+VOC: production = การแสดง (ละคร)
+
+Q 63
+EV: It's too bad that Purva Shah was sick though. Her replacement gave a good performance
+WHY: Purva Shah เล่นบท Nadia → คืนนี้มีคนแทนบท Nadia
+XB: Rick เล่นโดย Hugh Macdonald ซึ่งเล่นคืนนี้
+XC: Jasmine ไม่ถูกพูดถึง
+XD: Shane ไม่ถูกพูดถึง
+VOC: replacement = ผู้แสดงแทน
+
+Q 64
+EV: Ian and I are planning to grab dinner nearby. Do you want to join us? — Sure.
+WHY: ไปกินข้าว = ร้านอาหาร
+XA: ลานจอดรถปิด 4 ทุ่ม เป็นเรื่องเวลา
+XB: ไม่ได้ไปสำนักงานโรงละคร
+XD: ไม่ใช่ศูนย์ประชุม
+VOC: grab dinner = ไปกินข้าวเย็น
+
+GROUP 65-67 | Conversation with graphic
+IMG gg5-g65.jpg
+Q 65
+EV: present the housing department's budget to the city administrators
+WHY: ฝ่ายที่อยู่อาศัยของเมือง → หน่วยงานรัฐ
+XB: ไม่ใช่ร้านพิมพ์
+XC: ไม่ใช่สำนักงานกฎหมาย
+XD: ไม่ใช่เอเจนซีการตลาด
+VOC: administrator = ผู้บริหาร
+
+Q 66
+EV: I'm sure I ordered more sticky notes than this.
+WHY: Sticky notes = 5 boxes
+XA: 3 boxes = ปากกา
+XC: 7 boxes = คลิปหนีบกระดาษ
+XD: 4 boxes = แฟ้ม
+VOC: sticky note = กระดาษโน้ตกาว
+
+Q 67
+EV: So should we take these boxes of binders to Ms. Chan's office?
+WHY: ถามเรื่องย้ายกล่อง
+XA: ไม่ได้สั่งใหม่ (ของที่เหลือจะส่งตามมา)
+XB: ไม่ได้แจ้งเพื่อนร่วมงาน
+XC: ไม่ได้ทดสอบสินค้า
+VOC: binder = แฟ้ม
+
+GROUP 68-70 | Conversation with graphic
+IMG gg5-g68.jpg
+Q 68
+S: What problem does the man mention?
+EV: I've never seen lines this long at this terminal before.
+WHY: อาคารผู้โดยสารคนแน่นผิดปกติ
+XA: ตารางไม่ได้ผิด
+XC: ไม่ได้พูดว่าผังสับสน
+XD: ไม่ได้ลืมเอกสาร
+VOC: security screening = การตรวจความปลอดภัย
+
+Q 69
+EV: the departure board now says our flight is delayed by 40 minutes
+WHY: ล่าช้า 40 นาที = Montreal
+XB: Winnipeg ตรงเวลา
+XC: Toronto ตรงเวลา
+XD: Calgary ล่าช้า 1 ชั่วโมง
+VOC: departure board = กระดานแสดงเที่ยวบินออก
+
+Q 70
+EV: Could you look into other options for getting to the convention center?
+WHY: ค้นหาทางเลือกการเดินทาง
+XA: ไม่ได้ดูพยากรณ์อากาศ
+XB: ไม่ได้แจ้งผู้จัดงาน
+XD: ไม่ได้ถามนโยบายสายการบิน
+VOC: look into = ตรวจสอบ

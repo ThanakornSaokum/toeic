@@ -1,0 +1,334 @@
+# เทาเทา Test 3 — Part 3 (ข้อ 32–70)
+
+GROUP 32-34 | Conversation
+Q 32
+EV: important guests holding a meeting ... in the hotel's main conference room
+WHY: พูดถึงห้องประชุมหลักของโรงแรม → ทำงานที่โรงแรม
+XA: ไม่ใช่ธนาคาร
+XC: มีอุปกรณ์อิเล็กทรอนิกส์ แต่ไม่ใช่ร้านขาย
+XD: ไม่ใช่คลินิก
+VOC: conference room = ห้องประชุม
+
+Q 33
+EV: One of the projectors won't switch on. Could you take a look at it? — I'll also check the other equipment and computers ... and run some diagnostic tests.
+WHY: ซ่อมโปรเจกเตอร์และตรวจคอมพิวเตอร์ → ช่างเทคนิคคอมพิวเตอร์
+XA: ไม่ใช่พนักงานต้อนรับ
+XB: ผู้หญิงเป็นคนมีกุญแจ ไม่ใช่เขาเป็น รปภ.
+XC: ไม่ได้ทำความสะอาด
+VOC: diagnostic test = การทดสอบวินิจฉัยปัญหา
+
+Q 34
+S: What will the woman give the man?
+EV: let me give you the key. The room is locked right now.
+WHY: ให้กุญแจเพราะห้องล็อกอยู่
+XA: ไม่มีตารางงาน
+XC: ไม่มีคู่มือ
+XD: ไม่มีกาแฟ
+VOC: locked = ล็อกอยู่
+
+GROUP 35-37 | Conversation
+Q 35
+EV: Thanks for calling Lyleton Tree Service. This is Lauren. How may I help you today?
+WHY: รับสายลูกค้าและนัดคิวช่าง → พนักงานต้อนรับ
+XB: ไม่ได้ขายดอกไม้
+XC: เธอจะส่งผู้เชี่ยวชาญไป ไม่ได้ไปเอง
+XD: ไม่ใช่ช่างไม้
+VOC: specialist = ผู้เชี่ยวชาญ
+
+Q 36
+EV: one of the large oak trees on my property has died. I'd like to have it cut down
+WHY: ขอใช้บริการตัดต้นไม้
+XA: ไม่ได้ถามขั้นตอน
+XB: ไม่มีการจัดส่ง
+XD: ไม่ได้ร้องเรียนใบแจ้งหนี้
+VOC: cut down = โค่น ตัดลง
+
+Q 37
+EV: First, I'll need your address
+WHY: ขอที่อยู่
+XA: ไม่ได้ขอรูป
+XC: ไม่ได้ขอเบอร์โทร
+XD: ไม่มีรหัสผ่าน
+VOC: evaluate = ประเมิน
+
+GROUP 38-40 | Conversation
+Q 38
+EV: Do you have it in the next larger size?
+WHY: ถามหาเสื้อไซซ์ใหญ่ขึ้น
+XB: ไม่ได้ถามราคา
+XC: คลังสินค้าถูกพูดถึงโดยผู้หญิง
+XD: ไม่ได้ถามเวลาเปิดปิด
+VOC: dress shirt = เสื้อเชิ้ต
+
+Q 39
+D: Put a shirt back on a shelf
+EV: Would you like me to have it sent to your home?
+WHY: เสนอส่งเสื้อไปที่บ้าน
+XA: ไม่ได้เปิดห้องลอง
+XB: ไม่ได้หาสีอื่น
+XD: ไม่ได้เก็บเสื้อเข้าชั้น
+VOC: refund = คืนเงิน
+
+Q 40
+EV: Your Shipley's ... store has your size. It's not far from here.
+WHY: สาขาอื่นที่อยู่ใกล้มีไซซ์ → เขาจะไปร้านอื่น
+XA: ไม่ได้ติดต่อผู้ผลิต
+XB: ต้องใช้เสื้อพรุ่งนี้ จึงไม่ได้กลับมาพรุ่งนี้
+XC: ไม่มีแคตตาล็อก
+VOC: in luck = โชคดี
+
+GROUP 41-43 | Conversation
+Q 41
+EV: my friend Sophia who owns the place
+WHY: เป็นเจ้าของแกลเลอรี
+XA: ไม่ใช่ครู
+XB: แกลเลอรีมีภาพพิมพ์ แต่ไม่ได้บอกว่าเธอเป็นศิลปิน
+XC: ไม่ใช่นายหน้า
+VOC: gallery = หอศิลป์
+
+Q 42
+EV: This art gallery is packed. Do you think it's always like this?
+WHY: สงสัยเรื่องจำนวนคนที่แน่น
+XA: ไม่ได้ถามผู้สร้างผลงาน
+XB: ไม่ได้ถามเรื่องแสงไฟ
+XD: ไม่ได้ถามว่าเปิดมานานเท่าไร
+VOC: packed = แน่นขนัด
+
+Q 43
+EV: let me show you both some new prints we just hung up. Follow me.
+WHY: จะพาไปดูภาพพิมพ์ใหม่ = ดูงานศิลปะ
+XA: ไม่ได้ซื้อภาพ
+XB: ไม่ได้กินข้าว
+XC: ไม่มีแบบแปลน
+VOC: print = ภาพพิมพ์
+
+GROUP 44-46 | Conversation
+Q 44
+EV: how are plans progressing for our mobile phone release?
+WHY: พูดถึงการเปิดตัวโทรศัพท์มือถือ
+XA: ไม่ใช่แล็ปท็อป
+XC: ไม่ใช่สายรัดข้อมือฟิตเนส
+XD: ไม่ใช่อุปกรณ์นำทาง
+VOC: release = การเปิดตัว
+
+Q 45
+EV: I'm working with our marketing firm to develop the advertising campaign
+WHY: ทำแคมเปญโฆษณา = marketing campaign
+XB: ไม่ใช่สัญญาขนส่ง
+XC: ไม่ใช่การต่อรองค่าธรรมเนียม
+XD: ไม่ใช่ฟีเจอร์การออกแบบ
+VOC: campaign = แคมเปญ
+
+Q 46
+EV: I'm really concerned about the growing amount of competition
+WHY: กังวลเรื่องคู่แข่งที่เพิ่มขึ้น
+XA: ไม่ได้พูดเรื่องขาดพนักงาน
+XB: ไม่ได้พูดเรื่องซัพพลายเชน
+XC: ไม่ได้พูดเรื่องงบ
+VOC: stand out = โดดเด่น
+
+GROUP 47-49 | Conversation
+Q 47
+EV: increases my chances of receiving the Innovation Award this year
+WHY: หวังจะได้รับรางวัล
+XA: ไม่ได้พูดเรื่องเลื่อนตำแหน่ง
+XC: นำเสนอไปแล้ว
+XD: ไม่ได้ย้ายเมือง
+VOC: award = รางวัล
+
+Q 48
+D: The man should also give a presentation.
+EV: some of the numbers in my presentation came from you. The statistics you gave me really improved it.
+WHY: บอกว่าตัวเลขมาจากเขาและช่วยให้ดีขึ้น → ขอบคุณที่ช่วย
+XB: ไม่ได้บอกว่ามีคนได้เครดิตผิด
+XC: ไม่ได้สงสัยความถูกต้อง
+XD: ไม่ได้ชวนเขานำเสนอ
+VOC: statistics = สถิติ
+
+Q 49
+EV: did you see the email saying that recordings of presentations should be uploaded ... — I'll take care of that this afternoon.
+WHY: เตือนว่ามีงานต้องทำ (อัปโหลดไฟล์บันทึก)
+XA: ไม่มีการยกเลิกประชุม
+XB: ไม่มีสินค้าออกใหม่
+XC: ไม่มีรายงาน
+VOC: take care of = จัดการ
+
+GROUP 50-52 | Conversation
+Q 50
+EV: the water will be shut off tomorrow from 6am till noon
+WHY: จะปิดน้ำพรุ่งนี้
+XA: ไม่มีอุปกรณ์ใหม่
+XB: ไม่มีการตรวจ
+XC: ไม่มีการส่งของ
+VOC: shut off = ปิด (น้ำ/ไฟ)
+
+Q 51
+EV: we won't be able to open for breakfast ... serve lunch and dinner ... servers
+WHY: เสิร์ฟอาหารเช้า กลางวัน เย็น และมีพนักงานเสิร์ฟ → ร้านอาหาร
+XA: ไม่ใช่โรงงาน
+XB: ไม่ใช่ร้านขายของชำ
+XD: ไม่ใช่บริษัทขนส่ง
+VOC: server = พนักงานเสิร์ฟ
+
+Q 52
+EV: I'll call everyone who's scheduled to work the morning shift
+WHY: จะโทรหาพนักงานกะเช้า
+XA: ไม่มีสัมภาษณ์
+XB: ไม่มีการอบรม
+XD: ไม่ได้ทำความสะอาดไส้กรอง
+VOC: shift = กะ
+
+GROUP 53-55 | Conversation
+Q 53
+EV: the new healthcare software is all set up on your computer now
+WHY: ติดตั้งซอฟต์แวร์เสร็จ
+XA: ไม่ได้ซื้อคอม
+XC: ไม่ได้ไปหาหมอ
+XD: ไม่ได้ทำวิดีโออบรม
+VOC: set up = ติดตั้ง
+
+Q 54
+EV: patients can access all their medical records from different providers through one central system
+WHY: เข้าถึงข้อมูลได้ง่ายจากระบบกลาง
+XA: ไม่ได้พูดเรื่องราคา
+XB: ไม่ได้พูดเรื่องประหยัดพลังงาน
+XD: ไม่ได้พูดเรื่องซัพพอร์ต 24 ชม.
+VOC: medical records = เวชระเบียน
+
+Q 55
+EV: These forms need to be signed before the courier arrives
+WHY: แบบฟอร์มต้องเซ็นก่อนพนักงานส่งเอกสารมา
+XA: ไม่ได้ขอความช่วยเหลือทั่วไป
+XB: ไม่ได้รับออเดอร์อาหาร
+XD: ลูกค้ายังไม่มา (courier จะมา)
+VOC: courier = พนักงานส่งเอกสาร
+
+GROUP 56-58 | Conversation
+Q 56
+EV: we're voting on it during tomorrow's City Council meeting
+WHY: ลงมติในที่ประชุมสภาเมือง → เจ้าหน้าที่เมือง
+XA: ไม่ใช่นักข่าว
+XB: ไม่ได้ซ่อมรางเอง
+XC: ไม่ใช่บริษัทนำเที่ยว
+VOC: city council = สภาเทศบาล
+
+Q 57
+EV: shutting down that train line for six full weeks in the summer will not be popular ... — Well, summer is the region's busiest season.
+WHY: เสริมว่าฤดูร้อนคนเยอะ = เห็นด้วยกับความเห็นของผู้ชาย
+XA: ไม่ได้ประหลาดใจ
+XB: ไม่มีเรื่องขึ้นราคา
+XD: ไม่ได้ขอความช่วยเหลือ
+VOC: reservation = ข้อกังวล
+
+Q 58
+EV: I'll write up a list of our concerns to discuss at the meeting.
+WHY: จะเขียนรายการข้อกังวล
+XB: ไม่ได้ยืนยันเวลาประชุม
+XC: ไม่ได้ตรวจอุปกรณ์
+XD: ไม่ได้ปรับงบ
+VOC: write up = เขียนสรุป
+
+GROUP 59-61 | Conversation
+Q 59
+EV: my monthly car payment
+WHY: ค่างวดรถ = automobile
+XB: ไม่ใช่บ้าน
+XC: ไม่ใช่บัตรเครดิต
+XD: ไม่ใช่บิลค่ารักษา
+VOC: due = ถึงกำหนดชำระ
+
+Q 60
+EV: we're having a problem with our payment network this morning
+WHY: ระบบชำระเงินออนไลน์มีปัญหา
+XB: ไม่ได้พูดว่าพนักงานไม่พอ
+XC: ไม่ได้พูดถึงผู้จัดการ
+XD: รหัสผ่านไม่ได้ผิด
+VOC: network = เครือข่าย
+
+Q 61
+EV: Will I have to pay extra or be penalized ...? — No, we are guaranteeing that this will not happen
+WHY: รับรองว่าจะไม่ถูกปรับ = ไม่เสียค่าปรับล่าช้า
+XA: ไม่ได้บอกว่าจ่ายได้ภายในวัน
+XB: ไม่มีการคืนเงิน
+XC: ไม่ได้พูดถึงเวลารอ
+VOC: penalize = ลงโทษ ปรับ
+
+GROUP 62-64 | Conversation with graphic
+IMG gg3-g62.jpg
+Q 62
+S: Where does the man work?
+EV: you've reached Graham and Associates ... managing my accounts and preparing my taxes
+WHY: บริการบัญชีและภาษี → สำนักงานบัญชี
+XA: ไม่ใช่เอเจนซีโฆษณา
+XC: ไม่ใช่สำนักพิมพ์
+XD: ไม่ใช่อสังหาฯ
+VOC: associate = ผู้ร่วมงาน/พนักงาน
+
+Q 63
+EV: Would the 16th work? ... We have a staff meeting until 11am
+WHY: วันที่ 16 = Wednesday (ตารางมีประชุม 9–11) จึงพบได้หลังจากนั้น
+XA: Monday = วันที่ 14
+XB: Tuesday 15 เธอไม่ว่าง
+XD: Thursday 17 เขาลาพัก
+VOC: availability = เวลาว่าง
+
+Q 64
+D: A résumé
+EV: Can I have his email address
+WHY: ขออีเมล
+XB: ไม่มีใบเสร็จ
+XC: ไม่ได้ขอใบเสนอราคา
+XD: ไม่ได้ขอประวัติย่อ
+VOC: beforehand = ล่วงหน้า
+
+GROUP 65-67 | Conversation with graphic
+IMG gg3-g65.jpg
+Q 65
+EV: I'd like to order 50 custom sweatshirts with my company's logo
+WHY: ร้านรับทำเสื้อพิมพ์/ปักโลโก้ตามสั่ง
+XA: ไม่ใช่บริษัทออกแบบแฟชั่น
+XC: ไม่ใช่ร้านอุปกรณ์กีฬา
+XD: ไม่ใช่ร้านมือสอง
+VOC: custom = สั่งทำ
+
+Q 66
+EV: Could you put the logo in the bottom corner near the waist?
+WHY: มุมล่างใกล้เอวด้านหน้า = ตำแหน่ง 3
+XA: 1 อยู่ที่แขนเสื้อ
+XB: 2 อยู่กลางหน้าอก
+XD: 4 อยู่ด้านหลัง
+VOC: waist = เอว
+
+Q 67
+EV: Would it be possible to pay for expedited service?
+WHY: จ่ายเพิ่มเพื่อบริการเร่งด่วน
+XA: ไม่ได้พูดถึงวัสดุ
+XB: ไม่ได้พูดถึงสี
+XC: ไม่ได้พูดถึงขนาด
+VOC: expedited = เร่งด่วน; mock-up = แบบตัวอย่าง
+
+GROUP 68-70 | Conversation with graphic
+IMG gg3-g68.jpg
+Q 68
+EV: our upcoming performance ... our band
+WHY: แสดงดนตรีเป็นวง → นักดนตรี
+XA: ไม่ใช่ผู้จัดการเวที
+XC: ไม่ใช่ดีเจวิทยุ
+XD: ไม่ใช่ผู้บริหารค่ายเพลง
+VOC: rehearse = ซ้อม
+
+Q 69
+EV: our new drummer ... doesn't have much stage experience
+WHY: กังวลเรื่องมือกลองขาดประสบการณ์
+XA: ไม่มีอุปกรณ์เสียงเสีย
+XB: ไม่ได้พูดเรื่องเนื้อเพลง
+XD: ไม่มีปัญหาห้องซ้อม
+VOC: drum solo = การโซโล่กลอง
+
+Q 70
+EV: The solo is in the Brandon Toprak song. We could replace that one
+WHY: เพลงของ Brandon Toprak คือ "Lake Charon"
+XA: Roses on a Hill เป็นของ Marta Ruiz
+XB: Time Again Blues เป็นของ Oliver Hughes
+XD: Ice at Dawn เป็นของ Zaina Feras
+VOC: replace = แทนที่

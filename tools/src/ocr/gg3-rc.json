@@ -1,0 +1,504 @@
+{
+"101": {
+"S": "Edison Delivery's trucks leave the warehouse promptly ------- G00Am.each = morning",
+"A": "at",
+"B": "on",
+"C": "for",
+"D": "with"
+},
+"102": {
+"S": "A ------- copy of the rental agreement for the apartment has been delivered to the main office.",
+"A": "signature",
+"B": "sign",
+"C": "signs",
+"D": "signed"
+},
+"103": {
+"S": "------- can be made online or by calling customer service between 6:30 a.m. and 5:30 p.m.",
+"A": "Reserve",
+"B": "Reserved",
+"C": "Reservations",
+"D": "Reservable"
+},
+"104": {
+"S": "Ms. Shimabukuro rose through the ranks ------- and became the manager in less than two years.",
+"A": "quick",
+"B": "quicken",
+"C": "quickly",
+"D": "quickening"
+},
+"105": {
+"S": "Geology Monthly is a professional journal with articles written ------- for experts in the field.",
+"A": "specify",
+"B": "had specified",
+"C": "specifics",
+"D": "specifically"
+},
+"106": {
+"S": "The Hollytown Arena designates an area where fans can meet their ------- athletes after each game.",
+"A": "favorite",
+"B": "favoritism",
+"C": "favorites",
+"D": "favoring"
+},
+"107": {
+"S": "Billboards that advertise legal services are most effective when placed ------- business districts.",
+"A": "from",
+"B": "down",
+"C": "of",
+"D": "in"
+},
+"108": {
+"S": "Ms. Ueda was quite ------- with the wholesale prices offered by Rea's International Restaurant Suppliers.",
+"A": "advised",
+"B": "true",
+"C": "pleased",
+"D": "strong"
+},
+"109": {
+"S": "Geology Monthly is a professional journal with articles written ------- for experts in the field.",
+"A": "specify",
+"B": "had specified",
+"C": "specifics",
+"D": "specifically"
+},
+"110": {
+"S": "------- the year-end sale at Arthur's Camping Supplies, all winter items are discounted by 25 percent.",
+"A": "During",
+"B": "Although",
+"C": "As long as",
+"D": "In addition"
+},
+"111": {
+"S": "In the ~ future, a hardware store will open on the corner of Oak Boulevard and Primrose Avenue.",
+"A": "nears",
+"B": "nearly",
+"C": "nearness",
+"D": "near"
+},
+"112": {
+"S": "Mr. Careni requested that ------- from the technical support team come immediately to the Harrisburg office.",
+"A": "who",
+"B": "someone",
+"C": "which",
+"D": "themselves"
+},
+"113": {
+"S": "The time-entry system was ------- unavailable this afternoon, but it is functioning normally now.",
+"A": "directly",
+"B": "urgently",
+"C": "precisely",
+"D": "briefly"
+},
+"114": {
+"S": "The upcoming career fair ------- by more than 100 employers and job-recruiting agencies.",
+"A": "attend",
+"B": "were attended",
+"C": "was attending",
+"D": "will be attended"
+},
+"115": {
+"S": "------- theater at Landon Cinema is decorated with a different theme.",
+"A": "Even",
+"B": "Much",
+"C": "Each",
+"D": "All"
+},
+"116": {
+"S": "Changes to course content have been halted ------- the Salinas Academy transitions to a new online platform.",
+"A": "while",
+"B": "though",
+"C": "regarding",
+"D": "whether"
+},
+"117": {
+"S": "Bricktown Mayor Julian Trent will ------- help plant flowers in Evans Park this weekend.",
+"A": "personal",
+"B": "personalize",
+"C": "personally",
+"D": "personality"
+},
+"118": {
+"S": "Please replace pages 28 to 35 in the employee handbook with the ------- pages.",
+"A": "careful",
+"B": "updated",
+"C": "consistent",
+"D": "sizable"
+},
+"119": {
+"S": "------- we increased our Internet speed, we can download large documents much faster.",
+"A": "Since",
+"B": "Provided",
+"C": "Yet",
+"D": "Instead"
+},
+"120": {
+"S": "The lead graphic artist decides which photographs submitted by freelancers ------- to the creative director.",
+"A": "are sending",
+"B": "sender",
+"C": "should be sent",
+"D": "send"
+},
+"121": {
+"S": "------- you visit the Star Hotel, the cheerful staff makes you feel welcome.",
+"A": "Whenever",
+"B": "Whichever",
+"C": "Nevertheless",
+"D": "Altogether"
+},
+"122": {
+"S": "Ms. Matlou considered a legal career before ------- deciding to go to business school.",
+"A": "strictly",
+"B": "politely",
+"C": "ultimately",
+"D": "slightly"
+},
+"123": {
+"S": "Patrons of the festival enjoying picnic lunches on the concert hall's lawn is a ------- dating back almost a century.",
+"A": "traditional",
+"B": "tradition",
+"C": "traditionalist",
+"D": "traditions"
+},
+"124": {
+"S": "Many people ------- their online shopping carts when they discover what the shipping charge will be.",
+"A": "eject",
+"B": "abandon",
+"C": "resign",
+"D": "discourage"
+},
+"125": {
+"S": "The state's tourism Web site provides information on many of the erea's popular",
+"A": "situations",
+"B": "appeals",
+"C": "demands",
+"D": "attractions"
+},
+"126": {
+"S": "------- interested in learning more about Shana Fabian's sculptures should attend her talk at Deana Gallery on May 2.",
+"A": "Enough",
+"B": "Whoever",
+"C": "Each other",
+"D": "Those"
+},
+"127": {
+"S": "The merger between the Oznaze and Tellurisq companies was ------- settled following months of tough negotiations.",
+"A": "exactly",
+"B": "instantly",
+"C": "finally",
+"D": "easily"
+},
+"128": {
+"S": "Auto parts are shipped ------- two to three days unless the customer requests expedited delivery.",
+"A": "within",
+"B": "here",
+"C": "afterward",
+"D": "perhaps"
+},
+"129": {
+"S": "The interior designer selected some very ------- colors for the lobby walls.",
+"A": "massive",
+"B": "intense",
+"C": "direct",
+"D": "sudden"
+},
+"130": {
+"S": "Experts recommend that the cooling system be checked by a service technician at regular -------.",
+"A": "expanses",
+"B": "intervals",
+"C": "classifications",
+"D": "detachments"
+},
+"131": {
+"S": "Question 131",
+"A": "constant",
+"B": "nearby",
+"C": "early",
+"D": "recent"
+},
+"132": {
+"S": "Question 132",
+"A": "either",
+"B": "its",
+"C": "our",
+"D": "their"
+},
+"133": {
+"S": "Question 133",
+"A": "combine",
+"B": "revise",
+"C": "affect",
+"D": "occur"
+},
+"134": {
+"S": "Question 134",
+"A": "You should receive it tomorrow.",
+"B": "This order will take longer than usual to process.",
+"C": "The box is very heavy.",
+"D": "Please review the invoice attached to this e-mail."
+},
+"135": {
+"S": "Question 135",
+"A": "farmers",
+"B": "executives",
+"C": "consumers",
+"D": "merchants"
+},
+"136": {
+"S": "Question 136",
+"A": "In effect",
+"B": "Therefore",
+"C": "On occasion",
+"D": "Nevertheless"
+},
+"137": {
+"S": "Question 137",
+"A": "were inserting",
+"B": "have inserted",
+"C": "had been inserting",
+"D": "could have inserted"
+},
+"138": {
+"S": "Question 138",
+"A": "We want to start distributing the survey next week.",
+"B": "We value the feedback provided by you, our customers.",
+"C": "Despite higher costs, demand for our products has risen.",
+"D": "As we all know, fresh vegetables are good for you."
+},
+"139": {
+"S": "Question 139",
+"A": "remove",
+"B": "carry",
+"C": "discourage",
+"D": "manage"
+},
+"140": {
+"S": "Question 140",
+"A": "Their offices are not open on Sundays.",
+"B": "I also asked them to expand the garage.",
+"C": "Nevertheless, we have more vendors than last year.",
+"D": "Unfortunately, we could not reach a compromise."
+},
+"141": {
+"S": "Question 141",
+"A": "difficult",
+"B": "pleasant",
+"C": "expensive",
+"D": "specific"
+},
+"142": {
+"S": "Question 142",
+"A": "solution",
+"B": "solutions",
+"C": "solve",
+"D": "solving"
+},
+"143": {
+"S": "Question 143",
+"A": "widespread",
+"B": "convenient",
+"C": "ordinary",
+"D": "stable"
+},
+"144": {
+"S": "Question 144",
+"A": "The percentage of household waste sent to landfills has decreased recently.",
+"B": "Those who attended the ceremony applauded the new facility.",
+"C": "Employees at both drop-off sites can help unload materials.",
+"D": "The drop-off site in West Queensville opens next year."
+},
+"145": {
+"S": "Question 145",
+"A": "by",
+"B": "so",
+"C": "if",
+"D": "through"
+},
+"146": {
+"S": "Question 146",
+"A": "accepted",
+"B": "accepting",
+"C": "accepts",
+"D": "accept"
+},
+"147": {
+"S": "Why did Mr. Bailey send the e-mail to Man vasseule",
+"A": "To inquire about a product",
+"B": "To explain a new process to her",
+"C": "To discuss changes to a Web site",
+"D": "To ask her to contact a new client"
+},
+"148": {
+"S": "What does Mr. Bailey want to do?",
+"A": "Review a schedule",
+"B": "Hire additional staff",
+"C": "Open a new account",
+"D": "Meet with a new employee"
+},
+"149": {
+"S": "What is indicated about the T-shirt?",
+"A": "It was made by Lunarwave.",
+"B": "It is a size large.",
+"C": "It is made of cotton.",
+"D": "It was sold at a discounted price."
+},
+"150": {
+"S": "What must a customer do to return an item?",
+"A": "Complete an online form",
+"B": "Bring the item back within six months",
+"C": "Show an original store receipt",
+"D": "Mail the item to the manufacturer"
+},
+"151": {
+"S": "At 11:39 a.m., what does Ms. Morgan mean when she writes, \"I might be able to\"?",
+"A": "She could help organize a weekend event.",
+"B": "She could work Ms. Blanco's hours on Friday.",
+"C": "She could pick up some food for a party.",
+"D": "She could meet with Ms. Blanco during her break."
+},
+"152": {
+"S": "Who most likely is Mr. Cho?",
+"A": "A temporary worker",
+"B": "A party planner",
+"C": "A supervisor",
+"D": "A friend of Ms. Blanco's"
+},
+"153": {
+"S": "Why was the memo written?",
+"A": "To announce a recent decision",
+"B": "To introduce a new staff member",
+"C": "To describe a volunteer opportunity",
+"D": "To invite feedback on a new practice"
+},
+"155": {
+"S": "What is the purpose of the article?",
+"A": "To explain how a new technology works",
+"B": "To report on a group's recent activities",
+"C": "To recruit participants for a travel forum",
+"D": "To announce changes to a bus schedule"
+},
+"156": {
+"S": "What opinion does Mr. Elias express about driverless buses?",
+"A": "They are not safe under any circumstances.",
+"B": "Traffic regulations must be revised to accommodate them.",
+"C": "They are practical for limited purposes.",
+"D": "They are appropriate for Malaga but not for Swansea."
+},
+"157": {
+"S": "What is indicated about Ms. Deepak?",
+"A": "She was recently elected to the Swansea Town Council.",
+"B": "She collected data for a computer system.",
+"C": "She took notes during an emergency meeting.",
+"D": "She traveled to Malaga as a consultant."
+},
+"161": {
+"S": "How should someone apply for the position?",
+"A": "By visiting the company's offices",
+"B": "By submitting a résumé online",
+"C": "By calling a recruiting professional",
+"D": "By e-mailing a current employee"
+},
+"165": {
+"S": "What is the purpose of the e-mail?",
+"A": "To respond to a request for help",
+"B": "To promote the sale of a new product",
+"C": "To alert authorities to a security problem",
+"D": "To announce a new company policy"
+},
+"166": {
+"S": "What is suggested about Mr. Shepard?",
+"A": "He first contacted corporate security two days ago.",
+"B": "He does not use the corporate parking garage.",
+"C": "He does not know where Paulsen Hall is located.",
+"D": "He has the company app installed on his mobile device."
+},
+"167": {
+"S": "The word \"gain\" in paragraph 2, line 3, is closest In meaning to",
+"A": "win",
+"B": "obtain",
+"C": "collect",
+"D": "increase"
+},
+"170": {
+"S": "How many sessions still need speakers?",
+"A": "One",
+"B": "Three",
+"C": "Four",
+"D": "Six"
+},
+"186": {
+"S": "What is stated about Ms. Wairimu in the e-mail?",
+"A": "She resolved a complaint from one of her clients.",
+"B": "She responded to an employee questionnaire.",
+"C": "She is a member of the management team.",
+"D": "She is highly skilled in survey development."
+},
+"187": {
+"S": "What will most likely happen on February 23 ?",
+"A": "The Ushindi Group's Web site will be updated.",
+"B": "Mr. Bunyasi will review the advertising budget.",
+"C": "Ms. Wairimu will attend a meeting in the afternoon.",
+"D": "The management team will vote on a policy revision."
+},
+"188": {
+"S": "What can be concluded about the satisfaction survey?",
+"A": "It was sent by mail.",
+"B": "It was not distributed to clients according to the original timetable.",
+"C": "It was revised after the management team's meeting.",
+"D": "It was sent to clients around the world."
+},
+"189": {
+"S": "What news is reported on the second Web page?",
+"A": "Service rates will soon increase.",
+"B": "A marketing manager has been replaced.",
+"C": "Surveys will be conducted on a monthly basis.",
+"D": "An automated customer contact system will launch."
+},
+"190": {
+"S": "What digital marketing service will The Ushindi Group change based on responses to its survey?",
+"A": "Service A",
+"B": "Service B",
+"C": "Service C",
+"D": "Service D"
+},
+"195": {
+"S": "What movie did Ms. Pak see recently for the first time? 'A) Put a Roof on It ie THGUBh a Diamond Rain",
+"C": "Weekends and Memories",
+"D": "The Strange Drive"
+},
+"196": {
+"S": "What does the policy indicate about Undeniable ?",
+"A": "It does not accept poems.",
+"B": "It has no advertisements.",
+"C": "It requires writers to submit drawings.",
+"D": "It publishes the work of famous authors. ,"
+},
+"197": {
+"S": "According to the first e-mail, where did Mr. Sutherland discover Undeniable ?",
+"A": "In a public library",
+"B": "In a school bookstore",
+"C": "In a writing class",
+"D": "In a clothing shop"
+},
+"198": {
+"S": "What can be concluded about \"Waygone Beach\"?",
+"A": "It takes place in Portland, Oregon.",
+"B": "It was not accepted for publication.",
+"C": "It is Mr. Sutherland's first story.",
+"D": "It does not exceed 1,000 words."
+},
+"199": {
+"S": "How much did Mr. Sutherland receive for his story in the June issue of Undeniable ?",
+"A": "$5",
+"B": "$50",
+"C": "$100",
+"D": "$250"
+},
+"200": {
+"S": "What does the second e-mail suggest about Ms. Jordan?",
+"A": "She plans to renew her subscription.",
+"B": "She writes a column for Undeniable.",
+"C": "She teaches writing classes.",
+"D": "She has an unusual writing method."
+}
+}

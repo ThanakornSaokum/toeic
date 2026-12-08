@@ -1,0 +1,218 @@
+# เทาเทา Test 2 — Part 6 (ข้อ 131–146)
+
+GROUP 131-134 | Information
+@passage
+Signs Press Plus is the region's oldest and most trusted sign [131]. Our company creates signs in many sizes and forms—banners, storefront signs, and even vehicle wraps. [132] We use our [133] experience to design signs that allow our customers' enterprises to stand out from the competition. We can help you get your business noticed! Call 575-555-0161 to [134] a consultation.
+@end
+Q 131
+EV: the region's oldest and most trusted sign maker
+WHY: หลัง the ... sign ต้องเป็นคำนาม (ผู้ทำป้าย) → maker
+XA: is made เป็นกริยา
+XB: making = การทำ ไม่ใช่บริษัท
+XC: to make เป็น infinitive
+GT: Word form — compound noun
+GR: the + adj + noun + noun: sign maker, coffee shop
+GE: She is the best furniture maker in town.
+GE: He works as a shoe maker.
+VOC: trusted = เชื่อถือได้
+
+Q 132
+EV: We have been doing this for over 30 years. We use our extensive experience
+WHY: ต่อจาก oldest และนำไปสู่ประโยค experience → ทำมากว่า 30 ปี
+XA: ไม่มีคำสั่งซื้อในบริบท
+XC: ไม่เกี่ยวกับการทำป้าย
+XD: these clients ไม่มีการพูดถึงลูกค้ามาก่อน
+GT: Sentence insertion
+GR: ประโยคที่แทรกควรเชื่อมเนื้อหาก่อน–หลัง (oldest → 30 years → experience)
+GE: We opened in 1990. Our experience is unmatched.
+GE: We have served customers for decades.
+VOC: vehicle wrap = สติกเกอร์หุ้มรถ
+
+Q 133
+EV: our extensive experience
+WHY: extensive experience = ประสบการณ์มากมาย (collocation)
+XA: permanent experience ไม่ใช้
+XB: rewarding experience = ประสบการณ์ที่คุ้มค่า แต่ไม่ใช่สิ่งที่ “ใช้” ออกแบบ
+XD: memorable experience ใช้กับความทรงจำ ไม่ใช่ความเชี่ยวชาญ
+GT: Collocation
+GR: extensive experience/knowledge = กว้างขวาง มาก
+GE: She has extensive experience in sales.
+GE: He has extensive knowledge of law.
+VOC: stand out = โดดเด่น
+
+Q 134
+EV: Call ... to set up a consultation
+WHY: set up a consultation = นัดหมายปรึกษา
+XA: cancel ขัดกับการชวนโทร
+XC: provide a consultation ผู้โทรไม่ได้เป็นผู้ให้คำปรึกษา
+XD: turn down = ปฏิเสธ
+GT: Phrasal verbs
+GR: set up a meeting/appointment = นัดหมาย; turn down = ปฏิเสธ
+GE: Let's set up a meeting next week.
+GE: She turned down the offer.
+VOC: consultation = การปรึกษา
+
+GROUP 135-138 | Article
+@passage
+## Fill-Your-Cup Day Returns
+COLUMBUS (June 16)—Nationwide convenience store chain Abel's Market is announcing the return of a well-known promotion not seen in three years. On June 22, customers [135] their own cups to participating Abel's Markets to receive half-price fountain drinks. The retailer urges creativity when defining a cup and posted a picture of a flower vase filled with soda as an example on [136] social media account. [137]
+
+Abel's Market encourages customers to post pictures of their creative cups to their own social media accounts and to mention the company in their posts. Abel's Market has not stated whether Fill-Your-Cup Day will become an annual event as it [138] was.
+@end
+Q 135
+EV: On June 22, customers can bring their own cups
+WHY: งานจัดในอนาคต (June 22 หลังวันที่ข่าว June 16) และพูดถึงความสามารถ → can bring
+XA: brought เป็นอดีต
+XC: would bring ใช้กับสมมติ
+XD: were bringing เป็นอดีตต่อเนื่อง
+GT: Modal can (ความเป็นไปได้/อนุญาต)
+GR: can + V1 = สามารถ/ได้รับอนุญาต; ดูวันที่ในบทความเพื่อเลือกเวลา
+GE: Members can borrow up to five books.
+GE: Customers can return items within 30 days.
+VOC: fountain drink = น้ำอัดลมกดจากตู้
+
+Q 136
+EV: posted a picture ... on its social media account
+WHY: อ้างถึง The retailer (เอกพจน์ สิ่งของ/บริษัท) → its
+XB: our ไม่ใช่มุมมองของบทความข่าว
+XC: your ไม่ได้พูดกับผู้อ่าน
+XD: them เป็นกรรม ใช้หน้าคำนามไม่ได้
+GT: Possessive adjectives — its
+GR: บริษัท/องค์กร (เอกพจน์) → its; พหูพจน์ → their
+GE: The company updated its Web site.
+GE: The store changed its hours.
+VOC: retailer = ผู้ค้าปลีก
+
+Q 137
+EV: urges creativity when defining a cup ... Any container that fits under the store's soda machine may be used.
+WHY: ขยายความว่า “ถ้วย” คืออะไรก็ได้ที่วางใต้ตู้กดได้ สอดคล้องกับตัวอย่างแจกันดอกไม้
+XA: ไม่มีเรื่องงบโฆษณา
+XB: ขัดกับตัวอย่างแจกัน (ไม่ได้แจกแจกัน)
+XC: ควรอยู่ต้นบทความ ไม่ใช่หลังการยกตัวอย่าง
+GT: Sentence insertion
+GR: ดูประโยคก่อนหน้า (definition of a cup) แล้วเลือกประโยคที่อธิบายต่อ
+GE: Bring any bag you like. Reusable bags are welcome.
+GE: Wear anything comfortable. Casual clothes are fine.
+VOC: container = ภาชนะ
+
+Q 138
+EV: whether Fill-Your-Cup Day will become an annual event as it previously was
+WHY: ย่อหน้าแรกบอกว่ากลับมาหลังห่างหาย 3 ปี → เคยเป็นกิจกรรมประจำปี “ก่อนหน้านี้”
+XA: smoothly ไม่เข้า
+XB: kindly ไม่เข้า
+XD: constantly ขัดกับการหายไป 3 ปี
+GT: Adverbs of time
+GR: previously/formerly = ก่อนหน้านี้ ใช้กับอดีต (was)
+GE: The building was previously a bank.
+GE: She formerly worked in Paris.
+VOC: annual = ประจำปี
+
+GROUP 139-142 | Web page
+@passage
+## Castak Recruiting: What We Do
+Since we started our operations more than ten years ago, we have helped countless job seekers find employment [139] our online listings of job openings. However, that is not all we [140]. We also help employers find the most qualified candidates to fill their vacant positions in the shortest amount of time possible. Most human resources directors who use Castak Recruiting [141] hire new staff within two weeks of posting their job openings on our Web site.
+
+Castak Recruiting's service for companies is subscription based and provides numerous affordable and customizable plans. [142]
+@end
+Q 139
+EV: find employment through our online listings
+WHY: through = ผ่าน (วิธีการ/ช่องทาง)
+XA: between ใช้กับสองสิ่ง
+XB: versus = เทียบกับ
+XC: over ไม่ใช้ในความหมายผ่านช่องทาง
+GT: Prepositions — through (means)
+GR: through + ช่องทาง = โดยผ่าน
+GE: I found this job through a friend.
+GE: Tickets are available through our Web site.
+VOC: listing = รายการประกาศ
+
+Q 140
+EV: that is not all we offer. We also help employers
+WHY: บริการที่ “เสนอ” ยังมีอีก → offer
+XB: assess = ประเมิน ไม่เข้า
+XC: suggest ไม่เข้า
+XD: investigate = สืบสวน ไม่เข้า
+GT: Vocabulary in context
+GR: not all we offer/do = ไม่ใช่ทั้งหมดที่เรามีให้
+GE: Discounts are not all we offer.
+GE: That is not all we do.
+VOC: vacant = ว่าง
+
+Q 141
+EV: directors who use Castak Recruiting successfully hire new staff
+WHY: ขยายกริยา hire → successfully
+XA: successful เป็นคุณศัพท์
+XC: succeed เป็นกริยา (มี hire แล้ว)
+XD: success เป็นคำนาม
+GT: Adverb before verb
+GR: subject + adverb + verb
+GE: Our clients successfully complete the program.
+GE: They quickly found a solution.
+VOC: within two weeks = ภายในสองสัปดาห์
+
+Q 142
+EV: numerous affordable and customizable plans. Fees vary based on each company's usage requirements.
+WHY: ต่อจากแผนแบบสมัครสมาชิกปรับแต่งได้ → ค่าธรรมเนียมแตกต่างตามการใช้งาน
+XB: เป็นบริการสำหรับบริษัท ไม่ใช่ฐานข้อมูลตำแหน่งงาน
+XC: ไม่เกี่ยวกับการปรับแต่งข้อความ
+XD: ไม่เกี่ยวกับการย้ายมาในพื้นที่
+GT: Sentence insertion
+GR: ประโยคปิดย่อหน้าควรขยายความประโยคก่อน (plans → fees)
+GE: We offer several plans. Prices depend on the number of users.
+GE: Our service is flexible. Costs vary by project.
+VOC: subscription based = แบบสมัครสมาชิก
+
+GROUP 143-146 | Information
+@passage
+## Medical and Research Space for Lease
+Etoile Centre, in the city of Brussels, is an outstanding place to work. Its ideal location [143] on-site staff unbeatable access to public parks and local amenities. Etoile Centre's campus is also in close proximity to top medical and academic institutions. Consequently, tenants report how easy it is to nurture collaborations with leading [144] who live and work in the area. [145], Etoile Centre's campus itself offers access to large conference rooms, several cafés, and two cafeterias.
+
+While Etoile Centre's North Tower is currently fully occupied, much of the soon-to-be-opened South Tower is still available. [146]
+@end
+Q 143
+EV: Its ideal location affords on-site staff unbeatable access
+WHY: ข้อเท็จจริงปัจจุบัน ประธานเอกพจน์ → affords (มอบให้)
+XB: afforded เป็นอดีต
+XC: had to afford ไม่เข้าความหมาย
+XD: would be affording เป็นสมมติ
+GT: Present simple (general fact)
+GR: บรรยายคุณสมบัติสถานที่ → present simple; afford sb sth = ให้
+GE: The hotel offers guests a great view.
+GE: The park affords visitors a quiet place to relax.
+VOC: amenities = สิ่งอำนวยความสะดวก
+
+Q 144
+EV: top medical and academic institutions ... collaborations with leading scientists
+WHY: ใกล้สถาบันการแพทย์และวิชาการ → ร่วมมือกับนักวิทยาศาสตร์ชั้นนำ (พื้นที่วิจัย)
+XA: retailers ไม่เกี่ยวกับงานวิจัย
+XC: designers ไม่เกี่ยว
+XD: chefs ไม่เกี่ยว
+GT: Vocabulary in context
+GR: ดูชื่อเรื่อง (Medical and Research Space) เพื่อเลือกคำนาม
+GE: The lab works with leading researchers.
+GE: The program attracts top scientists.
+VOC: nurture = บ่มเพาะ; tenant = ผู้เช่า
+
+Q 145
+EV: In addition, Etoile Centre's campus itself offers access to large conference rooms
+WHY: เพิ่มข้อดีอีกอย่าง → In addition
+XA: In contrast ไม่มีความขัดแย้ง
+XB: As a result ไม่ใช่ผลลัพธ์
+XC: On one hand ต้องคู่กับ on the other hand
+GT: Transitions — addition
+GR: In addition / Moreover / Furthermore = นอกจากนี้
+GE: The room is large. In addition, it has a great view.
+GE: The job pays well. Moreover, it is close to home.
+VOC: in close proximity to = ใกล้กับ
+
+Q 146
+EV: much of the soon-to-be-opened South Tower is still available. Construction is expected to finish in early October.
+WHY: “เร็ว ๆ นี้จะเปิด” → บอกกำหนดก่อสร้างเสร็จ สอดคล้อง
+XA: ไม่เกี่ยวกับการจ้างงาน
+XB: ไม่เกี่ยวกับการลงทุน
+XC: ไม่มีโครงการที่ต้องรีบเข้าร่วม
+GT: Sentence insertion
+GR: ประโยคสุดท้ายควรต่อจาก soon-to-be-opened (ข้อมูลเวลาเปิด)
+GE: The new wing opens soon. Work will be completed in May.
+GE: The store is under construction. It will open next year.
+VOC: fully occupied = มีผู้เช่าเต็ม

@@ -1,0 +1,48 @@
+import tests from "./tests.json";
+import type { TestMeta } from "./types";
+
+export interface Book {
+  slug: string;
+  name: { en: string; th: string };
+  short: string;
+  blurb: { en: string; th: string };
+  /** tailwind gradient classes */
+  gradient: string;
+  accent: string;
+}
+
+export const BOOKS: Book[] = [
+  {
+    slug: "green-blue",
+    name: { en: "Green-Blue Book", th: "เล่มเขียวฟ้า" },
+    short: "เขียวฟ้า",
+    blurb: {
+      en: "ETS New Format 2026 · 3 Listening tests + 2 Reading tests",
+      th: "ETS New Format 2026 · Listening 3 ชุด + Reading 2 ชุด",
+    },
+    gradient: "from-emerald-400 via-teal-500 to-sky-600",
+    accent: "text-teal-600",
+  },
+  {
+    slug: "grey-grey",
+    name: { en: "Grey-Grey Book", th: "เล่มเทาเทา" },
+    short: "เทาเทา",
+    blurb: {
+      en: "ETS New Format · 5 full tests (Listening + Reading)",
+      th: "ETS New Format · Full Test 5 ชุด (Listening + Reading)",
+    },
+    gradient: "from-slate-500 via-slate-700 to-zinc-900",
+    accent: "text-slate-700",
+  },
+];
+
+export const ALL_TESTS = tests as TestMeta[];
+export const testsOf = (slug: string) => ALL_TESTS.filter((t) => t.book === slug);
+export const bookOf = (slug: string) => BOOKS.find((b) => b.slug === slug);
+export const testMeta = (id: string) => ALL_TESTS.find((t) => t.id === id);
+export const testTitle = (id: string, lang: "en" | "th") => {
+  const m = testMeta(id);
+  const b = m && bookOf(m.book);
+  if (!m || !b) return id;
+  return `${lang === "en" ? b.name.en.replace(" Book", "") : b.short} · Test ${m.number}`;
+};

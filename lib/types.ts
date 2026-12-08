@@ -50,7 +50,9 @@ export interface Group {
 }
 
 export interface TestData {
-  id: number;
+  id: string;
+  book: string;
+  number: number;
   title: string;
   audio?: string;
   hasListening: boolean;
@@ -60,7 +62,9 @@ export interface TestData {
 }
 
 export interface TestMeta {
-  id: number;
+  id: string;
+  book: string;
+  number: number;
   title: string;
   hasListening: boolean;
   hasReading: boolean;
@@ -72,7 +76,7 @@ export type Mode = "full" | "lc" | "rc" | "part";
 
 export interface Attempt {
   id: string;
-  testId: number;
+  testId: string;
   mode: Mode;
   part?: PartNo;
   startedAt: number;

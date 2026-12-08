@@ -1,0 +1,485 @@
+{
+"32": {
+"S": "Who most likely are the speakers?",
+"A": "Chefs",
+"B": "Florists",
+"C": "Bank tellers",
+"D": "Fashion designers"
+},
+"33": {
+"S": "What does the man say he will do?",
+"A": "Send a payment",
+"B": "Arrange a meeting",
+"C": "Find another supplier",
+"D": "Review a checklist"
+},
+"34": {
+"S": "Why does the woman say she will need to leave early?",
+"A": "She is going on vacation.",
+"B": "She is having her car repaired.",
+"C": "She has a family event.",
+"D": "She has a medical appointment."
+},
+"35": {
+"S": "Who most likely is the woman?",
+"A": "A receptionist",
+"B": "A security guard",
+"C": "A laboratory assistant",
+"D": "A cashier"
+},
+"36": {
+"S": "What problem does the man report?",
+"A": "He has lost his identification card.",
+"B": "Some mail was not delivered.",
+"C": "He is going to arrive late.",
+"D": "Some equipment is broken."
+},
+"37": {
+"S": "What does the woman remind the man about?",
+"A": "A payment option",
+"B": "A change in location",
+"C": "Some required paperwork",
+"D": "An online directory"
+},
+"38": {
+"S": "What are the speakers mainly discussing?",
+"A": "Hiring an actor",
+"B": "Recreating ascene",
+"C": "Replacing some cameras",
+"D": "Purchasing some costumes"
+},
+"39": {
+"S": "How does the man intend to resolve a problem?",
+"A": "By changing a start date",
+"B": "By doing some research",
+"C": "By revising a film script",
+"D": "By negotiating a salary"
+},
+"40": {
+"S": "What does the woman ask the man to look at?",
+"A": "A catering contract",
+"B": "Some flight arrangements",
+"C": "An employment law",
+"D": "Some lodging possibilities"
+},
+"41": {
+"S": "Who is the man?",
+"A": "A farmer",
+"B": "A banker",
+"C": "A restaurant owner",
+"D": "A city official"
+},
+"42": {
+"S": "Why does the man call the woman?",
+"A": "To ask her to volunteer",
+"B": "To hire her as a consultant",
+"C": "To inform her about an award",
+"D": "To collect some data"
+},
+"43": {
+"S": "What strategy does the woman's company use?",
+"A": "It keeps inventory low.",
+"B": "It plants native species.",
+"C": "Itreduces paper waste.",
+"D": "It maintains strong customer relations."
+},
+"44": {
+"S": "What is causing a change in the speakers' plans?",
+"A": "A scheduling conflict",
+"B": "A last-minute business trip",
+"C": "Budget reductions",
+"D": "Upcoming weather conditions"
+},
+"45": {
+"S": "Which group is an event intended for?",
+"A": "City officials",
+"B": "Valued customers",
+"C": "Potential investors",
+"D": "Company employees"
+},
+"46": {
+"S": "What will the woman do next?",
+"A": "Make a room reservation",
+"B": "Compose an e-mail",
+"C": "Book a music group",
+"D": "Request a refund"
+},
+"47": {
+"S": "What field does the woman most likely work in?",
+"A": "Health care",
+"B": "Finance",
+"C": "Hospitality",
+"D": "Transportation"
+},
+"48": {
+"S": "What most likely is the man's job?",
+"A": "Data analyst",
+"B": "Athlete",
+"C": "Journalist",
+"D": "Delivery driver"
+},
+"49": {
+"S": "What does the woman say is necessary?",
+"A": "Atevised report",
+"B": "A bill payment",
+"C": "A return visit",
+"D": "A confidentiality agreement"
+},
+"50": {
+"S": "What is being celebrated next Tuesday?",
+"A": "A birthday",
+"B": "A retirement",
+"C": "A work promotion",
+"D": "A grand opening"
+},
+"51": {
+"S": "Why does the man say, \"our budget is limited'?",
+"A": "To request more funding",
+"B": "To question a decision",
+"C": "To complain about a price",
+"D": "To decline an offer"
+},
+"52": {
+"S": "What does the man ask the woman about?",
+"A": "Some decorations",
+"B": "Some ingredients",
+"C": "A pickup location",
+"D": "The time a store opens"
+},
+"53": {
+"S": "Where do the speakers most likely work?",
+"A": "At a bank",
+"B": "At an advertising firm",
+"C": "At an employment agency",
+"D": "At a printing compeny"
+},
+"54": {
+"S": "Why does the woman say, \"Four of our people are on vacation\"?",
+"A": "To apologize for an error",
+"B": "To express concern about an order",
+"C": "To suggest that a meeting be canceled",
+"D": "To explain a company policy"
+},
+"55": {
+"S": "What does the man suggest offering to motivate employees?",
+"A": "Increased time off",
+"B": "Free meals",
+"C": "Renovated work spaces",
+"D": "Extra pay"
+},
+"56": {
+"S": "What is the main topic of the conversation?",
+"A": "A leadership reorganization plan",
+"B": "An office relocation project",
+"C": "An energy efficiency initiative",
+"D": "An employee retirement plan"
+},
+"57": {
+"S": "According to the woman, what are employees responding positively to?",
+"A": "An office relocation",
+"B": "A revised vacation policy",
+"C": "A monthly contest",
+"D": "An employee survey"
+},
+"58": {
+"S": "What does the woman plan to do?",
+"A": "Lease some equipment",
+"B": "Hire a contractor",
+"C": "Pause item production",
+"D": "Research some competitors"
+},
+"59": {
+"S": "Where is the conversation most likely taking place?",
+"A": "At a zoo",
+"B": "At a beach",
+"C": "At a park",
+"D": "At a farm"
+},
+"60": {
+"S": "What are the women going to do today?",
+"A": "Take some measurements",
+"B": "Pour some concrete",
+"C": "Calculate a price estimate",
+"D": "Clear some trees"
+},
+"61": {
+"S": "What does Adriana point out about some land?",
+"A": "It is dry.",
+"B": "It is flat.",
+"C": "It is sandy.",
+"D": "It is surrounded by a fence."
+},
+"62": {
+"S": "Flight [Status Flight 105 Flight 451 Flight 57 Flight 23 Why is the man traveling?",
+"A": "To view a property",
+"B": "To participate in an interview",
+"C": "To give a talk",
+"D": "To visit family"
+},
+"63": {
+"S": "Look at the graphic. Which flight did the man book?",
+"A": "Flight 105",
+"B": "Flight 451",
+"C": "Flight 57",
+"D": "Flight 23"
+},
+"64": {
+"S": "Why is the man surprised?",
+"A": "A refund will be issued.",
+"B": "A departure gate has changed.",
+"C": "A meal will not be served on a flight.",
+"D": "A voucher will be provided."
+},
+"65": {
+"S": "Why does the woman want to change an advertising strategy?",
+"A": "A competitor has revised a prototype.",
+"B": "Some costs are too high.",
+"C": "A project was delayed.",
+"D": "A product is not selling well."
+},
+"66": {
+"S": "Look at the graphic. What type of media do the speakers decide to use for advertising?",
+"A": "Television",
+"B": "Newspaper",
+"C": "Radio",
+"D": "Social media"
+},
+"67": {
+"S": "What will the man most likely do?",
+"A": "Hire an extra employee",
+"B": "Conduct a customer survey",
+"C": "Prepare a slideshow",
+"D": "Contact a colleague"
+},
+"68": {
+"S": "Where do the speakers most likely work?",
+"A": "At a television studio",
+"B": "At a cooking school",
+"C": "At a train station",
+"D": "At a tourism office"
+},
+"69": {
+"S": "According to the man, what happened last year?",
+"A": "A television show premiered.",
+"B": "An advertising campaign was launched.",
+"C": "A community garden was started.",
+"D": "A local festival was canceled."
+},
+"70": {
+"S": "Look at the graphic. Which business will be removed from the map?",
+"A": "Tokyo Café",
+"B": "Diaz Family Restaurant",
+"C": "Yang Bistro",
+"D": "Fontana's Desserts"
+},
+"71": {
+"S": "Where does the tour take place?",
+"A": "At an art museum",
+"B": "At an amusement park",
+"C": "At a zoo",
+"D": "At a nature park"
+},
+"72": {
+"S": "What activity does the speaker recommend?",
+"A": "Renting a bicycle",
+"B": "Taking photographs",
+"C": "Watching birds",
+"D": "Buying souvenirs"
+},
+"73": {
+"S": "Why should the listeners meet the speaker at noon?",
+"A": "To eat lunch",
+"B": "To return some equipment",
+"C": "To take a group photo",
+"D": "To see a performance"
+},
+"74": {
+"S": "Who is the speaker?",
+"A": "A real estate agent",
+"B": "A construction worker",
+"C": "An interior decorator",
+"D": "A building inspector"
+},
+"75": {
+"S": "Why does the speaker say, \"we did have a cleaning crew come yesterday\"?",
+"A": "To emphasize an accomplishment",
+"B": "To disagree with a decision",
+"C": "To suggest an explanation",
+"D": "To complain about a cost"
+},
+"76": {
+"S": "What does the speaker tell the listener to do?",
+"A": "Choose some photos",
+"B": "Check a schedule",
+"C": "Submit a payment",
+"D": "Apply for a permit"
+},
+"77": {
+"S": "What are the listeners preparing for?",
+"A": "A sports competition",
+"B": "A music festival",
+"C": "A company picnic",
+"D": "A harvest fair"
+},
+"78": {
+"S": "What will Maria be responsible for?",
+"A": "Setting out extra chairs",
+"B": "Collecting event tickets",
+"C": "Putting up some decorations",
+"D": "Showing vendors where they need to be"
+},
+"79": {
+"S": "What does the speaker mean when she says, \"we haven't had a day this nice in a while\"?",
+"A": "Some tests may not be necessary.",
+"B": "She is excited about an outing with friends.",
+"C": "An event will probably not need to be moved.",
+"D": "The weather has been unusually cold"
+},
+"80": {
+"S": "Where does the speech most likely take place?",
+"A": "At a wellness fair",
+"B": "At an employee luncheon",
+"C": "At a training seminar",
+"D": "At a press conference"
+},
+"81": {
+"S": "What industry does the speaker work in?",
+"A": "Fishing",
+"B": "Tourism",
+"C": "Shipping",
+"D": "Health care"
+},
+"82": {
+"S": "What does the speaker say he is proud of?",
+"A": "A hiring process",
+"B": "An environmental initiative",
+"C": "Funding innovative research",
+"D": "Supporting local businesses"
+},
+"83": {
+"S": "What industry does the speaker most likely work in?",
+"A": "Publishing",
+"B": "Advertising",
+"C": "Film",
+"D": "Hospitality"
+},
+"84": {
+"S": "What does the speaker say recently happened?",
+"A": "A book wes made into a film.",
+"B": "A new executive was hired.",
+"C": "A manuscript was found.",
+"D": "An anniversary celebration was held."
+},
+"85": {
+"S": "Why does the speaker want the listener to call her back?",
+"A": "To finalize a design",
+"B": "To confirm a guest list",
+"C": "To discuss a contract",
+"D": "To develop a timeline"
+},
+"86": {
+"S": "What is the speaker currently working on?",
+"A": "Listing some job duties",
+"B": "Correcting errors in a report",
+"C": "Updating an equipment manual",
+"D": "Designing a new company logo"
+},
+"87": {
+"S": "What did the board talk about in October?",
+"A": "Purchasing some software",
+"B": "Changing a meeting time",
+"C": "Keeping some documents online",
+"D": "Opening a new branch location"
+},
+"88": {
+"S": "What will the speaker be available to do?",
+"A": "Issue a press release",
+"B": "Assist a colleague",
+"C": "Create a progress report",
+"D": "Revise a client contract"
+},
+"89": {
+"S": "What did the listener buy?",
+"A": "A software program",
+"B": "A tablet computer",
+"C": "An advertising service",
+"D": "A video camera"
+},
+"90": {
+"S": "According to the speaker, how will the product improve a business?",
+"A": "It will make sharing information easier,",
+"B": "It will ensure security.",
+"C": "It will help attract more clients.",
+"D": "It will collect customer data."
+},
+"91": {
+"S": "What does the speaker recommend?",
+"A": "Writing down a serial number",
+"B": "Using a second device",
+"C": "Restarting a machine",
+"D": "Conducting a quality test"
+},
+"92": {
+"S": "Where does the speaker most likely work?",
+"A": "At a television station",
+"B": "At a publishing company",
+"C": "At an advertising agency",
+"D": "At a tour company"
+},
+"93": {
+"S": "Why does the speaker say, \"a comedy club just opened up in the arts district\"?",
+"A": "To express surprise about a timeline",
+"B": "To complain about a location",
+"C": "To suggesta solution to a problem",
+"D": "To apologize for a mistake"
+},
+"94": {
+"S": "What will the speaker do next?",
+"A": "Announce award winners",
+"B": "Distribute invitations",
+"C": "Play a video",
+"D": "Ask for volunteers"
+},
+"95": {
+"S": "Whatis being advertised for monthly delivery?",
+"A": "Office supplies",
+"B": "Potted plants",
+"C": "Best-selling books",
+"D": "International snacks"
+},
+"96": {
+"S": "What does the speaker say will be available in January?",
+"A": "Weekend delivery",
+"B": "Free gift wrapping",
+"C": "Refrigerated shipping",
+"D": "Online tracking"
+},
+"97": {
+"S": "Look atthe graphic. What is the smallest subscription amount needed to receive an extra box?",
+"A": "$10.00",
+"B": "$18.00",
+"C": "$25.00",
+"D": "$45.00"
+},
+"98": {
+"S": "Whatis the topic of the workshop?",
+"A": "Arranging flowers",
+"B": "Making candles",
+"C": "Painting pictures",
+"D": "Decorating cakes"
+},
+"99": {
+"S": "Look at the graphic. Which button represents a new feature of the software program?",
+"A": "Button 1",
+"B": "Button 2",
+"C": "Button 3",
+"D": "Button 4"
+},
+"100": {
+"S": "What does the speaker say is a benefit of subscribing?",
+"A": "Additional video content",
+"B": "Individual instruction",
+"C": "Discounted supplies",
+"D": "Networking opportunities"
+}
+}

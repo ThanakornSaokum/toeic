@@ -1,0 +1,203 @@
+# เทาเทา Test 5 — Part 1 & 2 (ตัวเลือกจากการถอดเสียงอัตโนมัติ)
+
+Q 1
+B: He's boarding a train.
+EV: He's looking at a mobile phone.
+WHY: ผู้ชายนั่งบนรถไฟมองโทรศัพท์
+XB: เขานั่งอยู่แล้ว ไม่ได้กำลังขึ้นรถไฟ
+XC: ใส่แว่นอยู่แล้ว ไม่ได้กำลังใส่ (putting on = การกระทำ)
+XD: ไม่ได้วางกระเป๋าใต้ที่นั่ง
+VOC: board = ขึ้น (ยานพาหนะ)
+
+Q 2
+EV: She's sliding a tray into a rack.
+WHY: เธอเลื่อนถาดขนมปังเข้าชั้นวาง
+XA: ไม่ได้ตรวจเตาอบ
+XB: ไม่ได้ล้างถาด
+XC: ไม่ได้หั่นขนมปัง
+VOC: rack = ชั้นวาง
+
+Q 3
+C: Holes are being dug in the ground.
+EV: A man is emptying a wheelbarrow.
+WHY: ผู้ชายเทของออกจากรถเข็น
+XA: ไม่มีรถบรรทุกอิฐ
+XC: ไม่มีการขุดหลุม
+XD: ไม่ได้ถือเครื่องมือไฟฟ้า
+VOC: wheelbarrow = รถเข็นล้อเดียว
+
+Q 4
+EV: The woman is helping a customer.
+WHY: พนักงานหญิงช่วยลูกค้าที่เคาน์เตอร์
+XA: เธอใส่ผ้ากันเปื้อนอยู่ ไม่ได้แขวน
+XB: ผู้ชายไม่ได้เข็นรถเข็น
+XC: เขาอยู่ในร้านแล้ว
+VOC: apron = ผ้ากันเปื้อน
+
+Q 5
+EV: Some boats are docked in a harbor.
+WHY: เรือจอดอยู่ในท่าเรือ
+XA: ผู้หญิงนั่งอยู่ ไม่ได้เดินเล่น
+XB: ไม่มีใครโพสท่าถ่ายรูป
+XD: ไม่เห็นกันสาดยื่นเหนือคลองชัดเจน
+VOC: dock = จอดเทียบท่า
+
+Q 6
+EV: A rug has been unrolled on the floor.
+WHY: พรมปูอยู่บนพื้น
+XA: ไม่มีพัดลมแขวนเพดาน (เป็นโคมไฟ)
+XB: เก้าอี้ไม่ได้วางชิดกัน
+XC: ไม่มีหลักฐานว่าย้ายโต๊ะ
+VOC: rug = พรม
+
+Q 7
+WHY: Where → ที่ทางเดิน
+XB: ตอบเวลา
+XC: ตอบประเภทขยะ
+VOC: recycling bin = ถังรีไซเคิล
+
+Q 8
+WHY: Why → เพราะมีคราบ
+XA: กับดัก returning–returns counter
+XB: เหตุผลที่ซื้อ ไม่ใช่ที่คืน
+VOC: stain = คราบ
+
+Q 9
+WHY: เสนอเรียกแท็กซี่ → ดีเลย ขอบคุณ
+XA: ไม่เกี่ยว
+XC: กับดัก call
+VOC: call a taxi = เรียกแท็กซี่
+
+Q 10
+WHY: When → เดือนพฤศจิกายน
+XA: ตอบสถานที่
+XC: ตอบบุคคล
+VOC: trade show = งานแสดงสินค้า
+
+Q 11
+WHY: Who → พนักงานพาร์ตไทม์อาสา
+XA: กับดัก cover–hardcover
+XC: ตอบสถานที่
+VOC: cover a shift = ทำกะแทน
+
+Q 12
+WHY: Which kind → แฮมชีส
+XB: ตอบ Yes กับ Wh-
+XC: ตอบบุคคล
+VOC: kind = ประเภท
+
+Q 13
+S: You don't offer boat tours at this time of year, do you?
+WHY: tag question ปฏิเสธ → ใช่ ไม่มีช่วงฤดูหนาว
+XB: ตอบบุคคล
+XC: ไม่เกี่ยว
+VOC: this time of year = ช่วงนี้ของปี
+
+Q 14
+A: I wear this outfit all the time.
+WHY: Where → ห่างจากเมืองไม่กี่ไมล์
+XA: กับดักเสียง warehouse–wear
+XB: กับดัก housing
+VOC: warehouse = คลังสินค้า
+
+Q 15
+WHY: Who → จะประกาศวันนี้ (ยังไม่รู้)
+XA: ไม่เกี่ยว
+XB: ตอบเหตุผล (Why)
+VOC: promotion = การเลื่อนตำแหน่ง
+
+Q 16
+WHY: ยืนยันว่ามีฟิตเนส → มี ติดสระว่ายน้ำ
+XA: ตอบ No แล้วไม่เกี่ยว
+XC: he ไม่มีผู้ถูกอ้างถึง
+VOC: fitness center = ห้องออกกำลังกาย
+
+Q 17
+WHY: How did you like → ได้เรียนรู้มาก
+XA: ไม่เกี่ยว
+XB: ไม่เกี่ยว
+VOC: seminar = สัมมนา
+
+Q 18
+WHY: ถามนโยบายใส่หูฟัง → ทำงานจากบ้าน (ไม่เกี่ยวกับนโยบายออฟฟิศ)
+XB: กับดัก office–floor plan
+XC: กับดัก headphones–music
+VOC: headphones = หูฟัง
+
+Q 19
+WHY: ถามชื่ออาหาร → ขอดูเมนูก่อน
+XB: ตอบชื่อคน
+XC: ตอบสิ่งที่มาด้วย
+VOC: dish = จานอาหาร
+
+Q 20
+WHY: ถามว่าถนนไปทางด่วนไหม → คิดว่าควรเลี้ยวซ้ายก่อนหน้านี้ (นัยว่าไม่ใช่)
+XA: กับดัก highway–high
+XC: ไม่ใช่ปฏิกิริยา
+VOC: lead to = นำไปสู่
+
+Q 21
+WHY: ขอให้สอนใช้เครื่อง → ถามกลับว่าอ่านคู่มือหรือยัง
+XA: กับดัก packaging–post office
+XC: กับดัก show
+VOC: manual = คู่มือ
+
+Q 22
+WHY: เลือกสีเทาหรือน้ำตาล → สีเทาลดราคา (นัยว่าชอบ/เลือกสีเทา)
+XA: ไม่ตอบคำถาม
+XC: กับดักเสียง notebook–notify
+VOC: on sale = ลดราคา
+
+Q 23
+WHY: ถามว่าพิมพ์สีแพงกว่าไหม → รายการราคาอยู่บนผนัง (ดูเอง)
+XA: ไม่เกี่ยว
+XB: กับดัก handouts–presentation
+VOC: handout = เอกสารแจก
+
+Q 24
+WHY: แอร์เสีย → มีพัดลมในห้องเก็บของ (ทางแก้)
+XB: กับดัก waiting room–patient
+XC: he ไม่มีผู้ถูกอ้างถึง
+VOC: supply closet = ห้องเก็บอุปกรณ์
+
+Q 25
+WHY: ผลกลุ่มสนทนาน่าพอใจ → ความเห็นดีมาก (เห็นด้วย)
+XA: ไม่ตรงประเด็น
+XC: ตอบ No และไม่เกี่ยว
+VOC: promising = มีแนวโน้มดี
+
+Q 26
+WHY: ชวนไปกาแฟ → มีงานต้องส่งบ่ายนี้ (ปฏิเสธอ้อม)
+XB: ไม่ตรงคำชวน
+XC: กับดัก coffee–machine
+VOC: deadline = กำหนดส่ง
+
+Q 27
+WHY: Where → ที่จุดขนถ่ายสินค้า
+XA: ตอบเวลา
+XB: ตอบรถ
+VOC: loading dock = จุดขนถ่ายสินค้า
+
+Q 28
+WHY: When → ยังไม่มีผู้บรรยายหลัก (จึงยังไม่เริ่ม)
+XA: กับดัก advertising–advertisements
+XB: ตอบ Yes กับ Wh-
+VOC: keynote speaker = ผู้บรรยายหลัก
+
+Q 29
+WHY: ถามหาตั๋วคอนเสิร์ตคืนนี้ → คอนเสิร์ตคือพรุ่งนี้เย็น (แก้ข้อมูล)
+XA: กับดัก ticket
+XB: กับดัก ticket–seat
+VOC: charity = การกุศล
+
+Q 30
+WHY: ถามการอบรมเป็นพยาบาล → ถามกลับว่าคิดจะเปลี่ยนอาชีพหรือ
+XB: she ไม่มีผู้ถูกอ้างถึง
+XC: กับดัก nurse–medical checkup
+VOC: career = อาชีพ
+
+Q 31
+WHY: ถามว่าห้องใหญ่มีโปรเจกเตอร์ดีกว่าไหม → ผู้จัดการบางคนประชุมอยู่ในนั้น (ใช้ไม่ได้)
+XA: กับดักเสียง projector–protect
+XC: ไม่เกี่ยว
+VOC: projector = เครื่องฉาย

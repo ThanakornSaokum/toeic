@@ -1,0 +1,215 @@
+# เทาเทา Test 2 — Part 1 & 2 (ตัวเลือกจากการถอดเสียงอัตโนมัติ)
+
+Q 1
+EV: She's writing on a document.
+WHY: ผู้หญิงนั่งที่โต๊ะกำลังเขียนบนเอกสาร
+XB: มีภาพใส่กรอบบนผนัง แต่เธอไม่ได้มองภาพ
+XC: ไม่ได้เปิดแฟ้ม
+XD: ไม่ได้จัดลิ้นชักโต๊ะ
+VOC: framed artwork = ภาพใส่กรอบ
+
+Q 2
+EV: He's operating a machine.
+WHY: ผู้ชายกำลังขับรถตัดหญ้า = ควบคุมเครื่องจักร
+XA: ไม่ใช่รถตู้
+XB: ไม่ได้ตัดพุ่มไม้ (ตัดหญ้า)
+XC: ไม่ได้ขนหินในสวน
+VOC: operate = ควบคุม/ใช้งาน (เครื่อง); shrub = พุ่มไม้
+
+Q 3
+EV: They're paddling a canoe.
+WHY: สองคนพายเรือแคนูอยู่
+XA: ไม่ได้ว่ายน้ำ
+XB: ไม่ได้ตกปลา
+XC: ไม่ได้รอที่ท่าเรือ
+VOC: paddle = พาย
+
+Q 4
+EV: One of the people is leaning against a wall.
+WHY: ผู้หญิงทางขวายืนพิงผนังอาคาร
+XA: ไม่มีใครกวาดทางเดิน (is being swept)
+XB: คนเดินบนทางเท้า ไม่ใช่สี่แยก
+XD: มีคนจูงจักรยาน แต่ไม่ได้ซ่อมยาง
+VOC: lean against = พิง
+
+Q 5
+EV: Some products have been set out under tents.
+WHY: สินค้าวางขายใต้เต็นท์ในตลาดกลางแจ้ง
+XA: ไม่มีใครใส่ของลงถุง
+XC: ไม่เห็นชามใส่น้ำ
+XD: ไม่มีตะกร้าแขวนบนเสา
+VOC: set out = วางจัดแสดง
+
+Q 6
+EV: Some trees are providing shade for a picnic area.
+WHY: ต้นไม้ให้ร่มเงาแก่โต๊ะปิกนิก
+XA: ไม่มีกองไฟ
+XC: ไม่เห็นแปลงดอกไม้ใกล้ม้านั่ง
+XD: ไม่มีกิ่งไม้ร่วงวางซ้อนกัน
+VOC: shade = ร่มเงา
+
+Q 7
+S: When does your bus leave?
+A: The station is on Liberty Avenue.
+B: A seat in the back.
+C: At 8 o'clock.
+WHY: When ถามเวลา → At 8 o'clock
+XA: ตอบสถานที่สถานี (กับดักคำ bus–station)
+XB: ตอบเรื่องที่นั่ง
+VOC: leave = ออกเดินทาง
+
+Q 8
+S: Who made the cake for the party?
+A: Just a cup of apple juice.
+B: I already ate.
+C: The baker on Second Street.
+WHY: Who ถามบุคคล → คนทำขนมปังบนถนน Second
+XA: ตอบเรื่องเครื่องดื่ม
+XB: ไม่ได้บอกว่าใครทำ (กับดักคำ cake–ate)
+VOC: baker = คนทำขนมปัง/เบเกอรี่
+
+Q 9
+S: Why are you taking French classes?
+A: Do you have a reservation?
+B: Because I'm transferring to the Paris office.
+C: Two days a week.
+WHY: Why ถามเหตุผล → Because ย้ายไปออฟฟิศปารีส
+XA: ไม่เกี่ยวกับคำถาม
+XC: ตอบความถี่ (How often)
+VOC: transfer = ย้าย (งาน)
+
+Q 10
+S: What material is this shirt made of?
+A: It's a light cotton fabric.
+B: No, I don't need any more supplies.
+C: In small, medium and large sizes.
+WHY: ถามวัสดุ → ผ้าฝ้ายเนื้อบาง
+XB: ตอบ No กับคำถาม Wh- ไม่ได้
+XC: ตอบเรื่องขนาด (กับดักคำ shirt–sizes)
+VOC: fabric = ผ้า; material = วัสดุ
+
+Q 11
+WHY: How much ถามราคา → ตั๋ว $50
+XA: ตอบชานชาลา
+XC: ตอบเรื่องที่นั่ง (กับดัก concert–seat)
+VOC: aisle = ทางเดินระหว่างแถวที่นั่ง
+
+Q 12
+WHY: Where ถามสถานที่ → It's in Boston
+XA: ไม่เกี่ยว (print chapter)
+XB: ตอบเวลา (When)
+VOC: be held = จัดขึ้น
+
+Q 13
+WHY: ข้อเสนอเปิดแอร์ → ปฏิเสธแล้วเสนอเปิดหน้าต่างแทน
+XA: กับดักเสียงคล้าย conditioner
+XB: ไม่เกี่ยวกับข้อเสนอ
+VOC: air conditioner = เครื่องปรับอากาศ
+
+Q 14
+WHY: When ต้องการสำเนาสัญญา → As soon as possible
+XB: ตอบเรื่องบัญชีธนาคาร
+XC: กับดักเสียง contract–contact
+VOC: as soon as possible = เร็วที่สุด
+
+Q 15
+WHY: เสนอเลื่อนปิกนิก → ถามกลับว่าฝนจะตกหรือ (เหตุผลที่เลื่อน) เป็นการตอบสนองที่เป็นธรรมชาติ
+XB: ตอบประเภทงาน ไม่ใช่ปฏิกิริยาต่อการเลื่อน
+XC: กับดักคำ picnic–salad
+VOC: reschedule = เลื่อนกำหนด
+
+Q 16
+WHY: How often ถามความถี่ → ไตรมาสละครั้ง
+XB: ตอบ Yes กับ Wh- และพูดเรื่องขนาด
+XC: ตอบระยะเวลาประชุม
+VOC: quarter = ไตรมาส
+
+Q 17
+WHY: ถามว่าจะลงสมัครนายกเทศมนตรีไหม → ใช่ เธอประกาศอย่างเป็นทางการแล้ว
+XA: กับดัก run → go there often
+XB: กับดักเสียง election–electronic
+VOC: run for = ลงสมัคร (เลือกตั้ง); mayor = นายกเทศมนตรี
+
+Q 18
+WHY: คำถามเลือก (A or B) → เลือก two-bedroom พร้อมระเบียง
+XA: ตอบเรื่องกาแฟ
+XC: ตอบสถานที่
+VOC: balcony = ระเบียง
+
+Q 19
+WHY: เป็นข้อเสนอแนะ → ตอบรับว่าเป็นความคิดที่ดี
+XA: กับดักคำ book–bookstore
+XC: กับดักคำ image–graphic designer
+VOC: include = ใส่ รวม
+
+Q 20
+WHY: How do I...? ถามวิธี → ให้ฉันแสดงให้ดู
+XA: ตอบจำนวนครั้ง
+XC: ไม่เกี่ยว (pre-order meal)
+VOC: section = ส่วน
+
+Q 21
+WHY: ถามครึ่งวันหรือเต็มวัน → ตอบอ้อมว่าเส้นตายโปรเจกต์คือพรุ่งนี้ (นัยว่าทำเต็มวัน)
+XB: กับดัก half/full → empty glass
+XC: ตอบจำนวนเงิน
+VOC: deadline = กำหนดส่ง
+
+Q 22
+WHY: แจ้งว่ามีตำแหน่งว่างนักบัญชี → ตอบว่ามีประสบการณ์ด้านนี้ (สนใจ)
+XB: they ไม่มีผู้ถูกอ้างถึง
+XC: กับดักคำ opening → store closed
+VOC: opening = ตำแหน่งว่าง
+
+Q 23
+WHY: ถามเรื่องรถรับส่งระหว่างอาคารผู้โดยสาร → ไม่รู้เพราะไม่เคยไปสนามบินนั้น (ตอบอ้อม)
+XA: กับดัก automated → windows don't open
+XB: ตอบเรื่องตั๋ว ไม่ตรงคำถาม
+VOC: terminal = อาคารผู้โดยสาร; automated = อัตโนมัติ
+
+Q 24
+WHY: ถามรหัสสินค้า → ข้อมูลทั้งหมดอยู่ในใบแจ้งหนี้ (บอกแหล่งข้อมูล)
+XA: ไม่ได้ให้รหัส
+XB: กับดักคำ item–box
+VOC: invoice = ใบแจ้งหนี้
+
+Q 25
+WHY: Why don't we...? เป็นข้อเสนอ → ปฏิเสธอ้อม ๆ ว่างบจำกัดมาก
+XA: กับดักคำ conference
+XC: กับดักเสียง booth/vent
+VOC: tight budget = งบจำกัด
+
+Q 26
+WHY: tag question ถามว่าคอมต้องซ่อมใช่ไหม → เธอซื้อเครื่องใหม่แล้ว (จึงไม่ต้องซ่อม)
+XB: กับดักเสียง repair–pair
+XC: กับดักคำ computer
+VOC: repair = ซ่อม
+
+Q 27
+WHY: Who ถามผู้สมัคร → ยังรับใบสมัครอยู่ (ยังไม่มีรายชื่อ)
+XA: ตอบ Yes กับ Wh- question
+XB: ตอบ No กับ Wh- question
+VOC: candidate = ผู้สมัคร; branch = สาขา
+
+Q 28
+WHY: ถามว่ากลุ่มสนทนาชอบโฆษณาไหม → ต้องแก้บางส่วน (นัยว่าไม่ค่อยชอบ)
+XA: ตอบนิตยสาร (กับดัก advertisement)
+XC: ตอบเส้นทาง
+VOC: focus group = กลุ่มตัวอย่างทดสอบความเห็น
+
+Q 29
+WHY: ขอให้แจ้งเมื่อถึงโอซาก้า → ตอบว่าพกสมาร์ทโฟนตลอด (ติดต่อได้แน่นอน)
+XA: ไม่เกี่ยว
+XB: ไม่เกี่ยว
+VOC: arrive = มาถึง
+
+Q 30
+WHY: ถามโรงอาหารอยู่ไหน → ตอนนี้กำลังไปกินข้าวพอดี (นัยว่าไปด้วยกัน)
+XA: ไม่เกี่ยว
+XC: กับดักคำ employee–ID badge
+VOC: headed over to = กำลังไปที่
+
+Q 31
+WHY: ถามว่าจะพบลูกค้าวันพฤหัสใช่ไหม → สัญญาเซ็นแล้ว (จึงไม่ต้องพบ) ตอบอ้อม
+XA: กับดักวัน Thursday–Wednesday
+XB: ไม่เกี่ยว
+VOC: contract = สัญญา

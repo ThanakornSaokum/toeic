@@ -1,0 +1,415 @@
+# เทาเทา Test 2 — Part 7 single passages (ข้อ 147–175)
+
+GROUP 147-148 | Advertisement
+@passage
+## CALLA DANCE STUDIO IS NOW OPEN!
+Come to our beautiful, spacious studio in Hopkins Bay for our grand opening on Saturday, March 5, and Sunday, March 6, from noon to 5:00 P.M. During the celebration, you can
+• mingle and chat with our highly trained instructors;
+• enjoy fun, free, easygoing dance classes; and
+• receive a 10 percent discount on one of our dance lesson packages.
+
+We believe that everyone can benefit from dancing, so whether you are a beginner or an expert, we have a class for you! Visit us online at www.calladancestudio.com for class descriptions, instructor profiles, directions to the studio, and more.
+@end
+Q 147
+EV: (รายการกิจกรรม: พบครูสอน / เรียนฟรี / ส่วนลด 10%)
+WHY: ไม่มีการพูดถึงการซื้อบัตรของขวัญ → NOT listed
+XA: listed — mingle and chat with instructors
+XB: listed — free dance classes
+XC: listed — 10 percent discount
+VOC: mingle = พูดคุยปะปนกับผู้คน
+
+Q 148
+D: Its grand opening will be held on a single day.
+EV: whether you are a beginner or an expert, we have a class for you
+WHY: มีคลาสสำหรับทุกระดับประสบการณ์
+XA: มีสตูดิโอเดียวใน Hopkins Bay
+XB: ครูได้รับการฝึกมาอย่างดี แต่สตูดิโอไม่ได้ออกใบรับรองครู
+XD: จัด 2 วัน (เสาร์และอาทิตย์)
+VOC: grand opening = การเปิดตัวอย่างเป็นทางการ
+
+GROUP 149-151 | Information
+@passage
+## Travel with Confidence—the Simple Trip Way!
+Does your travel plan include taking one or more flights? Save time and avoid inconvenience with Simple Trip. Recommended by leading companies in the travel industry, the award-winning Simple Trip application allows Web check-in at the airport and keeps you up-to-date regarding local weather conditions and any changes to departure and arrival times. [[1]]
+
+Download Simple Trip from any app store onto your mobile phone. [[2]] Simple Trip is completely secure, with multiple layers of encryption to keep your personal information hidden from hackers. Once your documentation has been successfully loaded into the app, Simple Trip provides you with digital passes that can be scanned at security checkpoints, check-in kiosks, and boarding gates. [[3]]
+
+Bypass the ticket counter and check in to your flight through the app. Stay up-to-date with the latest entry requirements at your destination. [[4]] Make your journey a breeze with Simple Trip!
+@end
+Q 149
+S: What is suggested about the Simple Trip application?
+EV: Does your travel plan include taking one or more flights? ... check in to your flight
+WHY: เนื้อหาทั้งหมดเกี่ยวกับเที่ยวบิน/สนามบิน = เน้นการเดินทางทางอากาศ
+XA: ไม่ได้พูดถึงอัปเดตแอป
+XC: ไม่ได้จำกัดเฉพาะสนามบินใหญ่
+XD: “Recommended by” companies ไม่ใช่ “developed by” travel experts
+VOC: award-winning = ได้รับรางวัล
+
+Q 150
+S: What is a benefit of using Simple Trip?
+A: Secure user information
+B: Airline seating upgrades
+C: Discounts on airline fares
+D: Complimentary checked bags
+EV: Simple Trip is completely secure, with multiple layers of encryption to keep your personal information hidden
+WHY: ข้อมูลส่วนตัวปลอดภัย
+XB: ไม่มีการอัปเกรดที่นั่ง
+XC: ไม่มีส่วนลดค่าตั๋ว
+XD: ไม่มีกระเป๋าโหลดฟรี
+VOC: encryption = การเข้ารหัส
+
+Q 151
+EV: Download Simple Trip from any app store onto your mobile phone. [2] It will guide you through the steps to set up and personalize your account.
+WHY: หลังดาวน์โหลดแอป → แอปจะแนะนำขั้นตอนตั้งค่าบัญชี ต่อเนื่องกันพอดี
+XA: [1] ยังไม่ได้ดาวน์โหลดแอป
+XC: [3] อยู่หลังเรื่องการสแกนบัตรผ่าน ไม่ใช่ขั้นตั้งค่า
+XD: [4] อยู่ท้ายเรื่องข้อกำหนดการเข้าประเทศ
+VOC: personalize = ปรับให้เป็นของตัวเอง
+
+GROUP 152-153 | Text-message chain
+@passage
+**Manuel Cabrera [9:18 A.M.]** Hello, Sara. Our client Mr. Forsyth is changing his mind about the color scheme for his kitchen. Can you send me the photos from the Maroney project we completed last autumn?
+**Sara Baird [9:20 A.M.]** Sure. Do you want me to send just the kitchen pictures?
+**Manuel Cabrera [9:21 A.M.]** Send those of the kitchen and living room, please.
+**Sara Baird [9:22 A.M.]** They are on their way. I have also included pictures of the Thackers' kitchen from a couple of years ago. We created a similar style for them.
+**Manuel Cabrera [9:23 A.M.]** Good thinking. Thank you!
+@end
+Q 152
+EV: changing his mind about the color scheme for his kitchen ... the Maroney project we completed
+WHY: ออกแบบโทนสีห้องครัว/ห้องนั่งเล่นให้ลูกค้า → ตกแต่งภายใน
+XB: ไม่ใช่ร้านอาหาร (kitchen คือห้องครัวบ้านลูกค้า)
+XC: รูปถ่ายเป็นผลงานเก่า ไม่ใช่ธุรกิจถ่ายภาพ
+XD: ไม่ได้ขายเครื่องใช้ไฟฟ้า
+VOC: color scheme = โทนสี
+
+Q 153
+EV: I have also included pictures of the Thackers' kitchen ... We created a similar style for them. — Good thinking.
+WHY: ชมว่ารูปเพิ่มเติมของบ้าน Thacker จะเป็นประโยชน์
+XB: ลูกค้ายังไม่ได้ตัดสินใจสีใหม่
+XC: ไม่ได้ชมงาน Maroney
+XD: ไม่ได้พูดถึงความชอบของ Thacker
+VOC: on their way = กำลังส่งไป
+
+GROUP 154-155 | Notice
+@passage
+## Please Note
+The views expressed by the speakers shown in this documentary film are their own and do not necessarily reflect the opinions of the filmmakers. The filmmakers' goal was to present the topic from diverse points of view. The inclusion of the speakers does not constitute an endorsement of their perspectives, nor does it imply the filmmakers' support for any organization that those speakers may represent.
+@end
+Q 154
+EV: The views ... do not necessarily reflect the opinions of the filmmakers
+WHY: ป้องกันไม่ให้คนเข้าใจว่าผู้สร้างเห็นด้วยกับผู้พูด = discourage assumptions
+XA: ไม่ใช่โฆษณาหนัง
+XB: กลับบอกว่าไม่ได้สนับสนุนองค์กรใด
+XC: ไม่ได้ขอโทษเรื่องข้อผิดพลาด
+VOC: endorsement = การรับรอง/สนับสนุน
+
+Q 155
+EV: present the topic from diverse points of view
+WHY: ผู้พูดแสดงความเห็นหลากหลาย
+XA: อาจเป็นตัวแทนต่างองค์กร
+XB: ไม่มีสัมภาษณ์ติดตาม
+XC: ไม่มีเรื่องค่าตอบแทน
+VOC: diverse = หลากหลาย
+
+GROUP 156-158 | Article
+@passage
+## Centre Touts New Adventure
+TORONTO (28 May)—The trustees of Toronto's Earth and Space Centre announced the opening of an exciting new educational film. The two-hour immersive experience called Out of This World explains through live footage, interviews, and first-rate animation what the next outer-space missions might involve with respect to both vehicles and people.
+
+Out of This World will be presented on the Envelop system, which has been installed in the theatre and is now undergoing testing and fine-tuning. The system promises to delight the senses, not only through vivid visuals but also through superb, lifelike sound projected to the listeners from all sides.
+
+Single-ticket prices for adults and special rates for youngsters, families, and school groups will be announced soon. The anticipated public debut for the programme is 1 July.
+@end
+Q 156
+EV: live footage, interviews, and first-rate animation
+WHY: มีแอนิเมชัน
+XA: ไม่ต้องมีไกด์
+XC: ไม่ได้ระบุว่าฉายเดือนเดียว
+XD: มีราคาสำหรับผู้ใหญ่และครอบครัวด้วย
+VOC: immersive = ดื่มด่ำ; footage = ภาพฟุตเทจ
+
+Q 157
+EV: lifelike sound projected to the listeners from all sides
+WHY: projected sound = เสียงที่ถูกส่งออกไป → transmitted
+XA: planned = วางแผน (projected ความหมายคาดการณ์)
+XB: proposed = เสนอ
+XC: calculated = คำนวณ
+VOC: project (v.) = ฉาย/ส่ง (แสง เสียง)
+
+Q 158
+EV: now undergoing testing and fine-tuning ... The anticipated public debut for the programme is 1 July.
+WHY: ระบบกำลังทดสอบ และหนังจะเปิดฉาย 1 ก.ค. → ระบบพร้อมใช้ภายใน 1 ก.ค.
+XA: ไม่ได้พูดถึงค่าก่อสร้าง
+XB: ใช้ฉาย ไม่ใช่บันทึกวิดีโอ
+XD: ติดตั้งแล้ว ไม่ได้กำลังขนส่ง
+VOC: operational = พร้อมใช้งาน
+
+GROUP 159-160 | E-mail
+@passage
+**To:** Hailey Hua <hailey.hua@xmail.com>
+**From:** Middlesex Hair <customersupport@middlesexhair.com>
+**Date:** March 23
+**Subject:** Come back to us
+
+Dear Ms. Hua,
+
+We have not seen you in a long time, and we miss you! If you book an appointment within the next two weeks, you will receive a 20 percent discount on all services. In addition, if you book a haircut for a family member on the same day as your visit, their haircut will be free. That's right—a free haircut for your family member!
+
+We want to be more than just your salon—we want to be the one-stop hair-care location for your entire family. Please visit www.middlesexhair.com to read about our stylists and services. You can also book your appointment and your family member's free haircut on our Web site or call us directly at 555-0127 if you have any questions.
+
+Sincerely,
+Your Friends at Middlesex Hair
+@end
+Q 159
+EV: If you book an appointment within the next two weeks, you will receive a 20 percent discount
+WHY: จองภายในสองสัปดาห์ได้ลด 20%
+XA: ไม่ต้องใช้คูปอง
+XB: ไม่ใช่การแนะนำลูกค้าใหม่
+XC: ไม่ต้องจองหลายบริการ
+VOC: book = จอง
+
+Q 160
+EV: their haircut will be free
+WHY: ตัดผมฟรี = at no charge
+XA: ไม่มีรูปบนเว็บ
+XB: ครอบครัวได้ตัดผมฟรี ไม่ใช่ส่วนลด 20% แบบเดียวกัน
+XD: ไม่มีสาขาใหม่
+VOC: one-stop = ครบจบในที่เดียว
+
+GROUP 161-163 | Article
+@passage
+## Rapido Airline Coming Soon to Encino Pass
+ENCINO PASS (March 11)—Encino Pass Airport officials have announced that Rapido Airline will begin offering flights in and out of Encino Pass this summer. Rapido joins Gamma Air and Southern Skylines in serving the regional airport.
+
+As the city of Encino Pass has grown in recent years, Encino Pass Airport has seen increased air traffic, despite being the smallest airport in the state. With flights to Encino Pass regularly booked to capacity, travelers often had to use other regional airports. The Encino Pass Airport and the city council have both been working to attract more airlines to the area to better accommodate the increase in the number of travelers.
+
+"Rapido Airline was our top choice as an expansion airline," said Encino Pass Mayor Chris Donovan. "It is known for offering low fares, maintaining on-time schedules, and surpassing safety inspections. We're pleased that it has decided to join us here in Encino Pass. This addition will expand options and make air travel more convenient for residents and visitors alike."
+
+The city and airport are also in talks to provide shuttle bus service between the airport and surrounding parking facilities, refurbish the rental car booths, and add another terminal to the airport. The negotiations are part of the city's long-term plan to increase tourism in the area.
+
+Rapido Airline's flights between Encino Pass and Summerset begin on July 9, with more routes to be added later in the month.
+@end
+Q 161
+EV: to attract more airlines to the area to better accommodate the increase in the number of travelers ... make air travel more convenient
+WHY: เพื่อให้การเดินทางทางอากาศเข้า-ออกเมืองดีขึ้น
+XA: ค่าตั๋วถูกเป็นจุดเด่นของ Rapido ไม่ใช่เหตุผลหลักในการหาสายการบิน
+XB: ไม่มีคำร้องเรียนจากสนามบินอื่น
+XC: ไม่เกี่ยวกับขนส่งสินค้า
+VOC: booked to capacity = จองเต็ม
+
+Q 162
+EV: known for ... surpassing safety inspections
+WHY: ผ่านการตรวจความปลอดภัยดีเยี่ยม = ชื่อเสียงด้านความปลอดภัย
+XA: ไม่ได้บอกว่าเสียลูกค้า
+XB: ไม่ได้บอกว่าเที่ยวบินมากกว่า
+XD: ไม่ได้ระบุกลุ่มนักธุรกิจ
+VOC: surpass = เกินกว่า
+
+Q 163
+EV: shuttle bus service ... refurbish the rental car booths, and add another terminal
+WHY: ไม่มีการพูดถึงที่จอดรถลดราคา → NOT mentioned
+XB: mentioned — shuttle bus service
+XC: mentioned — add another terminal
+XD: mentioned — refurbish the rental car booths
+VOC: refurbish = ปรับปรุงใหม่
+
+GROUP 164-167 | Text-message chain
+@passage
+**Casey Willard (7:43 A.M.)** Can either of you come in to work this morning? We have a huge order to fill, and two of the forklift drivers scheduled for today have called in sick. So, we only have one working. One or two more would be really helpful. The shipping clerks can't get the products out fast enough.
+**Kazuko Yoneda (7:46 A.M.)** Sorry, I wish I could, but I have other commitments today. Maybe try Claudia Kwon? She is usually very flexible.
+**Casey Willard (7:47 A.M.)** She has the weekend off and went to Ford Harbor to visit her family. It's too bad because she always appreciates an opportunity to earn overtime pay.
+**Lucas Suarez (7:51 A.M.)** I'm busy until about 10 A.M., but I could come in after that.
+**Casey Willard (7:52 A.M.)** Thank you, Lucas. We need all the help we can get! If the order is not on the truck by 6 tonight, it won't go out for delivery until Monday.
+**Lucas Suarez (7:54 A.M.)** Got it. I'll be there as soon as I can.
+@end
+Q 164
+S: Why did Ms. Willard text her colleagues?
+A: Some workers are unexpectedly absent.
+B: Shipping clerks are working ahead of schedule.
+C: Two of the company's forklifts are having mechanical difficulties.
+D: Too few forklift drivers were scheduled to work.
+EV: two of the forklift drivers scheduled for today have called in sick
+WHY: คนขับรถยกลาป่วยกะทันหัน
+XB: พนักงานส่งของทำไม่ทัน (ไม่ใช่เร็วกว่ากำหนด)
+XC: รถยกไม่ได้เสีย คนขับป่วย
+XD: จัดตารางไว้ครบ แต่คนป่วย
+VOC: call in sick = โทรลาป่วย
+
+Q 165
+S: What does Ms. Yoneda suggest that Ms. Willard do?
+A: Work longer hours
+B: Offer additional pay
+C: Contact another employee
+D: Bring in temporary workers
+EV: Maybe try Claudia Kwon?
+WHY: แนะนำให้ติดต่อพนักงานอีกคน
+XA: ไม่ได้แนะนำให้ทำงานนานขึ้น
+XB: overtime pay ถูกพูดโดย Ms. Willard ไม่ใช่ข้อเสนอ
+XD: ไม่ได้แนะนำพนักงานชั่วคราว
+VOC: flexible = ยืดหยุ่น
+
+Q 166
+S: What must happen by 6:00 p.m.?
+A: A truck must be loaded.
+B: An employee must go home.
+C: A payment must be received.
+D: A customer must confirm an order.
+EV: If the order is not on the truck by 6 tonight, it won't go out for delivery until Monday.
+WHY: ต้องขนสินค้าขึ้นรถภายใน 6 โมงเย็น
+XB: ไม่มีใครต้องกลับบ้าน
+XC: ไม่มีการชำระเงิน
+XD: ไม่ต้องยืนยันคำสั่งซื้อ
+VOC: load = บรรทุก
+
+Q 167
+S: At 7:54 a.m., what does Mr. Suarez most likely mean when he writes, "Got it"?
+A: He will cancel an order.
+B: He understands a situation.
+C: He knows how to reach Ms. Kwon.
+D: He has received the key to a truck.
+EV: If the order is not on the truck by 6 tonight ... — Got it. I'll be there as soon as I can.
+WHY: เข้าใจสถานการณ์ความเร่งด่วน
+XA: ไม่ได้ยกเลิก
+XC: ไม่ได้พูดเรื่องติดต่อ Ms. Kwon
+XD: ไม่มีกุญแจรถ
+VOC: Got it = เข้าใจแล้ว
+
+GROUP 168-171 | Article
+@passage
+## Yum and Walk Food Tours Adding a New Destination
+COLLEGE STATION (May 15)—On June 2, Yum and Walk Food Tours will add College Station to its statewide list of culinary destinations.
+
+"College Station has been overlooked as a culinary destination for too long," said tour-company owner Ed Lopez. A former chef, Lopez also once worked as a journalist and wrote about cuisine for the Texas Beacon.
+
+Yum and Walk Food Tours offers outings in nine other cities in Texas and takes visitors to restaurants, bakeries, and specialty stores to sample both sweet and savory treats. Visitors walk through the city with an experienced guide, who also shares information about each neighborhood's history. Mr. Lopez himself will serve as the tour guide in College Station, his home before working in San Antonio and then returning to the area.
+
+"From the beginning, my goal has been to help people discover great food," said Mr. Lopez.
+
+The local itinerary includes five stops in a three-hour time span—Giuseppina's Trattoria, Yucatan Plate, Kerala Kebabs, Spice Rub Stop, and Delicious Doughnuts. Customers can schedule private tours if they have any specific dietary preferences or requirements.
+
+Local officials are excited about the tour company's move into the area. "We're thrilled to have Yum and Walk Food Tours add us to their list of destinations," said College Station Mayor Maria Garcia. "Their presence is sure to have a positive impact on our area's dining establishments."
+
+Tickets are $50 each. The ten-week touring season begins on July 2 and lasts until September 3. Tours take place on Sundays from 1 P.M. to 4 P.M.
+@end
+Q 168
+S: Why most likely did Mr. Lopez start Yum and Walk Food Tours?
+A: To take advantage of his experience leading tours
+B: To share his love of food with people
+C: To provide advertising opportunities for local restaurants
+D: To allow himself to work closer to home
+EV: "From the beginning, my goal has been to help people discover great food,"
+WHY: เป้าหมายคือพาคนไปค้นพบอาหารดี = แบ่งปันความรักในอาหาร
+XA: เขาเคยเป็นเชฟและนักข่าว ไม่ได้มีประสบการณ์นำทัวร์
+XC: ไม่ได้ตั้งเพื่อโฆษณาให้ร้าน
+XD: กลับมาบ้านเกิดเป็นผลพลอยได้ ไม่ใช่เหตุผลตั้งบริษัท
+VOC: culinary = เกี่ยวกับการทำอาหาร
+
+Q 169
+S: What is NOT indicated about the Yum and Walk Food Tour in College Station?
+A: It will last for three hours.
+B: It will be led by Mr. Lopez.
+C: It will be advertised in the Texas Beacon.
+D: It will bring visitors to five restaurants.
+EV: wrote about cuisine for the Texas Beacon (งานในอดีต ไม่ใช่การลงโฆษณา)
+WHY: Texas Beacon เป็นที่ที่เขาเคยทำงาน ไม่มีข้อมูลว่าจะโฆษณาทัวร์ที่นั่น → NOT indicated
+XA: indicated — three-hour time span
+XB: indicated — Mr. Lopez himself will serve as the tour guide
+XD: indicated — five stops
+VOC: itinerary = กำหนดการเดินทาง
+
+Q 170
+S: What is indicated about private tours?
+A: They cost extra to attend.
+B: They are not available in all cities.
+C: They must be scheduled at least ten weeks in advance.
+D: They can be arranged for people who avoid certain foods.
+EV: Customers can schedule private tours if they have any specific dietary preferences or requirements.
+WHY: ทัวร์ส่วนตัวสำหรับผู้มีข้อจำกัดด้านอาหาร
+XA: ไม่ได้ระบุว่าแพงกว่า
+XB: ไม่ได้ระบุ
+XC: 10 สัปดาห์คือความยาวฤดูทัวร์
+VOC: dietary = เกี่ยวกับอาหารการกิน
+
+Q 171
+S: What is true about Ms. Garcia?
+A: She thinks the tours will be good for local businesses.
+B: She owns the Spice Rub Stop.
+C: She has participated in the food tour.
+D: She is from San Antonio.
+EV: "Their presence is sure to have a positive impact on our area's dining establishments."
+WHY: เชื่อว่าส่งผลดีต่อร้านอาหารท้องถิ่น
+XB: เธอเป็นนายกเทศมนตรี ไม่ใช่เจ้าของร้าน
+XC: ทัวร์ยังไม่เริ่ม
+XD: San Antonio เกี่ยวกับ Mr. Lopez
+VOC: establishment = สถานประกอบการ
+
+GROUP 172-175 | E-mail
+@passage
+**To:** All employees
+**From:** Janice Capaldi
+**Date:** October 23
+**Subject:** Guests
+
+Good afternoon, everyone,
+
+We will soon host a group of employees from Seongnam Electronics. [[1]] They will arrive on November 10 and be with us for a week to observe our research and production methods. We encourage everyone to interact with the visitors while they are here. [[2]]
+
+The executives in the group are leaders in the field of electronics development and manufacturing. Dr. Sung-Hye Kim leads Research and Development. Her individual contributions have focused on how magnetic fields influence the efficiency of components within electrical devices. She has also been called on by other physicists and professors to write and edit texts that explain electromagnetic phenomena. Dr. Kim's work is influential throughout the international electronics industry. Also, Jin-Woong Lee, chief production officer at Seongnam Electronics, heads the team that designed the manufacturing processes at the plant near Seoul. [[3]] The award-winning techniques developed by Mr. Lee's team assure both cost-effectiveness and quality.
+
+On the afternoon of November 10, we will hold a reception in the conference room on the third floor to welcome our guests. Specifics will be sent to the entire staff in an e-mail from Stewart Lark, who is serving as the event's coordinator. [[4]] Please plan on attending. Contact Mr. Lark and me with any questions you may have.
+
+Thank you,
+Janice Capaldi, Director of Operations
+Dolesley Electronics, Inc.
+@end
+Q 172
+S: What is suggested about Dr. Kim?
+A: She is a physicist.
+B: She usually works alone.
+C: She lectures at a university.
+D: She launched Seongnam Electronics.
+EV: magnetic fields ... called on by other physicists and professors
+WHY: งานด้านสนามแม่เหล็ก และ “other physicists” → เธอเป็นนักฟิสิกส์
+XB: individual contributions ไม่ได้แปลว่าทำงานคนเดียวเสมอ
+XC: ไม่ได้บอกว่าสอนมหาวิทยาลัย
+XD: เธอนำฝ่าย R&D ไม่ได้ก่อตั้งบริษัท
+VOC: phenomenon = ปรากฏการณ์
+
+Q 173
+S: What is Mr. Lee responsible for?
+A: Negotiating sales deals
+B: Choosing marketing strategies
+C: Establishing a product assembly process
+D: Managing a human resources department
+EV: heads the team that designed the manufacturing processes
+WHY: ออกแบบกระบวนการผลิต = establishing a product assembly process
+XA: ไม่ใช่การเจรจาขาย
+XB: ไม่ใช่การตลาด
+XD: ไม่ใช่ฝ่ายบุคคล
+VOC: chief production officer = ผู้บริหารฝ่ายผลิต
+
+Q 174
+S: What new information about the reception will Mr. Lark most likely include in his e-mail?
+A: A purpose
+B: The date
+C: A location
+D: The time
+EV: On the afternoon of November 10 ... in the conference room on the third floor to welcome our guests. Specifics will be sent ... from Stewart Lark
+WHY: บอกวันที่ สถานที่ และจุดประสงค์แล้ว ระบุแค่ “ช่วงบ่าย” → ข้อมูลใหม่คือเวลาที่แน่นอน
+XA: จุดประสงค์ (ต้อนรับแขก) บอกแล้ว
+XB: วันที่ (Nov 10) บอกแล้ว
+XC: สถานที่ (ห้องประชุมชั้น 3) บอกแล้ว
+VOC: specifics = รายละเอียดเฉพาะ
+
+Q 175
+S: In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? "Please share your work processes with them and answer any of their questions."
+A: [1]
+B: [2]
+C: [3]
+D: [4]
+EV: We encourage everyone to interact with the visitors while they are here. [2]
+WHY: ต่อจากการชวนให้พูดคุยกับแขก → ขอให้แบ่งปันกระบวนการทำงานและตอบคำถาม
+XA: [1] ยังไม่ได้บอกว่าแขกมาทำอะไร
+XC: [3] อยู่กลางการแนะนำ Mr. Lee
+XD: [4] เกี่ยวกับงานเลี้ยงต้อนรับ ไม่ใช่การทำงาน
+VOC: interact = มีปฏิสัมพันธ์

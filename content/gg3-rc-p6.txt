@@ -1,0 +1,247 @@
+# เทาเทา Test 3 — Part 6 (ข้อ 131–146)
+
+GROUP 131-134 | E-mail
+@passage
+**To:** Roger Wall <rogerwall@openemail.com>
+**From:** Guillermo Torres <gtorres@supplyflow.com>
+**Date:** May 2
+**Subject:** RE: Missing delivery
+
+Dear Mr. Wall,
+
+This is in response to your [131] e-mail notifying us that you did not receive your April shipment of office supplies. We verified that your annual subscription is up-to-date and that everything is in order on your side. This error is, therefore, an oversight on [132] part. We have transitioned to new shipping software, and some customer information was not transferred correctly. Rest assured that this has been fixed and that the error will not [133] again.
+
+We sent your box of office supplies today using an overnight shipping service. [134] Inside the box, you will also find a complimentary token of appreciation for your patience. If you have further questions or concerns, do not hesitate to contact me directly.
+
+Sincerely,
+Guillermo Torres, Customer Assistant
+Supply Flow, Inc.
+@end
+Q 131
+EV: in response to your recent e-mail
+WHY: อีเมลที่ลูกค้าเพิ่งส่งมา = recent (ล่าสุด)
+XA: constant = ต่อเนื่อง ไม่ใช้กับอีเมลฉบับเดียว
+XB: nearby = ใกล้เคียง (สถานที่)
+XC: early e-mail ไม่เป็นธรรมชาติ
+GT: Vocabulary — adjective
+GR: in response to your recent e-mail/inquiry = ตอบกลับอีเมลล่าสุดของคุณ
+GE: Thank you for your recent order.
+GE: In response to your recent inquiry, ...
+VOC: oversight = ความผิดพลาดจากการมองข้าม
+
+Q 132
+EV: everything is in order on your side. This error is, therefore, an oversight on our part.
+WHY: ฝั่งลูกค้าไม่ผิด → ความผิดพลาดเป็นของ “เรา” (on our part)
+XA: either ไม่ใช้หน้า part แบบนี้
+XB: its ไม่มีคำนามให้อ้างถึง
+XD: their ไม่มีกลุ่มที่อ้างถึง
+GT: Possessive adjectives — on our part
+GR: on my/our/your part = ฝ่ายของ...
+GE: It was a mistake on our part.
+GE: No action is required on your part.
+VOC: verify = ตรวจสอบยืนยัน
+
+Q 133
+EV: the error will not occur again
+WHY: occur = เกิดขึ้น (อกรรมกริยา) ความผิดพลาดจะไม่เกิดขึ้นอีก
+XA: combine ต้องมีกรรม
+XB: revise ต้องมีกรรม
+XC: affect ต้องมีกรรม
+GT: Intransitive verbs
+GR: occur/happen/arise (ไม่มีกรรม)
+GE: Such problems rarely occur.
+GE: Errors may happen during the update.
+VOC: rest assured = มั่นใจได้
+
+Q 134
+EV: We sent your box ... using an overnight shipping service. You should receive it tomorrow.
+WHY: ส่งแบบข้ามคืน → ควรได้รับพรุ่งนี้
+XB: ขัดกับ overnight
+XC: ไม่เกี่ยวกับน้ำหนักกล่อง
+XD: ไม่มีใบแจ้งหนี้ (เป็นการแก้ไขความผิดพลาด)
+GT: Sentence insertion
+GR: ประโยคที่แทรกควรต่อเนื่องเชิงเหตุผล (overnight → tomorrow)
+GE: We shipped it by express mail. It should arrive tomorrow.
+GE: Your order was sent today. Expect it within two days.
+VOC: complimentary = ให้ฟรี
+
+GROUP 135-138 | Memo
+@passage
+**To:** Marketing Department, Tavola Foods Distributors
+**From:** Victor Cotillo
+**Date:** March 4
+**Subject:** Information
+
+Please look at the proposed survey that was just added to our team folder. The first section asks [135] to rate their favorite vegetables. We felt shoppers might prefer a particular vegetable only if it is fresh and in season. [136], we also ask what frozen vegetables they buy most frequently and why. In addition, we [137] a series of questions about food preparation and convenience. We feel this survey will give us a better picture of what our customers want.
+
+Please look over everything and quickly respond with any thoughts. [138]
+@end
+Q 135
+EV: asks consumers to rate their favorite vegetables. We felt shoppers might prefer...
+WHY: ผู้ตอบแบบสำรวจคือผู้ซื้อ (shoppers/customers) = consumers
+XA: farmers ไม่ใช่ผู้ซื้อ
+XB: executives ไม่ใช่กลุ่มเป้าหมาย
+XD: merchants = พ่อค้า
+GT: Vocabulary in context
+GR: หาคำที่ใช้ซ้ำในบริบท (shoppers, customers)
+GE: The survey asks consumers about their habits.
+GE: Customers can rate products online.
+VOC: rate = ให้คะแนน
+
+Q 136
+EV: only if it is fresh and in season. Therefore, we also ask what frozen vegetables they buy
+WHY: เป็นผล: เพราะคนอาจชอบผักสดตามฤดู จึงถามเรื่องผักแช่แข็งด้วย
+XA: In effect = โดยพฤตินัย
+XC: On occasion = บางครั้ง
+XD: Nevertheless = อย่างไรก็ตาม
+GT: Transitions — result
+GR: Therefore / As a result / Consequently = ดังนั้น
+GE: Prices rose. Therefore, sales fell.
+GE: It rained. As a result, the game was canceled.
+VOC: in season = ตามฤดูกาล
+
+Q 137
+EV: In addition, we have inserted a series of questions
+WHY: ทำเสร็จแล้วและผลยังอยู่ (แบบสำรวจพร้อมให้ดู) → present perfect
+XA: were inserting = อดีตต่อเนื่อง ไม่เข้า
+XC: had been inserting ต้องมีเหตุการณ์อดีตอ้างอิง
+XD: could have inserted = อาจจะใส่ได้แต่ไม่ได้ใส่
+GT: Present perfect
+GR: have/has + V3 = ทำเสร็จแล้ว ผลเกี่ยวกับปัจจุบัน
+GE: We have added a new section.
+GE: I have attached the file.
+VOC: a series of = ชุดของ
+
+Q 138
+EV: Please look over everything and quickly respond ... We want to start distributing the survey next week.
+WHY: ขอให้ตอบเร็ว เพราะจะเริ่มแจกแบบสำรวจสัปดาห์หน้า
+XB: ผู้รับเป็นทีมการตลาด ไม่ใช่ลูกค้า
+XC: ไม่เกี่ยวกับต้นทุน
+XD: ไม่ใช่เหตุผลให้ต้องตอบเร็ว
+GT: Sentence insertion — reason for urgency
+GR: ประโยคปิดควรอธิบาย quickly
+GE: Please reply soon. We plan to finalize it on Monday.
+GE: Send comments by Friday. Printing begins next week.
+VOC: look over = ตรวจดู
+
+GROUP 139-142 | E-mail
+@passage
+**To:** vendors@grovecenterfleamarket.org
+**From:** alanc@spicebest.com
+**Date:** October 22
+**Subject:** Parking issue
+
+Dear Vendors,
+
+Starting next month, the owners of the Grove Center Flea Market will charge a flat daily rate of $10 to use the onsite parking deck. This means customers who drive to our weekly flea market will no longer enjoy free parking. I'm concerned that this might [139] some shoppers from coming, which will hurt our businesses.
+
+As president of the Grove Center Flea Market, I have asked the owners to consider waiving or reducing the fee. [140] The nearest other large-scale parking facility is at city hall, three long blocks from our site. Street parking is available but can be [141] to find. Please reply to all if you have any thoughts on alternative [142].
+
+Best,
+Alan Coleman
+@end
+Q 139
+EV: this might discourage some shoppers from coming
+WHY: discourage sb from V-ing = ทำให้ไม่อยากมา
+XA: remove ... from coming ไม่ใช่โครงสร้างที่ถูก
+XB: carry ไม่เข้า
+XD: manage ไม่เข้า
+GT: Verb + object + from + V-ing
+GR: discourage/prevent/stop sb from V-ing
+GE: High prices discourage people from buying.
+GE: The rain prevented us from leaving.
+VOC: flea market = ตลาดนัดของมือสอง
+
+Q 140
+EV: I have asked the owners to consider waiving or reducing the fee. Unfortunately, we could not reach a compromise.
+WHY: ขอแล้วแต่ไม่สำเร็จ → นำไปสู่การหาที่จอดทางอื่น
+XA: ไม่เกี่ยวกับวันเปิดออฟฟิศ
+XB: ไม่ได้พูดเรื่องขยายลานจอด
+XC: Nevertheless ไม่ต่อกับเนื้อหา
+GT: Sentence insertion
+GR: ดูประโยคถัดไป (ทางเลือกอื่น) → การเจรจาไม่สำเร็จ
+GE: We asked for a discount. Unfortunately, they refused.
+GE: I requested an extension, but it was denied.
+VOC: waive = ยกเว้น; compromise = การประนีประนอม
+
+Q 141
+EV: Street parking is available but can be difficult to find.
+WHY: but = ขัดแย้งกับ available → หายาก
+XB: pleasant ไม่ขัดแย้ง
+XC: expensive ไม่ใช้กับ find
+XD: specific ไม่เข้า
+GT: Adjective + to V
+GR: difficult/easy/hard to + V
+GE: The office is easy to find.
+GE: Parking can be hard to find downtown.
+VOC: large-scale = ขนาดใหญ่
+
+Q 142
+EV: thoughts on alternative solutions
+WHY: หลังคุณศัพท์ alternative ต้องเป็นคำนาม; ทางเลือกหลายทาง → solutions
+XA: solution เอกพจน์ต้องมี a/an
+XC: solve เป็นกริยา
+XD: solving เป็น V-ing
+GT: Countable nouns — singular needs article
+GR: นามนับได้เอกพจน์ต้องมี a/the; ถ้าไม่มีให้ใช้พหูพจน์
+GE: We are looking for new ideas.
+GE: Do you have a solution?
+VOC: alternative = ทางเลือก
+
+GROUP 143-146 | Article
+@passage
+QUEENSVILLE (November 3)—Recycling just became easier for many local residents thanks to the opening of the township's second recycling center.
+
+"West Queensville residents now have a more [143] location to drop off their materials," Mayor Dustin Larson said at yesterday's ribbon-cutting ceremony. "No longer must they travel to the east part of the town." [144]
+
+However, Ida Aguirre of the Queensville Clean Coalition criticized the town council's decision to eliminate curbside pickup of recyclables. "Curbside pickup should be resumed [145] elected officials want to make recycling easier," she said in a telephone interview.
+
+Open 6 A.M. to 8 P.M. on weekdays, the new 18 Darren Street facility takes only mixed paper and some plastics. Aluminum is not currently [146].
+@end
+Q 143
+EV: a more convenient location ... No longer must they travel to the east part of the town
+WHY: ไม่ต้องเดินทางไกล = สะดวกขึ้น
+XA: widespread ไม่ใช้กับสถานที่เดียว
+XC: ordinary ไม่สื่อข้อดี
+XD: stable ไม่เข้า
+GT: Vocabulary — adjective
+GR: convenient location = ทำเลสะดวก
+GE: The hotel is in a convenient location.
+GE: Online payment is more convenient.
+VOC: drop off = นำไปส่ง/วาง
+
+Q 144
+EV: said at yesterday's ribbon-cutting ceremony ... Those who attended the ceremony applauded the new facility.
+WHY: ต่อจากการพูดในพิธีเปิด → ผู้เข้าร่วมปรบมือ
+XA: ไม่มีข้อมูลเปอร์เซ็นต์ขยะ
+XC: ไม่ได้พูดถึงพนักงานช่วยขนของ
+XD: ขัดกับการเปิดแล้ว
+GT: Sentence insertion
+GR: ประโยคแทรกต่อบริบทพิธีเปิด และก่อน However (ความเห็นต่าง)
+GE: The mayor cut the ribbon. The crowd cheered.
+GE: The new park opened. Visitors praised the design.
+VOC: applaud = ปรบมือ
+
+Q 145
+EV: should be resumed if elected officials want to make recycling easier
+WHY: เงื่อนไข: ถ้าผู้แทนอยากให้รีไซเคิลง่ายขึ้น
+XA: by ไม่เชื่อมประโยค
+XB: so = ดังนั้น ไม่เป็นเงื่อนไข
+XD: through เป็นบุพบท
+GT: Conditional — if
+GR: main clause + if + S + V
+GE: Call us if you need help.
+GE: The event will be canceled if it rains.
+VOC: curbside pickup = การเก็บขยะหน้าบ้าน
+
+Q 146
+EV: Aluminum is not currently accepted.
+WHY: อะลูมิเนียม “ไม่ถูกรับ” → passive is accepted
+XB: accepting = active (อะลูมิเนียมไม่ได้รับเอง)
+XC: accepts เป็นกริยาแท้ ใช้หลัง is ไม่ได้
+XD: accept เป็นรูปพื้นฐาน
+GT: Passive voice
+GR: is/are + V3
+GE: Credit cards are accepted.
+GE: Glass is not collected on Mondays.
+VOC: facility = สถานที่

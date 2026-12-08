@@ -1,0 +1,264 @@
+# เทาเทา Test 2 — Part 4 (ข้อ 71–100)
+
+GROUP 71-73 | Podcast
+Q 71
+S: Who is Olga Popova?
+EV: the national chess champion Olga Popova
+WHY: แชมป์หมากรุกระดับชาติ = นักหมากรุก
+XA: ไม่ใช่นักออกแบบเกม
+XC: ไม่ใช่นักว่ายน้ำ
+XD: ไม่ใช่นักแสดง
+VOC: defend a title = ป้องกันแชมป์
+
+Q 72
+EV: the fact that she is just 21 years old is especially impressive
+WHY: อายุน้อย (21 ปี) น่าประทับใจเป็นพิเศษ
+XB: ไม่ได้พูดถึงทักษะการสื่อสาร
+XC: ไม่ได้พูดถึงการศึกษา
+XD: ไม่มีงานอาสา
+VOC: impressive = น่าประทับใจ
+
+Q 73
+EV: Olga recently signed a lucrative deal to promote her favorite energy drink. I'll start our discussion ... about that.
+WHY: สัญญาโปรโมตเครื่องดื่ม = sponsorship agreement
+XA: ไม่ใช่กลยุทธ์ฝึกซ้อม
+XC: ไม่ได้แนะนำอุปกรณ์
+XD: ไม่มีทริป
+VOC: lucrative = ทำเงินได้มาก; promote = ส่งเสริมการขาย
+
+GROUP 74-76 | Talk
+Q 74
+EV: employees are allowed to make their own work schedules
+WHY: กำหนดตารางงานเองได้ = flexible work hours
+XA: ไม่ได้พูดเรื่องวันหยุดได้เงิน
+XB: ไม่ได้พูดเรื่องเลื่อนตำแหน่ง
+XC: ไม่มีเวิร์กช็อป
+VOC: flexible = ยืดหยุ่น
+
+Q 75
+EV: We're looking for job candidates with five or more years of experience.
+WHY: ประสบการณ์ 5 ปีขึ้นไป
+XB: ไม่ได้พูดถึงความละเอียด
+XC: ไม่ได้พูดถึงทักษะมนุษยสัมพันธ์
+XD: ไม่ได้ขอใบรับรอง
+VOC: qualification = คุณสมบัติ
+
+Q 76
+EV: please sign up for an interview on one of the tablets
+WHY: เชิญลงชื่อสัมภาษณ์
+XA: ไม่ได้ขอนามบัตร
+XB: ไม่มีโบรชัวร์
+XD: ไม่ได้ขอให้ส่งคำถาม
+VOC: sign up = ลงชื่อ
+
+GROUP 77-79 | Announcement
+@transcript
+Ladies and gentlemen, the play will begin soon. Please note that our lead actor will not appear in tonight's performance. The role of Mr. Bertrand will be played by his understudy, Olivier Lambert. We apologize for this last-minute change.
+There will be a 20-minute intermission between the first and second acts. Refreshments will be available in the lobby at that time. Now please take a moment to silence your mobile phones and any other electronic devices. We hope that you enjoy tonight's performance.
+@end
+Q 77
+EV: the play will begin soon ... tonight's performance ... intermission between the first and second acts
+WHY: ละครเวที การแสดง พักครึ่งระหว่างองก์ → โรงละคร
+XB: ไม่ใช่สวนสนุก
+XC: ไม่ใช่ศูนย์ประชุม
+XD: ไม่ใช่หอศิลป์
+VOC: intermission = ช่วงพักครึ่ง
+
+Q 78
+EV: The role ... will be played by his understudy ... We apologize for this last-minute change.
+WHY: ขอโทษที่เปลี่ยนนักแสดงตัวสำรองแทน = replacement has been made
+XA: ไม่ได้พูดว่ารอนาน
+XB: ไม่ได้พูดว่าของหมด
+XC: ไม่มีทางเข้าซ่อมแซม
+VOC: understudy = นักแสดงสำรอง
+
+Q 79
+EV: please take a moment to silence your mobile phones and any other electronic devices
+WHY: เตือนให้ปิดเสียงอุปกรณ์อิเล็กทรอนิกส์
+XA: ไม่มีคูปองจอดรถ
+XC: ไม่ได้ชวนซื้อของที่ระลึก
+XD: ไม่ได้ให้ดาวน์โหลดสูจิบัตร
+VOC: silence (v.) = ปิดเสียง
+
+GROUP 80-82 | Telephone message
+Q 80
+EV: The storm last night brought down some branches onto Trent Avenue and no cars can get through.
+WHY: กิ่งไม้ล้มขวางถนน
+XB: ไม่มีไฟจราจรเสีย
+XC: ไม่มีขบวนพาเหรด
+XD: ไม่มีท่อแตก
+VOC: debris = เศษซาก
+
+Q 81
+EV: There's debris ... on some other roadways as well, but that's the main route into the city center.
+WHY: แม้ถนนอื่นมีเศษซาก แต่เส้นนี้คือถนนหลัก → ต้องจัดการก่อน (ให้ความสำคัญ)
+XA: เธอไม่ได้จะเปลี่ยนเส้นทาง
+XB: ไม่เกี่ยวกับทำงานที่บ้าน
+XC: ไม่ได้พูดเรื่องงบ
+VOC: priority = ความสำคัญอันดับแรก
+
+Q 82
+EV: we have a meeting with a roadway maintenance director at 3 o'clock
+WHY: ประชุมกับผู้อำนวยการฝ่ายซ่อมบำรุงถนน (หัวหน้า) ตอนบ่าย 3
+XA: ไม่ใช่การนำเสนอขาย
+XB: ไม่มีผลสำรวจ
+XC: ไม่ใช่สัมภาษณ์งาน
+VOC: repaving = การลาดยางใหม่
+
+GROUP 83-85 | Instructions
+Q 83
+S: Where are the instructions being given?
+A: In a laboratory
+EV: As lifeguards here at the pool
+WHY: ที่สระว่ายน้ำ
+XA: ใช้สารเคมีและแถบทดสอบ แต่ไม่ใช่ห้องแล็บ
+XC: ไม่ใช่อุทยาน
+XD: ไม่ใช่ร้านกีฬา
+VOC: lifeguard = เจ้าหน้าที่ช่วยชีวิต
+
+Q 84
+EV: it ensures our pool equipment stays in good condition and doesn't corrode
+WHY: ทำให้อุปกรณ์อยู่ในสภาพดี
+XA: ไม่ได้พูดถึงการเปลืองสารเคมี
+XB: ไม่ได้พูดถึงความพึงพอใจผู้มาใช้
+XD: ไม่ได้พูดถึงบันทึกสต็อก
+VOC: corrode = ผุกร่อน
+
+Q 85
+EV: Now I'll show you where we store the chemicals
+WHY: จะพาดูที่เก็บสารเคมี
+XA: ไม่มีวิดีโอ
+XC: ไม่ได้สอนใช้เครื่อง
+XD: ไม่ได้ทบทวนกฎ
+VOC: store (v.) = เก็บ
+
+GROUP 86-88 | Podcast
+Q 86
+EV: I decided to direct this film
+WHY: เป็นผู้กำกับ = filmmaker
+XB: ไม่ใช่นักแสดง
+XC: ไม่ใช่ผู้ออกแบบเครื่องแต่งกาย
+XD: ไม่ใช่วิศวกรเสียง
+VOC: direct = กำกับ
+
+Q 87
+EV: The Ice Falls Expedition of 1901
+WHY: การสำรวจในอดีต = historical expedition
+XB: ไม่ใช่สิ่งประดิษฐ์
+XC: ไม่ใช่การแข่งกีฬา
+XD: ไม่ใช่การค้นพบทางการแพทย์
+VOC: expedition = การเดินทางสำรวจ
+
+Q 88
+D: More research is necessary.
+EV: Is the film 100% accurate? — we have no way of knowing everything that happened
+WHY: ยอมรับว่าเรื่องไม่ได้ถูกต้องตามจริงทั้งหมด
+XA: ไม่มีคำวิจารณ์ที่ไม่ยุติธรรม
+XC: ไม่มีนักวิจารณ์
+XD: ไม่ได้บอกว่าต้องวิจัยเพิ่ม (ใช้ข้อมูลจากไดอารี่แล้ว)
+VOC: accurate = แม่นยำ
+
+GROUP 89-91 | Speech
+Q 89
+EV: celebrate the first day of construction for the Garfield Bridge
+WHY: พิธีเริ่มต้นโครงการก่อสร้าง
+XA: ไม่ใช่งานระดมทุน
+XB: ไม่ใช่งานเกษียณ
+XC: ไม่ใช่งานครบรอบ
+VOC: launch ceremony = พิธีเปิดตัว
+
+Q 90
+EV: Asako Tamura ... was our principal architect
+WHY: สถาปนิก
+XA: ไม่ใช่นักข่าว
+XB: ไม่ใช่นักกีฬา
+XD: ไม่ใช่อาจารย์
+VOC: principal = หลัก
+
+Q 91
+EV: invite Ms. Tamura to be the first person to sign the ceremonial shovel
+WHY: เชิญเซ็นชื่อบนพลั่ว
+XB: ไม่ได้เชิญกล่าวสุนทรพจน์
+XC: ไม่ได้ให้ถ่ายรูป
+XD: ไม่ได้ให้ตอบคำถาม
+VOC: ceremonial = ใช้ในพิธี
+
+GROUP 92-94 | Talk
+Q 92
+S: What does the speaker point out about Kifteni State Park?
+EV: Our park includes several sites of archaeological interest
+WHY: มีแหล่งโบราณคดี
+XA: ไม่ได้บอกว่าใหญ่ที่สุด
+XB: ไม่ได้พูดถึงสัตว์ป่า
+XC: ไม่ได้บอกว่าดูแลโดยอาสาสมัคร
+VOC: archaeological = เกี่ยวกับโบราณคดี
+
+Q 93
+D: To emphasize that camping is not allowed
+EV: the Clermont Trail. That's quite a long hike and remember, our park closes at four.
+WHY: เส้นทางยาวเกินจะเดินบ่ายนี้ก่อนสวนปิด → อธิบายว่าทำไมเส้นทางนี้ไม่ใช่ตัวเลือก
+XA: ไม่ได้เร่งให้เดินเร็ว
+XB: ไม่ได้เปลี่ยนเวลาเปิดปิด
+XD: ไม่ได้พูดเรื่องตั้งแคมป์
+VOC: option = ทางเลือก
+
+Q 94
+EV: consider buying a yearly pass
+WHY: yearly pass = annual pass
+XA: ไม่ใช่แผนที่
+XB: ไม่ใช่ไม้เท้าเดินป่า
+XD: ไม่ใช่คู่มือดูนก
+VOC: annual = รายปี
+
+GROUP 95-97 | Talk with graphic
+IMG gg2-g95.jpg
+Q 95
+S: What is the speaker mainly discussing?
+EV: identifying where our business can cut costs
+WHY: วิธีลดค่าใช้จ่าย
+XA: ไม่ใช่การเก็บข้อมูล
+XB: ไม่มีการคำนวณผิด
+XD: ค่าไฟเกี่ยวกับต้นทุน ไม่ใช่สิ่งแวดล้อม
+VOC: cut costs = ลดต้นทุน
+
+Q 96
+EV: It's never exceeded 300 Euros a month before, but it did once this year.
+WHY: เดือนเดียวที่เกิน €300 ในกราฟคือ July (€346)
+XA: June €230
+XC: August €281
+XD: September €253
+VOC: exceed = เกิน
+
+Q 97
+EV: I'll spend some time this afternoon investigating what other suppliers charge.
+WHY: สืบค้นราคา = ทำการค้นคว้า
+XA: ไม่ได้นับสต็อก
+XC: ไม่ได้อัปเดตสเปรดชีต
+XD: ไม่ได้จ่ายบิล
+VOC: negotiating power = อำนาจต่อรอง
+
+GROUP 98-100 | Demonstration with graphic
+IMG gg2-g98.jpg
+Q 98
+EV: demonstrate how to use the Gregerson Quick Blast to steam your vegetables
+WHY: เครื่องนึ่งอาหาร
+XA: ไม่ใช่เตาอบขนมปัง
+XB: ไม่ใช่เตาย่าง
+XC: ไม่ใช่หม้อทอดไร้น้ำมัน
+VOC: steam = นึ่ง
+
+Q 99
+EV: Let's start with some fresh asparagus ... set the timer for the recommended cook time
+WHY: หน่อไม้ฝรั่ง (Asparagus) ในตาราง = 6 minutes
+XA: 4 นาทีคือกะหล่ำดาว
+XB: 5 นาทีคือบรอกโคลี
+XD: 7 นาทีคือแครอท
+VOC: recommended = แนะนำ
+
+Q 100
+EV: please take a coupon for a 20% discount
+WHY: แจกคูปองส่วนลด
+XB: ไม่มีตัวอย่างฟรี
+XC: ไม่มีการรับประกันเพิ่ม
+XD: ไม่มีหนังสือสูตรอาหาร
+VOC: coupon = คูปอง

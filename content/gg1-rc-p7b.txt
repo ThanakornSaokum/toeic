@@ -1,0 +1,454 @@
+# เทาเทา Test 1 — Part 7 multiple passages (ข้อ 176–200)
+
+GROUP 176-180 | Review and e-mail
+@passage
+## Review
+### In the Kitchen
+*Reviewed by Peter Gottlieb*
+
+Qi Chien understands how restaurants work. Her new book, In the Kitchen: How to Thrive in the Restaurant Business, expertly advises restaurant managers on handling challenges in the industry, from creating reasonable schedules for chefs to appeasing picky diners. Throughout the book, Chien offers concise, practical suggestions with easy-to-understand concepts. Overall, the book offers a colorful snapshot of the various tasks involved in the day-to-day operations of a restaurant.
+
+Chien's book is unique among other industry guides in that she interviewed restaurant owners, managers, and customers as part of her research. She even spoke to journalists who write restaurant reviews to get a good sense of what they most prize in a dining experience. My only criticism is that the book should have also included the perspective of chefs, especially since their role is crucial to a restaurant's success. This caveat aside, In the Kitchen is an insightful and instructive read.
+---
+## E-mail
+**To:** editor@lakecountyherald.com
+**From:** qichien@rapidonline.com
+**Date:** August 5
+**Subject:** In the Kitchen
+
+To the Editor:
+
+I was delighted to read Peter Gottlieb's review of my latest book, In the Kitchen, in your newspaper. I have appreciated his thoughtful comments about my works over the years, even if they are sometimes negative. In this case, I was especially glad that he liked the chapter about restaurant reviewers, since initially I had been reluctant to interview journalists for the book.
+
+It is true that I could have included a greater variety of insights, but unfortunately the people whose views he most wanted to hear were just too busy to speak with me before the publishing deadline. Perhaps this is something I can address in an updated edition of the book.
+
+Qi Chien
+@end
+Q 176
+EV: expertly advises restaurant managers on handling challenges in the industry
+WHY: หนังสือแนะนำผู้จัดการร้านอาหาร = How to manage a restaurant
+XA: พูดถึงตารางงานเชฟ แต่ไม่ได้สอนฝึกเชฟ
+XB: ไม่ได้เกี่ยวกับการคิดสูตรอาหาร
+XD: ไม่ใช่หนังสือสอนเขียนเรื่อง
+VOC: thrive = เจริญรุ่งเรือง; appease = ทำให้พอใจ
+
+Q 177
+S: What does Mr. Gottlieb indicate about Ms. Chien's writing?
+A: It is informative.
+B: It is outdated.
+C: It is imaginative.
+D: It is well organized.
+EV: In the Kitchen is an insightful and instructive read.
+WHY: insightful/instructive/practical suggestions = ให้ข้อมูลความรู้ (informative)
+XB: เป็นหนังสือเล่มใหม่ ไม่ล้าสมัย
+XC: colorful snapshot ไม่ได้แปลว่าเป็นเรื่องแต่ง/จินตนาการ
+XD: ไม่ได้พูดถึงการจัดลำดับเนื้อหา
+VOC: instructive = ให้ความรู้
+
+Q 178
+S: In the review, the word "sense" in paragraph 2, line 3, is closest in meaning to
+A: intelligence
+B: idea
+C: chance
+D: direction
+EV: to get a good sense of what they most prize in a dining experience
+WHY: get a good sense of = เข้าใจ/ได้ความคิด → idea
+XA: intelligence = สติปัญญา ไม่ใช่ความหมายนี้
+XC: chance = โอกาส
+XD: direction = ทิศทาง
+VOC: prize (v.) = ให้คุณค่า
+
+Q 179
+S: What is suggested about Mr. Gottlieb in the e-mail?
+A: He has worked at the same company as Ms. Chien.
+B: He met Ms. Chien at a restaurant industry conference.
+C: He was interviewed by Ms. Chien for one of her books.
+D: He has reviewed other books written by Ms. Chien.
+EV: I have appreciated his thoughtful comments about my works over the years
+WHY: เขาวิจารณ์ผลงานเธอมาหลายปี = เคยรีวิวหนังสือเล่มอื่นของเธอ
+XA: ไม่มีข้อมูลว่าทำงานที่เดียวกัน
+XB: ไม่มีการพบกันในงานประชุม
+XC: เธอสัมภาษณ์นักข่าวรีวิว แต่ไม่ได้ระบุว่าเป็นเขา
+VOC: thoughtful = รอบคอบ
+
+Q 180
+S: What group of people was Ms. Chien unable to speak to before her deadline?
+A: Chefs
+B: Diners
+C: Journalists
+D: Restaurant owners
+EV: (รีวิว) the book should have also included the perspective of chefs / (อีเมล) the people whose views he most wanted to hear were just too busy
+WHY: เชื่อม 2 ข้อความ: คนที่ Gottlieb อยากให้มีคือเชฟ และเธอบอกว่าคนกลุ่มนั้นยุ่งเกินไป → Chefs
+XB: ลูกค้า (customers) ถูกสัมภาษณ์แล้ว
+XC: นักข่าวถูกสัมภาษณ์แล้ว
+XD: เจ้าของร้านถูกสัมภาษณ์แล้ว
+VOC: caveat = ข้อแม้
+
+GROUP 181-185 | E-mail and text messages
+@passage
+## E-mail
+**To:** Harriet Trimble
+**From:** Karl Vinton <karl.vinton@vintapparel.com>
+**Date:** May 26
+**Subject:** Layout for Vint Apparel store
+**Attachment:** Store layout
+
+Hello, Harriet,
+
+I am delighted you are available for this latest project; we were very pleased with your previous work. Here are some general instructions to start.
+
+On the back wall, hang the Vint Apparel neon sign high enough to be seen over other furniture in the store. The sign has already shipped and should be delivered next Monday. The rectangular light fixtures will also arrive on Monday. There should be four—two for each of the side walls.
+
+The racks and shelving to display clothing are already there. Please place the three circular racks in the center of the store and put the two shelving units along the left side as you enter the store. Finally, place the cashier station to the right as you enter the store. I have attached a drawing of the layout that includes more detail.
+
+Regards,
+Karl Vinton, Owner
+---
+## Text messages
+**Harriet Trimble [8:05 A.M.]** I stopped by the Vint Apparel job site. We will have to put everything in place by June 15 because the grand opening is fast approaching. Mr. Vinton stressed that they need to start stocking merchandise the week of June 20 to be ready for the official event on July 1.
+**Jackson Ortega [8:06 A.M.]** We can do that.
+**Harriet Trimble [8:07 A.M.]** Also, there has been a change to the layout drawing. Now we are to install a mannequin display where the two shelving units were and then move the shelving units to the side walls. I will bring an updated copy for you when I come over this afternoon.
+@end
+Q 181
+S: What does Mr. Vinton suggest in the e-mail?
+A: He has worked with Ms. Trimble before.
+B: A neon sign has already been delivered to Vint Apparel's new location.
+C: He plans to inspect the store on Monday.
+D: Vint Apparel's new location is in a shopping center.
+EV: we were very pleased with your previous work
+WHY: พอใจกับงานก่อนหน้าของเธอ → เคยร่วมงานกันมาแล้ว
+XB: ป้ายเพิ่งส่งออก จะถึงวันจันทร์หน้า ยังไม่ถึง
+XC: วันจันทร์คือวันของมาส่ง ไม่ใช่ตรวจร้าน
+XD: ไม่มีข้อมูลห้างสรรพสินค้า
+VOC: previous = ก่อนหน้า
+
+Q 182
+S: According to the e-mail, how many rectangular light fixtures will be delivered?
+A: One
+B: Two
+C: Three
+D: Four
+EV: There should be four—two for each of the side walls.
+WHY: ไฟทรงสี่เหลี่ยม 4 ดวง (ผนังข้างละ 2)
+XA: ไม่ใช่ 1
+XB: 2 คือจำนวนต่อผนังหนึ่งด้าน (กับดัก)
+XC: 3 คือจำนวนราวกลม
+VOC: light fixture = โคมไฟติดตั้ง
+
+Q 183
+S: Where will the mannequin display be installed?
+A: Against the back wall
+B: In the center of the store
+C: To the left of the entrance
+D: To the right of the cashier station
+EV: (อีเมล) put the two shelving units along the left side as you enter / (ข้อความ) install a mannequin display where the two shelving units were
+WHY: หุ่นโชว์อยู่ตำแหน่งเดิมของชั้นวาง = ด้านซ้ายเมื่อเข้าร้าน
+XA: ผนังด้านหลังคือป้ายนีออน
+XB: ตรงกลางคือราวกลม
+XD: ด้านขวาคือเคาน์เตอร์แคชเชียร์
+VOC: mannequin = หุ่นโชว์เสื้อผ้า
+
+Q 184
+S: What does Ms. Trimble suggest is the date of the new Vint Apparel location's grand opening?
+A: May 26
+B: June 15
+C: June 20
+D: July 1
+EV: to be ready for the official event on July 1
+WHY: งานเปิดอย่างเป็นทางการ (official event) คือ 1 กรกฎาคม
+XA: May 26 คือวันที่อีเมล
+XB: June 15 คือเส้นตายจัดร้าน
+XC: June 20 คือสัปดาห์เริ่มลงสินค้า
+VOC: grand opening = การเปิดร้านอย่างเป็นทางการ
+
+Q 185
+S: What will Ms. Trimble do with the updated layout drawing?
+A: She will hang it in her office.
+B: She will review it with Mr. Vinton.
+C: She will take it to Mr. Ortega.
+D: She will mail it to Vint Apparel.
+EV: I will bring an updated copy for you when I come over this afternoon.
+WHY: เธอจะนำสำเนาไปให้ Mr. Ortega (ผู้รับข้อความ)
+XA: ไม่ได้แขวนในออฟฟิศ
+XB: ไม่ได้บอกว่าจะทบทวนกับ Mr. Vinton
+XD: ไม่ได้ส่งไปรษณีย์
+VOC: come over = แวะไปหา
+
+GROUP 186-190 | Web page and e-mails
+@passage
+## Web page
+Foursquare Housing offers corporate housing with apartment units in the greater Miltonville area. The apartments are fully furnished and include wireless Internet service. Floor plans and photos of apartment interiors can be viewed online.
+
+**Center Tower** — Located in downtown Miltonville, the ten-story building has shops on the ground level. Center Tower is on the southwest corner of Beeman Square, features a rooftop garden, and is close to public transportation.
+
+**Angora Plaza** — Located near downtown Miltonville, the building has a self-service laundromat and a large parking garage. It is also close to two subway stations.
+
+**Regent Apartments** — Located approximately six miles outside of Miltonville, the building features an on-site business center and is within walking distance of public transportation.
+
+**Cityview Gardens** — Cityview Gardens is a complex of four two-story buildings located in Dayton, about a twenty-minute drive from downtown Miltonville. The property boasts a fitness center and a swimming pool and is adjacent to a community park. A bus line operates a route through the neighborhood.
+---
+## E-mail
+**From:** gsteuber@wardertechnology.com
+**To:** info@foursquarehousing.com
+**Date:** July 12
+**Subject:** Inquiry
+
+Foursquare Housing,
+
+I work in the human resources office of Warder Technology's Miltonville division. We are seeking an apartment that can be used by employees from outside the area who will work at our headquarters temporarily. We need an apartment for employees who will be in Miltonville for two months or more. The apartment should have amenities like a gym and a pool.
+
+Sincerely,
+Gina Steuber
+---
+## E-mail
+**From:** info@foursquarehousing.com
+**To:** gsteuber@wardertechnology.com
+**Date:** July 12
+**Subject:** Information you requested
+**Attachment:** Pricing_Leases.pdf
+
+Dear Ms. Steuber,
+
+Thank you for your interest in Foursquare Housing. We have a two-bedroom apartment that will be available on August 15 that should meet your requirements. I have attached a price list for this unit and our other apartments as well. If you agree that this meets your needs, I can send a contract.
+
+I should point out that your corporate headquarters in Beeman Square is next to apartments owned by Foursquare. One apartment here will also become available in August. This would be very convenient if you have short-term visitors.
+
+Sincerely,
+Sam Flannery, Leasing Agent
+@end
+Q 186
+S: What is true about all of the apartments listed on the Web site?
+A: They are in downtown Miltonville.
+B: They are near public transportation.
+C: They have swimming pools.
+D: They are in high-rise buildings.
+EV: close to public transportation / two subway stations / walking distance of public transportation / A bus line operates a route
+WHY: ทุกแห่งใกล้ขนส่งสาธารณะ
+XA: Regent และ Cityview อยู่นอกตัวเมือง
+XC: มีสระว่ายน้ำเฉพาะ Cityview Gardens
+XD: Cityview เป็นอาคาร 2 ชั้น
+VOC: fully furnished = มีเฟอร์นิเจอร์ครบ
+
+Q 187
+S: What apartment would best fit the requirements mentioned by Ms. Steuber?
+A: Center Tower
+B: Angora Plaza
+C: Regent Apartments
+D: Cityview Gardens
+EV: The apartment should have amenities like a gym and a pool. / Cityview Gardens ... boasts a fitness center and a swimming pool
+WHY: ต้องการยิมและสระ → มีเฉพาะ Cityview Gardens
+XA: Center Tower มีสวนดาดฟ้า ไม่มียิม/สระ
+XB: Angora Plaza มีร้านซักผ้าและที่จอดรถ
+XC: Regent มีศูนย์ธุรกิจ
+VOC: amenities = สิ่งอำนวยความสะดวก
+
+Q 188
+S: According to Mr. Flannery, what will happen in August?
+A: Two apartments will become available.
+B: Foursquare Housing will purchase a new building.
+C: Warder Technology will reach the end of its lease.
+D: An apartment building will be renovated.
+EV: available on August 15 ... One apartment here will also become available in August.
+WHY: มีห้องว่าง 2 ห้องในเดือนสิงหาคม (ห้องสองห้องนอน + ห้องใกล้สำนักงานใหญ่)
+XB: ไม่มีการซื้ออาคาร
+XC: ไม่มีเรื่องสิ้นสุดสัญญาเช่า
+XD: ไม่มีการปรับปรุงอาคาร
+VOC: become available = ว่างพร้อมใช้
+
+Q 189
+EV: If you agree that this meets your needs, I can send a contract.
+WHY: เสนอส่งสัญญาเช่า = rental contract
+XA: ไม่ได้เสนอแผนที่
+XC: รูปดูได้ออนไลน์ ไม่ได้เสนอส่ง
+XD: ไม่มีรีวิวผู้อยู่อาศัย
+VOC: lease = สัญญาเช่า
+
+Q 190
+EV: (อีเมล) your corporate headquarters in Beeman Square is next to apartments owned by Foursquare / (เว็บ) Center Tower is on the southwest corner of Beeman Square
+WHY: สำนักงานใหญ่อยู่ Beeman Square ติดกับอพาร์ตเมนต์ของ Foursquare ซึ่งคือ Center Tower
+XA: 20 นาทีคือระยะของ Cityview Gardens
+XC: Regent อยู่นอกเมือง 6 ไมล์
+XD: ที่จอดรถใหญ่เป็นของ Angora Plaza
+VOC: corporate headquarters = สำนักงานใหญ่
+
+GROUP 191-195 | E-mails and Web page
+@passage
+## E-mail
+**To:** Everlast Hospital Nursing Staff
+**From:** Gretchen Robertson
+**Date:** February 3
+**Subject:** Deonardo pilot testing
+
+Thank you for agreeing to work with the team at Cybernetic Robotics as they tested their new robot, Deonardo, in our hospital. As you know, Deonardo was developed to allow you, our nursing staff, more time to focus on patients. This is exciting work.
+
+It has been a month, and Cybernetic Robotics would like to hear about your experiences with Deonardo. Please use the following link to complete an online survey. The team especially wants to know about your experiences with Deonardo during the state reviewers' inspection on January 28. At the end of the survey, you may leave any additional comments you have about the robot.
+
+www.cyberneticrobotics.com/survey/everlast
+
+Best regards,
+Gretchen Robertson, Director, Everlast Hospital
+---
+## https://www.cyberneticrobotics.com/survey/everlast/01262
+Deonardo is easy to work with. I like that I don't have to tell Deonardo directly what to do. When I update patient information in our system, Deonardo's tasks are updated as well. I have been better able to concentrate on my patients because I know Deonardo takes care of little things that used to take up so much of my time.
+
+Deonardo was particularly helpful during a recent state review because it delivered patients' medications for all the nurses so that we didn't have to, and we were able to focus on patient care. I believe Deonardo helped us receive positive comments from the inspectors.
+
+I do wish Deonardo could respond to voice commands. And occasionally, its wheels squeak as it moves around. But patients like watching it work, and everyone wants to take pictures with it. I wonder if you could get Deonardo to stand still for pictures?
+
+— Lan Duy, BSN
+---
+## E-mail
+**To:** Everlast Hospital Nursing Staff
+**From:** Gretchen Robertson
+**Date:** February 13
+**Subject:** Deonardo in-house pilot
+
+Thank you all for your help with Deonardo, our nursing robot. I'm glad that our staff has been able to take part in such groundbreaking work.
+
+Those of you who work directly with Deonardo can expect it to behave a bit differently in the coming week. It will be programmed to perform some new tasks. Previously, it waited at the nurse's station between tasks. Now, it will spend some of this time interacting with patients who may want to pose for pictures with it. When Deonardo is in this socializing mode, the eyes on its LED face will be heart-shaped instead of the round eyes that indicate that it is in work mode.
+
+Finally, the hospital will be purchasing two additional robots in the next few months to work in other areas of the hospital. I appreciate your willingness to work with this new technology. We look forward to learning how robots can further improve employee and patient experiences.
+
+Sincerely,
+Gretchen Robertson, Director, Everlast Hospital
+@end
+Q 191
+S: What is the purpose of the first e-mail?
+A: To describe an upcoming inspection
+B: To invite nurses to give feedback
+C: To announce an employment opportunity
+D: To request suggestions for naming a robot
+EV: Cybernetic Robotics would like to hear about your experiences ... complete an online survey
+WHY: เชิญพยาบาลทำแบบสำรวจให้ความเห็น = feedback
+XA: การตรวจเกิดขึ้นแล้ว (January 28) ไม่ใช่ที่จะมาถึง
+XC: ไม่มีตำแหน่งงาน
+XD: หุ่นยนต์มีชื่อแล้ว (Deonardo)
+VOC: pilot testing = การทดลองนำร่อง
+
+Q 192
+S: What task did Deonardo perform on January 28?
+A: It analyzed patients' health data.
+B: It made copies of patients' records.
+C: It brought medications to patients.
+D: It played music to entertain patients.
+EV: (อีเมล 1) the state reviewers' inspection on January 28 / (แบบสำรวจ) during a recent state review ... it delivered patients' medications
+WHY: วันที่ 28 ม.ค. คือวันตรวจของรัฐ ซึ่งหุ่นยนต์ส่งยาให้ผู้ป่วย
+XA: ไม่ได้วิเคราะห์ข้อมูลสุขภาพ
+XB: ไม่ได้ถ่ายสำเนาเอกสาร
+XD: ไม่มีการเปิดเพลง
+VOC: medication = ยา
+
+Q 193
+S: In the second e-mail, what does Ms. Robertson indicate about Deonardo?
+A: It has a display that looks like a face.
+B: It works closely with doctors.
+C: It will begin serving patients their meals.
+D: It has a special charging base.
+EV: the eyes on its LED face will be heart-shaped
+WHY: มีหน้าจอ LED เป็นใบหน้า
+XB: ทำงานกับพยาบาล ไม่ได้พูดถึงหมอ
+XC: งานใหม่คือถ่ายรูปกับผู้ป่วย ไม่ใช่เสิร์ฟอาหาร
+XD: เดิมรอที่ nurse's station ไม่ได้พูดถึงแท่นชาร์จ
+VOC: socializing = การเข้าสังคม
+
+Q 194
+S: What suggestion from Ms. Duy did the robotics company most likely apply?
+A: The robot will now play games with patients.
+B: The robot will get quieter wheels.
+C: The robot will respond to voice commands.
+D: The robot will now be available for photographs with patients.
+EV: (Ms. Duy) I wonder if you could get Deonardo to stand still for pictures? / (อีเมล 2) it will spend some of this time interacting with patients who may want to pose for pictures with it
+WHY: ข้อเสนอเรื่องถ่ายรูปถูกนำไปใช้ในโหมดใหม่
+XA: ไม่มีเรื่องเล่นเกม
+XB: ล้อมีเสียงเป็นข้อติ แต่อีเมลไม่ได้บอกว่าแก้
+XC: คำสั่งเสียงเป็นข้อเสนอที่ไม่ได้ถูกพูดถึงในอีเมล
+VOC: pose for pictures = โพสท่าถ่ายรูป
+
+Q 195
+A: Replace the robot
+B: Buy more robots
+C: Advertise its robot
+D: Repair the robot
+EV: the hospital will be purchasing two additional robots in the next few months
+WHY: จะซื้อหุ่นยนต์เพิ่ม 2 ตัว
+XA: ไม่ได้แทนที่ ตัวเดิมยังใช้งาน
+XC: ไม่มีการโฆษณา
+XD: ไม่ได้พูดถึงการซ่อม
+VOC: additional = เพิ่มเติม
+
+GROUP 196-200 | E-mail, advertisement, and online form
+@passage
+## E-mail
+**To:** management_team@pfi.co.uk
+**From:** schakravarty@pfi.co.uk
+**Subject:** R&D Director Search
+**Date:** 24 July
+**Attachment:** Files.txt
+
+Dear Management Team Members,
+
+On behalf of the hiring committee, I am pleased to report that the search for a new research and development director is nearing completion. Given the key selection criteria the suitable candidate must meet—a demonstrated ability to improve product offerings, a keen awareness of consumers' tastes, and in-depth knowledge of nutritional science—we have narrowed the applicant pool to Alex Mooring and Inez Fuentes. While either makes for an excellent choice, I believe that Ms. Fuentes is better suited to the role. Though somewhat less experienced than Mr. Mooring, she has innovative ideas that are in line with our company's needs.
+
+Attached are the résumés and references of the two candidates. The dates, times, and location of their final interviews will be forthcoming in another e-mail when that information is finalized. We look forward to your participation in these meetings as well as your final hiring decision.
+
+Sincerely,
+Supriya Chakravarty, Chair, Hiring Committee
+Primidian Food Industries
+---
+## Advertisement
+### Upcoming Events at Primidian Food Industries
+On 7 October at 10 A.M. Ms. Inez Fuentes, director of research and development at Primidian Food Industries (PFI), will facilitate a workshop titled Food Innovation for the Future. Among other things, she will explain why PFI recently reformulated its pasta products and demonstrate how they can be prepared in novel, tasty ways.
+
+Ms. Fuentes is a certified nutritionist with a degree in food science from Mexico City's Academy of Science and Technology. Upon graduation, she accepted a two-year internship at Italy's prestigious Rome Institute of Culinary Arts. Before joining PFI's executive team, she served for five years as lead product development manager at Zesty Meals, based in Montreal, Canada.
+
+Register for this free event at www.pfi.co.uk/events/register, specifying whether you will attend online or in person at our corporate headquarters in Birmingham.
+---
+## https://www.pfi.co.uk/contact-us
+**Who We Are | Our Brands | News and Events | Contact Us**
+
+Please complete the form below so someone from our team can contact you.
+**Name:** Chaim Auerbach
+**E-mail:** chaim_auerbach@equisend.net.uk
+**Your Message:** I thoroughly enjoyed the Food Innovation for the Future workshop led by Ms. Fuentes on 28 October. I almost missed it, though. Apparently, when details about the workshop were updated, including that it would be an online-only event, my registration—and, I learned, that of some other participants—was not transferred over. Luckily, a staffer charged with online registration was able to quickly reregister me. PFI may want to analyse its electronic registration system and make improvements where necessary so that this problem does not reoccur.
+@end
+Q 196
+EV: we have narrowed the applicant pool to Alex Mooring and Inez Fuentes ... Attached are the résumés and references of the two candidates
+WHY: ให้ข้อมูลผู้สมัคร 2 คนแก่ทีมผู้บริหาร
+XA: ไม่ได้เล่าประสบการณ์ตนเอง
+XB: ไม่ได้เสนอผลิตภัณฑ์ใหม่
+XD: ไม่ใช่โครงการวิจัย
+VOC: applicant pool = กลุ่มผู้สมัคร
+
+Q 197
+S: According to the e-mail, what will Ms. Chakravarty send to committee members in the near future?
+EV: The dates, times, and location of their final interviews will be forthcoming in another e-mail
+WHY: จะส่งกำหนดการสัมภาษณ์ในอีเมลถัดไป
+XB: เกณฑ์ถูกระบุไว้แล้ว ไม่ได้จะส่งรายการ
+XC: ไม่มีแบบสำรวจผู้บริโภค
+XD: ไม่ใช่เคล็ดลับแก้เรซูเม่
+VOC: forthcoming = กำลังจะมา
+
+Q 198
+EV: (อีเมล) I believe that Ms. Fuentes is better suited / (โฆษณา) Ms. Inez Fuentes, director of research and development at PFI
+WHY: ต่อมา Fuentes ได้เป็นผู้อำนวยการ R&D → ทีมผู้บริหารเห็นด้วยกับคำแนะนำ
+XB: ไม่มีข้อมูลการเพิ่มสมาชิก
+XC: เกณฑ์ไม่ได้ถูกแก้
+XD: ไม่มีข้อมูลการติดต่อ Mooring
+VOC: recommendation = คำแนะนำ
+
+Q 199
+EV: in person at our corporate headquarters in Birmingham
+WHY: เธอเป็นผู้บริหารของ PFI ซึ่งสำนักงานใหญ่อยู่ Birmingham (Montreal คืองานเก่า, Rome ฝึกงาน, Mexico City เรียน) → น่าจะอยู่ Birmingham
+XA: Rome คือที่ฝึกงานหลังเรียนจบ
+XB: Montreal คือที่ทำงานเก่า (Zesty Meals)
+XC: Mexico City คือที่เรียนปริญญา
+VOC: certified nutritionist = นักโภชนาการที่ได้รับการรับรอง
+
+Q 200
+A: It was mainly an in-person event.
+EV: (โฆษณา) On 7 October / (ฟอร์ม) the workshop led by Ms. Fuentes on 28 October ... when details about the workshop were updated
+WHY: กำหนดเดิม 7 ต.ค. แต่จัดจริง 28 ต.ค. → จัดช้ากว่ากำหนดเดิม
+XA: เปลี่ยนเป็นออนไลน์อย่างเดียว (online-only)
+XC: เป็นงานฟรี ไม่มีเรื่องงบ
+XD: ไม่ได้บอกว่าคนมามากกว่าคาด
+VOC: reformulate = ปรับสูตรใหม่; reregister = ลงทะเบียนใหม่

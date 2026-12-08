@@ -1,10 +1,13 @@
 "use client";
 import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
-import { storage } from "@/lib/storage";
+import { storage, useStorageVersion } from "@/lib/storage";
+import { useAuth } from "@/lib/auth";
 import { useTest } from "@/lib/data";
 import type { Attempt } from "@/lib/types";
-import { PARTS, fmtTime, MODE_LABEL, partInfo } from "@/lib/toeic";
+import { PARTS, fmtTime, partInfo } from "@/lib/toeic";
+import { useLang } from "@/lib/i18n";
+import { testTitle } from "@/lib/books";
 import { partBreakdown } from "@/lib/scoring";
 import GroupView from "./GroupView";
 
@@ -12,21 +15,28 @@ type Filter = "wrong" | "all" | "correct" | "blank";
 
 export default function Review({ attemptId }: { attemptId: string }) {
   const [attempt, setAttempt] = useState<Attempt | null | undefined>(undefined);
-  useEffect(() => setAttempt(storage.getAttempt(attemptId) ?? null), [attemptId]);
+  const { t, lang } = useLang();
+  const version = useStorageVersion();
+  const { hydrated } = useAuth();
+  // เปิดลิงก์ผลสอบบนเครื่องใหม่: รอ sync รอบแรกก่อนจึงจะสรุปว่า "ไม่พบ"
+  useEffect(() => {
+    const a = storage.getAttempt(attemptId);
+    setAttempt(a ?? (hydrated ? null : undefined));
+  }, [attemptId, version, hydrated]);
   const { data: test } = useTest(attempt?.testId ?? null);
   const [filter, setFilter] = useState<Filter>("wrong");
   const [partFilter, setPartFilter] = useState<number>(0);
 
   const breakdown = useMemo(() => (test && attempt ? partBreakdown(test, attempt) : {}), [test, attempt]);
 
-  if (attempt === undefined) return <div className="p-8 text-center text-gray-500">กำลังโหลด…</div>;
+  if (attempt === undefined) return <div className="p-8 text-center text-gray-500">{t("rev.loading")}</div>;
   if (attempt === null)
     return (
       <div className="p-8 text-center">
-        ไม่พบผลสอบนี้ (อาจถูกลบหรือเปิดจากเครื่องอื่น) · <Link className="text-brand-600 underline" href="/dashboard">ไปหน้าสถิติ</Link>
+        {t("rev.notFound")} · <Link className="text-brand-600 underline" href="/dashboard">{t("rev.toStats")}</Link>
       </div>
     );
-  if (!test) return <div className="p-8 text-center text-gray-500">กำลังโหลดข้อสอบ…</div>;
+  if (!test) return <div className="p-8 text-center text-gray-500">{t("run.loading")}</div>;
 
   const okSet = new Set(attempt.correctNumbers);
   const total = attempt.questionNumbers.length;
@@ -52,22 +62,22 @@ export default function Review({ attemptId }: { attemptId: string }) {
   return (
     <main className="mx-auto max-w-5xl px-4 pb-20 pt-6">
       <div className="card overflow-hidden">
-        <div className="bg-gradient-to-br from-brand-500 to-brand-700 p-5 text-white">
+        <div className="bg-gradient-to-br from-brand-600 via-violet-600 to-fuchsia-600 p-6 text-white">
           <div className="text-sm text-white/80">
-            {test.title} · {attempt.mode === "part" ? `Part ${attempt.part} ${partInfo(attempt.part!).name}` : MODE_LABEL[attempt.mode]}
+            {testTitle(attempt.testId, lang)} · {attempt.mode === "part" ? `Part ${attempt.part} ${partInfo(attempt.part!).name}` : t(`mode.${attempt.mode}` as "mode.full")}
           </div>
           <div className="mt-2 flex flex-wrap items-end gap-x-8 gap-y-3">
             {scaledTotal != null && (
               <div>
                 <div className="text-5xl font-bold">{scaledTotal}</div>
-                <div className="text-xs text-white/80">คะแนน TOEIC (ประมาณการ / 990)</div>
+                <div className="text-xs text-white/80">{t("rev.total")}</div>
               </div>
             )}
             {attempt.lcRaw != null && (
               <div>
                 <div className="text-2xl font-bold">{attempt.lcScaled ?? `${attempt.lcRaw}`}</div>
                 <div className="text-xs text-white/80">
-                  Listening {attempt.lcScaled != null ? `(ถูก ${attempt.lcRaw}/100)` : "ข้อที่ถูก"}
+                  Listening {attempt.lcScaled != null ? `(${t("rev.correctOf")} ${attempt.lcRaw}/100)` : t("rev.raw")}
                 </div>
               </div>
             )}
@@ -75,7 +85,7 @@ export default function Review({ attemptId }: { attemptId: string }) {
               <div>
                 <div className="text-2xl font-bold">{attempt.rcScaled ?? `${attempt.rcRaw}`}</div>
                 <div className="text-xs text-white/80">
-                  Reading {attempt.rcScaled != null ? `(ถูก ${attempt.rcRaw}/100)` : "ข้อที่ถูก"}
+                  Reading {attempt.rcScaled != null ? `(${t("rev.correctOf")} ${attempt.rcRaw}/100)` : t("rev.raw")}
                 </div>
               </div>
             )}
@@ -83,11 +93,11 @@ export default function Review({ attemptId }: { attemptId: string }) {
               <div className="text-2xl font-bold">
                 {correct}/{total}
               </div>
-              <div className="text-xs text-white/80">ข้อถูก ({Math.round((correct / total) * 100)}%)</div>
+              <div className="text-xs text-white/80">{t("rev.correctCount")} ({Math.round((correct / total) * 100)}%)</div>
             </div>
             <div>
               <div className="text-2xl font-bold">{fmtTime(attempt.durationSec)}</div>
-              <div className="text-xs text-white/80">เวลาที่ใช้</div>
+              <div className="text-xs text-white/80">{t("rev.timeUsed")}</div>
             </div>
           </div>
         </div>
@@ -116,14 +126,14 @@ export default function Review({ attemptId }: { attemptId: string }) {
         </div>
       </div>
 
-      <div className="sticky top-[53px] z-20 -mx-4 mt-5 bg-[#f6f7fb]/95 px-4 py-2 backdrop-blur">
+      <div className="sticky top-[96px] md:top-[57px] z-20 -mx-4 mt-5 bg-[#f4f6fb]/95 px-4 py-2 backdrop-blur">
         <div className="flex flex-wrap items-center gap-2">
           {(
             [
-              ["wrong", `ข้อที่ผิด (${wrongCount})`],
-              ["all", `ทั้งหมด (${total})`],
-              ["correct", `ข้อที่ถูก (${correct})`],
-              ["blank", `ไม่ได้ตอบ (${blankCount})`],
+              ["wrong", `${t("rev.wrong")} (${wrongCount})`],
+              ["all", `${t("rev.all")} (${total})`],
+              ["correct", `${t("rev.right")} (${correct})`],
+              ["blank", `${t("rev.blank")} (${blankCount})`],
             ] as [Filter, string][]
           ).map(([f, label]) => (
             <button
@@ -145,7 +155,7 @@ export default function Review({ attemptId }: { attemptId: string }) {
       </div>
 
       <div className="mt-3 space-y-6">
-        {groups.length === 0 && <div className="card p-8 text-center text-gray-500">ไม่มีข้อในตัวกรองนี้ 🎉</div>}
+        {groups.length === 0 && <div className="card p-8 text-center text-gray-500">{t("rev.empty")}</div>}
         {groups.map(({ g, nums }) => (
           <section key={g.id} className="card p-4">
             <GroupView
@@ -159,12 +169,12 @@ export default function Review({ attemptId }: { attemptId: string }) {
       </div>
 
       <div className="mt-8 flex flex-wrap justify-center gap-2">
-        <Link href="/dashboard" className="btn-ghost">ดูสถิติทั้งหมด</Link>
+        <Link href="/dashboard" className="btn-ghost">{t("rev.allStats")}</Link>
         <Link
           href={`/test/${attempt.testId}?mode=${attempt.mode}${attempt.part ? `&part=${attempt.part}` : ""}`}
           className="btn-primary"
         >
-          ทำชุดนี้อีกครั้ง
+          {t("rev.again")}
         </Link>
       </div>
     </main>

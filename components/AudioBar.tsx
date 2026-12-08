@@ -1,6 +1,7 @@
 "use client";
 import { forwardRef, useEffect, useImperativeHandle, useRef, useState } from "react";
 import { fmtTime } from "@/lib/toeic";
+import { useLang } from "@/lib/i18n";
 
 export interface AudioBarHandle {
   play: () => void;
@@ -26,6 +27,7 @@ const AudioBar = forwardRef<AudioBarHandle, Props>(function AudioBar(
   ref,
 ) {
   const a = useRef<HTMLAudioElement>(null);
+  const { t: tr } = useLang();
   const [playing, setPlaying] = useState(false);
   const [t, setT] = useState(0);
   const [dur, setDur] = useState(0);
@@ -119,14 +121,14 @@ const AudioBar = forwardRef<AudioBarHandle, Props>(function AudioBar(
       />
       {variant === "exam" && !started ? (
         <button onClick={toggle} className="btn-lc w-full py-3 text-base">
-          {loading ? "กำลังโหลดเสียง…" : "▶ เริ่มเล่นเสียง Listening"}
+          {loading ? tr("audio.loading") : tr("audio.start")}
         </button>
       ) : (
         <div className="flex items-center gap-2">
           <button
             onClick={toggle}
-            aria-label={playing ? "หยุด" : "เล่น"}
-            className="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-lc-500 text-lg text-white shadow active:scale-95"
+            aria-label={playing ? "Pause" : "Play"}
+            className="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-gradient-to-br from-teal-500 to-emerald-500 text-lg text-white shadow active:scale-95"
           >
             {loading ? "…" : playing ? "❚❚" : "▶"}
           </button>
@@ -163,7 +165,7 @@ const AudioBar = forwardRef<AudioBarHandle, Props>(function AudioBar(
                 value={speed}
                 onChange={(e) => setSpeed(Number(e.target.value))}
                 className="h-9 shrink-0 rounded-lg bg-white px-1 text-xs font-bold ring-1 ring-black/10"
-                aria-label="ความเร็ว"
+                aria-label={tr("audio.speed")}
               >
                 {SPEEDS.map((s) => (
                   <option key={s} value={s}>

@@ -1,0 +1,341 @@
+# เทาเทา Test 2 — Part 5 (ข้อ 101–130)
+
+Q 101
+WHY: was ___ awarded → ต้องเป็นคำวิเศษณ์ที่สื่อเวลา “เพิ่งได้รับสัญญา” = recently
+XA: slowly ไม่เข้ากับการมอบสัญญา (เกิดครั้งเดียว)
+XB: exactly ไม่ขยายกริยา awarded ในความหมายนี้
+XC: greatly ใช้กับระดับ (greatly improved) ไม่ใช่การมอบสัญญา
+GT: Adverbs of time ในประโยค passive
+GR: was/were + adverb + V3: was recently awarded, was finally approved
+GE: The project was recently completed.
+GE: The contract was finally signed last week.
+VOC: award a contract = มอบสัญญา
+
+Q 102
+WHY: every + คำนามเอกพจน์ (Wednesday) = ทุกวันพุธ
+XA: as ไม่ใช้นำวัน
+XC: eventually เป็นคำวิเศษณ์ ไม่นำคำนาม
+XD: those ต้องตามด้วยนามพหูพจน์
+GT: every + singular noun
+GR: every/each + นามเอกพจน์; all + นามพหูพจน์
+GE: The store is closed every Sunday.
+GE: All employees receive a bonus.
+VOC: lunch special = เมนูพิเศษมื้อกลางวัน
+
+Q 103
+WHY: much + comparative → much easier (ง่ายขึ้นมาก); make it + adj + to V
+XA: easy ไม่ใช่ขั้นกว่า (much easy ผิด)
+XB: easily เป็นคำวิเศษณ์ ใช้หลัง make it ไม่ได้
+XD: ease เป็นคำนาม/กริยา
+GT: much + comparative
+GR: much/far/a lot + adj-er = ...กว่ามาก
+make it + adjective + to V
+GE: The new app makes it much easier to book tickets.
+GE: This model is far cheaper than the old one.
+VOC: recline = เอนพนัก
+
+Q 104
+WHY: until + เวลา = จนถึง 20.00 น.
+XA: since ใช้กับ present perfect (since 8:00)
+XC: along = ตามแนว
+XD: over = ตลอด/เกิน ไม่ใช่จุดสิ้นสุดเวลา
+GT: Prepositions of time — until vs since
+GR: until + จุดสิ้นสุดเวลา; since + จุดเริ่มต้น (ใช้กับ have + V3)
+GE: The library is open until 9:00 p.m.
+GE: She has worked here since 2019.
+VOC: weekday = วันธรรมดา
+
+Q 105
+S: Mr. Yang sent one copy of his résumé but was asked to bring ------- to his interview.
+A: another
+B: anyone
+C: itself
+D: all
+WHY: ส่งไปหนึ่งชุด แล้วถูกขอให้นำมาอีกหนึ่งชุด = another (อีกอันหนึ่ง)
+XB: anyone ใช้กับคน
+XC: itself เป็นสรรพนามสะท้อนกลับ ไม่เข้า
+XD: all ไม่สอดคล้องกับ one copy
+GT: another / other / the other
+GR: another = อีกหนึ่ง (ไม่เจาะจง) ใช้แทน another + นามเอกพจน์
+the other = อันที่เหลือ (เจาะจง)
+GE: This pen doesn't work. Can I have another?
+GE: I have two sisters; one is a doctor, and the other is a teacher.
+VOC: résumé = ประวัติย่อ
+
+Q 106
+WHY: payment requests = คำขอเบิกจ่าย ซึ่งต้อง “ส่ง” และ “อนุมัติ”
+XA: offices ถูกส่งไม่ได้
+XB: debates = การถกเถียง ไม่เข้า
+XC: delays ไม่ใช่สิ่งที่ส่ง
+GT: Vocabulary — compound noun
+GR: payment request / expense report / purchase order = เอกสารที่ส่งเพื่ออนุมัติ
+GE: Submit your payment request by Friday.
+GE: All purchase orders must be approved.
+VOC: expenditure = รายจ่าย
+
+Q 107
+WHY: is ___ by chefs → passive (be + V3) = ได้รับความนิยมจากเชฟ → favored
+XA: favor เป็นกริยารูปพื้นฐาน/คำนาม
+XB: favorite เป็นคุณศัพท์ ไม่ใช้กับ by
+XD: favoring เป็น active
+GT: Passive voice (present)
+GR: is/are + V3 + by + ผู้กระทำ
+GE: This brand is preferred by many customers.
+GE: The software is used by thousands of companies.
+VOC: apron = ผ้ากันเปื้อน
+
+Q 108
+WHY: reach an agreement = บรรลุข้อตกลง (collocation)
+XA: arrive ต้องใช้ arrive at an agreement
+XC: call an agreement ไม่ใช้
+XD: touch an agreement ไม่ใช้
+GT: Collocations
+GR: reach an agreement / a decision / a conclusion
+GE: The two companies reached an agreement yesterday.
+GE: We need to reach a decision soon.
+VOC: supplier = ผู้จัดหาสินค้า
+
+Q 109
+WHY: a + คำนามเอกพจน์ → a drop (การลดลง)
+XB: drops พหูพจน์ ใช้กับ a ไม่ได้
+XC: dropped เป็นกริยา
+XD: to drop เป็น infinitive
+GT: Word form — noun after article
+GR: a/an/the + (adj) + noun
+GE: There was a decline in sales.
+GE: We saw an increase in demand.
+VOC: expense = ค่าใช้จ่าย
+
+Q 110
+WHY: ประธาน Ms. Easley และกรรมเป็นคนเดียวกัน → herself
+XA: their ไม่ตรงเพศ/จำนวน และใช้หน้าคำนาม
+XB: she เป็นประธาน
+XD: they ไม่ตรงบุคคล
+GT: Reflexive pronouns
+GR: ประธาน = กรรม → -self/-selves (limit herself, introduce yourself)
+GE: He taught himself to code.
+GE: Please help yourselves to coffee.
+VOC: limit = จำกัด
+
+Q 111
+WHY: map and detailed directions = แผนที่และคำแนะนำเส้นทาง เพราะโรงแรมอยู่ห่างไกล
+XA: renovations ไม่สัมพันธ์กับการไปถึง
+XC: settings ไม่เข้า
+XD: appearances ไม่เข้า
+GT: Vocabulary in context
+GR: directions (พหูพจน์) = คำบอกทาง
+GE: Follow the directions on the sign.
+GE: Can you give me directions to the station?
+VOC: remote = ห่างไกล
+
+Q 112
+WHY: ขยายกริยา requested → specifically (โดยเฉพาะเจาะจง)
+XA: specific เป็นคุณศัพท์
+XB: specify เป็นกริยา
+XD: specification เป็นคำนาม
+GT: Adverb + verb
+GR: ประธาน + adverb + กริยา
+GE: The client specifically asked for blue.
+GE: She clearly explained the rules.
+VOC: breakage = การแตกหัก
+
+Q 113
+WHY: at the corner = ที่หัวมุม (ตำแหน่งจุด)
+XA: among ใช้กับกลุ่ม
+XC: into แสดงการเคลื่อนที่เข้าไป
+XD: to แสดงทิศทาง
+GT: Prepositions of place — at
+GR: at + จุด/มุม/ที่อยู่เฉพาะ (at the corner of A and B)
+GE: The café is at the corner of Main and 5th.
+GE: Meet me at the entrance.
+VOC: northeast = ตะวันออกเฉียงเหนือ
+
+Q 114
+WHY: ประธานของประโยค + กริยา are → คำนามพหูพจน์ Residents
+XA: Residing เป็น V-ing (gerund ใช้กับกริยาเอกพจน์)
+XC: Resides เป็นกริยา
+XD: Residential เป็นคุณศัพท์
+GT: Word form — subject noun
+GR: ตำแหน่งประธาน = คำนาม; กริยาพหูพจน์ → นามพหูพจน์
+GE: Residents of the city voted yesterday.
+GE: Visitors are welcome.
+VOC: promenade = ทางเดินเล่นริมน้ำ
+
+Q 115
+WHY: leaders (คน) + ___ + help (กริยา) → who (relative pronoun เป็นประธาน)
+XA: whichever ไม่ใช้ขยายคำนาม
+XB: whose ต้องตามด้วยคำนาม
+XD: what ไม่ใช้ขยายคำนามข้างหน้า
+GT: Relative pronouns — who
+GR: คน + who + V; สิ่งของ + which/that + V; whose + noun
+GE: We hired engineers who design bridges.
+GE: She is the manager whose team won.
+VOC: industry standard = มาตรฐานอุตสาหกรรม
+
+Q 116
+WHY: be addressed to = ส่ง (คำถาม/จดหมาย) ถึง
+XA: arranged to ไม่ใช่ความหมายส่งถึง
+XB: prepared to ไม่เข้า
+XD: obtained to ไม่เข้า
+GT: Vocabulary — address (v.)
+GR: address + คำถาม/จดหมาย + to + คน = ส่งถึง; address an issue = จัดการปัญหา
+GE: Please address all complaints to the manager.
+GE: The letter was addressed to the CEO.
+VOC: inquiry = การสอบถาม
+
+Q 117
+S: Interns at Biocorps ------- participated in the collection and analysis of water samples from the city reservoir.
+WHY: eagerly participated = เข้าร่วมอย่างกระตือรือร้น (ความหมายเหมาะกับนักศึกษาฝึกงาน)
+XA: tremendously ใช้กับระดับ ไม่เข้ากับ participated
+XB: exponentially = แบบทวีคูณ ใช้กับการเพิ่ม
+XC: severely = อย่างรุนแรง ความหมายลบ
+GT: Adverb collocations
+GR: eagerly participate/await; rapidly grow; severely damage
+GE: Fans eagerly awaited the release.
+GE: The storm severely damaged the roof.
+VOC: reservoir = อ่างเก็บน้ำ
+
+Q 118
+S: Mr. Melo argued that Vantimore's inventory tracking system is too -------.
+WHY: too + คุณศัพท์ → complex
+XA: complexes เป็นคำนามพหูพจน์
+XC: complexity เป็นคำนาม
+XD: complexness ไม่ใช้
+GT: too + adjective
+GR: be + too + adj (+ to V) = ...เกินไป
+GE: The instructions are too complicated.
+GE: The box is too heavy to lift.
+VOC: inventory = สินค้าคงคลัง
+
+Q 119
+WHY: the most valuable factor = ปัจจัยที่มีค่าที่สุดในการทำนายความสำเร็จ
+XA: temporary = ชั่วคราว ไม่เข้า
+XC: purposeful = มีจุดมุ่งหมาย ไม่ใช้กับ factor
+XD: respective = แต่ละ ไม่เข้า
+GT: Vocabulary — adjective
+GR: valuable/important/key factor
+GE: Communication is a key factor in success.
+GE: Her advice was very valuable.
+VOC: supervisory = ด้านการบังคับบัญชา
+
+Q 120
+S: Iron Nail Hardware sells a wide ------- of kitchen and bathroom fixtures.
+WHY: a wide variety of = หลากหลาย (a + adj + noun)
+XA: vary เป็นกริยา
+XB: various เป็นคุณศัพท์
+XC: variously เป็นคำวิเศษณ์
+GT: Word form — a wide variety of
+GR: a wide variety/range/selection of + นามพหูพจน์
+GE: We offer a wide range of services.
+GE: The shop sells a variety of teas.
+VOC: fixture = อุปกรณ์ติดตั้ง
+
+Q 121
+WHY: sold exclusively at = ขายเฉพาะที่ร้าน...
+XB: eligibly ไม่ใช้
+XC: extremely ใช้ขยายคุณศัพท์
+XD: explicitly = อย่างชัดแจ้ง ใช้กับการพูด/บอก
+GT: Adverb collocations
+GR: available/sold exclusively at = มีขายที่เดียว
+GE: This product is available exclusively online.
+GE: The rules were explicitly stated.
+VOC: athletic shoes = รองเท้ากีฬา
+
+Q 122
+WHY: whereas + ประโยค = ในขณะที่ (เปรียบเทียบความต่าง) สาขาใหม่ส่งอย่างเดียว ส่วนสาขาเก่านั่งทานได้
+XA: owing to + คำนาม (เหตุผล)
+XB: apart from + คำนาม
+XD: during + คำนาม
+GT: Conjunctions of contrast
+GR: whereas / while + ประโยค = ในขณะที่ (เปรียบเทียบ)
+GE: Tom prefers tea, whereas Anna likes coffee.
+GE: Some stores close at 6, while others stay open late.
+VOC: dine-in = นั่งทานที่ร้าน
+
+Q 123
+WHY: Within + ช่วงเวลา + of V-ing = ภายใน 3 สัปดาห์หลัง...
+XB: Experiencing three weeks ไม่ได้ความหมาย
+XC: Further ไม่ใช่บุพบท
+XD: Considering ไม่เข้าความหมาย
+GT: Prepositions — within
+GR: within + ระยะเวลา (+ of) = ภายใน
+GE: You will receive a reply within two days.
+GE: Within a month of opening, the shop was profitable.
+VOC: efficiency = ประสิทธิภาพ
+
+Q 124
+WHY: submitted for evaluation = ส่งให้ประเมิน
+XB: description ไม่เข้า
+XC: inscription = คำจารึก
+XD: expectation ไม่เข้า
+GT: Vocabulary — for + noun (purpose)
+GR: submit for approval/review/evaluation
+GE: The plan was submitted for approval.
+GE: Send the draft for review.
+VOC: portfolio = แฟ้มผลงาน
+
+Q 125
+WHY: ประโยคขาดกริยาแท้ ประธานพหูพจน์ + active → will be distributing
+XA: to distribute ไม่ใช่กริยาแท้
+XB: is ไม่ตรงกับประธานพหูพจน์
+XD: have been distributed เป็น passive แต่ตัวแทนเป็นผู้แจก (มีกรรม samples)
+GT: Verb form — finite verb + active voice
+GR: ประธาน + กริยาแท้; ถ้ามีกรรมตามหลัง → active
+GE: The staff will be visiting clients next week.
+GE: Our team is preparing the report.
+VOC: distribute = แจกจ่าย
+
+Q 126
+WHY: prevent ... and costly emergency repairs → คุณศัพท์ขยาย repairs = การซ่อมฉุกเฉินที่แพง
+XA: annoyed ใช้กับคน
+XB: damaged repairs ไม่สมเหตุผล
+XD: steady repairs ไม่เข้า
+GT: Vocabulary — adjective
+GR: costly = แพง (ลงท้าย -ly แต่เป็น adjective)
+GE: Mistakes can be costly.
+GE: The delay led to costly repairs.
+VOC: disruption = การหยุดชะงัก
+
+Q 127
+WHY: persevered = อดทนไม่ย่อท้อ (อกรรมกริยา) แม้ล้มเหลวมาก่อน
+XB: acknowledged ต้องมีกรรม
+XC: determined มักใช้ be determined / determine + กรรม
+XD: criticized ต้องมีกรรม และความหมายไม่เข้า
+GT: Intransitive verbs
+GR: อกรรมกริยา (ไม่มีกรรม): persevere, succeed, arrive
+GE: Despite many setbacks, she persevered.
+GE: The team succeeded in the end.
+VOC: business failure = ความล้มเหลวทางธุรกิจ
+
+Q 128
+WHY: ขยายกริยา spoke → distinctly (อย่างชัดเจน)
+XA: distinct เป็นคุณศัพท์
+XC: distinctive เป็นคุณศัพท์
+XD: distinction เป็นคำนาม
+GT: Adverb ขยายกริยา
+GR: speak clearly/distinctly/loudly
+GE: Please speak clearly into the microphone.
+GE: She pronounced each word distinctly.
+VOC: well organized = จัดระเบียบดี
+
+Q 129
+WHY: provided that = โดยมีเงื่อนไขว่า (ถ้ารถไฟตรงเวลา)
+XA: unless = ถ้าไม่ ความหมายกลับด้าน
+XB: in order to + V
+XD: as much as ไม่ใช่เงื่อนไข
+GT: Conditional conjunctions
+GR: provided (that) / as long as = ถ้า, unless = ถ้าไม่
+GE: You can go provided that you finish your work.
+GE: We'll start at 9 unless it rains.
+VOC: be scheduled to = มีกำหนด
+
+Q 130
+WHY: หลังบุพบท in → V-ing + กรรม (their conclusions) → formulating
+XB: formulate เป็นกริยารูปพื้นฐาน ใช้หลังบุพบทไม่ได้
+XC: formulated ไม่ใช่ gerund
+XD: being formulated เป็น passive แต่มีกรรมตามหลัง
+GT: Gerund after preposition
+GR: preposition + V-ing (+ object)
+GE: They succeeded in reducing costs.
+GE: Thank you for helping us.
+VOC: methodology = ระเบียบวิธี; formulate = สร้าง/กำหนด

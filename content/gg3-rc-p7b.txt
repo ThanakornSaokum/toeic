@@ -1,0 +1,474 @@
+# เทาเทา Test 3 — Part 7 multiple passages (ข้อ 176–200)
+
+GROUP 176-180 | Invoice and article
+@passage
+## Dawn Sky Catering
+525 Horseshoe Lane, Gardendale, PA 19061
+**Invoice date:** December 6 | **Invoice number:** 5688
+**Customer name:** Maureen Shibata | **Company:** Gardendale Neighborhood Association (GNA)
+**Address:** 4069 Strother Street, Gardendale, PA 19061 | **Phone number:** 484-555-0152 | **E-mail:** mshibata@gardendalena.org
+**Event date:** December 15 | **Balance due date:** December 13
+| Description | Quantity | Price |
+| Platter of assorted raw vegetables with dips | 5 | $125.00 |
+| Grilled chicken skewers (tray) | 5 | $150.00 |
+| Quiche tarts (tray) | 5 | $175.00 |
+| Small chocolate cakes (custom decorated) | 50 | $250.00 |
+| SUBTOTAL | | $700.00 |
+| Deposit (received November 25) | | -$200.00 |
+| **BALANCE DUE** | | **$500.00** |
+**Comments or special instructions:** See November 30 e-mail from Ms. Shibata about cake design. This will be for the GNA's annual reception.
+---
+## Article
+GARDENDALE (December 20)—The Gardendale Neighborhood Association (GNA) honored Mayor Karla Fugate at its annual reception last Saturday. Mayor Fugate had been asked to give a short speech about the city's plans to build a new recreational center, after which she was presented with a special plaque to thank her for her role in the Westside Park project. According to GNA president Manuel Yuen, "Mayor Fugate was instrumental in making last year's fundraising festival for the park a huge success." The festival raised thousands of dollars more than the GNA expected.
+
+"It was a delightful surprise," said Mayor Fugate. "We set ourselves a difficult mission with the park project, but everybody in the GNA and the community at large came through admirably," the mayor continued.
+
+The GNA reception was held in the Gardendale Botanical Garden, which offered a beautiful setting. The food was provided by Dawn Sky Catering, which included an individual chocolate cake for each guest decorated with the GNA logo.
+@end
+Q 176
+S: What does the invoice suggest about Ms. Shibata?
+A: She will be the guest of honor at an event.
+B: She charged the GNA for its catering order.
+C: She is the organizer of the GNA's reception.
+D: She will be decorating some cakes herself.
+EV: Customer name: Maureen Shibata ... See November 30 e-mail from Ms. Shibata about cake design. This will be for the GNA's annual reception.
+WHY: เธอเป็นผู้สั่งอาหารและกำหนดดีไซน์เค้กสำหรับงาน → ผู้จัดงานเลี้ยง
+XA: แขกเกียรติยศคือนายกเทศมนตรี
+XB: ร้านเป็นผู้เรียกเก็บเงิน ไม่ใช่เธอ
+XD: เธอส่งแบบเค้ก แต่ร้านเป็นคนตกแต่ง
+VOC: invoice = ใบแจ้งหนี้
+
+Q 177
+S: When was the GNA required to pay $500 to Dawn Sky Catering?
+A: On November 30
+B: On December 6
+C: On December 13
+D: On December 15
+EV: BALANCE DUE $500.00 ... Balance due date: December 13
+WHY: ยอดค้าง $500 ต้องชำระภายใน 13 ธ.ค.
+XA: 30 พ.ย. คือวันส่งอีเมลเรื่องเค้ก
+XB: 6 ธ.ค. คือวันออกใบแจ้งหนี้
+XD: 15 ธ.ค. คือวันจัดงาน
+VOC: balance = ยอดคงค้าง; deposit = เงินมัดจำ
+
+Q 178
+S: According to the article, what happened at the reception?
+A: Mayor Fugate was given an award.
+B: Mayor Fugate was asked to reduce her speech.
+C: Mayor Fugate took questions from the audience.
+D: Mayor Fugate was invited to join the GNA.
+EV: she was presented with a special plaque to thank her
+WHY: ได้รับโล่ = ได้รับรางวัล
+XB: ถูกขอให้กล่าวสั้น ๆ ตั้งแต่แรก ไม่ใช่ให้ลดสุนทรพจน์
+XC: ไม่ได้ตอบคำถามผู้ฟัง
+XD: ไม่ได้ถูกเชิญเป็นสมาชิก
+VOC: plaque = โล่
+
+Q 179
+S: In the article, the word "instrumental" in paragraph 1, line 12, is closest in meaning to
+A: mechanical
+B: informal
+C: musical
+D: essential
+EV: Mayor Fugate was instrumental in making last year's fundraising festival ... a huge success
+WHY: be instrumental in = มีบทบาทสำคัญ → essential
+XA: mechanical = เชิงกล
+XB: informal = ไม่เป็นทางการ
+XC: musical = เกี่ยวกับดนตรี (กับดักความหมาย instrument)
+VOC: instrumental = มีส่วนสำคัญ
+
+Q 180
+S: How many people most likely attended the GNA reception?
+A: 5
+B: 50
+C: 100
+D: 200
+EV: (ใบแจ้งหนี้) Small chocolate cakes ... 50 / (บทความ) an individual chocolate cake for each guest
+WHY: เค้กคนละชิ้น 50 ชิ้น → แขกประมาณ 50 คน
+XA: 5 คือจำนวนถาดอาหาร
+XC: 100 ไม่มีข้อมูลรองรับ
+XD: 200 คือเงินมัดจำ
+VOC: individual = แต่ละคน
+
+GROUP 181-185 | Letter and e-mail
+@passage
+## Letter
+Chisaka Gaming Systems
+410-1109, Nijo Dencho, Nakagyo-ku, Kyoto-shi, Kyoto, Japan
+
+Toby Heisenberger
+1226 Lark Street, Albany, New York 12210, USA
+
+May 7
+
+**Product Recall: CGS-P27 High-Speed Gaming Computer**
+
+Dear Mr. Heisenberger,
+
+This is to inform you that the CGS-P27 High-Speed Gaming Computer has been recalled. We have received reports of units overheating and becoming unusable. To address this issue, an additional fan needs to be installed in your computer.
+
+Please return the gaming system to the store in which it was purchased, using your personal customer identification number, PCI-70734. Your system will then be sent back to the manufacturer and repaired at no expense to you. We apologize for any inconvenience.
+
+Sincerely,
+Kobu Matsui, Vice President
+Chisaka Gaming Systems
+---
+## E-mail
+**To:** Virginia Granger <v.granger@chisakagamingsystems.jp>
+**From:** Jennifer Kinkaid <jkinkaid@albancgm.com>
+**Date:** June 12
+**Subject:** Product recall
+
+Dear Ms. Granger,
+
+Our retail stores have been accepting your CGS-P27 High-Speed Gaming Computers for repairs as arranged. As you may know, owners of your gaming system are reluctant to give up their devices for repair once they find that they will be without the system for two to three weeks. Today alone, three customers (PCI-70734, PCI-17503, and PCI-90022) declined to have their systems repaired.
+
+The good news is that users of your gaming system are very loyal. However, to increase compliance with the recall and as a public relations gesture, you could provide us with several devices as part of a loaner program. Let me know how I can assist with this arrangement.
+
+Thank you!
+Jennifer Kinkaid
+Alban Computers, Games, and More
+@end
+Q 181
+S: Why did Mr. Matsui send the letter?
+A: To advertise a new product
+B: To alert a customer to a problem
+C: To confirm that a refund had been issued
+D: To offer a customer an upgrade
+EV: the CGS-P27 ... has been recalled. We have received reports of units overheating
+WHY: แจ้งลูกค้าเรื่องปัญหาและการเรียกคืนสินค้า
+XA: ไม่ใช่การโฆษณา
+XC: ไม่มีการคืนเงิน
+XD: การเพิ่มพัดลมคือการซ่อม ไม่ใช่อัปเกรดที่เสนอขาย
+VOC: recall = เรียกคืนสินค้า
+
+Q 182
+S: What type of company does Ms. Granger work for?
+A: A computer manufacturer
+B: A retail store
+C: A repair company
+D: A game rental service
+EV: v.granger@chisakagamingsystems.jp ... your CGS-P27 High-Speed Gaming Computers
+WHY: อีเมลโดเมน Chisaka (ผู้ผลิต) และพูดว่า “คอมพิวเตอร์ของคุณ” → บริษัทผู้ผลิต
+XB: ร้านค้าปลีกคือบริษัทของ Ms. Kinkaid
+XC: ไม่ใช่บริษัทซ่อม
+XD: ไม่ใช่บริการให้เช่าเกม
+VOC: manufacturer = ผู้ผลิต
+
+Q 183
+S: In the e-mail, the word "program" in paragraph 2, line 3, is closest in meaning to
+A: schedule
+B: plan
+C: broadcast
+D: software
+EV: as part of a loaner program
+WHY: loaner program = แผนให้ยืมเครื่องทดแทน → plan
+XA: schedule = ตารางเวลา
+XC: broadcast = รายการออกอากาศ
+XD: software = โปรแกรมคอมพิวเตอร์ (กับดัก)
+VOC: loaner = ของให้ยืมชั่วคราว
+
+Q 184
+S: What can be concluded about Mr. Heisenberger?
+A: He was not satisfied with his purchase.
+B: He called Ms. Granger to discuss options.
+C: He did not bring his system in for repair.
+D: He requested a two-week turnaround.
+EV: (จดหมาย) PCI-70734 / (อีเมล) three customers (PCI-70734, ...) declined to have their systems repaired
+WHY: เลขลูกค้าของเขาอยู่ในรายชื่อที่ปฏิเสธการซ่อม
+XA: ลูกค้ากลับภักดีต่อสินค้า
+XB: ไม่ได้โทรหา Ms. Granger
+XD: 2–3 สัปดาห์คือระยะเวลาซ่อมที่ลูกค้าไม่อยากรอ
+VOC: decline = ปฏิเสธ
+
+Q 185
+S: What does Ms. Kinkaid request in her e-mail?
+A: Free products
+B: System upgrades
+C: Computer monitors
+D: Temporary replacements
+EV: you could provide us with several devices as part of a loaner program
+WHY: ขอเครื่องให้ยืมระหว่างซ่อม = temporary replacements
+XA: ไม่ได้ขอให้แจกฟรีถาวร
+XB: ไม่ได้ขออัปเกรด
+XC: ไม่ได้ขอจอ
+VOC: compliance = การปฏิบัติตาม
+
+GROUP 186-190 | E-mail and Web pages
+@passage
+## E-mail
+**To:** Ms. Wairimu
+**From:** Henry Bunyasi
+**Date:** 3 February
+**Subject:** Survey
+
+Dear Ms. Wairimu,
+
+The management team has asked us to find out how satisfied our clients are with our digital marketing services. To that end, we will conduct a survey during the month of April.
+
+Given your expertise in survey design and analysis, I would like you to develop a customer satisfaction survey that includes an evaluation of the digital marketing services we advertise on our Web site. It will be sent to each of our longtime clients here in Kenya.
+
+Please have a draft ready by 17 February and distribute it to the members of the management team for their review. You and I will present the draft at the management team's meeting on 23 February at 2:00 P.M.
+
+Regards,
+Henry Bunyasi
+---
+## https://www.theushindigroup.co.ke/services_survey
+**About Us | Services | Plans and Pricing | Company News**
+### Satisfaction Survey — 1 May
+At The Ushindi Group, we strive to provide you with top-quality marketing services. That is why we are asking our longtime clients to complete this short survey about our digital marketing services. With the information you provide, we can identify areas for improvement. Please submit your responses on or before 19 May. Thank you for helping us to serve you better.
+
+Please type one of the following values into the appropriate box for each service.
+1 = very dissatisfied, 2 = dissatisfied, 3 = no opinion, 4 = satisfied, 5 = very satisfied
+**Digital Marketing Services**
+A. Advertising on social media
+B. Content creation, including written content, photos, and videos
+C. E-mail marketing to existing and potential customers
+D. Web and mobile app development and design
+---
+## https://www.theushindigroup.co.ke/companynews
+### Improvements to Our Services
+In response to customer feedback, The Ushindi Group will introduce a new e-mail marketing strategy on 15 July. Our new focus will be on triggered e-mails. Triggered e-mails are sent out automatically based on customer behaviour and have a much higher response rate than traditional marketing e-mails. Triggered e-mails help companies turn casual buyers into loyal customers. We anticipate that this change will result in a noticeable increase in repeat customers for our clients. The price of our services will remain the same.
+
+For more information, you may contact your marketing account manager directly, call The Ushindi Group at 0800 205 555, or send an e-mail to info@theushindigroup.co.ke.
+@end
+Q 186
+EV: Given your expertise in survey design and analysis
+WHY: เธอเชี่ยวชาญการออกแบบแบบสำรวจ
+XA: ไม่ได้แก้ไขข้อร้องเรียน
+XB: ไม่ได้ตอบแบบสอบถาม
+XC: ร่างจะส่งให้ทีมผู้บริหาร แสดงว่าเธอไม่ใช่สมาชิก
+VOC: expertise = ความเชี่ยวชาญ
+
+Q 187
+EV: You and I will present the draft at the management team's meeting on 23 February at 2:00 P.M.
+WHY: เธอจะเข้าประชุมช่วงบ่าย
+XA: ไม่ได้อัปเดตเว็บ
+XB: ไม่มีเรื่องงบโฆษณา
+XD: ไม่มีการลงคะแนนนโยบาย
+VOC: present = นำเสนอ
+
+Q 188
+EV: (อีเมล) we will conduct a survey during the month of April / (เว็บ) Satisfaction Survey — 1 May
+WHY: วางแผนไว้เดือนเมษายน แต่แบบสำรวจลงวันที่ 1 พ.ค. → ไม่เป็นไปตามกำหนดเดิม
+XA: เป็นแบบสำรวจออนไลน์
+XC: ไม่มีข้อมูลการแก้ไขหลังประชุม
+XD: ส่งให้ลูกค้าในเคนยา
+VOC: timetable = กำหนดการ
+
+Q 189
+EV: Triggered e-mails are sent out automatically based on customer behaviour
+WHY: ระบบติดต่อลูกค้าอัตโนมัติจะเปิดใช้
+XA: ราคาไม่เปลี่ยน
+XB: ไม่มีการเปลี่ยนผู้จัดการ
+XC: ไม่มีแบบสำรวจรายเดือน
+VOC: automated = อัตโนมัติ
+
+Q 190
+EV: (หน้าข่าว) a new e-mail marketing strategy / (แบบสำรวจ) C. E-mail marketing to existing and potential customers
+WHY: บริการที่ปรับคือ E-mail marketing = Service C
+XA: A = โฆษณาโซเชียล
+XB: B = สร้างคอนเทนต์
+XD: D = พัฒนาเว็บและแอป
+VOC: triggered e-mail = อีเมลที่ส่งเมื่อเกิดเงื่อนไข
+
+GROUP 191-195 | Article and Web pages
+@passage
+## Director Rubio Celebrated
+MERRINGTON (July 20)—Although Pedro Rubio retired from directing ten years ago, his award-winning films still influence today's cinema.
+
+Rubio's childhood home was near a movie house, where he fell in love with the art form. He saw several movies a week, sometimes watching the same movie multiple times.
+
+His extensive familiarity with a range of genres is apparent in his work. Titles range from the romantic *Send Me Some Roses* to the horror classic *That House*.
+
+Rubio retired from filmmaking at age 65 after almost 40 years of directing, but he has kept busy. Most recently, he has been working as a guest lecturer at the nearby Weberton Film School.
+
+Readers will be pleased to hear that our own Merrington Cinema will be showing Rubio's films throughout August. Whether you are a longtime fan or have never seen a Rubio film, you will surely enjoy this offering at Merrington Cinema.
+---
+## https://www.merringtoncinema.com
+**Home | Schedule | Reviews | Contact Us**
+### Choose Your Own Double Feature
+In August, we will celebrate the acclaimed director Pedro Rubio's birthday by showing many of his movies. And you can purchase tickets to two movies for the price of one! Rubio made the films listed below at the beginning of his directing career. See the Schedule page for the complete list of films and their weekly viewing times.
+**Put a Roof on It**, Comedy, 102 minutes — Construction workers do their best to build a wealthy man's dream home while his brother tries to take over the project.
+**Through a Diamond Rain**, Science Fiction, 124 minutes — Two teams of researchers travel to Neptune and try to send their findings back to Earth.
+**Weekends and Memories**, Drama, 115 minutes — A group of old friends gather at a country house and discover that much has changed since they were last together. This film won the Gold Dreamer Award.
+**The Strange Drive**, Western, 107 minutes — Cowboys on a cattle drive encounter a series of interesting and unusual strangers.
+---
+## https://www.merringtoncinema.com/reviews
+I recently read a great article about director Pedro Rubio. It contained a lot of information about his work and life, including some surprising information about what he has been doing since he retired from filmmaking. The article also mentioned that Merrington Cinema would be showing his films. So I went to the cinema's Web site and saw the two-for-one deal. I thought this would be an excellent way to spend a Saturday, so I went!
+
+I saw two wonderful movies. One of the films I saw was new to me: it was about scientists on a mission in space. I loved it! For a movie fan like me, Merrington Cinema's promotion was perfect. I understand there will be a similar promotion for Meredeth Bui's films in October. I'll be sure to take advantage of great offers like this again.
+—Talia Pak
+@end
+Q 191
+S: According to the article, how did Mr. Rubio become interested in the cinema?
+A: His family worked in the movie business.
+B: He participated in a film club at school.
+C: He visited a movie theater frequently in his youth.
+D: He used to be a ticket seller in a movie theater.
+EV: Rubio's childhood home was near a movie house ... He saw several movies a week
+WHY: ไปโรงหนังบ่อยตอนเด็ก
+XA: ไม่ได้พูดถึงครอบครัว
+XB: ไม่มีชมรมหนัง
+XD: ไม่ได้ขายตั๋ว
+VOC: movie house = โรงภาพยนตร์
+
+Q 192
+S: According to the first Web page, why is Merrington Cinema offering a promotion?
+A: It recently opened and wants to attract customers.
+B: It is celebrating a director's birthday.
+C: It has partnered with a movie studio to show certain movies.
+D: It wants to advertise its new upgraded premises.
+EV: we will celebrate the acclaimed director Pedro Rubio's birthday
+WHY: ฉลองวันเกิดผู้กำกับ
+XA: ไม่ใช่โรงใหม่
+XC: ไม่มีสตูดิโอพาร์ทเนอร์
+XD: ไม่ได้ปรับปรุงสถานที่
+VOC: acclaimed = ได้รับการยกย่อง
+
+Q 193
+S: According to the first Web page, what do the four listed movies have in common?
+A: They are all less than 120 minutes long.
+B: They all focus on friendships.
+C: They are all early films of Mr. Rubio's.
+D: They have all received awards.
+EV: Rubio made the films listed below at the beginning of his directing career.
+WHY: เป็นผลงานช่วงแรกทั้งหมด
+XA: Through a Diamond Rain ยาว 124 นาที
+XB: เรื่องมิตรภาพมีแค่ Weekends and Memories
+XD: ได้รางวัลแค่เรื่องเดียว
+VOC: in common = มีร่วมกัน
+
+Q 194
+S: What did Ms. Pak find surprising about Mr. Rubio?
+A: He is teaching at a local film school.
+B: He directed movies for nearly 40 years.
+C: He worked in many genres.
+D: He has opened his own movie theater.
+EV: (รีวิว) surprising information about what he has been doing since he retired / (บทความ) working as a guest lecturer at the nearby Weberton Film School
+WHY: สิ่งที่ทำหลังเกษียณคือสอนที่โรงเรียนภาพยนตร์ในท้องถิ่น
+XB: ข้อมูลอาชีพก่อนเกษียณ ไม่ใช่สิ่งที่ทำหลังเกษียณ
+XC: ไม่ใช่สิ่งที่ทำหลังเกษียณ
+XD: ไม่ได้เปิดโรงหนัง
+VOC: guest lecturer = อาจารย์รับเชิญ
+
+Q 195
+S: What movie did Ms. Pak see recently for the first time?
+A: Put a Roof on It
+B: Through a Diamond Rain
+C: Weekends and Memories
+D: The Strange Drive
+EV: (รีวิว) it was about scientists on a mission in space / (เว็บ) Through a Diamond Rain — researchers travel to Neptune
+WHY: หนังนักวิทยาศาสตร์ในอวกาศ = Through a Diamond Rain
+XA: เรื่องคนงานก่อสร้าง
+XC: เรื่องเพื่อนเก่า
+XD: เรื่องคาวบอย
+VOC: mission = ภารกิจ
+
+GROUP 196-200 | Policy and e-mails
+@passage
+## Submission Policy
+*Undeniable* is an ad-supported literary journal of short fiction and nonfiction by emerging writers. We waive our $5 fee for first-time submitters.
+• Stories must be between 250 and 1,000 words (no poetry, please).
+• Do not include illustrations. All illustrations are produced in-house.
+• Attach your story in an e-mail to: submissions@undeniable.com. Please include a brief synopsis of your piece, and tell us how you discovered *Undeniable*.
+• We pay a $50 honorarium upon acceptance for publication.
+• If we accept your story, we will send you a contract and a form to set up an electronic money transfer.
+---
+## E-mail
+**To:** submissions@undeniable.com
+**From:** len.sutherland@onyxmail.com
+**Date:** March 15
+**Subject:** Cover letter and submission
+**Attachment:** Ji's Journey
+
+Greetings!
+
+My submission, "Ji's Journey," centers on a young dress designer, Toby Ji, who overcomes obstacles to realize her dreams in the fashion industry.
+
+I was introduced to *Undeniable* last year by my writing instructor at the Artman Institute in Portland, Oregon, and have since become a subscriber. I particularly enjoy your Nonfiction Corner; one of my favorites was "Waygone Beach," which inspired me to write "Ji's Journey." I believe it would be an ideal fit for this section. Like "Waygone Beach," "Ji's Journey" is a true story of hope and perseverance.
+
+Thank you for your consideration and for creating a forum for new writers like me.
+
+Sincerely,
+Len Sutherland
+---
+## E-mail
+**To:** len.sutherland@onyxmail.com
+**From:** jerrybuckman@undeniable.com
+**Date:** July 2
+**Subject:** Your submission
+
+Dear Mr. Sutherland,
+
+Your story, "Ji's Journey," generated a great deal of positive feedback about the June issue. Congratulations! And your instincts were correct regarding your story's placement. All this has us hoping you will submit more stories to *Undeniable*. As an added incentive, we will be increasing our honorarium to $100 beginning next month.
+
+As a subscriber, you are likely familiar with Stacy Jordan's question-and-answer column featuring a different writer each month. Would you be willing to answer a few questions about your literary training, writing method, and how you find story ideas? If so, I will forward your e-mail address to Ms. Jordan, who will reach out to you in the near future.
+
+Sincerely,
+Jerry Buckman, Associate Editor
+@end
+Q 196
+S: What does the policy indicate about Undeniable?
+A: It does not accept poems.
+B: It has no advertisements.
+C: It requires writers to submit drawings.
+D: It publishes the work of famous authors.
+EV: no poetry, please
+WHY: ไม่รับบทกวี
+XB: เป็น ad-supported = มีโฆษณา
+XC: ห้ามแนบภาพประกอบ
+XD: ตีพิมพ์งานนักเขียนหน้าใหม่ (emerging writers)
+VOC: emerging = หน้าใหม่ที่กำลังเติบโต
+
+Q 197
+S: According to the first e-mail, where did Mr. Sutherland discover Undeniable?
+A: In a public library
+B: In a school bookstore
+C: In a writing class
+D: In a clothing shop
+EV: I was introduced to Undeniable last year by my writing instructor
+WHY: ครูสอนการเขียนแนะนำ = ในชั้นเรียนการเขียน
+XA: ไม่ใช่ห้องสมุด
+XB: ไม่ใช่ร้านหนังสือ
+XD: เรื่องที่เขียนเกี่ยวกับแฟชั่น (กับดัก)
+VOC: instructor = ผู้สอน
+
+Q 198
+S: What can be concluded about "Waygone Beach"?
+A: It takes place in Portland, Oregon.
+B: It was not accepted for publication.
+C: It is Mr. Sutherland's first story.
+D: It does not exceed 1,000 words.
+EV: (นโยบาย) Stories must be between 250 and 1,000 words / (อีเมล 1) "Waygone Beach" ตีพิมพ์ใน Nonfiction Corner
+WHY: เรื่องที่ตีพิมพ์ต้องยาวไม่เกิน 1,000 คำ
+XA: Portland คือที่ตั้งสถาบันของเขา
+XB: เรื่องนี้ได้ตีพิมพ์แล้ว
+XC: เป็นเรื่องที่เขาอ่าน ไม่ใช่เขาเขียน
+VOC: exceed = เกิน
+
+Q 199
+S: How much did Mr. Sutherland receive for his story in the June issue of Undeniable?
+A: $5
+B: $50
+C: $100
+D: $250
+EV: (นโยบาย) We pay a $50 honorarium / (อีเมล 2) increasing our honorarium to $100 beginning next month
+WHY: ตีพิมพ์เดือนมิถุนายน ก่อนขึ้นค่าตอบแทน (เริ่มเดือนหน้าจาก ก.ค.) → ได้ $50
+XA: $5 คือค่าธรรมเนียมส่ง (ยกเว้นครั้งแรก)
+XC: $100 คืออัตราใหม่ที่จะเริ่มเดือนหน้า
+XD: $250 คือจำนวนคำขั้นต่ำ
+VOC: honorarium = ค่าตอบแทน
+
+Q 200
+S: What does the second e-mail suggest about Ms. Jordan?
+A: She plans to renew her subscription.
+B: She writes a column for Undeniable.
+C: She teaches writing classes.
+D: She has an unusual writing method.
+EV: Stacy Jordan's question-and-answer column featuring a different writer each month
+WHY: เธอเขียนคอลัมน์ถาม-ตอบให้วารสาร
+XA: ผู้ที่เป็นสมาชิกคือ Mr. Sutherland
+XC: ไม่ได้บอกว่าสอนเขียน
+XD: วิธีเขียนเป็นคำถามที่จะถาม Mr. Sutherland
+VOC: column = คอลัมน์

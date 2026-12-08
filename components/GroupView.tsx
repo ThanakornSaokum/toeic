@@ -4,6 +4,7 @@ import type { Choice, Group, Question } from "@/lib/types";
 import RichText from "./RichText";
 import Explanation from "./Explanation";
 import { partInfo } from "@/lib/toeic";
+import { useLang } from "@/lib/i18n";
 
 const LETTERS: Choice[] = ["A", "B", "C", "D"];
 
@@ -102,6 +103,7 @@ function Choices({
 
 export default function GroupView({ group, questions, answers, onAnswer, review, instant, flagged, onFlag }: Props) {
   const [showScript, setShowScript] = useState(false);
+  const { t, lang } = useLang();
   const p = group.part;
   const isLC = p <= 4;
   const hideText = (p === 1 || p === 2) && !review;
@@ -116,10 +118,10 @@ export default function GroupView({ group, questions, answers, onAnswer, review,
         return (
           <div key={q.number} id={`q-${q.number}`} className="scroll-mt-28">
             <div className="mb-2 flex items-start gap-2">
-              <span className={`chip shrink-0 ${isLC ? "bg-lc-50 text-lc-600" : "bg-rc-50 text-rc-600"}`}>{q.number}</span>
+              <span className={`chip shrink-0 ${isLC ? "bg-teal-50 text-teal-700" : "bg-amber-50 text-amber-700"}`}>{q.number}</span>
               <div className="flex-1 text-[15px] font-semibold leading-snug">
-                {p === 1 && !review && <span className="text-ink-soft">ฟังประโยค 4 ประโยค แล้วเลือกประโยคที่บรรยายภาพได้ดีที่สุด</span>}
-                {p === 2 && !review && <span className="text-ink-soft">ฟังคำถาม/ข้อความ แล้วเลือกคำตอบที่เหมาะสมที่สุด</span>}
+                {p === 1 && !review && <span className="text-ink-soft">{t("run.p1hint")}</span>}
+                {p === 2 && !review && <span className="text-ink-soft">{t("run.p2hint")}</span>}
                 {p === 2 && review && <span>{q.stem}</span>}
                 {p !== 1 && p !== 2 && <RichText text={q.stem} className="[&_p]:mb-0" />}
               </div>
@@ -129,7 +131,7 @@ export default function GroupView({ group, questions, answers, onAnswer, review,
                   className={`shrink-0 rounded-lg px-2 py-1 text-xs ring-1 ${
                     flagged?.includes(q.number) ? "bg-amber-100 text-amber-700 ring-amber-300" : "ring-black/10 text-gray-500"
                   }`}
-                  title="ทำเครื่องหมายไว้กลับมาดู"
+                  title={t("run.flagTitle")}
                 >
                   ⚑
                 </button>
@@ -158,7 +160,7 @@ export default function GroupView({ group, questions, answers, onAnswer, review,
   const transcript = group.transcript && (review || (instant && questions.every((q) => answers[q.number]))) && (
     <div className="rounded-2xl bg-white p-4 ring-1 ring-black/5">
       <button onClick={() => setShowScript((s) => !s)} className="flex w-full items-center justify-between text-sm font-bold">
-        <span>📝 Audio Script {review && <span className="font-normal text-gray-500">(ไฮไลต์ = จุดที่ตอบคำถาม)</span>}</span>
+        <span>📝 {t("run.script")} {review && <span className="font-normal text-gray-500">{t("run.scriptHint")}</span>}</span>
         <span>{showScript || review ? "−" : "+"}</span>
       </button>
       {(showScript || review) && (
@@ -175,7 +177,7 @@ export default function GroupView({ group, questions, answers, onAnswer, review,
     <div className="space-y-4">
       {group.title && (
         <div className="text-sm font-semibold text-ink-soft">
-          Part {p} · {partInfo(p).name} — {group.title}
+          Part {p} · {lang === "en" ? partInfo(p).name : partInfo(p).th} — {group.title}
         </div>
       )}
 
@@ -183,7 +185,7 @@ export default function GroupView({ group, questions, answers, onAnswer, review,
         // eslint-disable-next-line @next/next/no-img-element
         <img
           src={group.image}
-          alt={`ภาพข้อ ${group.questionNumbers[0]}`}
+          alt={`Photo ${group.questionNumbers[0]}`}
           className="mx-auto max-h-[45vh] w-auto rounded-2xl object-contain shadow ring-1 ring-black/10"
         />
       )}
@@ -200,10 +202,10 @@ export default function GroupView({ group, questions, answers, onAnswer, review,
       ) : group.graphic || (group.image && p !== 1) ? (
         <div className="grid gap-4 lg:grid-cols-2">
           <div className="rounded-2xl bg-white p-4 text-[15px] ring-1 ring-black/5 lg:sticky lg:top-28 lg:self-start">
-            <div className="mb-2 text-xs font-bold uppercase text-gray-500">Graphic</div>
+            <div className="eyebrow mb-2">{t("run.graphic")}</div>
             {group.image && p !== 1 && (
               // eslint-disable-next-line @next/next/no-img-element
-              <img src={group.image} alt="กราฟิกประกอบโจทย์" className="mx-auto max-h-[40vh] w-auto object-contain" />
+              <img src={group.image} alt="Graphic" className="mx-auto max-h-[40vh] w-auto object-contain" />
             )}
             {group.graphic && <RichText text={group.graphic} />}
           </div>

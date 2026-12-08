@@ -1,96 +1,64 @@
+"use client";
 import Link from "next/link";
-import tests from "@/lib/tests.json";
-import type { TestMeta } from "@/lib/types";
-import { PARTS } from "@/lib/toeic";
-import LastScore from "@/components/LastScore";
+import { BOOKS, testsOf } from "@/lib/books";
+import { useLang } from "@/lib/i18n";
 
 export default function Home() {
-  const list = tests as TestMeta[];
+  const { t, pick } = useLang();
   return (
-    <main className="mx-auto max-w-5xl px-4 pb-16 pt-6">
-      <section className="mb-6 rounded-3xl bg-gradient-to-br from-brand-500 to-brand-700 p-6 text-white shadow-lg">
-        <h1 className="text-2xl font-bold sm:text-3xl">ฝึกทำข้อสอบ TOEIC</h1>
-        <p className="mt-1 text-white/85">
-          ชุดเขียวฟ้า · Listening & Reading · เฉลยละเอียดภาษาไทยทุกข้อ พร้อมคำอธิบายไวยากรณ์
-        </p>
-        <div className="mt-4 flex flex-wrap gap-2 text-xs">
-          <span className="chip bg-white/15">Full Test 200 ข้อ / 120 นาที</span>
-          <span className="chip bg-white/15">ฝึกแยก Part 1–7</span>
-          <span className="chip bg-white/15">บันทึกสถิติในเครื่อง</span>
+    <main className="mx-auto max-w-6xl px-4 pb-20 pt-6">
+      <section className="relative overflow-hidden rounded-[2rem] bg-gradient-to-br from-brand-600 via-violet-600 to-fuchsia-600 p-6 text-white shadow-glow sm:p-10">
+        <div className="pointer-events-none absolute -right-16 -top-16 h-64 w-64 rounded-full bg-white/10 blur-2xl" />
+        <div className="pointer-events-none absolute -bottom-24 left-1/3 h-64 w-64 rounded-full bg-cyan-300/20 blur-3xl" />
+        <p className="eyebrow !text-white/70">TOEIC Listening & Reading</p>
+        <h1 className="mt-2 max-w-2xl text-3xl font-extrabold leading-tight tracking-tight sm:text-4xl">{t("home.title")}</h1>
+        <p className="mt-3 max-w-2xl text-white/85">{t("home.subtitle")}</p>
+        <div className="mt-5 flex flex-wrap gap-2 text-xs">
+          {(["home.feature1", "home.feature2", "home.feature3", "home.feature4"] as const).map((k) => (
+            <span key={k} className="chip bg-white/15 px-3 py-1 ring-1 ring-white/20">{t(k)}</span>
+          ))}
         </div>
+        <Link href="/guide" className="mt-6 inline-flex text-sm font-semibold text-white underline decoration-white/40 underline-offset-4 hover:decoration-white">
+          {t("home.guideCta")}
+        </Link>
       </section>
 
-      <div className="grid gap-4 md:grid-cols-2">
-        {list.map((t) => (
-          <div key={t.id} className="card p-5">
-            <div className="flex items-start justify-between gap-3">
-              <div>
-                <h2 className="text-lg font-bold">{t.title}</h2>
-                <p className="text-sm text-ink-soft">
-                  {t.hasListening && t.hasReading
-                    ? "Listening 100 + Reading 100 ข้อ"
-                    : t.hasListening
-                      ? "Listening 100 ข้อ (เล่ม RC ไม่มีชุดนี้)"
-                      : "Reading 100 ข้อ"}
-                </p>
+      <h2 className="mb-3 mt-8 text-lg font-bold">{t("home.chooseBook")}</h2>
+      <div className="grid gap-5 md:grid-cols-2">
+        {BOOKS.map((b) => {
+          const ts = testsOf(b.slug);
+          const q = ts.reduce((s, x) => s + x.questionCount, 0);
+          return (
+            <Link key={b.slug} href={`/book/${b.slug}`} className="group card overflow-hidden transition hover:-translate-y-1 hover:shadow-glow">
+              <div className={`relative h-36 bg-gradient-to-br ${b.gradient} p-5 text-white`}>
+                <div className="absolute right-4 top-4 text-6xl font-black opacity-20">{b.short}</div>
+                <p className="eyebrow !text-white/80">ETS New Format</p>
+                <h3 className="mt-1 text-2xl font-extrabold">{pick(b.name)}</h3>
+                <p className="text-sm text-white/85">{b.short}</p>
               </div>
-              <LastScore testId={t.id} />
-            </div>
-
-            <div className="mt-4 grid grid-cols-1 gap-2 sm:grid-cols-3">
-              {t.hasListening && t.hasReading && (
-                <Link href={`/test/${t.id}?mode=full`} className="btn-primary sm:col-span-3">
-                  ▶ Full Simulation · 120 นาที
-                </Link>
-              )}
-              {t.hasListening && (
-                <Link href={`/test/${t.id}?mode=lc`} className="btn-lc">
-                  🎧 Listening · 45 นาที
-                </Link>
-              )}
-              {t.hasReading && (
-                <Link href={`/test/${t.id}?mode=rc`} className="btn-rc">
-                  📖 Reading · 75 นาที
-                </Link>
-              )}
-            </div>
-
-            <p className="mb-2 mt-4 text-xs font-semibold uppercase tracking-wide text-gray-500">
-              ฝึกราย Part (ไม่จับเวลา)
-            </p>
-            <div className="grid grid-cols-4 gap-2 sm:grid-cols-7">
-              {PARTS.filter((p) => t.parts.includes(p.part)).map((p) => (
-                <Link
-                  key={p.part}
-                  href={`/test/${t.id}?mode=part&part=${p.part}`}
-                  title={`${p.name} (${p.count} ข้อ)`}
-                  className={`rounded-xl px-2 py-2 text-center text-sm font-semibold ring-1 transition hover:-translate-y-0.5 ${
-                    p.section === "LC"
-                      ? "bg-lc-50 text-lc-600 ring-lc-500/20"
-                      : "bg-rc-50 text-rc-600 ring-rc-500/20"
-                  }`}
-                >
-                  P{p.part}
-                  <span className="block text-[10px] font-normal opacity-80">{p.th}</span>
-                </Link>
-              ))}
-            </div>
-          </div>
-        ))}
+              <div className="flex items-center justify-between gap-3 p-5">
+                <div>
+                  <p className="text-sm text-slate-600">{pick(b.blurb)}</p>
+                  <p className="mt-1 text-xs font-semibold text-slate-500">
+                    {ts.length} {t("home.tests")} · {q} {t("home.questions")}
+                  </p>
+                </div>
+                <span className="btn-primary px-4 py-2 group-hover:brightness-110">{t("home.open")} →</span>
+              </div>
+            </Link>
+          );
+        })}
       </div>
 
-      <section className="card mt-6 p-5 text-sm text-ink-soft">
-        <h3 className="mb-2 font-bold text-ink">วิธีใช้</h3>
-        <ul className="list-disc space-y-1 pl-5">
-          <li>
-            <b>Full Simulation</b> — จับเวลาจริง กดปุ่ม “เริ่มเล่นเสียง” แล้วเสียงจะเล่นต่อเนื่องทั้ง Part 1–4
-            เหมือนห้องสอบ (ทำ Reading ได้ทันทีที่เสียงจบหรือกดข้ามไป)
-          </li>
-          <li>
-            <b>ฝึกราย Part</b> — เล่นเสียงรายข้อ/รายชุดคำถาม ปรับความเร็วและเลื่อนเวลาได้
-          </li>
-          <li>ส่งคำตอบแล้วดูเฉลย: คำตอบที่เลือก vs ที่ถูก, Script พร้อมไฮไลต์, เหตุผลทุกตัวเลือก, ไวยากรณ์ + ประโยคตัวอย่าง</li>
-          <li>ทำข้อสอบค้างไว้ได้ ระบบบันทึกคำตอบอัตโนมัติ (เก็บในเบราว์เซอร์เครื่องนี้)</li>
+      <section className="card mt-8 p-6 text-sm text-slate-600">
+        <h3 className="mb-3 font-bold text-ink">{t("home.howto")}</h3>
+        <ul className="grid gap-3 sm:grid-cols-2">
+          {(["home.how1", "home.how2", "home.how3", "home.how4"] as const).map((k, i) => (
+            <li key={k} className="flex gap-3 rounded-2xl bg-slate-50 p-3">
+              <span className="grid h-7 w-7 shrink-0 place-items-center rounded-full bg-brand-100 text-xs font-bold text-brand-700">{i + 1}</span>
+              <span>{t(k)}</span>
+            </li>
+          ))}
         </ul>
       </section>
     </main>

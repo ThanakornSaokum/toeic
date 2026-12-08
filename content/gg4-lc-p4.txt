@@ -1,0 +1,260 @@
+# เทาเทา Test 4 — Part 4 (ข้อ 71–100)
+
+GROUP 71-73 | Tour
+Q 71
+EV: Welcome everyone to Watanabe Nature Park ... our morning hiking tour
+WHY: ทัวร์เดินป่าในอุทยานธรรมชาติ
+XA: ไม่ใช่พิพิธภัณฑ์ศิลปะ
+XB: ไม่ใช่สวนสนุก
+XC: มีนก แต่ไม่ใช่สวนสัตว์
+VOC: hiking = การเดินป่า
+
+Q 72
+EV: I recommend stopping at the top of the mountain for bird watching.
+WHY: แนะนำให้ดูนก
+XA: ไม่มีการเช่าจักรยาน
+XB: ไม่ได้แนะนำถ่ายรูป
+XD: ไม่มีของที่ระลึก
+VOC: overhead = เหนือศีรษะ
+
+Q 73
+EV: please be back by 12 noon so we can all have lunch together
+WHY: เพื่อทานอาหารกลางวันด้วยกัน
+XB: ไม่มีอุปกรณ์ต้องคืน
+XC: ไม่มีถ่ายรูปกลุ่ม
+XD: ไม่มีการแสดง
+VOC: at your own pace = ตามจังหวะของตัวเอง
+
+GROUP 74-76 | Telephone message
+Q 74
+EV: it's Richard, your real estate agent
+WHY: นายหน้าอสังหาริมทรัพย์
+XB: ไม่ใช่คนงานก่อสร้าง
+XC: ไม่ใช่มัณฑนากร
+XD: ไม่ใช่ผู้ตรวจอาคาร
+VOC: listing = ประกาศขาย
+
+Q 75
+EV: I know we usually keep the key in a special place by the front door, but we did have a cleaning crew come yesterday.
+WHY: เสนอคำอธิบายว่ากุญแจหายไปเพราะทีมทำความสะอาด (จึงจะโทรหาบริษัท)
+XA: ไม่ใช่ความสำเร็จ
+XB: ไม่ได้ไม่เห็นด้วย
+XD: ไม่ได้บ่นเรื่องค่าใช้จ่าย
+VOC: crew = ทีมงาน
+
+Q 76
+EV: Please decide which ones you want to use for your listing.
+WHY: ให้เลือกรูป
+XB: ไม่มีตาราง
+XC: ไม่ต้องจ่ายเงิน
+XD: ไม่มีใบอนุญาต
+VOC: exterior = ภายนอก
+
+GROUP 77-79 | Talk
+Q 77
+EV: the music festival is starting in two hours
+WHY: เตรียมงานเทศกาลดนตรี
+XA: ไม่ใช่การแข่งกีฬา
+XC: ไม่ใช่ปิกนิกบริษัท
+XD: ไม่ใช่งานเก็บเกี่ยว
+VOC: vendor = ผู้ขาย/ร้านค้า
+
+Q 78
+EV: I'll have Maria direct them to their proper locations.
+WHY: Maria นำผู้ขายอาหารไปยังจุดของตน
+XA: ไม่ได้จัดเก้าอี้
+XB: ไม่ได้เก็บตั๋ว
+XC: ไม่ได้ติดของตกแต่ง
+VOC: direct = นำทาง
+
+Q 79
+D: The weather has been unusually cold.
+EV: In case of rain ... hold the event indoors ... But really, we haven't had a day this nice in a while.
+WHY: อากาศดีมาก → คงไม่ต้องย้ายเข้าในอาคาร
+XA: ไม่เกี่ยวกับการทดสอบเสียง
+XB: ไม่ใช่การเที่ยวกับเพื่อน
+XD: ไม่ได้พูดว่าหนาว
+VOC: in case of = ในกรณีที่
+
+GROUP 80-82 | Speech
+Q 80
+EV: thank the news reporters who've joined me ... as I announce our latest global initiative
+WHY: แถลงต่อนักข่าว → งานแถลงข่าว
+XA: ไม่ใช่งานสุขภาพ
+XB: ไม่ใช่งานเลี้ยงพนักงาน
+XC: ไม่ใช่สัมมนาอบรม
+VOC: press conference = งานแถลงข่าว
+
+Q 81
+EV: As a leader in the ocean shipping industry
+WHY: อุตสาหกรรมขนส่งทางเรือ
+XA: เรือ ไม่ใช่การประมง
+XB: ไม่ใช่การท่องเที่ยว
+XD: ไม่ใช่การแพทย์
+VOC: tanker = เรือบรรทุกน้ำมัน
+
+Q 82
+EV: reduce our waste emissions by 20% ... I'm very proud of this initiative.
+WHY: ภูมิใจโครงการด้านสิ่งแวดล้อม
+XA: ไม่ใช่การจ้างงาน
+XC: ไม่ใช่การวิจัย
+XD: ไม่ใช่ธุรกิจท้องถิ่น
+VOC: emission = การปล่อย (มลพิษ)
+
+GROUP 83-85 | Telephone message
+Q 83
+EV: I'm calling from Blue Turn Press ... print a new edition
+WHY: สำนักพิมพ์
+XB: ไม่ใช่โฆษณา
+XC: ไม่ใช่ภาพยนตร์
+XD: ไม่ใช่การโรงแรม
+VOC: edition = ฉบับพิมพ์
+
+Q 84
+A: A book was made into a film.
+EV: another version of the manuscript ... was recently discovered
+WHY: พบต้นฉบับใหม่
+XA: ไม่ได้ทำเป็นหนัง
+XB: ไม่มีผู้บริหารใหม่
+XD: ไม่มีงานฉลองครบรอบ
+VOC: manuscript = ต้นฉบับ
+
+Q 85
+EV: call me back as soon as possible to talk about a contract
+WHY: คุยเรื่องสัญญา
+XA: ไม่ใช่การออกแบบ
+XB: ไม่มีรายชื่อแขก
+XD: ไม่ใช่ไทม์ไลน์
+VOC: contract = สัญญา
+
+GROUP 86-88 | Talk
+Q 86
+EV: I'm making a list of what the secretary role entails
+WHY: ทำรายการหน้าที่งาน
+XB: ไม่ได้แก้รายงาน
+XC: ไม่ได้แก้คู่มืออุปกรณ์
+XD: ไม่ได้ออกแบบโลโก้
+VOC: entail = เกี่ยวข้อง/ประกอบด้วย
+
+Q 87
+EV: in October the board discussed storing meeting minutes in a secure online location
+WHY: เก็บเอกสาร (บันทึกการประชุม) ออนไลน์
+XA: ไม่ได้ซื้อซอฟต์แวร์
+XB: ไม่ได้เปลี่ยนเวลาประชุม
+XD: ไม่ได้เปิดสาขา
+VOC: meeting minutes = บันทึกการประชุม
+
+Q 88
+EV: I'll be available to assist Ji Min with any questions
+WHY: ช่วยเพื่อนร่วมงาน (ผู้รับตำแหน่งต่อ)
+XA: ไม่ใช่ข่าวประชาสัมพันธ์
+XC: ไม่ใช่รายงานความคืบหน้า
+XD: ไม่ใช่สัญญาลูกค้า
+VOC: step down = ลงจากตำแหน่ง
+
+GROUP 89-91 | Instructions
+Q 89
+EV: you've recently purchased Kuru, a state-of-the-art software program
+WHY: ซื้อซอฟต์แวร์
+XB: ไม่ใช่แท็บเล็ต
+XC: ไม่ใช่บริการโฆษณา
+XD: เป็นวิดีโอสอน ไม่ได้ซื้อกล้อง
+VOC: state-of-the-art = ทันสมัยที่สุด
+
+Q 90
+A: It will make sharing information easier.
+EV: Kuru increases the efficiency of how companies share information
+WHY: แบ่งปันข้อมูลได้ง่ายขึ้น
+XB: ไม่ได้พูดเรื่องความปลอดภัย
+XC: ไม่ได้พูดถึงการหาลูกค้า
+XD: ไม่ได้เก็บข้อมูลลูกค้า
+VOC: efficiency = ประสิทธิภาพ
+
+Q 91
+EV: I suggest reopening this video on a device other than the one where you're installing the program
+WHY: แนะนำให้ใช้อุปกรณ์เครื่องที่สอง
+XA: ไม่มีหมายเลขซีเรียล
+XC: ไม่ได้ให้รีสตาร์ท
+XD: ไม่มีการทดสอบคุณภาพ
+VOC: live agent = เจ้าหน้าที่ตัวจริง
+
+GROUP 92-94 | Talk
+Q 92
+EV: late-night programming ... Local news ends at 11 o'clock ... a 90-minute talk show
+WHY: จัดผังรายการและข่าว → สถานีโทรทัศน์
+XB: ไม่ใช่สำนักพิมพ์
+XC: ผู้ลงโฆษณาเป็นลูกค้า ไม่ใช่ที่ทำงาน
+XD: ไม่ใช่บริษัททัวร์
+VOC: time slot = ช่วงเวลาออกอากาศ
+
+Q 93
+C: To suggest a solution to a problem
+EV: It's usually a real challenge to find new talent, but a comedy club just opened up
+WHY: หาพิธีกรยาก → เสนอว่าหาได้จากคลับตลกที่เพิ่งเปิด
+XA: ไม่ได้แปลกใจเรื่องเวลา
+XB: ไม่ได้บ่นเรื่องสถานที่
+XD: ไม่ได้ขอโทษ
+VOC: talent = ผู้มีความสามารถ
+
+Q 94
+EV: A few of you have been chosen to receive the Director's Award ... Please stand when I call your names.
+WHY: จะประกาศผู้ได้รับรางวัล
+XB: ไม่มีบัตรเชิญ
+XC: ไม่มีวิดีโอ
+XD: ไม่ได้ขออาสาสมัคร
+VOC: outstanding = โดดเด่น
+
+GROUP 95-97 | Advertisement with graphic
+IMG gg4-g95.jpg
+Q 95
+S: What is being advertised for monthly delivery?
+EV: our team assembles a variety of snacks from different parts of the world
+WHY: ขนมจากหลายประเทศ = international snacks
+XA: ไม่ใช่อุปกรณ์สำนักงาน
+XB: ไม่ใช่ต้นไม้
+XC: ไม่ใช่หนังสือ
+VOC: assemble = รวบรวม
+
+Q 96
+EV: starting in January, we're packaging our snacks in cooled containers. This refrigerated shipping
+WHY: การขนส่งแบบแช่เย็น
+XA: ไม่ได้พูดถึงส่งวันหยุด
+XB: ไม่มีห่อของขวัญ
+XD: ไม่มีการติดตามออนไลน์
+VOC: refrigerated = แช่เย็น
+
+Q 97
+S: Look at the graphic. What is the smallest subscription amount needed to receive an extra box?
+EV: just subscribe for at least three months and you'll receive an extra box for free
+WHY: อย่างน้อย 3 เดือน = $25.00
+XA: $10 = 1 เดือน
+XB: $18 = 2 เดือน
+XD: $45 = 6 เดือน (ได้แต่ไม่ใช่ขั้นต่ำ)
+VOC: qualify = มีสิทธิ์
+
+GROUP 98-100 | Talk with graphic
+IMG gg4-g98.jpg
+Q 98
+S: What is the topic of the workshop?
+EV: Thanks for joining this online workshop on making candles.
+WHY: ทำเทียน
+XA: ไม่ใช่จัดดอกไม้
+XC: ไม่ใช่วาดภาพ
+XD: ไม่ใช่แต่งเค้ก
+VOC: workshop = การอบรมเชิงปฏิบัติ
+
+Q 99
+EV: We've just enabled automatic captioning ... please click the Captions button
+WHY: ปุ่ม Captions = ปุ่มที่ 2
+XA: 1 = Share Screen
+XC: 3 = Breakout Rooms
+XD: 4 = Chat (ใช้ถามคำถามอยู่แล้ว)
+VOC: caption = คำบรรยายใต้ภาพ
+
+Q 100
+EV: We release exclusive video content each week for our subscribers.
+WHY: ได้วิดีโอพิเศษเพิ่ม
+XB: ไม่มีการสอนรายบุคคล
+XC: ไม่มีส่วนลดอุปกรณ์
+XD: ไม่มีโอกาสสร้างเครือข่าย
+VOC: exclusive = เฉพาะ

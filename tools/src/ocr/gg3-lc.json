@@ -1,0 +1,485 @@
+{
+"32": {
+"S": "Where do the speakers most likely work?",
+"A": "At a bank",
+"B": "At a hotel",
+"C": "At an electronics store",
+"D": "At a medical clinic"
+},
+"33": {
+"S": "What most likely is the man's job?",
+"A": "Receptionist",
+"B": "Security guard",
+"C": "Cleaning staff member",
+"D": "Computer technician"
+},
+"34": {
+"S": "Whatwill the woman give the man?",
+"A": "A schedule",
+"B": "A key",
+"C": "A manual",
+"D": "A cup of coffee"
+},
+"35": {
+"S": "Who most likely is the woman?",
+"A": "A receptionist",
+"B": "A florist",
+"C": "A repair technician",
+"D": "A woodworker"
+},
+"36": {
+"S": "Why is the man calling?",
+"A": "To clarify a process",
+"B": "To ask about a delivery",
+"C": "To request a service",
+"D": "To complain about an invoice"
+},
+"37": {
+"S": "What does the woman ask the man for?",
+"A": "A photograph",
+"B": "An address",
+"C": "A telephone number",
+"D": "A passcode"
+},
+"38": {
+"S": "What does the man ask the woman about?",
+"A": "A shirt size",
+"B": "A shirt price",
+"C": "A warehouse location",
+"D": "Store hours"
+},
+"39": {
+"S": "What does the woman offer to do?",
+"A": "Unlock a fitting room",
+"B": "Look for a different color shirt",
+"C": "Send a shirt to the man's home",
+"D": "Puta shirt back on a shelf"
+},
+"40": {
+"S": "What will the man most likely do?",
+"A": "Contact a manufacturer",
+"B": "Come back tomorrow",
+"C": "Look through a catalog",
+"D": "Visit a different store"
+},
+"41": {
+"S": "Who is Sofia?",
+"A": "A teacher",
+"B": "An artist",
+"C": "A real estate agent",
+"D": "A gallery owner"
+},
+"42": {
+"S": "What are the men curious about?",
+"A": "The creator of some artwork",
+"B": "The lighting in a room",
+"C": "The number of people at an event",
+"D": "How long a business has been open"
+},
+"43": {
+"S": "What will the speakers most likely do next?",
+"A": "Purchase a painting",
+"B": "Eat a meal together",
+"C": "Review some floor plans",
+"D": "Look at some artwork"
+},
+"44": {
+"S": "What kind of product are the speakers discussing?",
+"A": "A laptop",
+"B": "A mobile phone",
+"C": "A fitness tracker",
+"D": "A navigation device"
+},
+"45": {
+"S": "What does the woman say she is currently working on?",
+"A": "A marketing campaign",
+"B": "A transportation contract",
+"C": "A fee negotiation",
+"D": "A design feature"
+},
+"46": {
+"S": "What is the man concerned about?",
+"A": "Staff shortages",
+"B": "Supply chain disruptions",
+"C": "Budget constraints",
+"D": "Increased competition"
+},
+"47": {
+"S": "What does the woman hope to do this year?",
+"A": "Earn a promotion",
+"B": "Win an award",
+"C": "Give a presentation",
+"D": "Move to a different city"
+},
+"48": {
+"S": "What does the woman mean when she says, \"some of the numbers in my presentation came from you\"?",
+"A": "She is grateful for the man's help.",
+"B": "She thinks someone else got credit by mistake.",
+"C": "The man should check the accuracy of some numbers.",
+"D": "The man should also give a"
+},
+"49": {
+"S": "What does the man remind the woman about?",
+"A": "A team meeting has been canceled.",
+"B": "A product will be released soon.",
+"C": "A report will not be distributed.",
+"D": "A task needs to be done."
+},
+"50": {
+"S": "What does the man say will happen tomorrow?",
+"A": "New equipment will be installed.",
+"B": "An inspection will take place.",
+"C": "A delivery will be late.",
+"D": "The water will be shut off."
+},
+"51": {
+"S": "Where do the speakers most likely work?",
+"A": "At a factory",
+"B": "At a grocery store",
+"C": "At a restaurant",
+"D": "At a shipping company"
+},
+"52": {
+"S": "What does the man say he will do?",
+"A": "Conduct an interview",
+"B": "Reschedule a training session",
+"C": "Contact staff members",
+"D": "Clean some filters"
+},
+"53": {
+"S": "What did the man just do?",
+"A": "He purchased a computer.",
+"B": "He installed some software.",
+"C": "He returned from a doctor's appointment.",
+"D": "He created a training video."
+},
+"54": {
+"S": "According to the man, why has a product become popular?",
+"A": "It is less expensive than similar products.",
+"B": "It is energy efficient.",
+"C": "It provides easy access to information.",
+"D": "It has 24-hour customer support."
+},
+"55": {
+"S": "Why does Francesca interrupt the conversation?",
+"A": "She needs assistance.",
+"B": "She is taking lunch orders.",
+"C": "Some forms require a signature.",
+"D": "A client has arrived."
+},
+"56": {
+"S": "Who most likely are the speakers?",
+"A": "News reporters",
+"B": "Construction workers",
+"C": "Travel agents",
+"D": "City officials"
+},
+"57": {
+"S": "Why does the woman say, \"summer is the region's busiest season\"?",
+"A": "To express surprise",
+"B": "To explain a price increase",
+"C": "To agree with an opinion",
+"D": "To request assistance with a project"
+},
+"58": {
+"S": "What does the woman offer to do?",
+"A": "Make a list",
+"B": "Confirm a meeting time",
+"C": "Inspect some equipment",
+"D": "Adjust a budget"
+},
+"59": {
+"S": "What is the man making a payment for?",
+"A": "An automobile",
+"B": "A house",
+"C": "A credit card",
+"D": "A medical bill"
+},
+"60": {
+"S": "What problem does the woman describe?",
+"A": "An online system is not working.",
+"B": "There are not enough customer service agents.",
+"C": "A manager is not available.",
+"D": "A password needs to be updated."
+},
+"61": {
+"S": "What does the woman promise the man?",
+"A": "He will be able to pay later in the day.",
+"B": "He will receive a refund.",
+"C": "He will not have to wait a long time.",
+"D": "He will not be charged a late fee."
+},
+"62": {
+"S": "Marcel Breton's Schedule Monday Ms. Smith (10-11 am) March 14 I Training (1-3 pm.) Tuesday Restaurant client (9-10 a.m.) March 15 WednesdayI Staff meeting (9-11 am.) March 16 Thursday I Vacation March 17 Where does the man work?",
+"A": "At an advertising agency",
+"B": "At an accounting firm",
+"C": "At a publishing company",
+"D": "At a real estate agency"
+},
+"63": {
+"S": "Look at the graphic. Which day will the woman meet with Marcel Breton?",
+"A": "On Monday",
+"B": "On Tuesday",
+"C": "On Wednesday",
+"D": "On Thursday"
+},
+"64": {
+"S": "What does the woman ask for?",
+"A": "An e-mail address",
+"B": "A receipt",
+"C": "A cost estimate",
+"D": "Arésumé"
+},
+"65": {
+"S": "What type of business does the woman work for?",
+"A": "A fashion design company",
+"B": "A custom clothing store",
+"C": "A sporting equipment shop",
+"D": "A secondhand clothing store"
+},
+"66": {
+"S": "Look at the graphic. Where does the man want a logo to appear?",
+"A": "Location 1",
+"B": "Location 2",
+"C": "Location 3",
+"D": "Location 4"
+},
+"67": {
+"S": "What is the man willing to pay extra for?",
+"A": "High-quality material",
+"B": "An unusual color",
+"C": "A variety of sizes",
+"D": "A rush order"
+},
+"68": {
+"S": "Who most likely are the speakers?",
+"A": "Stage managers",
+"B": "Musicians",
+"C": "Radio show hosts",
+"D": "Recording executives"
+},
+"69": {
+"S": "What is the woman concerned about?",
+"A": "A sound equipment failure",
+"B": "Some song lyrics",
+"C": "A band member's inexperience",
+"D": "A rehearsal space conflict"
+},
+"70": {
+"S": "Look at the graphic. Which song does the man suggest replacing?",
+"A": "\"Roses on a Hill\"",
+"B": "\"Time Again Blues\"",
+"C": "\"Lake Charon\"",
+"D": "\"Ice at Dawn\""
+},
+"71": {
+"S": "Who most likely is the listener?",
+"A": "A school secretary",
+"B": "A farmer",
+"C": "A delivery driver",
+"D": "A restaurant manager"
+},
+"72": {
+"S": "What problem does the speaker mention?",
+"A": "An employee is on vacation.",
+"B": "An item is not available.",
+"C": "The cost of an item has changed.",
+"D": "An order was processed incorrectly."
+},
+"73": {
+"S": "What does the speaker ask the listener to do?",
+"A": "Confirm a flower choice",
+"B": "Approve a new delivery time",
+"C": "Submit a receipt",
+"D": "Calla different store"
+},
+"74": {
+"S": "What service does Prospective provide?",
+"A": "Employee recruiting",
+"B": "Technology support",
+"C": "Digital marketing",
+"D": "Customized printing"
+},
+"75": {
+"S": "What recent improvement did Prospective make?",
+"A": "It matches competitor prices.",
+"B": "It sends updates regularly.",
+"C": "It offers personalized consultations.",
+"D": "It provides international service."
+},
+"76": {
+"S": "How can the listeners try Prospective for free?",
+"A": "By entering a contest",
+"B": "By calling a radio station",
+"C": "By visiting a business",
+"D": "By completing a survey"
+},
+"77": {
+"S": "Who most likely is the speaker?",
+"A": "A property inspector",
+"B": "A real estate agent",
+"C": "An electrician",
+"D": "An architect"
+},
+"78": {
+"S": "What is the problem with a property?",
+"A": "A roof is leaking.",
+"B": "A wall needs to be reinforced.",
+"C": "Some wiring needs to be updated.",
+"D": "Some windows need to be replaced."
+},
+"79": {
+"S": "What does the speaker imply when she says, \"the process normally takes a long time\"?",
+"A": "This case may be an exception.",
+"B": "Hiring more workers is advisable.",
+"C": "A store opening may be delayed.",
+"D": "The listener should submit a form soon."
+},
+"80": {
+"S": "What type of work are the listeners training for?",
+"A": "Construction",
+"B": "Real estate",
+"C": "Manufacturing",
+"D": "Truck driving"
+},
+"81": {
+"S": "What recent change does the speaker mention?",
+"A": "Inspections are taking place more frequently.",
+"B": "Information must be entered electronically.",
+"C": "A training course has been shortened.",
+"D": "Membership fees have decreased."
+},
+"82": {
+"S": "According to the speaker, why is it a good time to enter a profession?",
+"A": "Pay is high.",
+"B": "Schedules are flexible.",
+"C": "Certification requirements are not strict.",
+"D": "Technological innovations are expected."
+},
+"83": {
+"S": "What event is the speaker reporting on?",
+"A": "A holiday parade",
+"B": "A speech by the city mayor",
+"C": "An opening ceremony",
+"D": "A building demolition"
+},
+"84": {
+"S": "What news did officials share earlier in the year?",
+"A": "Traffic was lighter than projected.",
+"B": "Work was being done faster than expected.",
+"C": "Additional workers would be hired.",
+"D": "A project budget was being revised."
+},
+"85": {
+"S": "Who did the speaker interview?",
+"A": "Some construction engineers",
+"B": "A local store owner",
+"C": "A government official",
+"D": "Some delivery drivers"
+},
+"86": {
+"S": "What industry does the speaker most likely work in?",
+"A": "Finance",
+"B": "Advertising",
+"C": "Architecture",
+"D": "Technology"
+},
+"87": {
+"S": "What did the speaker learn yesterday?",
+"A": "He will be promoted to a management position.",
+"B": "The funding for a project has increased.",
+"C": "A client asked for work to be completed early.",
+"D": "A client complained about a company's"
+},
+"88": {
+"S": "What does the speaker imply when he says, \"you usually do excellent work\"?",
+"A": "He wants the listener to work on his team.",
+"B": "He is surprised that the listener made an error.",
+"C": "The listener is likely to receive a raise.",
+"D": "The listener should replace him as"
+},
+"89": {
+"S": "What news does the speaker report?",
+"A": "The company is planning to expand.",
+"B": "The company exceeded its sales target.",
+"C": "New computers will be distributed.",
+"D": "A business trip has been organized."
+},
+"90": {
+"S": "What department do the listeners work in?",
+"A": "Quality Control",
+"B": "Human Resources",
+"C": "Data An alytics",
+"D": "Customer Service"
+},
+"91": {
+"S": "What does the speaker say he will do?",
+"A": "Order some supplies",
+"B": "E-mail an agenda",
+"C": "Fix some software",
+"D": "Upload some files"
+},
+"92": {
+"S": "What is being reported on?",
+"A": "The purchase of a baseball team",
+"B": "The signing of a baseball player",
+"C": "The construction of a baseball stadium",
+"D": "The retirement of a baseball coach"
+},
+"93": {
+"S": "What does the speaker say Mr. Abalora is passionate about?",
+"A": "Job creation",
+"B": "Community building",
+"C": "Local news reporting",
+"D": "Innovative thinking"
+},
+"94": {
+"S": "Why does the speaker say, \"we've been told that before\"?",
+"A": "To express doubt",
+"B": "To support a decision",
+"C": "To correct a colleague",
+"D": "To reinforce an instruction"
+},
+"95": {
+"S": "Who are the listeners?",
+"A": "Investors",
+"B": "Sales staff",
+"C": "Fitness trainers",
+"D": "Manufacturing executives"
+},
+"96": {
+"S": "What does the speaker hope will happen?",
+"A": "The assembly process will be completed more efficiently.",
+"B": "Customers will be told about Kolee's high-quality products.",
+"C": "Customers will use exercise bicycles rather than treadmills.",
+"D": "Kolee's manufacturing will be done at a"
+},
+"97": {
+"S": "Look at the graphic, What type of exercise equipment does the speaker say is new for the company?",
+"A": "Rowing machines",
+"B": "Exercise bicycles",
+"C": "Treadmills",
+"D": "Weight lifting benches"
+},
+"98": {
+"S": "What is the speaker pleased to announce?",
+"A": "A special exhibit",
+"B": "A new education director",
+"C": "Learning activities for teens",
+"D": "Discounted museum tickets"
+},
+"99": {
+"S": "What does the speaker say about science camps?",
+"A": "A registration deadline has changed.",
+"B": "No more spaces are available.",
+"C": "A payment plan has been added.",
+"D": "Some classes will be held in a different"
+},
+"100": {
+"S": "Look at the graphic. Who can the listeners speak to by pressing seven?",
+"A": "Sabine Klein",
+"B": "Ji-Soo Jeong",
+"C": "Carmen Ruiz",
+"D": "Brian Hughes"
+}
+}

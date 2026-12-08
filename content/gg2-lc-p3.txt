@@ -1,0 +1,333 @@
+# เทาเทา Test 2 — Part 3 (ข้อ 32–70)
+
+GROUP 32-34 | Conversation
+Q 32
+EV: I'm calling about the apartments you showed me last week ... Would you like me to book a showing?
+WHY: ผู้หญิงพาดูอพาร์ตเมนต์และนัดดูห้อง → นายหน้าอสังหาริมทรัพย์
+XA: ไม่ได้ออกแบบอาคาร
+XB: ไม่ได้ดูแลอาคารเดียว แต่พาดูหลายห้อง
+XC: ไม่ได้ตกแต่งภายใน
+VOC: showing = การพาชม (บ้าน/ห้อง)
+
+Q 33
+EV: It was so big. I would love to have that extra space. My current place is too small.
+WHY: ผู้ชายเน้นห้องใหญ่ = Size
+XA: ชอบห้องนอกเมือง แต่เหตุผลคือขนาด ไม่ใช่ทำเล
+XC: ไม่ได้พูดถึงความสวย
+XD: ไม่ได้พูดถึงผังห้อง
+VOC: extra space = พื้นที่เพิ่ม
+
+Q 34
+EV: Would you like me to book a showing? — Yes, please.
+WHY: จะนัดเวลาดูห้อง = Schedule an appointment
+XA: ไม่มีการชำระเงิน
+XB: ไม่ได้วัดห้อง
+XD: ไม่ได้สั่งเฟอร์นิเจอร์
+VOC: book = จอง
+
+GROUP 35-37 | Conversation
+Q 35
+EV: The new auto refractor machines for eye exams ... our patients' exams ... after the clinic closes
+WHY: เครื่องตรวจตา คนไข้ คลินิก → คลินิกตา
+XA: ไม่ใช่ฟิตเนส
+XB: มีการรับของ แต่ไม่ใช่คลังสินค้า
+XC: ไม่ใช่โรงแรม
+VOC: eye exam = การตรวจตา
+
+Q 36
+EV: I can unpack them when they get here.
+WHY: เสนอแกะของที่ส่งมา = Unpack a shipment
+XB: ไม่ได้ยกเลิกนัด
+XC: ไม่ได้นับสต็อก
+XD: ไม่มีการจ่ายเงิน
+VOC: unpack = แกะของออกจากกล่อง
+
+Q 37
+EV: He's coming at 6pm after the clinic closes. He'll be showing us how to use the new equipment.
+WHY: ตัวแทนบริษัทมาสอนใช้เครื่อง = training session
+XA: ไม่ใช่การตรวจความปลอดภัย
+XC: ของมาส่งวันนี้ ไม่ใช่ 6 โมงพรุ่งนี้
+XD: ไม่ใช่สัมภาษณ์งาน
+VOC: representative = ตัวแทน
+
+GROUP 38-40 | Conversation
+Q 38
+EV: I'm wondering if it's possible to change positions.
+WHY: ถามเรื่องเปลี่ยนตำแหน่งงาน = Changing jobs
+XA: ไม่มีกฎความปลอดภัย
+XB: ไม่ใช่ขั้นตอนรักษาความปลอดภัย
+XC: ไม่ได้ถามเรื่องกะวันหยุด
+VOC: position = ตำแหน่ง
+
+Q 39
+EV: I'll celebrate 15 years of employment here next month.
+WHY: ครบรอบทำงาน 15 ปี = work anniversary
+XA: ไม่ได้ลาพักร้อน
+XC: ไม่ได้เกษียณ
+XD: ไม่ได้ย้ายสาขา
+VOC: employment = การจ้างงาน
+
+Q 40
+EV: the first step would be to talk to your supervisor ... I think he's in his office now.
+WHY: จะไปคุยกับหัวหน้า
+XA: ไม่ได้ดูตารางงาน
+XB: ไม่ได้อ่านคู่มือ
+XD: ไม่ได้ลงทะเบียนเรียน
+VOC: supervisor = หัวหน้างาน
+
+GROUP 41-43 | Conversation
+Q 41
+EV: I'm calling about getting a small business loan.
+WHY: โทรถามเรื่องเงินกู้
+XA: ไม่ได้โต้แย้งค่าธรรมเนียม
+XC: ธุรกิจมีอยู่แล้ว ไม่ได้จดทะเบียนใหม่
+XD: ไม่เกี่ยวกับโฆษณา
+VOC: loan = เงินกู้
+
+Q 42
+EV: We'll need some financial information ... bank statements and ... tax statements
+WHY: ต้องส่งข้อมูลการเงิน = Financial records
+XA: ไม่มีใบรับรองการตรวจ
+XB: ไม่ได้ขอบัตรประชาชน
+XD: ไม่ได้ขอรายละเอียดสินค้า
+VOC: bank statement = รายการเดินบัญชี; payroll = บัญชีเงินเดือน
+
+Q 43
+EV: You can just fill out our online application form.
+WHY: กรอกใบสมัครออนไลน์ได้เลย
+XB: ไม่ได้สร้างบัญชี
+XC: ไม่ได้ดูราคา
+XD: ไม่ได้พิมพ์ฉลาก
+VOC: application form = แบบฟอร์มคำขอ
+
+GROUP 44-46 | Conversation
+Q 44
+EV: the article I'm writing. I think my magazine's readers will enjoy...
+WHY: เขียนบทความลงนิตยสาร → วงการสื่อ/วารสารศาสตร์
+XB: ไม่ใช่การตลาด
+XC: ไม่ใช่บันเทิง
+XD: เขียนเรื่องการปลูกพืชแบบไฮโดรโปนิกส์ แต่ตัวเธอไม่ได้ทำงานด้านเทคโนโลยี
+VOC: journalism = วารสารศาสตร์
+
+Q 45
+EV: we actually end up needing much less water to grow the same amount of food
+WHY: ใช้น้ำน้อยกว่า = requires less water
+XA: ไม่ได้พูดว่าเรียนง่าย
+XB: ไม่ได้พูดถึงคุณภาพอากาศ
+XC: ไม่ได้พูดถึงขยะอาหาร
+VOC: hydroponic = การปลูกพืชไม่ใช้ดิน
+
+Q 46
+EV: is it alright if I take some pictures of your setup?
+WHY: ขออนุญาตถ่ายรูป
+XA: ไม่ได้ขอดูเอกสารการเงิน
+XB: ไม่ได้ขอชิมอาหาร
+XD: ไม่ได้ขอกลับมาวันอื่น
+VOC: setup = การติดตั้ง/ระบบ
+
+GROUP 47-49 | Conversation
+Q 47
+EV: your home's a good candidate for solar panels. I can probably install them next month.
+WHY: คุยเรื่องติดตั้งแผงโซลาร์
+XA: ไม่ใช่ทีวีดาวเทียม
+XC: ไม่ใช่ระบบรักษาความปลอดภัย
+XD: แบตเตอรี่ใช้กับแผงโซลาร์ ไม่ใช่ที่ชาร์จรถ
+VOC: solar panel = แผงโซลาร์เซลล์
+
+Q 48
+EV: If you cut just a few of the branches off that maple tree. — That tree's actually on my neighbor's property ... I'll ask them later.
+WHY: จะถามเพื่อนบ้านเรื่องตัดกิ่งไม้
+XA: ไม่เกี่ยวกับต้นไม้ในบ้าน
+XB: ไม่ได้ยืมอุปกรณ์
+XC: ไม่ได้ขอที่จอดรถ
+VOC: branch = กิ่งไม้
+
+Q 49
+EV: my garage is pretty small ... Can you look in there to make sure it'll fit?
+WHY: ขอให้ดูว่าแบตเตอรี่จะวางในโรงรถได้ไหม = ตรวจขนาดพื้นที่
+XA: ไม่ได้ย้ายรถ
+XB: ไม่ได้ชาร์จแบตเตอรี่
+XD: ไม่ได้เขียนใบประเมินราคา
+VOC: fit = พอดี
+
+GROUP 50-52 | Conversation
+Q 50
+EV: before the lunch crowd arrives ... our new menu ... the chef's station ... closing the restaurant
+WHY: เมนู เชฟ ปิดร้านอาหาร → ร้านอาหาร
+XA: ไม่ใช่ซูเปอร์มาร์เก็ต
+XC: ไม่ใช่ร้านฮาร์ดแวร์
+XD: ไม่ใช่โรงงาน
+VOC: lunch crowd = ลูกค้าช่วงเที่ยง
+
+Q 51
+EV: The refrigerator near the chef's station wasn't closed properly last night.
+WHY: ประตูตู้เย็น (เครื่องใช้ไฟฟ้า) ไม่ได้ปิด
+XB: ไม่มีป้ายเสีย
+XC: ไม่ได้หาสายไฟ
+XD: ไม่เกี่ยวกับการอบรม
+VOC: appliance = เครื่องใช้ไฟฟ้า
+
+Q 52
+EV: could you let him in when he arrives and help him out?
+WHY: ให้ช่วยช่างซ่อม
+XA: ไม่ได้สั่งให้ทำความสะอาด
+XB: ไม่มีการเลื่อนกะ
+XD: ไม่ได้ให้โทรศัพท์
+VOC: let in = ให้เข้ามา
+
+GROUP 53-55 | Conversation
+Q 53
+EV: our market research team meeting tomorrow ... recent consumer trends
+WHY: ทีมวิจัยตลาด
+XB: graphics ไม่ได้หมายถึงการบูรณะงานศิลปะ
+XC: ไม่ใช่วงการบันเทิง
+XD: ไม่ใช่การพิมพ์
+VOC: consumer trend = แนวโน้มผู้บริโภค
+
+Q 54
+EV: Could you create some attractive slides ...? — Fabrice is exceptionally good with graphics.
+WHY: แนะนำให้ Fabrice ทำแทน = ปฏิเสธคำขออย่างสุภาพ (ผู้หญิงจึงบอกว่าจะไปถาม Fabrice)
+XA: ไม่ได้แสดงความประหลาดใจ
+XB: ชมเพื่อนร่วมงาน แต่ไม่ได้เสนอให้เลื่อนตำแหน่ง
+XC: ไม่เกี่ยวกับการอบรม
+VOC: exceptionally = เป็นพิเศษ
+
+Q 55
+EV: after lunch today I can share some ideas with you
+WHY: หลังกลางวันจะแชร์ไอเดีย
+XA: ไม่ได้ส่งรายงาน
+XB: ไม่มีการเดินทาง
+XD: ไม่ได้อ่านวาระการประชุม
+VOC: incorporate = นำมาผสาน
+
+GROUP 56-58 | Conversation
+Q 56
+EV: I'm worried that we'll fall behind schedule.
+WHY: กังวลว่างานจะไม่เสร็จตามกำหนด
+XA: ไม่ได้พูดเรื่องคนงานไม่พอ
+XB: ไม่ได้พูดเรื่องงบ
+XC: ไม่มีการตรวจ
+VOC: fall behind schedule = ล่าช้ากว่ากำหนด; drywall = แผ่นยิปซัม
+
+Q 57
+EV: Apologies for the delay. (Traffic) was an absolute nightmare on Route 37 North.
+WHY: การจราจรแย่มาก = Traffic was really heavy
+XA: ไม่มีเรื่องค่าผ่านทาง
+XB: ไม่ได้ปิดซ่อม
+XD: ไม่มีข้อห้ามรถใหญ่
+VOC: nightmare = ฝันร้าย (แย่มาก)
+
+Q 58
+EV: Could one of you guide me in? — Sure, I'll do it.
+WHY: ผู้หญิงจะช่วยนำทางรถบรรทุกถอยเข้าไป
+XA: ไม่ได้เซ็นใบแจ้งหนี้
+XB: ไม่ได้เปิดประตูโรงรถ
+XD: ไม่ได้ติดต่อเจ้าของบ้าน
+VOC: maneuver = ขับเคลื่อนอย่างระมัดระวัง
+
+GROUP 59-61 | Conversation
+Q 59
+EV: the 2 o'clock weightlifting class ... the studio ... The trainer
+WHY: คลาสยกน้ำหนัก เทรนเนอร์ → ฟิตเนส
+XA: เทรนเนอร์ข้อเท้าเจ็บ แต่ไม่ใช่คลินิก
+XC: ไม่ใช่ร้านขายอุปกรณ์กีฬา
+XD: studio ในที่นี้ไม่ใช่สตูดิโอเครื่องปั้น
+VOC: weightlifting = ยกน้ำหนัก
+
+Q 60
+EV: I thought I sent out an email to all of her students this morning. — Oh, I signed up only yesterday.
+WHY: เธอเพิ่งสมัครเมื่อวาน จึงยังไม่อยู่ในรายชื่ออีเมล → อธิบายว่าทำไมไม่ได้รับแจ้ง
+XB: ไม่ได้ยืนยันการจ่ายเงิน
+XC: ไม่ได้ขออุปกรณ์
+XD: ไม่ได้แก้ตัวเรื่องขาดเรียน
+VOC: notify = แจ้ง
+
+Q 61
+EV: we're offering several other classes this afternoon. Look at this chart.
+WHY: ตารางคลาสอื่น ๆ บ่ายนี้ = schedule
+XA: ไม่ใช่รายการราคา
+XB: ไม่ใช่ผังชั้น
+XC: ไม่ใช่ใบแจ้งหนี้
+VOC: chart = แผนภูมิ/ตาราง
+
+GROUP 62-64 | Conversation with graphic
+IMG gg2-g62.jpg
+Q 62
+S: Where does the conversation take place?
+A: In a supermarket
+D: In a department store
+EV: Welcome to Maddox Automotive Supplies. ... winter tires for my car
+WHY: ร้านอุปกรณ์รถยนต์ = automotive store
+XA: ไม่ใช่ซูเปอร์มาร์เก็ต
+XB: ไม่ใช่ร้านเครื่องใช้ไฟฟ้า
+XD: ไม่ใช่ห้างสรรพสินค้า
+VOC: automotive = เกี่ยวกับรถยนต์
+
+Q 63
+S: Look at the graphic. Where will the man find a product?
+EV: tires are near the back of the store, in the section farthest from the entrance
+WHY: ส่วนที่อยู่ไกลจากทางเข้าที่สุด (ด้านหลังร้าน) ตามแผนผังคือ Section 1
+XB: Section 2 อยู่ถัดลงมา ใกล้ทางเข้ากว่า
+XC: Section 3 อยู่ใกล้ทางเข้า
+XD: Section 4 อยู่ใกล้ทางเข้า
+VOC: farthest = ไกลที่สุด
+
+Q 64
+EV: here's our December flyer. It has a list of all the items ... at a reduced price.
+WHY: ยื่นใบปลิว (flyer)
+XA: ไม่ใช่แคตตาล็อก
+XC: ไม่ใช่แผนที่ร้าน
+XD: ยังไม่ได้ซื้อ จึงไม่มีใบเสร็จ
+VOC: flyer = ใบปลิว
+
+GROUP 65-67 | Conversation with graphic
+IMG gg2-g65.jpg
+Q 65
+EV: I'm so glad we'll finally have a reading area in our community center.
+WHY: อยู่ที่ศูนย์ชุมชน
+XA: มีหนังสือ แต่ไม่ใช่ร้านหนังสือ
+XC: ไม่ใช่สตูดิโอศิลปะ
+XD: ห้องเก็บของเก่า แต่ไม่ใช่โกดัง
+VOC: community center = ศูนย์ชุมชน
+
+Q 66
+EV: (ผู้ชาย) I made a list ... and assigned everyone a task. — (ผู้หญิง) Okay, I'll start clearing off these wooden shelves
+WHY: ผู้หญิงรับงานเคลียร์ชั้นวาง ซึ่งในรายการ Clear shelves เป็นงานของ Eun-Mi
+XA: Sarai = จัดหนังสือ ไม่ถูกพูดถึง
+XB: Astrid = ล้างหน้าต่าง ไม่ถูกพูดถึง
+XC: Camille = ทาสีเก้าอี้ ไม่ถูกพูดถึง
+VOC: clear off = เก็บกวาดออก
+
+Q 67
+EV: a community member donated a sofa yesterday
+WHY: มีคนบริจาคโซฟา = Furniture was donated
+XB: ไม่มีอุปกรณ์ทำความสะอาด
+XC: ไม่มีการสั่งป้าย
+XD: ไม่มีการซื้อหนังสือ
+VOC: donate = บริจาค
+
+GROUP 68-70 | Conversation with graphic
+IMG gg2-g68.jpg
+Q 68
+EV: My company is having a holiday party today
+WHY: งานเลี้ยงวันหยุดของบริษัท
+XA: ไม่ใช่มื้อกลางวันกับลูกค้า
+XB: ไม่ใช่การเปิดร้าน
+XD: ไม่ใช่งานเกษียณ
+VOC: holiday party = งานเลี้ยงช่วงเทศกาล
+
+Q 69
+EV: I'll take this one with the strawberries on top.
+WHY: เค้กที่มีสตรอว์เบอร์รีคือ Strawberry Shortcake $20.00
+XB: $22 คือ Chocolate Sponge Cake
+XC: $17 คือ Red Velvet Cupcakes
+XD: $25 คือ Coffee Butter Cake
+VOC: fit my budget = อยู่ในงบ
+
+Q 70
+EV: Would you like me to write a custom message on it? There's no extra charge.
+WHY: เสนอเขียนข้อความบนเค้ก = ปรับแต่งสินค้า (customize)
+XA: ไม่ได้ลดราคา (แค่ไม่คิดเงินเพิ่ม)
+XB: ไม่มีช้อนส้อมพลาสติก
+XC: ไม่ได้เสนอส่งฟรี
+VOC: customize = ปรับแต่งตามต้องการ

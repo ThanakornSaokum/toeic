@@ -1,0 +1,261 @@
+# เทาเทา Test 3 — Part 4 (ข้อ 71–100)
+
+GROUP 71-73 | Telephone message
+Q 71
+EV: You ordered 30 vases of zinnias for the tables at your restaurant.
+WHY: สั่งดอกไม้ไปตกแต่งโต๊ะที่ร้านอาหารของผู้ฟัง → ผู้จัดการร้านอาหาร
+XA: ไม่ใช่โรงเรียน
+XB: ผู้ปลูกเป็นคนละกลุ่ม
+XC: ไม่ใช่คนขับรถส่งของ
+VOC: vase = แจกัน
+
+Q 72
+EV: there's a shortage of zinnias right now
+WHY: ดอกไม้ที่สั่งขาดตลาด = ไม่มีสินค้า
+XA: ไม่มีใครลาพักร้อน
+XC: ราคาไม่เปลี่ยน (ให้ราคาเท่าเดิม)
+XD: คำสั่งซื้อไม่ได้ผิด
+VOC: shortage = การขาดแคลน
+
+Q 73
+D: Call a different store
+EV: Please let me know if roses would be acceptable.
+WHY: ขอให้ยืนยันว่ารับดอกกุหลาบแทนได้ไหม
+XB: ไม่ได้พูดถึงเวลาส่ง
+XC: ไม่มีใบเสร็จ
+XD: ให้ติดต่อกลับร้านเดิม
+VOC: acceptable = ยอมรับได้
+
+GROUP 74-76 | Advertisement
+Q 74
+EV: Do you have trouble finding the perfect job candidate ...? Let Perspective handle it.
+WHY: บริการหาพนักงาน = recruiting
+XB: ไม่ใช่ไอที
+XC: ไม่ใช่การตลาดดิจิทัล
+XD: ไม่ใช่งานพิมพ์
+VOC: background check = การตรวจประวัติ
+
+Q 75
+EV: beginning this year, Perspective now offers daily updates on each job listing
+WHY: ส่งอัปเดตทุกวัน = regularly
+XA: ไม่ได้พูดเรื่องราคาคู่แข่ง
+XC: ไม่มีการปรึกษาเฉพาะบุคคล
+XD: ไม่มีบริการต่างประเทศ
+VOC: inbox = กล่องข้อความ
+
+Q 76
+EV: To try a free 14-day trial ..., fill out our online survey about your business
+WHY: ทำแบบสำรวจออนไลน์
+XA: ไม่มีการประกวด
+XB: ไม่ต้องโทรหาสถานีวิทยุ
+XC: ไม่ต้องไปที่บริษัท
+VOC: trial = การทดลองใช้
+
+GROUP 77-79 | Telephone message
+Q 77
+EV: it's Kriti Hazarika from Somerville Realty ... the Maple Road space you expressed interest in renting
+WHY: บริษัทอสังหาฯ ช่วยหาที่เช่า → นายหน้า
+XA: ไม่ใช่ผู้ตรวจอาคาร
+XC: ช่างไฟเป็นคนที่จะมาเปลี่ยนสายไฟ ไม่ใช่ผู้พูด
+XD: ไม่ใช่สถาปนิก
+VOC: realty = อสังหาริมทรัพย์
+
+Q 78
+EV: the old electrical wiring needs to be replaced
+WHY: สายไฟเก่าต้องเปลี่ยน
+XA: ไม่ได้พูดว่าหลังคารั่ว
+XB: ไม่ได้พูดเรื่องผนัง
+XD: ไม่ได้พูดเรื่องหน้าต่าง
+VOC: wiring = ระบบสายไฟ
+
+Q 79
+EV: I know you're eager to get your store up and running ... the process normally takes a long time
+WHY: ใบอนุญาตใช้เวลานาน → การเปิดร้านอาจล่าช้า
+XA: ไม่ได้บอกว่าเป็นข้อยกเว้น
+XB: ไม่ได้แนะนำให้จ้างคน
+XD: เจ้าของเป็นผู้ยื่นใบอนุญาต ไม่ใช่ผู้ฟัง
+VOC: permit = ใบอนุญาต
+
+GROUP 80-82 | Talk
+Q 80
+EV: everything you need to know about commercial truck driving
+WHY: ฝึกขับรถบรรทุก
+XA: ไม่ใช่ก่อสร้าง
+XB: ไม่ใช่อสังหาฯ
+XC: ไม่ใช่การผลิต
+VOC: commercial = เชิงพาณิชย์
+
+Q 81
+EV: companies have recently started requiring drivers to record their shift hours electronically
+WHY: ต้องบันทึกข้อมูลแบบอิเล็กทรอนิกส์
+XA: ไม่ได้พูดถึงการตรวจ
+XC: คอร์สไม่ได้ถูกย่อ
+XD: ไม่มีค่าสมาชิก
+VOC: logbook = สมุดบันทึก
+
+Q 82
+EV: the compensation is very attractive ... signing bonuses of $10,000
+WHY: ค่าตอบแทนสูง
+XB: ไม่ได้พูดเรื่องตารางยืดหยุ่น
+XC: ไม่ได้บอกว่าข้อกำหนดไม่เข้มงวด
+XD: ไม่ได้พูดถึงนวัตกรรม
+VOC: compensation = ค่าตอบแทน
+
+GROUP 83-85 | News report
+Q 83
+EV: witnessed a historic opening ceremony
+WHY: พิธีเปิดสะพาน
+XA: ไม่ใช่ขบวนพาเหรด
+XB: ไม่ใช่สุนทรพจน์นายกเทศมนตรี
+XD: เป็นการเปิด ไม่ใช่การรื้อถอน
+VOC: ceremony = พิธี
+
+Q 84
+EV: officials shared the good news that the construction was progressing faster than expected
+WHY: งานคืบหน้าเร็วกว่าคาด
+XA: ไม่ได้พูดว่าการจราจรเบากว่าคาด
+XC: ไม่ได้จ้างคนเพิ่ม
+XD: ไม่ได้ปรับงบ
+VOC: progress = คืบหน้า
+
+Q 85
+EV: I interviewed some local delivery drivers
+WHY: สัมภาษณ์คนขับรถส่งของ
+XA: ไม่ใช่วิศวกร
+XB: ไม่ใช่เจ้าของร้าน
+XC: ไม่ใช่เจ้าหน้าที่รัฐ
+VOC: barricade = แผงกั้น
+
+GROUP 86-88 | Telephone message
+Q 86
+EV: develop a mobile application ... my current small team of software developers
+WHY: พัฒนาแอปและมีทีมนักพัฒนา → อุตสาหกรรมเทคโนโลยี
+XA: ลูกค้าคือธนาคาร แต่ผู้พูดทำงานด้านซอฟต์แวร์ (กับดัก)
+XB: ไม่ใช่โฆษณา
+XC: ไม่ใช่สถาปัตยกรรม
+VOC: underway = กำลังดำเนินการ
+
+Q 87
+D: A client complained about a company's service.
+EV: the client requested we have the product ready for launch a month earlier than anticipated
+WHY: ลูกค้าขอให้เสร็จเร็วขึ้น
+XA: ไม่ได้เลื่อนตำแหน่ง
+XB: ไม่ได้เพิ่มงบ
+XD: ลูกค้าไม่ได้ร้องเรียน
+VOC: anticipated = คาดไว้
+
+Q 88
+D: The listener should replace him as project manager.
+EV: We can't hope to accomplish it with my current small team ... you usually do excellent work
+WHY: ทีมเล็กไม่พอ แล้วชมว่าทำงานดี → อยากให้มาร่วมทีม
+XB: ไม่ได้พูดถึงความผิดพลาด
+XC: ไม่ได้พูดเรื่องขึ้นเงินเดือน
+XD: ไม่ได้ให้มาแทนตัวเอง
+VOC: accomplish = ทำให้สำเร็จ
+
+GROUP 89-91 | Talk
+Q 89
+EV: Our company has officially decided to expand into France.
+WHY: ขยายธุรกิจไปฝรั่งเศส
+XB: ไม่ได้พูดถึงยอดขาย
+XC: ไม่มีคอมพิวเตอร์ใหม่
+XD: ไม่มีทริปธุรกิจ
+VOC: expand = ขยาย
+
+Q 90
+C: Data Analytics
+EV: for us here in the Data Analytics Department
+WHY: ฝ่ายวิเคราะห์ข้อมูล
+XA: ไม่ใช่ QC
+XB: ไม่ใช่ HR
+XD: ไม่ใช่บริการลูกค้า
+VOC: analyze = วิเคราะห์
+
+Q 91
+EV: I'll start uploading the files to our shared drive
+WHY: จะอัปโหลดไฟล์
+XA: ไม่ได้สั่งอุปกรณ์
+XB: ไม่ได้ส่งวาระประชุม
+XC: ไม่ได้แก้ซอฟต์แวร์
+VOC: shared drive = ไดรฟ์ที่ใช้ร่วมกัน
+
+GROUP 92-94 | Broadcast
+Q 92
+EV: Abelora Investment Group finalized the purchase of the baseball team
+WHY: การซื้อทีมเบสบอล
+XB: ไม่ใช่การเซ็นนักกีฬา
+XC: ไม่ใช่สร้างสนาม
+XD: ไม่ใช่โค้ชเกษียณ
+VOC: ownership = ความเป็นเจ้าของ
+
+Q 93
+S: What does the speaker say Mr. Abelora is passionate about?
+EV: is passionate about building community in the Springfield area
+WHY: หลงใหลการสร้างชุมชน
+XA: ไม่ใช่การสร้างงาน
+XC: ไม่ใช่ข่าวท้องถิ่น
+XD: ไม่ใช่ความคิดสร้างสรรค์
+VOC: passionate = หลงใหล
+
+Q 94
+EV: he aims to bring the franchise its first ever championship ... it's worth noting that we've been told that before
+WHY: เคยได้ยินคำสัญญาแบบนี้มาแล้ว → แสดงความสงสัย
+XB: ไม่ได้สนับสนุนการตัดสินใจ
+XC: ไม่ได้แก้คำพูดเพื่อนร่วมงาน
+XD: ไม่มีคำสั่ง
+VOC: franchise = ทีมกีฬาอาชีพ
+
+GROUP 95-97 | Tour with graphic
+IMG gg3-g95.jpg
+Q 95
+EV: I always enjoy giving tours to our own sales staff.
+WHY: ผู้ฟังคือพนักงานขาย
+XA: ไม่ใช่นักลงทุน
+XC: ไม่ใช่เทรนเนอร์
+XD: ไม่ใช่ผู้บริหารฝ่ายผลิต
+VOC: plant = โรงงาน
+
+Q 96
+D: Kolee's manufacturing will be done at a new location.
+EV: I hope you'll let our customers know what you learn here today about the high quality of the products
+WHY: หวังว่าจะบอกลูกค้าเรื่องคุณภาพสินค้า
+XA: ไม่ได้พูดถึงการประกอบให้เร็วขึ้น
+XC: ไม่ได้เปรียบเทียบจักรยานกับลู่วิ่ง
+XD: ไม่ได้ย้ายที่ผลิต
+VOC: assemble = ประกอบ
+
+Q 97
+S: Look at the graphic. What type of exercise equipment does the speaker say is new for the company?
+EV: our newest product ... represent only 15% of our sales
+WHY: สินค้าใหม่มียอด 15% → Rowing Machines
+XB: Exercise Bicycles 20%
+XC: Treadmills 30%
+XD: Weight Lifting Benches 35% (ขายดีที่สุด)
+VOC: represent = คิดเป็น
+
+GROUP 98-100 | Recorded message with graphic
+IMG gg3-g98.jpg
+Q 98
+EV: several new learning modules specifically for teenagers interested in computer coding
+WHY: กิจกรรมการเรียนรู้สำหรับวัยรุ่น
+XA: ไม่ใช่นิทรรศการพิเศษ
+XB: ไม่มีผู้อำนวยการใหม่
+XD: ไม่มีตั๋วลดราคา
+VOC: module = หน่วยการเรียน
+
+Q 99
+D: Some classes will be held in a different location.
+EV: the registration deadline for this summer's science camps has been extended to March 15th
+WHY: เลื่อนกำหนดลงทะเบียน
+XB: ยังมีที่ว่าง (Sign up now)
+XC: ไม่มีแผนผ่อน
+XD: ไม่ได้ย้ายสถานที่
+VOC: extend = ขยาย (เวลา)
+
+Q 100
+EV: if you're a teacher arranging a class trip ... press 7 ... connected to our school liaison
+WHY: School Liaison คือ Carmen Ruiz
+XA: Sabine Klein = Online Activities
+XB: Ji-Soo Jeong = Camp Director
+XD: Brian Hughes = Adult Education
+VOC: liaison = ผู้ประสานงาน

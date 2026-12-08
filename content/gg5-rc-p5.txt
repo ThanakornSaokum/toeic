@@ -1,0 +1,355 @@
+# เทาเทา Test 5 — Part 5 (ข้อ 101–130)
+
+Q 101
+S: The town council must be given advance notice of ------- to official historic structures.
+A: modifications
+B: modifying
+C: modified
+D: modifies
+WHY: หลังบุพบท of ต้องเป็นคำนาม → modifications (การดัดแปลง)
+XB: modifying เป็น V-ing ต้องมีกรรมตาม (modifying structures)
+XC: modified เป็นกริยา/คุณศัพท์
+XD: modifies เป็นกริยา
+GT: Word form — noun after preposition
+GR: preposition + noun; notice of + noun = การแจ้งเรื่อง...
+GE: Please give notice of any changes to the schedule.
+GE: Repairs to the roof begin Monday.
+VOC: historic structure = สิ่งก่อสร้างทางประวัติศาสตร์
+
+Q 102
+WHY: หน้าคำนาม achievements → his
+XA: he เป็นประธาน
+XB: him เป็นกรรม
+XD: himself สะท้อนกลับ
+GT: Possessive adjectives
+GR: possessive + noun
+GE: The article described her career.
+GE: We celebrated his success.
+VOC: achievement = ความสำเร็จ
+
+Q 103
+WHY: have ___ been using → คำวิเศษณ์ successfully
+XB: succeeding เป็น V-ing
+XC: succeeded เป็น V3
+XD: successes เป็นคำนาม
+GT: Adverb position in perfect continuous
+GR: have + adverb + been + V-ing
+GE: They have successfully been operating for years.
+GE: She has recently been working from home.
+VOC: manage = จัดการ
+
+Q 104
+S: Mena Hotel has prospered mainly because its management understands ------- to create comfortable spaces for guests.
+WHY: understand how to V = เข้าใจวิธี...
+XA: yet ไม่ใช้
+XC: about ต้องตามด้วยคำนาม
+XD: that ต้องตามด้วยประโยค
+GT: Question word + to V
+GR: know/understand/learn + how/what/where + to V
+GE: She knows how to fix the printer.
+GE: Learn how to save money.
+VOC: prosper = เจริญรุ่งเรือง
+
+Q 105
+S: Ms. Cox's computer is ------- old that it cannot run the new teleconferencing software.
+A: too
+B: soon
+C: enough
+D: so
+WHY: so + adj + that = มากจน...
+XA: too + adj + to V (ไม่ใช้กับ that)
+XB: soon ไม่ขยายคุณศัพท์
+XC: enough ต้องวางหลังคุณศัพท์ (old enough to)
+GT: so ... that / too ... to
+GR: so + adj + that + ประโยค; too + adj + to V
+GE: The box is so heavy that I can't lift it.
+GE: The box is too heavy to lift.
+VOC: teleconferencing = การประชุมทางไกล
+
+Q 106
+WHY: be instructed to V = ได้รับคำสั่งให้...
+XA: keeping ไม่ใช้หลัง instructed
+XB: keeps เป็นกริยาแท้
+XD: having kept ไม่เข้า
+GT: Passive + to-infinitive
+GR: be asked/told/instructed/required + to V
+GE: Visitors are asked to sign in.
+GE: Staff are required to wear badges.
+VOC: confidential = เป็นความลับ
+
+Q 107
+WHY: ingredients used in our products = ส่วนผสมที่ใช้ใน
+XA: from ไม่เข้า
+XB: to ไม่เข้า
+XD: up ไม่เข้า
+GT: Prepositions — used in
+GR: be used in/for + noun
+GE: This chemical is used in many products.
+GE: The room is used for meetings.
+VOC: ingredient = ส่วนผสม
+
+Q 108
+WHY: generous tax benefits = สิทธิประโยชน์ทางภาษีมาก
+XA: dominant = ครอบงำ
+XC: enthusiastic ใช้กับคน
+XD: respective = แต่ละ
+GT: Vocabulary — adjective
+GR: generous = ใจกว้าง/มาก (generous discount, generous benefits)
+GE: The company offers generous vacation time.
+GE: They received a generous donation.
+VOC: donor = ผู้บริจาค
+
+Q 109
+S: ------- the renovation of its office is completed, most Montes Corporation employees will be working remotely.
+WHY: Until + ประโยค = จนกว่า
+XA: Finally ไม่เชื่อมประโยค
+XB: During + คำนาม
+XC: Around ไม่ใช่คำเชื่อม
+GT: Time conjunctions — until
+GR: until + S + V (present) , main clause (future)
+GE: Until the repairs are done, the lift is closed.
+GE: Wait here until I return.
+VOC: remotely = ทางไกล
+
+Q 110
+WHY: made ___ contributions → คุณศัพท์ meaningful
+XB: mean = หมายถึง/ใจร้าย
+XC: meaning เป็นคำนาม
+XD: meaningfully เป็นคำวิเศษณ์
+GT: Adjective before noun
+GR: make + adj + contribution(s)
+GE: She made valuable contributions to the project.
+GE: He gave meaningful advice.
+VOC: contribution = การมีส่วนร่วม
+
+Q 111
+S: The Drayton supermarket chain claims that the ------- of its frozen foods is carried out via state-of-the-art refrigerated trucks.
+A: variety
+B: transport
+C: appraisal
+D: freshness
+WHY: ขนส่งด้วยรถห้องเย็น → transport
+XA: variety ไม่ “carried out via trucks”
+XC: appraisal = การประเมิน
+XD: freshness ไม่ใช่การกระทำที่ทำผ่านรถ
+GT: Vocabulary in context
+GR: carry out = ดำเนินการ; via = โดยผ่าน
+GE: Delivery is carried out by our own drivers.
+GE: The transport of goods takes two days.
+VOC: state-of-the-art = ทันสมัยที่สุด
+
+Q 112
+WHY: the + ___ + of → คำนาม photocopying (การถ่ายเอกสาร)
+XA: photocopier = เครื่องถ่ายเอกสาร (ความหมายไม่เข้า)
+XC: photocopied ไม่ใช่คำนาม
+XD: photocopy = สำเนา (ห้ามสำเนาของคอลเลกชัน ไม่เป็นธรรมชาติ)
+GT: Gerund as noun
+GR: the + V-ing + of = การ...
+GE: The copying of these files is prohibited.
+GE: The washing of cars is not allowed here.
+VOC: prohibit = ห้าม
+
+Q 113
+S: Even though the company has been outperformed by competitors in recent years, it is still -------.
+WHY: is + คุณศัพท์ → profitable
+XA: profit เป็นคำนาม
+XB: profited เป็นกริยา
+XC: profitably เป็นคำวิเศษณ์
+GT: Adjective after be
+GR: be + adjective
+GE: The business is still profitable.
+GE: The plan is very practical.
+VOC: outperform = ทำผลงานได้ดีกว่า
+
+Q 114
+WHY: consider + O + adj = ถือว่า...
+XA: appreciate ไม่ใช้โครงสร้างนี้
+XC: agree ไม่ตามด้วย O + adj
+XD: view ต้องใช้ view ... as
+GT: Verb + object + complement
+GR: consider/find + O + adj
+GE: Many consider the price fair.
+GE: I find the book interesting.
+VOC: reasonable = สมเหตุสมผล
+
+Q 115
+WHY: Regardless of whether = ไม่ว่าจะ...หรือไม่
+XA: either ต้องคู่ or
+XB: while ไม่ตามหลัง regardless of
+XD: following ไม่เข้า
+GT: regardless of whether
+GR: regardless of + whether/what/how + clause
+GE: Regardless of whether it rains, we will go.
+GE: The fee is the same regardless of size.
+VOC: secure (v.) = ปิดล็อกให้ปลอดภัย
+
+Q 116
+WHY: inactive accounts = บัญชีที่ไม่ได้ใช้งาน (ลบหลัง 1 ปี)
+XB: indirect ไม่เข้า
+XC: unlikely ไม่เข้า
+XD: unmistakable ไม่เข้า
+GT: Vocabulary — adjective
+GR: active/inactive account
+GE: Inactive accounts will be closed.
+GE: The software deletes inactive users.
+VOC: associated with = เกี่ยวข้องกับ
+
+Q 117
+S: The ability to broadcast live video through Showvia is the platform's most ------- requested feature.
+WHY: heavily requested = ถูกขอมากที่สุด
+XA: potentially ไม่เข้า
+XB: sharply ไม่ใช้กับ requested
+XC: perfectly ไม่เข้า
+GT: Adverb collocation
+GR: heavily used/requested/traveled
+GE: This is the most heavily used road.
+GE: It is a heavily requested service.
+VOC: broadcast = ถ่ายทอด
+
+Q 118
+S: An efficiency consultant could help us ------- parts of our production process that should be simplified.
+WHY: help + O + V → identify (ระบุ)
+XB: prevent ไม่เข้า
+XC: ensure ไม่เข้า
+XD: excel เป็นอกรรมกริยา
+GT: help + (O) + bare infinitive
+GR: help sb (to) V
+GE: The tool helps us identify errors.
+GE: She helped me find the file.
+VOC: efficiency = ประสิทธิภาพ
+
+Q 119
+S: There is ------- more skilled at attracting positive media attention than our new head of public relations.
+WHY: There is no one + comparative + than = ไม่มีใคร...กว่า
+XA: other ไม่ใช้เดี่ยว
+XB: anyone ใช้ในประโยคบอกเล่าไม่สื่อความหมายนี้
+XC: whoever ไม่เข้า
+GT: Negative + comparative
+GR: no one/nothing + comparative + than = ...ที่สุด
+GE: No one works harder than Maria.
+GE: Nothing is more important than safety.
+VOC: public relations = ประชาสัมพันธ์
+
+Q 120
+S: ------- the projector in the conference room broke down, the IT team was able to fix it before the meeting was scheduled to start.
+WHY: Although + ประโยค = แม้ว่า
+XA: Unless = ถ้าไม่
+XB: Besides + คำนาม
+XD: Amid + คำนาม
+GT: Concession clauses
+GR: Although/Though/Even though + S + V
+GE: Although it rained, the event continued.
+GE: Even though he was tired, he finished.
+VOC: break down = เสีย
+
+Q 121
+WHY: career prospects = โอกาสก้าวหน้าในอาชีพ
+XA: intentions ไม่เข้า
+XC: selections ไม่เข้า
+XD: obstacles = อุปสรรค (ขัดกับ improve)
+GT: Collocation
+GR: career prospects/opportunities
+GE: Learning English improves your career prospects.
+GE: The job has good prospects.
+VOC: qualification = คุณวุฒิ
+
+Q 122
+WHY: near the end of = ใกล้ช่วงท้าย
+XB: except ไม่เข้า
+XC: like ไม่เข้า
+XD: upon ไม่ใช้กับ the end of film
+GT: Prepositions — near
+GR: near the beginning/end of
+GE: The best scene is near the end.
+GE: The café is near the station.
+VOC: thrilling = ตื่นเต้น
+
+Q 123
+WHY: measuring ... precisely = วัดอย่างแม่นยำ
+XA: highly ไม่ขยายกริยา measure
+XC: extremely ขยายคุณศัพท์
+XD: identically ไม่เข้า
+GT: Adverb of manner
+GR: measure precisely/accurately
+GE: Measure the room precisely.
+GE: Follow the instructions carefully.
+VOC: dimension = ขนาด
+
+Q 124
+S: ------- its limited collection of artworks, the Zielinski Museum consistently attracts remarkable numbers of visitors.
+WHY: In spite of + คำนาม = ทั้ง ๆ ที่
+XA: Among ไม่เข้า
+XB: Along with ไม่ขัดแย้ง
+XD: Rather than ไม่เข้า
+GT: Contrast prepositions
+GR: in spite of / despite + noun
+GE: In spite of the rain, the park was busy.
+GE: Despite its size, the shop is popular.
+VOC: remarkable = น่าทึ่ง
+
+Q 125
+WHY: Now that + present perfect (ลาออกไปแล้ว) → has departed
+XA: departing ไม่ใช่กริยาแท้
+XC: to depart ไม่ใช่กริยาแท้
+XD: depart ไม่ตรงกับประธานเอกพจน์
+GT: Present perfect
+GR: Now that + S + have/has V3 = เมื่อ...แล้ว
+GE: Now that he has left, we need a new manager.
+GE: Now that the rain has stopped, let's go.
+VOC: oversee = ดูแล
+
+Q 126
+WHY: made ___ progress → คุณศัพท์ impressive
+XA: impressively เป็นคำวิเศษณ์
+XB: impressed ใช้กับคนที่รู้สึก
+XD: impressions เป็นคำนาม
+GT: Adjective before noun (-ive vs -ed)
+GR: make + adj + progress
+GE: The team made impressive progress.
+GE: She made remarkable progress.
+VOC: pollution = มลพิษ
+
+Q 127
+WHY: in case = เผื่อว่า
+XA: after all ไม่เข้า
+XB: apart from + คำนาม
+XC: which ไม่เชื่อมแบบนี้
+GT: in case + clause
+GR: in case + S + V = เผื่อ
+GE: Bring an umbrella in case it rains.
+GE: Save a copy in case you lose it.
+VOC: draw up = ร่าง
+
+Q 128
+S: ------- the popularity of the résumé writing workshop, the library will decide whether to hold other events for job seekers.
+WHY: Depending on + คำนาม = ขึ้นอยู่กับ
+XB: Just as + ประโยค
+XC: Not only ต้องคู่ but also
+XD: Provided that + ประโยค
+GT: Depending on
+GR: depending on + noun/whether
+GE: Depending on the weather, we may eat outside.
+GE: Prices vary depending on size.
+VOC: job seeker = ผู้หางาน
+
+Q 129
+WHY: No other ... can speak more persuasively than = เปรียบเทียบขั้นกว่า + คำวิเศษณ์
+XA: persuasive เป็นคุณศัพท์
+XB: persuasively ไม่มี more (ต้องคู่ than)
+XC: most ใช้กับขั้นสูงสุด ไม่ใช้กับ than
+GT: Comparative adverbs
+GR: more + adverb + than
+GE: No one explains it more clearly than he does.
+GE: She speaks more fluently than I do.
+VOC: persuasive = โน้มน้าวใจ
+
+Q 130
+WHY: for the past five years → present perfect continuous
+XA: is conducting ไม่ใช้กับ for the past
+XB: will be conducting อนาคต
+XD: would have been conducting สมมติ
+GT: Present perfect continuous
+GR: have/has been + V-ing + for/since
+GE: We have been offering this service for ten years.
+GE: She has been working here since 2020.
+VOC: internship = การฝึกงาน

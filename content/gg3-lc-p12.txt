@@ -1,0 +1,212 @@
+# เทาเทา Test 3 — Part 1 & 2 (ตัวเลือกจากการถอดเสียงอัตโนมัติ)
+
+Q 1
+EV: She's wearing a backpack.
+WHY: ผู้หญิงสะพายเป้ไว้ที่หลัง (wearing = สภาพการสวมใส่)
+XA: เธอเดินบนทางเท้า ไม่ได้ก้าวลงจากขอบทาง
+XB: อยู่กลางแจ้ง ไม่ใช่ทางเดินในอาคาร
+XC: เธอกำลังเข็นรถเข็น ไม่ได้ต่อแถวรอรถบัส
+VOC: curb = ขอบทางเท้า
+
+Q 2
+EV: Clothes are on display on a rack.
+WHY: เสื้อผ้าแขวนโชว์บนราว
+XA: ไม่มีเสื้อผ้าหล่นจากเคาน์เตอร์
+XC: ไม่มีรถเข็น
+XD: ผู้ชายจับเสื้อบนราว ไม่ได้พับ
+VOC: rack = ราวแขวน; on display = จัดแสดง
+
+Q 3
+EV: One of the people is posing for a photograph.
+WHY: ผู้หญิงยืนโพสท่าให้ถ่ายรูป
+XA: ไม่มีใครกำลังสวมแว่นกันแดด
+XB: ไม่มีใครขึ้นบันได
+XD: ไม่มีใครเปิดประตูรั้ว
+VOC: pose = โพสท่า
+
+Q 4
+EV: Some pillows are organized on shelves.
+WHY: หมอนจัดเรียงบนชั้นวาง
+XA: พื้นไม่ได้เต็มไปด้วยกล่อง
+XB: ไม่มีป้ายพิงผนัง
+XD: ไม่มีโคมไฟวางบนพื้น
+VOC: organized = จัดเรียง
+
+Q 5
+S: Look at the picture.
+C: She's standing on a stepladder.
+EV: She's standing on a stepladder.
+WHY: ผู้หญิงยืนบนบันไดพับ
+XA: ไม่ได้ยกถุงของ
+XB: ไม่ได้คุยโทรศัพท์
+XD: เธอเอื้อมไปที่ชั้นวาง ไม่ใช่สวิตช์ไฟ
+VOC: stepladder = บันไดพับ
+
+Q 6
+EV: He's holding a hammer.
+WHY: ผู้ชายถือค้อนขณะประกอบกระบะไม้
+XA: ไม่ได้ปลูกพุ่มไม้
+XB: ไม่ได้ถอนวัชพืช
+XC: ไม่ได้ติดตั้งประตู
+VOC: weed (v.) = ถอนวัชพืช
+
+Q 7
+S: Will the bank be open over the holiday weekend?
+A: Yes, as far as I know.
+B: Yesterday evening.
+C: I didn't realize that.
+WHY: ถาม Yes/No → ใช่ เท่าที่รู้
+XB: ตอบเวลาอดีต ไม่ตรงคำถามอนาคต
+XC: ไม่เป็นคำตอบของคำถาม
+VOC: as far as I know = เท่าที่ฉันรู้
+
+Q 8
+WHY: Why ถามเหตุผล → Because มีสัญญาใหม่หลายฉบับ
+XA: ตอบเรื่องอาคาร (กับดัก hire–high)
+XB: ไม่เกี่ยว
+VOC: contract = สัญญา
+
+Q 9
+WHY: tag question ถามว่าสไลด์พร้อมไหม → ยัง กำลังทำอยู่
+XA: ไม่เกี่ยว (presentation–present = ของขวัญ)
+XC: ตอบสถานที่ในอดีต
+VOC: ready to go = พร้อมใช้
+
+Q 10
+WHY: How long ถามระยะเวลา → ไม่ถึง 4 ชั่วโมง
+XA: ตอบจำนวน
+XB: ตอบความถี่
+VOC: flight = เที่ยวบิน
+
+Q 11
+WHY: Who ถามบุคคล → คนจากฝ่ายบุคคล
+XA: กับดักคำ month
+XB: กับดักคำ employee
+VOC: award = รางวัล
+
+Q 12
+WHY: ถามว่าอาสาสมัครพอไหม → ใช่ เพื่อนบางคนก็ตกลงมาช่วย
+XA: กับดักคำ volunteer
+XB: ตอบสถานที่
+VOC: participate = เข้าร่วม
+
+Q 13
+A: By October twenty-seventh.
+B: Locally to begin with.
+C: No, I'm staying home.
+WHY: คำถามเลือก (locally or nationwide) → ในท้องถิ่นก่อน
+XA: ตอบเวลา
+XC: ตอบ No กับคำถามเลือก (กับดัก locally–home)
+VOC: nationwide = ทั่วประเทศ
+
+Q 14
+S: Would you please put the new ink cartridge into the printer?
+A: Sure, that should be easy.
+B: It's in today's paper.
+C: I don't have a shopping cart.
+WHY: ขอร้องให้ทำ → ได้ ง่ายมาก
+XB: กับดัก printer–paper
+XC: กับดักเสียง cartridge–cart
+VOC: ink cartridge = ตลับหมึก
+
+Q 15
+WHY: บอกว่าต้องเปลี่ยนสายพาน → ใช่ ช่างก็แนะนำแบบนั้น
+XA: they ไม่มีผู้ถูกอ้างถึง
+XC: ไม่เกี่ยวกับเวลาประชุม
+VOC: belt = สายพาน
+
+Q 16
+WHY: How did ... go? ถามผลการประชุม → ดี แต่ต้องสรุปรายละเอียดอีก
+XB: ตอบสถานที่ (So ไม่เชื่อม)
+XC: ตอบ Sure กับคำถาม How
+VOC: finalize = สรุปให้เสร็จ
+
+Q 17
+WHY: ถามว่าสัญญาไหนต้องต่ออายุ → ข้อมูลลูกค้าทั้งหมดอยู่ในแฟ้มนี้ (ให้ไปดูเอง)
+XB: ตอบสถานที่
+XC: กับดัก renew–overdue
+VOC: renew = ต่ออายุ
+
+Q 18
+WHY: ถามว่าถูพื้นอีกไหม → ใช่ ใช้ผ้าพิเศษด้วย
+XB: ไม่เกี่ยวกับขนาด
+XC: ไม่เกี่ยว
+VOC: mop = ถูพื้น
+
+Q 19
+WHY: เตือนให้ลงทะเบียนสัมมนา → ตอบว่าเข้าไปรอบสัปดาห์ที่แล้วแล้ว (จึงไม่ต้อง)
+XA: ตอบวิทยากร ไม่ใช่ปฏิกิริยา
+XC: กับดัก sign up–sign for
+VOC: session = รอบ (การประชุม)
+
+Q 20
+WHY: ชวนไปซื้อข้าวกลางวัน → ปฏิเสธว่ากินแล้ว
+XB: ตอบสถานที่
+XC: ตอบบุคคล
+VOC: pick up = ซื้อ/ไปรับ
+
+Q 21
+WHY: ขอให้ยื่นคำขอสิทธิ์ฐานข้อมูล → ผู้เชี่ยวชาญไอทีไม่อยู่สัปดาห์นี้ (ทำไม่ได้ตอนนี้)
+XA: กับดัก database–computer
+XC: ตอบสถานที่
+VOC: access = สิทธิ์เข้าถึง
+
+Q 22
+WHY: เสนอไปรับที่สนามบิน → Kavi จะมารับแล้ว (ปฏิเสธอ้อม)
+XA: he ไม่มีผู้ถูกอ้างถึง
+XB: กับดักคำ flight
+VOC: pick up = มารับ
+
+Q 23
+WHY: Where ถามสถานที่ → ยังอยู่ในขั้นวางแผน (ยังไม่รู้)
+XB: ตอบเวลา
+XC: กับดัก workshop–shop
+VOC: planning stage = ขั้นวางแผน
+
+Q 24
+WHY: เลือกในร่มหรือระเบียง → อากาศร้อนมากวันนี้ (นัยว่าในร่ม)
+XB: กับดัก seated–read
+XC: กับดักเสียง seated–seeds
+VOC: patio = ลานกลางแจ้ง
+
+Q 25
+WHY: ถามวันนัดตรวจ → ไม่อยู่จนถึงเมษายน (นัยว่าหลังจากนั้น)
+XA: กับดัก checkup–checks
+XC: ตอบสถานที่
+VOC: checkup = การตรวจสุขภาพ
+
+Q 26
+WHY: ถามวันที่คุณ Shimizu เข้าออฟฟิศ → ให้ไปถามผู้ช่วย (ไม่รู้)
+XA: ตอบวิธีเดินทาง
+XB: ตอบห้องประชุม
+VOC: assistant = ผู้ช่วย
+
+Q 27
+WHY: ถามว่าย้ายตู้เอกสารไปไหน → ห้องของ Hector ว่าง
+XB: บอกที่ตั้งตู้ ไม่ใช่ที่จะย้ายไป
+XC: กับดักคำ file
+VOC: file cabinet = ตู้เอกสาร
+
+Q 28
+WHY: When ถามเวลาบรรยาย → ตารางงานประชุมยังไม่สรุป (ยังไม่รู้)
+XB: ไม่เกี่ยว
+XC: ไม่ตอบคำถามเวลา
+VOC: finalize = ทำให้เสร็จสมบูรณ์
+
+Q 29
+WHY: แจ้งว่าฝ่ายจัดเลี้ยงโทรมาถาม → ตอบว่าตนไม่ได้มีส่วนวางแผน (ให้ไปถามคนอื่น)
+XA: กับดัก catering–refrigerator
+XB: กับดัก fundraising–$12,000
+VOC: fundraising = การระดมทุน
+
+Q 30
+WHY: บอกว่าทีมจะพักกลางวัน → ตกลง จะหาห้องประชุมว่างให้
+XB: it ไม่มีผู้ถูกอ้างถึง
+XC: กับดัก taking–took
+VOC: lunch break = พักกลางวัน
+
+Q 31
+WHY: ถามว่าออกประตูไหน → คีย์การ์ดใช้ได้ทุกทางออก
+XA: กับดัก leave–left
+XC: กับดัก warehouse–order
+VOC: exit = ทางออก

@@ -1,0 +1,234 @@
+# เทาเทา Test 4 — Part 6 (ข้อ 131–146)
+
+GROUP 131-134 | Advertisement
+@passage
+## JOIN THE RGBS AUTOMOTIVE TEAM
+RGBS Automotive is [131] hiring full-time and part-time workers. Apply today! [132] could become part of our manufacturing team! We make high-tech products [133] found in cars and trucks of all kinds. RGBS Automotive pays well, and we provide ongoing training plus opportunities for promotion. [134] Go to www.rgbsautomotive.com for more details and to fill out an application.
+@end
+Q 131
+EV: RGBS Automotive is now hiring
+WHY: is now hiring = กำลังรับสมัครตอนนี้ (สอดคล้องกับ Apply today!)
+XB: likewise = ในทำนองเดียวกัน ไม่มีสิ่งเปรียบเทียบ
+XC: there ไม่เข้า
+XD: instead = แทน ไม่มีตัวเลือกอื่น
+GT: Adverbs of time
+GR: be now + V-ing = ตอนนี้กำลัง...
+GE: We are now accepting applications.
+GE: The store is now open.
+VOC: hire = จ้าง
+
+Q 132
+EV: Apply today! You could become part of our manufacturing team!
+WHY: พูดกับผู้อ่าน (Apply today) → You
+XA: It ไม่ใช่คน
+XC: They ไม่มีผู้ถูกอ้างถึง
+XD: Everyone could become... ไม่สอดคล้องกับการชวนผู้อ่านโดยตรง
+GT: Pronouns — reader address
+GR: โฆษณามักใช้ you พูดกับผู้อ่าน
+GE: You could win a free trip!
+GE: You can start today.
+VOC: manufacturing = การผลิต
+
+Q 133
+EV: high-tech products that are found in cars
+WHY: relative clause ขยาย products → that are found
+XA: can be ต้องมีประธาน/คำเชื่อม
+XC: and being ไม่ถูกโครงสร้าง
+XD: that had been ใช้ past perfect ไม่เข้ากับข้อเท็จจริงปัจจุบัน
+GT: Relative clauses (passive)
+GR: noun + that/which + is/are + V3
+GE: We sell parts that are used in airplanes.
+GE: Tools that are made in Germany last long.
+VOC: high-tech = เทคโนโลยีสูง
+
+Q 134
+EV: pays well, and we provide ongoing training plus opportunities for promotion. We also offer a generous number of vacation days.
+WHY: ต่อรายการสวัสดิการ (ค่าจ้าง อบรม เลื่อนตำแหน่ง) → also วันหยุดพักร้อน
+XA: ความแข่งขันสูงไม่ช่วยดึงดูดผู้สมัคร
+XB: ประวัติบริษัทไม่ต่อเนื่องจากสวัสดิการ
+XD: เป็นผู้ผลิต ไม่ได้เน้นขายสินค้าหลากหลาย
+GT: Sentence insertion
+GR: also = เพิ่มเติมสิ่งที่พูดก่อนหน้า (ประเภทเดียวกัน)
+GE: We pay well. We also offer health insurance.
+GE: The hotel has a pool. It also has a gym.
+VOC: generous = ใจกว้าง มากมาย
+
+GROUP 135-138 | Memo
+@passage
+**MEMO**
+**To:** Marketing Team
+**From:** Alyssa Jacobs, Project Manager
+**Date:** 27 September
+**Subject:** Meeting wrap-up
+
+Thank you again to all of you for your fine work on the upcoming marketing campaign for the Turbo Omega 2 smartphone. As [135] during yesterday's meeting, our goal is to launch the television, radio, and social media advertisements on 1 November. The phone itself will be in stores by 1 December. [136]
+
+[137], Gary Carollo will draft the press release and post it on our shared drive, where all of you will be able to read it. Please e-mail any [138] for changes to Gary within one week. He will present his final draft at our next regular meeting. We will also tie up any loose ends at that time.
+@end
+Q 135
+EV: As decided during yesterday's meeting
+WHY: As decided = ตามที่ตัดสินใจกันไว้
+XA: taken ไม่ใช้ (decision taken ต้องมีคำนาม)
+XB: driven ไม่เข้า
+XC: earned ไม่เข้า
+GT: As + past participle
+GR: As discussed/decided/agreed, ... = ตามที่...
+GE: As discussed, the deadline is Friday.
+GE: As agreed, we will share the costs.
+VOC: wrap-up = สรุปปิดท้าย
+
+Q 136
+EV: ads on 1 November. The phone itself will be in stores by 1 December. This gives us one month to generate consumer excitement.
+WHY: ระยะห่าง 1 เดือนระหว่างโฆษณากับวางขาย → มีเวลาสร้างกระแส
+XA: ไม่เกี่ยว
+XC: ไม่ได้พูดเรื่องราคาส่ง
+XD: ไม่ได้พูดถึงฟีเจอร์ใหม่
+GT: Sentence insertion
+GR: ประโยคแทรกควรเชื่อมข้อมูลวันที่ทั้งสอง
+GE: Ads start in May; sales begin in June. That gives us a month to build interest.
+GE: The event is in two weeks. This gives us time to prepare.
+VOC: generate = สร้าง
+
+Q 137
+EV: Soon, Gary Carollo will draft the press release
+WHY: Soon = เร็ว ๆ นี้ (การกระทำในอนาคต)
+XA: Rather = แต่กลับ ไม่เข้า
+XC: After all = ท้ายที่สุดแล้ว (ให้เหตุผล)
+XD: That is = กล่าวคือ ไม่ได้อธิบายประโยคก่อน
+GT: Transitions — time
+GR: Soon / Shortly = ในไม่ช้า
+GE: Soon, we will announce the winners.
+GE: Shortly, the guests will arrive.
+VOC: press release = ข่าวประชาสัมพันธ์
+
+Q 138
+EV: Please e-mail any suggestions for changes to Gary
+WHY: any + คำนาม → suggestions
+XA: suggesting เป็น V-ing
+XB: suggested เป็นกริยา
+XD: suggests เป็นกริยา
+GT: Word form — noun after determiner
+GR: any/some + noun; suggestion for + noun
+GE: Send any suggestions to the manager.
+GE: Do you have any questions?
+VOC: tie up loose ends = เคลียร์เรื่องค้าง
+
+GROUP 139-142 | Product information
+@passage
+## Handmade Silk Blouse by Coreopsis Textiles, Size Medium, £45
+Coreopsis Textiles' silk blouses are created from vintage fabrics and other recycled components that we sew together in a patchwork fashion. Because all [139] garments are handcrafted, each is one of a kind. [140] Unique variations within each piece are part of the charm of Coreopsis Textiles' products. The blouse you receive will be similar in style but not identical to the one pictured.
+
+Please note that this garment is [141]. It is recommended that you either hand-wash it or wash it in cold water on the gentle cycle in a mesh bag. While the item has been prewashed, dryer heat may cause it to shrink. [142], it is important that it be hung to air dry.
+@end
+Q 139
+EV: that we sew together ... Because all our garments are handcrafted
+WHY: ผู้เขียนเป็นบริษัทเอง (we sew) → our garments
+XA: its ไม่ตรง (บริษัทพูดถึงตัวเองใช้ we/our)
+XC: your เสื้อยังไม่ใช่ของลูกค้า
+XD: their ไม่มีผู้ถูกอ้างถึง
+GT: Possessive adjectives — consistency
+GR: ใช้สรรพนามให้สอดคล้องกับผู้พูด (we → our)
+GE: We bake all our bread fresh.
+GE: All our products are tested.
+VOC: handcrafted = ทำด้วยมือ
+
+Q 140
+EV: each is one of a kind. They cannot be exactly replicated.
+WHY: ไม่ซ้ำแบบ → ทำซ้ำให้เหมือนเป๊ะไม่ได้
+XA: ไม่เกี่ยวกับการคืนสินค้า
+XB: ไม่เกี่ยวกับใบเสร็จ
+XD: ไม่เกี่ยวกับค่าส่ง
+GT: Sentence insertion
+GR: ประโยคแทรกขยายความ one of a kind
+GE: Each painting is unique. No two are alike.
+GE: Every ring is handmade and cannot be copied.
+VOC: replicate = ทำซ้ำ
+
+Q 141
+EV: this garment is delicate. It is recommended that you either hand-wash it
+WHY: ต้องซักมือ/ซักถนอม → บอบบาง (delicate)
+XA: popular ไม่สัมพันธ์กับวิธีซัก
+XC: mild ไม่ใช้กับเสื้อผ้า
+XD: unavailable ขัดกับการขาย
+GT: Vocabulary in context
+GR: delicate = บอบบาง ต้องดูแลพิเศษ
+GE: Silk is a delicate fabric.
+GE: Handle the glassware carefully; it is delicate.
+VOC: gentle cycle = โหมดซักถนอม
+
+Q 142
+EV: dryer heat may cause it to shrink. Therefore, it is important that it be hung to air dry.
+WHY: เป็นผล: อาจหด → ดังนั้นควรตากลม
+XA: If not ไม่เข้า
+XB: Likewise ไม่เป็นเหตุผล
+XD: On the contrary ขัดแย้ง ไม่เข้า
+GT: Transitions — result
+GR: Therefore = ดังนั้น; it is important that + S + (be) V
+GE: The road is icy. Therefore, drive slowly.
+GE: It is important that he be on time.
+VOC: shrink = หด
+
+GROUP 143-146 | E-mail
+@passage
+**To:** Shu Jiang <sjiang@rowanatech.ca>
+**From:** Maxwell Baschet <mbaschet@mapleroadstorage.ca>
+**Date:** 4 April
+**Subject:** Your contract
+**Attachment:** Jiang contract
+
+Dear Ms. Jiang,
+
+We are pleased you [143] Maple Road Storage for your storage needs. I have attached a copy of your signed contract. [144]
+
+Do you know about our referral program? You will receive one free month of storage if someone you recommend signs a contract with us. The new tenant will receive a free month [145]. You can find more information about this program and all our special [146] on our Web site at www.mapleroadstorage.ca.
+
+Sincerely,
+Maxwell Baschet, Site Manager
+@end
+Q 143
+EV: We are pleased you have chosen Maple Road Storage
+WHY: เลือกแล้ว (เซ็นสัญญาแล้ว) → present perfect
+XA: chooses ไม่ตรงกับ you
+XB: will choose ขัดกับสัญญาที่เซ็นแล้ว
+XC: chosen ต้องมีกริยาช่วย
+GT: Present perfect
+GR: have/has + V3 = การกระทำที่เสร็จแล้วมีผลถึงตอนนี้
+GE: Thank you for choosing us. We are glad you have joined.
+GE: I have signed the form.
+VOC: storage = ที่เก็บของ
+
+Q 144
+EV: I have attached a copy of your signed contract. If your contact information changes, please let us know.
+WHY: หลังส่งสัญญา ขอให้แจ้งเมื่อข้อมูลติดต่อเปลี่ยน (ข้อความทั่วไปสำหรับลูกค้า)
+XB: ลูกค้าไม่ได้มาทำงานที่นี่
+XC: ไม่มีคำถามที่ต้องตอบ
+XD: ไม่เกี่ยวกับสัญญาธุรกิจ
+GT: Sentence insertion
+GR: เลือกประโยคที่เหมาะกับบทบาทผู้รับ (ลูกค้าเช่าที่เก็บของ)
+GE: Your account is ready. If your address changes, let us know.
+GE: Your order has shipped. Please contact us with questions.
+VOC: contact information = ข้อมูลติดต่อ
+
+Q 145
+EV: The new tenant will receive a free month as well.
+WHY: ผู้เช่าใหม่ก็ได้ฟรีด้วย → as well
+XA: after all ไม่เข้า
+XB: again ผู้เช่าใหม่ยังไม่เคยได้
+XD: since ต้องตามด้วยประโยค/เวลา
+GT: as well (= too)
+GR: as well / too ไว้ท้ายประโยค = ด้วย
+GE: You will get a discount, and your friend will get one as well.
+GE: She speaks French as well.
+VOC: referral = การแนะนำ
+
+Q 146
+EV: this program and all our special offers
+WHY: special offers = ข้อเสนอพิเศษ
+XB: schedules ไม่เข้า
+XC: classes ไม่เข้า
+XD: amounts ไม่เข้า
+GT: Collocation
+GR: special offers/deals/promotions
+GE: Check our Web site for special offers.
+GE: Sign up to receive special deals.
+VOC: tenant = ผู้เช่า

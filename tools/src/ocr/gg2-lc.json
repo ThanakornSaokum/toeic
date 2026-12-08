@@ -1,0 +1,485 @@
+{
+"32": {
+"S": "Who most likely is the woman?",
+"A": "An architect",
+"B": "A building manager",
+"C": "An interior decorator",
+"D": "A real estate agent"
+},
+"33": {
+"S": "Which feature is most important to the man?",
+"A": "Location",
+"B": "Size",
+"C": "Appearance",
+"D": "Room layout"
+},
+"34": {
+"S": "What will the woman most likely do next?",
+"A": "Process a payment",
+"B": "Measure a room",
+"C": "Schedule an appointment",
+"D": "Order some furniture"
+},
+"35": {
+"S": "Where is the conversation most likely taking place?",
+"A": "At a fitness center",
+"B": "At a warehouse",
+"C": "At a hotel",
+"D": "At an eye clinic"
+},
+"36": {
+"S": "What does the man offer to do?",
+"A": "Unpack a shipment",
+"B": "Cancel some appointments",
+"C": "Take inventory",
+"D": "Process a payment"
+},
+"37": {
+"S": "What will take place at 6 p.m. tomorrow?",
+"A": "A safety inspection",
+"B": "A training session",
+"C": "A package delivery",
+"D": "A job interview"
+},
+"38": {
+"S": "What does the man ask the woman about?",
+"A": "Safety regulations",
+"B": "Security procedures",
+"C": "Working weekend shifts",
+"D": "Changing jobs"
+},
+"39": {
+"S": "What does the woman say she will do next month?",
+"A": "Take a vacation",
+"B": "Celebrate a work anniversary",
+"C": "Retire from a job",
+"D": "Transfer to another facility"
+},
+"40": {
+"S": "What will the man most likely do next?",
+"A": "Check a work schedule",
+"B": "Review an operator's manual",
+"C": "Speak with a supervisor",
+"D": "Register for a course"
+},
+"41": {
+"S": "Why is the man calling?",
+"A": "To dispute a charge",
+"B": "To inquire about a loan",
+"C": "To register a business",
+"D": "To place an advertisement"
+},
+"42": {
+"S": "What does the woman say the man must provide?",
+"A": "An inspection certificate",
+"B": "A form of identification",
+"C": "Financial records",
+"D": "Product descriptions"
+},
+"43": {
+"S": "What does the woman tell the man he can do online?",
+"A": "Fill out an application",
+"B": "Create an account",
+"C": "View pricing options",
+"D": "Print a mailing label"
+},
+"44": {
+"S": "Which industry does the woman most likely work in?",
+"A": "Journalism",
+"B": "Marketing",
+"C": "Entertainment",
+"D": "Technology"
+},
+"45": {
+"S": "What does the man say is beneficial about a farming technique?",
+"A": "It is easy to learn.",
+"B": "It improves air quality.",
+"C": "It reduces food waste.",
+"D": "It requires less water."
+},
+"46": {
+"S": "What does the woman ask permission to do?",
+"A": "Review some financial documents",
+"B": "Taste some food samples",
+"C": "Take some photographs",
+"D": "Return on another day"
+},
+"47": {
+"S": "What are the speakers discussing?",
+"A": "A satellite television subscription",
+"B": "A solar panel installation",
+"C": "A security system upgrade",
+"D": "An electric-car charging station"
+},
+"48": {
+"S": "What will the woman ask her neighbors about?",
+"A": "Caring for some indoor plants",
+"B": "Borrowing some garden tools",
+"C": "Using a parking space",
+"D": "Cutting some tree branches"
+},
+"49": {
+"S": "What will the man most likely do next?",
+"A": "Move a vehicle",
+"B": "Recharge a battery",
+"C": "Check the size of a space",
+"D": "Write down a price estimate"
+},
+"50": {
+"S": "Where do the speakers most likely work?",
+"A": "At a supermarket",
+"B": "At a restaurant",
+"C": "At a hardware store",
+"D": "At a manufacturing plant"
+},
+"51": {
+"S": "What problem does the man mention?",
+"A": "The door of an appliance was left open.",
+"B": "The sign outside the business is broken.",
+"C": "A power cord cannot be located.",
+"D": "A training session was not provided."
+},
+"52": {
+"S": "What does the man ask the women to do?",
+"A": "Clean a work area",
+"B": "Reschedule some shifts",
+"C": "Assist a repair person",
+"D": "Make a telephone call"
+},
+"53": {
+"S": "What field do the speakers work in?",
+"A": "Market research",
+"B": "Art restoration",
+"C": "Entertainment",
+"D": "Publishing"
+},
+"54": {
+"S": "Why does the man say, \"Fabrice is exceptionally good with graphics\"?",
+"A": "To express surprise",
+"B": "To recommend a promotion",
+"C": "To confirm that training is unnecessary",
+"D": "To decline a request"
+},
+"55": {
+"S": "What does the man plan to do after lunch?",
+"A": "Submit a report",
+"B": "Pack for a trip",
+"C": "Share some ideas",
+"D": "Read through an agenda"
+},
+"56": {
+"S": "What is the woman concerned about?",
+"A": "Having enough workers for a project",
+"B": "Staying within budget",
+"C": "Passing an inspection",
+"D": "Completing work on time"
+},
+"57": {
+"S": "What does Gregor say about Route 37 North?",
+"A": "Its toll prices have increased.",
+"B": "It was closed for repairs.",
+"C": "Traffic was really heavy.",
+"D": "Oversized vehicles are not permitted."
+},
+"58": {
+"S": "What does the woman say she will do?",
+"A": "Sign an invoice",
+"B": "Open a garage door",
+"C": "Guide a truck",
+"D": "Contact a homeowner"
+},
+"59": {
+"S": "Where is the conversation most likely taking place?",
+"A": "At a medical clinic",
+"B": "At a fitness center",
+"C": "At a sporting goods store",
+"D": "At a pottery studio"
+},
+"60": {
+"S": "Why does the woman say, \"I signed up only yesterday\"?",
+"A": "To explain why she was not notified",
+"B": "To confirm that she made a payment",
+"C": "To request some needed materials",
+"D": "To justify some class absences"
+},
+"61": {
+"S": "What does the man most likely show to the woman?",
+"A": "A price list",
+"B": "A floor plan",
+"C": "An invoice",
+"D": "A schedule"
+},
+"62": {
+"S": "Where does the conversation take place?",
+"A": "Ina supermarket",
+"B": "In an appliance store",
+"C": "In an automotive store",
+"D": "Ina department store"
+},
+"63": {
+"S": "Look at the graphic. Where will the man find @ product?",
+"A": "In Section 1",
+"B": "In Section 2",
+"C": "In Section 3",
+"D": "In Section 4"
+},
+"64": {
+"S": "What does the woman hand to the man?",
+"A": "A catalog",
+"B": "A flyer",
+"C": "A floor map",
+"D": "A receipt"
+},
+"65": {
+"S": "Where are the speakers?",
+"A": "At a bookstore",
+"B": "At a community center",
+"C": "At an art studio",
+"D": "At a warehouse"
+},
+"66": {
+"S": "Look at the graphic. Who most likely is the woman?",
+"A": "Sarai",
+"B": "Astrid",
+"C": "Camille",
+"D": "Eun-Mi"
+},
+"67": {
+"S": "According to the man, what happened yesterday?",
+"A": "Furniture was donated.",
+"B": "Cleaning supplies were delivered.",
+"C": "Signs were ordered.",
+"D": "Books were purchased."
+},
+"68": {
+"S": "What event does the woman mention?",
+"A": "A client luncheon",
+"B": "A store opening",
+"C": "A holiday party",
+"D": "A retirement celebration"
+},
+"69": {
+"S": "Look at the graphic. How much will the woman pay for the cake?",
+"A": "$20.00",
+"B": "$22.00",
+"C": "$17.00",
+"D": "$25.00"
+},
+"70": {
+"S": "What does the man offer to do?",
+"A": "Reduce a price",
+"B": "Supply plastic utensils",
+"C": "Provide free delivery",
+"D": "Customize an item"
+},
+"71": {
+"S": "Whois Olga Popova?",
+"A": "A video game designer",
+"B": "A chess player",
+"C": "A swimmer",
+"D": "An actor"
+},
+"72": {
+"S": "What does the speaker say is especially impressive about Olga Popova?",
+"A": "Her young age",
+"B": "Her communication skills",
+"C": "Her educational background",
+"D": "Her volunteer activities"
+},
+"73": {
+"S": "What will be discussed next?",
+"A": "Training strategies",
+"B": "A sponsorship agreement",
+"C": "Equipment recommendations",
+"D": "A recent trip"
+},
+"74": {
+"S": "What does the speaker appreciate about the company?",
+"A": "It offers paid vacations.",
+"B": "It offers promotion opportunities.",
+"C": "It offers career development workshops.",
+"D": "It offers flexible work hours."
+},
+"75": {
+"S": "What qualification does the speaker mention?",
+"A": "Five years of experience",
+"B": "Attention to detail",
+"C": "Interpersonal skills",
+"D": "Professional certification"
+},
+"76": {
+"S": "What does the speaker encourage the listeners to do?",
+"A": "Leave their business cards",
+"B": "Pick up a brochure",
+"C": "Sign up for an interview",
+"D": "Submit questions"
+},
+"77": {
+"S": "Where is the announcement taking place?",
+"A": "At a theater",
+"B": "At an amusement park",
+"C": "At a convention center",
+"D": "At an art gallery"
+},
+"78": {
+"S": "Why does the speaker apologize?",
+"A": "There will be a long wait time.",
+"B": "Some supplies have run out.",
+"C": "An entrance is under construction.",
+"D": "A replacement has been made."
+},
+"79": {
+"S": "What does the speaker remind the listeners to do?",
+"A": "Pick up their parking vouchers",
+"B": "Silence their electronic devices",
+"C": "Purchase souvenir merchandise",
+"D": "Download a program"
+},
+"80": {
+"S": "According to the speaker, why is Trent Avenue closed?",
+"A": "It is blocked by fallen branches.",
+"B": "A traffic light has stopped working.",
+"C": "A parade is scheduled.",
+"D": "A water pipe has burst."
+},
+"81": {
+"S": "What does the speaker imply when she says, \"that's the main route into the city center\"?",
+"A": "She will take a different route.",
+"B": "She will work from home.",
+"C": "Funding will be made available soon.",
+"D": "A task should be given priority."
+},
+"82": {
+"S": "According to the speaker, what is scheduled for three o'clock?",
+"A": "A sales presentation",
+"B": "An analysis of survey results",
+"C": "A job interview",
+"D": "A meeting with a supervisor"
+},
+"83": {
+"S": "Where are the instructions being given?",
+"A": "Ina laboratory",
+"B": "At a swimming pool",
+"C": "At a national park",
+"D": "At a sporting goods store"
+},
+"84": {
+"S": "According to the speaker, why is a task important?",
+"A": "It prevents wasting chemicals.",
+"B": "It promotes visitor satisfaction.",
+"C": "It keeps equipment in good condition.",
+"D": "It ensures accurate inventory records."
+},
+"85": {
+"S": "What will the listeners do next?",
+"A": "Watch a training video",
+"B": "See where some supplies are stored",
+"C": "Learn how to operate a machine",
+"D": "Review a list of safety regulations"
+},
+"86": {
+"S": "Who is the speaker?",
+"A": "A filmmaker",
+"B": "An actor",
+"C": "A costume designer",
+"D": "A sound engineer"
+},
+"87": {
+"S": "What is the movie about?",
+"A": "A historical expedition",
+"B": "An important invention",
+"C": "An athletic competition",
+"D": "A medical discovery"
+},
+"88": {
+"S": "What does the speaker mean when he says, \"we have no way of knowing everything that happened\"?",
+"A": "A criticism is unfair.",
+"B": "A story is not entirely factual.",
+"C": "A movie reviewer is mistaken.",
+"D": "More research is necessary,"
+},
+"89": {
+"S": "What event is being held?",
+"A": "A community fund-raiser",
+"B": "A retirement party",
+"C": "An anniversary celebration",
+"D": "A project launch ceremony"
+},
+"90": {
+"S": "Who is Asako Tamura?",
+"A": "A news reporter",
+"B": "A professional athlete",
+"C": "An architect",
+"D": "A professor"
+},
+"91": {
+"S": "What does the speaker invite Asako Tamura to do?",
+"A": "Sign her name",
+"B": "Give a speech",
+"C": "Take some photographs",
+"D": "Answer some questions"
+},
+"92": {
+"S": "What does the speaker point out about Kiftaynee State Park?",
+"A": "It is the largest in the region.",
+"B": "It has some unusual wildlife.",
+"C": "It is maintained entirely by volunteers.",
+"D": "It has unique archaeological sites."
+},
+"93": {
+"S": "Why does the speaker say, \"our park closes at four\"?",
+"A": "To encourage a faster hiking pace",
+"B": "To announce a change in park hours",
+"C": "To indicate why a trail is not an option",
+"D": "To emphasize that camping is not"
+},
+"94": {
+"S": "What does the speaker encourage the listeners to buy?",
+"A": "A park map",
+"B": "Some hiking poles",
+"C": "An annual pass",
+"D": "A bird-watching guide"
+},
+"95": {
+"S": "Whatis the speaker mainly discussing?",
+"A": "When to collect data",
+"B": "Reasons for a miscalculation",
+"C": "Ways to reduce expenses",
+"D": "How to be more environmentally friendly"
+},
+"96": {
+"S": "Look at the graphic. Which month does the speaker refer to?",
+"A": "June",
+"B": "July",
+"C": "August",
+"D": "September"
+},
+"97": {
+"S": "What will the speaker do this afternoon?",
+"A": "Take inventory",
+"B": "Conduct some research",
+"C": "Update a spreadsheet",
+"D": "Pay a bill"
+},
+"98": {
+"S": "What type of product is the speaker demonstrating?",
+"A": "A toaster oven",
+"B": "An electric grill",
+"C": "An air fryer",
+"D": "A food steamer"
+},
+"99": {
+"S": "Look at the graphic. How long will the ingredient be cooked?",
+"A": "4 minutes",
+"B": "5 minutes",
+"C": "6 minutes",
+"D": "7 minutes"
+},
+"100": {
+"S": "What does the speaker offer the listeners?",
+"A": "A discount coupon",
+"B": "A free sample",
+"C": "An extended warranty",
+"D": "A recipe book"
+}
+}

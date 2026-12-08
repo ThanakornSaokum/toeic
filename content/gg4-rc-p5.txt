@@ -1,0 +1,341 @@
+# เทาเทา Test 4 — Part 5 (ข้อ 101–130)
+
+Q 101
+WHY: ประโยคมีกริยาแท้ (offers) แล้ว ช่องว่างแสดงจุดประสงค์ → to meet (เพื่อตอบสนอง)
+XA: meet เป็นกริยาแท้ซ้อน
+XC: is meeting เป็นกริยาแท้
+XD: meetings เป็นคำนาม
+GT: Infinitive of purpose
+GR: S + V + O + to V = ทำ...เพื่อ...
+GE: We offer flexible hours to meet staff needs.
+GE: She saved money to buy a car.
+VOC: meet the needs = ตอบสนองความต้องการ
+
+Q 102
+S: ------- staff are asked to provide a backup cell phone number and e-mail address.
+WHY: กริยา are (พหูพจน์) → All staff
+XA: Every ใช้กับเอกพจน์
+XC: Each ใช้กับเอกพจน์
+XD: Any staff are asked ไม่เป็นธรรมชาติในประโยคบอกเล่าคำสั่ง
+GT: Quantifiers + agreement
+GR: all + plural noun + plural verb; every/each + singular
+GE: All employees are required to attend.
+GE: Each employee is required to attend.
+VOC: backup = สำรอง
+
+Q 103
+S: Today, Mr. Rahn will present ------- ideas to improve the company's accounting software.
+WHY: หน้าคำนาม ideas → his
+XA: he เป็นประธาน
+XB: him เป็นกรรม
+XD: himself สะท้อนกลับ
+GT: Possessive adjectives
+GR: possessive + noun: his ideas, her report
+GE: She shared her plan with the team.
+GE: He explained his proposal.
+VOC: present = นำเสนอ
+
+Q 104
+S: The firm's one-hour lunch policy is ------- enforced, so do not return late.
+WHY: strictly enforced = บังคับใช้อย่างเข้มงวด
+XB: hungrily = อย่างหิว (กับดัก lunch)
+XC: punctually = ตรงเวลา ใช้กับคน
+XD: bravely = อย่างกล้าหาญ
+GT: Adverb collocations
+GR: strictly enforced/prohibited; strictly = อย่างเคร่งครัด
+GE: Smoking is strictly prohibited.
+GE: The dress code is strictly enforced.
+VOC: enforce = บังคับใช้
+
+Q 105
+WHY: contingent on = ขึ้นอยู่กับ
+XA: within ไม่ใช้กับ contingent
+XC: around ไม่ใช้
+XD: beside ไม่ใช้
+GT: Adjective + preposition
+GR: contingent on/upon = depend on
+GE: The offer is contingent on a background check.
+GE: Payment is contingent upon delivery.
+VOC: approval = การอนุมัติ
+
+Q 106
+WHY: ขยายคุณศัพท์ accessible → easily
+XA: easy เป็นคุณศัพท์
+XC: easier เป็นคุณศัพท์ขั้นกว่า
+XD: easiest เป็นขั้นสูงสุด
+GT: Adverb + adjective
+GR: easily accessible / readily available
+GE: The site is easily accessible by train.
+GE: The data is readily available.
+VOC: peninsula = คาบสมุทร
+
+Q 107
+WHY: charge + คน + ค่าธรรมเนียม = เรียกเก็บเงิน
+XA: informs ไม่ตามด้วย fee
+XB: considers ไม่เข้า
+XD: suggests ไม่ใช้ + คน + ค่าธรรมเนียม
+GT: Verb patterns — charge sb sth
+GR: charge + person + amount; charge a fee
+GE: The hotel charges guests a parking fee.
+GE: They charge $10 for delivery.
+VOC: flat fee = ค่าธรรมเนียมอัตราเดียว
+
+Q 108
+WHY: ปฏิเสธ (will not be able to) + A or B → or
+XA: like ไม่เชื่อมแบบนี้
+XB: so เชื่อมประโยคเหตุ-ผล
+XD: first ไม่ใช่คำเชื่อม
+GT: Conjunction or in negative sentences
+GR: not ... A or B = ไม่ทั้ง A และ B
+GE: You cannot eat or drink in the library.
+GE: He does not smoke or drink.
+VOC: time sheet = ใบลงเวลา
+
+Q 109
+WHY: typically = โดยทั่วไป ลูกค้า walk-in เป็นแหล่งรายได้ที่เชื่อถือได้
+XB: fairly ใช้ขยายคุณศัพท์ (fairly reliable) แต่ตำแหน่งนี้ขยายทั้งข้อความ ความหมายไม่เข้า
+XC: sharply = อย่างรวดเร็ว/แหลม
+XD: evenly = เท่า ๆ กัน
+GT: Adverbs of frequency/generality
+GR: typically/usually/generally = โดยปกติ
+GE: Orders are typically shipped within 24 hours.
+GE: The office is usually busy on Mondays.
+VOC: walk-in = ลูกค้าที่ไม่ได้นัด
+
+Q 110
+S: By the end of the year, all packaging used for Schaefer's food products will be ------- recyclable.
+WHY: fully recyclable = รีไซเคิลได้ทั้งหมด
+XA: critically ไม่เข้า
+XB: initially = ในตอนแรก ขัดกับ By the end of the year
+XC: freshly ใช้กับอาหาร (freshly baked)
+GT: Adverb + adjective
+GR: fully + adj: fully booked, fully recyclable
+GE: The hotel is fully booked.
+GE: The software is fully compatible.
+VOC: recyclable = รีไซเคิลได้
+
+Q 111
+S: Highbrook Hotel staff are trained to provide each guest with an exceptional -------.
+WHY: an + adj + noun → experience
+XA: experiencing เป็น V-ing
+XB: is experienced เป็นกริยา
+XD: to experience เป็น infinitive
+GT: Word form — noun after article + adjective
+GR: provide sb with + noun
+GE: We provide customers with excellent service.
+GE: Guests enjoy a memorable experience.
+VOC: exceptional = ยอดเยี่ยม
+
+Q 112
+WHY: In appreciation for = เพื่อแสดงความขอบคุณ (in + คำนาม)
+XA: appreciate เป็นกริยา
+XB: appreciative เป็นคุณศัพท์
+XD: appreciates เป็นกริยา
+GT: Fixed expression
+GR: in appreciation of/for = ด้วยความขอบคุณสำหรับ
+GE: In appreciation for your loyalty, here is a gift.
+GE: He received a plaque in recognition of his work.
+VOC: personalized = ทำเฉพาะบุคคล
+
+Q 113
+WHY: over the next two weeks = ตลอดช่วงสองสัปดาห์ข้างหน้า
+XA: by = ภายใน (จุดเวลา)
+XC: against ไม่ใช่เวลา
+XD: at + จุดเวลา
+GT: Prepositions — over + period
+GR: over/during + the next/past + ช่วงเวลา
+GE: Sales grew over the past year.
+GE: Several events will take place over the weekend.
+VOC: training session = รอบการอบรม
+
+Q 114
+WHY: ขยายกริยา take their seats → quickly
+XA: quicken เป็นกริยา
+XB: quickened เป็นกริยา
+XD: quickest เป็นคุณศัพท์
+GT: Adverb of manner
+GR: V + object + adverb
+GE: Please exit the building quickly.
+GE: She answered the question correctly.
+VOC: boarding = การขึ้นเครื่อง
+
+Q 115
+WHY: Last July = อดีต → hosted
+XA: hosts ปัจจุบัน
+XC: will host อนาคต
+XD: is hosting ปัจจุบันต่อเนื่อง
+GT: Past simple
+GR: last + เวลา → past simple
+GE: The company opened a new branch last year.
+GE: We held a meeting yesterday.
+VOC: host = เป็นเจ้าภาพ
+
+Q 116
+WHY: one of + พหูพจน์ = หนึ่งใน
+XA: by ไม่ใช้
+XC: for ไม่ใช้
+XD: to ไม่ใช้
+GT: one of + plural
+GR: one of the + plural noun
+GE: She is one of the best engineers.
+GE: He was one of five finalists.
+VOC: award = รางวัล
+
+Q 117
+S: Interviews begin today for the production manager ------- at Zhu Pharmaceuticals.
+WHY: production manager position = ตำแหน่งผู้จัดการฝ่ายผลิต
+XA: participation ไม่เข้า
+XB: outline = โครงร่าง
+XC: arrangement ไม่เข้า
+GT: Vocabulary — job position
+GR: interview for a position/job
+GE: She applied for the sales manager position.
+GE: Interviews for the post start Monday.
+VOC: pharmaceuticals = บริษัทยา
+
+Q 118
+WHY: during the summer = ในช่วงฤดูร้อน
+XA: onto ไม่ใช่เวลา
+XC: about ไม่ใช่เวลา
+XD: at ไม่ใช้กับฤดู
+GT: Prepositions of time — during
+GR: during + ช่วงเวลา/ฤดู
+GE: The pool is open during the summer.
+GE: Phones must be off during the exam.
+VOC: courthouse = ศาล
+
+Q 119
+S: ------- the next few months, Abundi Ltd. will open its fourth pharmaceutical laboratory in New Zealand.
+WHY: Within + ช่วงเวลา = ภายใน
+XB: Soon ไม่ตามด้วยนามวลี
+XC: Even ไม่ใช่บุพบท
+XD: When ต้องตามด้วยประโยค
+GT: Prepositions — within
+GR: within + the next + period
+GE: Within the next year, we will expand overseas.
+GE: The results will be ready within a week.
+VOC: laboratory = ห้องปฏิบัติการ
+
+Q 120
+WHY: The ___ at ... organizes → ประธานเป็นคน (คำนาม) → coordinator
+XA: coordinating ไม่ใช่คำนามบุคคล
+XB: coordinates เป็นกริยา
+XC: coordinated เป็นกริยา/คุณศัพท์
+GT: Word form — person noun
+GR: -or/-er = ผู้ทำ (coordinator, supervisor)
+GE: The coordinator scheduled the meetings.
+GE: Our supervisor approved the request.
+VOC: organize = จัดการ
+
+Q 121
+WHY: ประธาน The owners ต้องการกริยาแท้ → intend (to V)
+XB: intending ไม่ใช่กริยาแท้
+XC: intentional เป็นคุณศัพท์
+XD: intentionally เป็นคำวิเศษณ์
+GT: Finite verb
+GR: intend + to V = ตั้งใจจะ
+GE: We intend to launch the product in May.
+GE: They plan to hire more staff.
+VOC: dinnerware = ชุดจานชาม
+
+Q 122
+WHY: extended vacation time = วันหยุดที่ขยายเพิ่ม สำหรับพนักงานเก่า
+XA: exhausted = หมดแรง ไม่เข้า
+XB: every ใช้กับนามเอกพจน์นับได้
+XD: any ไม่เข้าความหมายการให้สิทธิ์เพิ่ม
+GT: Vocabulary — adjective
+GR: extended hours/vacation/warranty = ขยายเพิ่ม
+GE: The store has extended hours during the holidays.
+GE: She took extended leave.
+VOC: grant = มอบให้
+
+Q 123
+WHY: ขยายกริยา believed → mistakenly (เข้าใจผิด)
+XB: mistaken เป็นคุณศัพท์
+XC: mistook เป็นกริยา
+XD: mistake เป็นคำนาม/กริยา
+GT: Adverb between subject and verb
+GR: S + adverb + V
+GE: He mistakenly deleted the file.
+GE: She wrongly assumed it was free.
+VOC: waterproof = กันน้ำ
+
+Q 124
+S: All cars built by Roadway Motors come ------- with an alarm reminding drivers to buckle their seat belts.
+WHY: come equipped with = มาพร้อมกับ (สภาพ)
+XA: equips เป็นกริยาแท้
+XC: equipping = active ไม่เข้า
+XD: equipment เป็นคำนาม
+GT: come + past participle
+GR: come equipped with / come included = มาพร้อม
+GE: The room comes equipped with a projector.
+GE: All rooms come furnished.
+VOC: buckle = รัด (เข็มขัด)
+
+Q 125
+S: The components of the CT640 dishwasher are largely the same as ------- of earlier models.
+WHY: those แทนคำนามพหูพจน์ components (ไม่ซ้ำคำ)
+XA: they เป็นประธาน
+XB: them ไม่ตามด้วย of ในการเปรียบเทียบ
+XD: themselves ไม่เข้า
+GT: that/those for comparison
+GR: those of = the ones of (พหูพจน์); that of (เอกพจน์)
+GE: Our prices are lower than those of our competitors.
+GE: Her salary is higher than that of her manager.
+VOC: component = ส่วนประกอบ
+
+Q 126
+S: The Nakato Group has won several industry awards for its innovative marketing -------.
+WHY: its + adj + noun → strategies
+XA: strategize เป็นกริยา
+XB: strategic เป็นคุณศัพท์
+XC: strategically เป็นคำวิเศษณ์
+GT: Word form — noun
+GR: marketing strategy/strategies (compound noun)
+GE: The company changed its marketing strategy.
+GE: We discussed new sales strategies.
+VOC: innovative = เชิงนวัตกรรม
+
+Q 127
+WHY: widely anticipated = เป็นที่รอคอยอย่างกว้างขวาง
+XA: estimated ไม่ใช้กับหนังสือ
+XC: assumed ไม่เข้า
+XD: predicted ไม่เป็นธรรมชาติ
+GT: Collocation
+GR: widely anticipated/read/used
+GE: The film is widely anticipated.
+GE: The software is widely used.
+VOC: anticipate = คาดหวัง รอคอย
+
+Q 128
+WHY: relieved when + ประโยค = โล่งใจเมื่อ...
+XA: especially ไม่เชื่อมประโยค
+XB: following + คำนาม
+XD: than ใช้เปรียบเทียบ
+GT: Adjective + clause
+GR: be relieved/happy/glad when/that + S + V
+GE: We were relieved when the results came in.
+GE: She was glad that he called.
+VOC: under budget = ต่ำกว่างบ
+
+Q 129
+WHY: In addition to + คำนาม = นอกเหนือจาก
+XB: Fortunately ไม่ตามด้วยนามวลี
+XC: In order that + ประโยค
+XD: Especially ไม่ขึ้นประโยคแบบนี้
+GT: In addition to
+GR: In addition to + noun/V-ing, main clause
+GE: In addition to the salary, we offer bonuses.
+GE: In addition to teaching, she writes books.
+VOC: retail space = พื้นที่ค้าปลีก
+
+Q 130
+WHY: Concerns regarding noise ... should be directed to = ข้อกังวลให้ส่งถึง...
+XA: Materials ไม่สมเหตุผล
+XC: Expansions ไม่เข้า
+XD: Selections ไม่เข้า
+GT: Vocabulary — noun
+GR: direct concerns/questions/inquiries to + person
+GE: Direct all questions to the front desk.
+GE: Concerns should be sent to HR.
+VOC: direct (v.) = ส่งไปยัง

@@ -12,5 +12,5 @@ export default async function TestPage({
   const sp = await searchParams;
   const mode = (["full", "lc", "rc", "part"].includes(sp.mode ?? "") ? sp.mode : "full") as Mode;
   const part = sp.part ? (Number(sp.part) as PartNo) : undefined;
-  return <Runner testId={Number(id)} mode={mode} part={part} />;
+  return <Runner testId={id} mode={mode} part={part} />;
 }
