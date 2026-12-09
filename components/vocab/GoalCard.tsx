@@ -2,6 +2,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import { vocab, useVocabVersion, today } from "@/lib/vocabStore";
+import { storage } from "@/lib/storage";
 import { useLang } from "@/lib/i18n";
 import { useAuth } from "@/lib/auth";
 import { useMounted } from "@/lib/useMounted";
@@ -57,7 +58,9 @@ function GoalCardInner({ showVocabLink = false }: { showVocabLink?: boolean }) {
   const { pick, lang } = useLang();
   const { user, enabled } = useAuth();
   const p = vocab.profile();
-  const day = vocab.day();
+  const xp = vocab.todayXp();
+  const full = storage.listAttempts().find((a) => a.lcScaled != null && a.rcScaled != null);
+  const latest = full ? full.lcScaled! + full.rcScaled! : null;
   const streak = vocab.streak();
   const [edit, setEdit] = useState(false);
   const [score, setScore] = useState("");
@@ -97,9 +100,9 @@ function GoalCardInner({ showVocabLink = false }: { showVocabLink?: boolean }) {
           </div>
         </div>
         <div className="flex items-center gap-3">
-          <Ring value={day.xp} max={p.settings.dailyGoal} size={58}>
+          <Ring value={xp} max={p.settings.dailyGoal} size={58}>
             <span className="text-[11px] font-extrabold leading-tight">
-              {day.xp}
+              {xp}
               <br />
               <span className="font-semibold text-slate-400">/{p.settings.dailyGoal}</span>
             </span>
@@ -107,13 +110,23 @@ function GoalCardInner({ showVocabLink = false }: { showVocabLink?: boolean }) {
           <div>
             <div className="text-sm font-bold">{pick({ en: "Today's XP", th: "XP วันนี้" })}</div>
             <div className="text-xs text-slate-500">
-              {day.xp >= p.settings.dailyGoal ? pick({ en: "Daily goal reached!", th: "ถึงเป้าวันนี้แล้ว!" }) : pick({ en: `${p.settings.dailyGoal - day.xp} XP to goal`, th: `อีก ${p.settings.dailyGoal - day.xp} XP ถึงเป้า` })}
+              {xp >= p.settings.dailyGoal ? pick({ en: "Daily goal reached!", th: "ถึงเป้าวันนี้แล้ว!" }) : pick({ en: `${p.settings.dailyGoal - xp} XP to goal`, th: `อีก ${p.settings.dailyGoal - xp} XP ถึงเป้า` })}
             </div>
           </div>
         </div>
         <div className="min-w-[9rem]">
           <div className="text-xs font-semibold text-slate-500">{pick({ en: "Target score", th: "คะแนนเป้าหมาย" })}</div>
           <div className="text-2xl font-extrabold leading-tight text-brand-700">{p.targetScore ?? "—"}</div>
+          {latest != null && (
+            <div className="text-xs text-slate-500">
+              {pick({ en: "Latest full test", th: "สอบเต็มล่าสุด" })} <b className="text-ink">{latest}</b>
+              {p.targetScore != null && (
+                <span className={latest >= p.targetScore ? "ml-1 font-bold text-emerald-600" : "ml-1 font-bold text-amber-600"}>
+                  {latest >= p.targetScore ? "✓" : `−${p.targetScore - latest}`}
+                </span>
+              )}
+            </div>
+          )}
         </div>
         <div className="min-w-[9rem]">
           <div className="text-xs font-semibold text-slate-500">{pick({ en: "Exam day", th: "วันสอบ" })}</div>

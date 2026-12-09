@@ -8,14 +8,23 @@ import { levelOf } from "@/lib/srs";
 import { useLang } from "@/lib/i18n";
 import { useMounted } from "@/lib/useMounted";
 
-const BOARD = 5; // คู่บนกระดานพร้อมกัน
+/**
+ * เกมจับคู่แบบ "ทีละชุด"
+ * - กระดานแสดงครบทั้งชุด (เช่น 6 คู่) จับคู่ถูกแล้วคู่นั้นหายไป ช่องว่างค้างไว้
+ *   → ไม่มีคู่ใหม่โผล่มาแทนที่ ผู้เล่นจึงเดาจากตำแหน่ง/จังหวะไม่ได้
+ * - เคลียร์ครบทั้งชุดแล้วจึงขึ้นชุดใหม่ (สลับตำแหน่งใหม่ทั้งหมด)
+ * - 2 รูปแบบ: "columns" = 2 คอลัมน์แบบ Duolingo · "grid" = การ์ดปนกันเต็มจอ
+ */
 const PENALTY = 2000;
 
+type Layout = "columns" | "grid";
 type Side = "L" | "R";
 interface Tile {
+  key: string;
   id: string; // word id
+  side: Side;
   text: string;
-  state: "idle" | "sel" | "ok" | "bad" | "gone";
+  state: "idle" | "ok" | "bad" | "gone";
 }
 
 const fmt = (ms: number) => {
@@ -41,6 +50,36 @@ function pickWords(ids: string[], n: number): string[] {
     .map(([id]) => id);
 }
 
+function load<T>(k: string, ok: (v: string) => boolean, map: (v: string) => T, d: T): T {
+  try {
+    const v = localStorage.getItem(k);
+    return v != null && ok(v) ? map(v) : d;
+  } catch {
+    return d;
+  }
+}
+const store = (k: string, v: unknown) => {
+  try {
+    localStorage.setItem(k, String(v));
+  } catch {}
+};
+
+function LayoutIcon({ kind }: { kind: Layout }) {
+  return kind === "columns" ? (
+    <div className="grid w-14 grid-cols-2 gap-1">
+      {Array.from({ length: 8 }, (_, i) => (
+        <i key={i} className={`h-2 rounded-sm ${i % 2 ? "bg-violet-300" : "bg-brand-400"}`} />
+      ))}
+    </div>
+  ) : (
+    <div className="grid w-14 grid-cols-4 gap-1">
+      {Array.from({ length: 12 }, (_, i) => (
+        <i key={i} className={`h-2.5 rounded-sm ${[0, 3, 5, 6, 9, 10].includes(i) ? "bg-brand-400" : "bg-violet-300"}`} />
+      ))}
+    </div>
+  );
+}
+
 function Game() {
   const params = useSearchParams();
   const decks = useMemo(() => parseDecks(params.get("d")), [params]);
@@ -50,28 +89,31 @@ function Game() {
   const [words, setWords] = useState<Map<string, Word> | null>(null);
   const [size, setSize] = useState(20);
   const [dir, setDir] = useState<"en-th" | "en-syn">("en-th");
+  const [layout, setLayout] = useState<Layout>("columns");
+  const [perSet, setPerSet] = useState(5);
   const [phase, setPhase] = useState<"setup" | "play" | "end">("setup");
-  const [left, setLeft] = useState<Tile[]>([]);
-  const [right, setRight] = useState<Tile[]>([]);
-  const [sel, setSel] = useState<{ side: Side; i: number } | null>(null);
+  const [tiles, setTiles] = useState<Tile[]>([]);
+  const [setIdx, setSetIdx] = useState(0);
+  const [sel, setSel] = useState<string | null>(null); // tile key
   const [matched, setMatched] = useState(0);
   const [mistakes, setMistakes] = useState(0);
   const [missed, setMissed] = useState<string[]>([]);
   const [t0, setT0] = useState<number | null>(null);
   const [now, setNow] = useState(0);
   const [result, setResult] = useState<{ ms: number; best: boolean; xp: number; prev?: number } | null>(null);
-  const pool = useRef<string[]>([]);
+  const sets = useRef<string[][]>([]);
   const total = useRef(0);
   const lock = useRef(false);
+  const mistakesRef = useRef(0);
 
   const synOk = useMemo(() => (words ? ids.filter((id) => words.get(id)?.s?.length).length : 0), [words, ids]);
 
   useEffect(() => {
     loadWords().then(setWords);
-    try {
-      const s = Number(localStorage.getItem("toeic.match.size"));
-      if ([10, 20, 30, 50].includes(s)) setSize(s);
-    } catch {}
+    setSize(load("toeic.match.size", (v) => ["10", "20", "30", "50"].includes(v), Number, 20));
+    const lay = load<Layout>("toeic.match.layout", (v) => v === "columns" || v === "grid", (v) => v as Layout, "columns");
+    setLayout(lay);
+    setPerSet(load("toeic.match.perSet", (v) => ["4", "5", "6", "8"].includes(v), Number, lay === "grid" ? 6 : 5));
   }, []);
 
   useEffect(() => {
@@ -83,32 +125,45 @@ function Game() {
   const rightText = (w: Word) => (dir === "en-syn" ? w.s![0] : short(w.m));
   const bestKey = `${[...decks].sort().join("+")}|${size}|${dir}`;
 
+  const dealSet = (i: number) => {
+    const ws = sets.current[i].map((id) => words!.get(id)!);
+    const L: Tile[] = ws.map((w) => ({ key: `L-${w.id}`, id: w.id, side: "L", text: w.w, state: "idle" }));
+    const R: Tile[] = ws.map((w) => ({ key: `R-${w.id}`, id: w.id, side: "R", text: rightText(w), state: "idle" }));
+    // columns: สลับแต่ละฝั่งแยกกัน · grid: ปนกันทั้งกระดาน
+    setTiles(layout === "grid" ? shuffle([...L, ...R]) : [...shuffle(L), ...shuffle(R)]);
+    setSetIdx(i);
+    setSel(null);
+  };
+
   const start = () => {
     if (!words) return;
     const usable = dir === "en-syn" ? ids.filter((id) => words.get(id)?.s?.length) : ids.filter((id) => words.has(id));
-    const n = Math.min(size, usable.length);
-    const chosen = pickWords(usable, n);
+    const chosen = pickWords(usable, Math.min(size, usable.length));
     total.current = chosen.length;
-    pool.current = chosen.slice(BOARD);
-    const first = chosen.slice(0, BOARD);
-    setLeft(first.map((id) => ({ id, text: words.get(id)!.w, state: "idle" })));
-    setRight(shuffle(first).map((id) => ({ id, text: rightText(words.get(id)!), state: "idle" })));
-    setSel(null);
+    const out: string[][] = [];
+    for (let i = 0; i < chosen.length; i += perSet) out.push(chosen.slice(i, i + perSet));
+    // ชุดสุดท้ายเหลือน้อยเกินไป → รวมกับชุดก่อนหน้า
+    if (out.length > 1 && out[out.length - 1].length < 3) out[out.length - 2].push(...out.pop()!);
+    sets.current = out;
     setMatched(0);
     setMistakes(0);
+    mistakesRef.current = 0;
     setMissed([]);
     setT0(null);
     setNow(0);
     setResult(null);
+    lock.current = false;
+    dealSet(0);
     setPhase("play");
-    try {
-      localStorage.setItem("toeic.match.size", String(size));
-    } catch {}
+    store("toeic.match.size", size);
+    store("toeic.match.layout", layout);
+    store("toeic.match.perSet", perSet);
   };
 
   const elapsed = t0 == null ? 0 : Math.max(0, now - t0) + mistakes * PENALTY;
 
-  const finish = (mist: number) => {
+  const finish = () => {
+    const mist = mistakesRef.current;
     const ms = Date.now() - (t0 ?? Date.now()) + mist * PENALTY;
     const prev = vocab.profile().settings.best[bestKey];
     const acc = total.current / (total.current + mist);
@@ -118,47 +173,52 @@ function Game() {
     setPhase("end");
   };
 
-  const click = (side: Side, i: number) => {
+  const click = (key: string) => {
     if (lock.current || phase !== "play") return;
-    const tiles = side === "L" ? left : right;
-    const tile = tiles[i];
-    if (!tile || tile.state === "ok" || tile.state === "gone") return;
+    const tile = tiles.find((t) => t.key === key);
+    if (!tile || tile.state !== "idle") return;
     if (t0 == null) {
       setT0(Date.now());
       setNow(Date.now());
     }
-    if (side === "L" && words) speak(tile.text);
-    if (!sel || sel.side === side) {
-      setSel({ side, i });
+    if (tile.side === "L") speak(tile.text);
+    const other = sel ? tiles.find((t) => t.key === sel) : null;
+    if (!other || other.key === key) {
+      setSel(other?.key === key ? null : key);
       return;
     }
-    const li = side === "L" ? i : sel.i;
-    const ri = side === "R" ? i : sel.i;
-    const L = left[li];
-    const R = right[ri];
+    if (other.side === tile.side) {
+      setSel(key); // เปลี่ยนตัวเลือกฝั่งเดียวกัน
+      return;
+    }
     setSel(null);
-    if (L.id === R.id || R.text === rightText(words!.get(L.id)!)) {
-      lock.current = false;
-      setLeft((a) => a.map((t, k) => (k === li ? { ...t, state: "ok" } : t)));
-      setRight((a) => a.map((t, k) => (k === ri ? { ...t, state: "ok" } : t)));
+    const L = tile.side === "L" ? tile : other;
+    const R = tile.side === "R" ? tile : other;
+    const pair = [L.key, R.key];
+    const correct = L.id === R.id || R.text === rightText(words!.get(L.id)!);
+    if (correct) {
+      setTiles((a) => a.map((t) => (pair.includes(t.key) ? { ...t, state: "ok" } : t)));
       const m = matched + 1;
       setMatched(m);
-      setTimeout(() => {
-        const nextId = pool.current.shift();
-        const nw = nextId ? words!.get(nextId)! : null;
-        setLeft((a) => a.map((t, k) => (k === li ? (nw ? { id: nw.id, text: nw.w, state: "idle" } : { ...t, state: "gone" }) : t)));
-        setRight((a) => a.map((t, k) => (k === ri ? (nw ? { id: nw.id, text: rightText(nw), state: "idle" } : { ...t, state: "gone" }) : t)));
-      }, 320);
-      if (m === total.current) setTimeout(() => finish(mistakes), 350);
+      const cleared = tiles.every((t) => pair.includes(t.key) || t.state === "ok" || t.state === "gone");
+      setTimeout(() => setTiles((a) => a.map((t) => (pair.includes(t.key) ? { ...t, state: "gone" } : t))), 280);
+      if (cleared) {
+        lock.current = true;
+        const ni = setIdx + 1;
+        setTimeout(() => {
+          lock.current = false;
+          if (ni < sets.current.length) dealSet(ni);
+          else finish();
+        }, 560);
+      }
     } else {
       lock.current = true;
+      mistakesRef.current++;
       setMistakes((x) => x + 1);
       setMissed((x) => [...new Set([...x, L.id, R.id])]);
-      setLeft((a) => a.map((t, k) => (k === li ? { ...t, state: "bad" } : t)));
-      setRight((a) => a.map((t, k) => (k === ri ? { ...t, state: "bad" } : t)));
+      setTiles((a) => a.map((t) => (pair.includes(t.key) ? { ...t, state: "bad" } : t)));
       setTimeout(() => {
-        setLeft((a) => a.map((t) => (t.state === "bad" ? { ...t, state: "idle" } : t)));
-        setRight((a) => a.map((t) => (t.state === "bad" ? { ...t, state: "idle" } : t)));
+        setTiles((a) => a.map((t) => (t.state === "bad" ? { ...t, state: "idle" } : t)));
         lock.current = false;
       }, 450);
     }
@@ -175,6 +235,8 @@ function Game() {
     );
   if (!words) return <p className="p-10 text-center text-slate-500">{pick({ en: "Loading…", th: "กำลังโหลด…" })}</p>;
 
+  const opt = (on: boolean) => `btn py-2 ${on ? "bg-brand-600 text-white" : "btn-ghost"}`;
+
   // ---------- setup ----------
   if (phase === "setup") {
     const best = vocab.profile().settings.best[bestKey];
@@ -186,36 +248,80 @@ function Game() {
         <div className="card mt-3 p-6 text-center">
           <div className="text-5xl">⚡</div>
           <h1 className="mt-2 text-2xl font-extrabold">{pick({ en: "Match Game", th: "เกมจับคู่คำศัพท์" })}</h1>
-          <p className="mt-1 text-sm text-slate-500">{title} · {ids.length} {pick({ en: "words", th: "คำ" })}</p>
+          <p className="mt-1 text-sm text-slate-500">
+            {title} · {ids.length} {pick({ en: "words", th: "คำ" })}
+          </p>
           <p className="mx-auto mt-3 max-w-sm text-sm text-slate-600">
             {pick({
-              en: "Tap a word, then its meaning. The clock starts on your first tap; each wrong match adds 2 seconds.",
-              th: "แตะคำศัพท์ แล้วแตะความหมายที่ตรงกัน นาฬิกาเริ่มเมื่อแตะครั้งแรก จับคู่ผิดบวกเวลา 2 วินาที",
+              en: "Clear one set at a time: matched pairs disappear, and a new shuffled set appears only when the board is empty. Wrong match = +2 s.",
+              th: "เล่นทีละชุด: จับคู่ถูกแล้วคู่นั้นหายไป เคลียร์ครบทั้งกระดานจึงขึ้นชุดใหม่ (สลับตำแหน่งใหม่) จับคู่ผิดบวก 2 วินาที",
             })}
           </p>
-          <div className="mt-5 text-left">
-            <div className="eyebrow mb-2">{pick({ en: "Number of words", th: "จำนวนคำ" })}</div>
-            <div className="grid grid-cols-4 gap-2">
-              {[10, 20, 30, 50].map((n) => (
-                <button key={n} onClick={() => setSize(n)} disabled={n > ids.length + 9} className={`btn py-2 ${size === n ? "bg-brand-600 text-white" : "btn-ghost"}`}>
-                  {n}
+          <div className="mt-5 space-y-4 text-left">
+            <div>
+              <div className="eyebrow mb-2">{pick({ en: "Layout", th: "รูปแบบกระดาน" })}</div>
+              <div className="grid grid-cols-2 gap-2">
+                {(
+                  [
+                    ["columns", { en: "2 columns", th: "2 คอลัมน์" }, { en: "Duolingo style", th: "แบบ Duolingo" }],
+                    ["grid", { en: "Full-screen grid", th: "การ์ดเต็มจอ" }, { en: "Words & meanings mixed", th: "คำและความหมายปนกัน" }],
+                  ] as [Layout, { en: string; th: string }, { en: string; th: string }][]
+                ).map(([k, name, sub]) => (
+                  <button
+                    key={k}
+                    onClick={() => {
+                      setLayout(k);
+                      setPerSet(k === "grid" ? 6 : 5);
+                    }}
+                    className={`flex items-center gap-3 rounded-2xl p-3 text-left ring-1 transition ${layout === k ? "bg-brand-50 ring-2 ring-brand-500" : "bg-white ring-slate-900/10 hover:bg-slate-50"}`}
+                  >
+                    <LayoutIcon kind={k} />
+                    <span>
+                      <b className="block text-sm">{pick(name)}</b>
+                      <span className="text-[11px] text-slate-500">{pick(sub)}</span>
+                    </span>
+                  </button>
+                ))}
+              </div>
+            </div>
+            <div className="grid grid-cols-2 gap-4">
+              <div>
+                <div className="eyebrow mb-2">{pick({ en: "Total words", th: "จำนวนคำทั้งหมด" })}</div>
+                <div className="grid grid-cols-4 gap-1.5">
+                  {[10, 20, 30, 50].map((n) => (
+                    <button key={n} onClick={() => setSize(n)} disabled={n > ids.length + 9} className={opt(size === n) + " px-0"}>
+                      {n}
+                    </button>
+                  ))}
+                </div>
+              </div>
+              <div>
+                <div className="eyebrow mb-2">{pick({ en: "Pairs per set", th: "คู่ต่อชุด" })}</div>
+                <div className="grid grid-cols-4 gap-1.5">
+                  {[4, 5, 6, 8].map((n) => (
+                    <button key={n} onClick={() => setPerSet(n)} className={opt(perSet === n) + " px-0"}>
+                      {n}
+                    </button>
+                  ))}
+                </div>
+              </div>
+            </div>
+            <div>
+              <div className="eyebrow mb-2">{pick({ en: "Match with", th: "จับคู่กับ" })}</div>
+              <div className="grid grid-cols-2 gap-2">
+                <button onClick={() => setDir("en-th")} className={opt(dir === "en-th")}>
+                  {pick({ en: "Thai meaning", th: "ความหมายไทย" })}
                 </button>
-              ))}
+                <button onClick={() => setDir("en-syn")} disabled={synOk < 5} className={opt(dir === "en-syn")}>
+                  {pick({ en: "Synonym (EN)", th: "คำพ้องความหมาย" })}
+                </button>
+              </div>
+              {synOk < 5 && <p className="mt-1 text-[11px] text-slate-400">{pick({ en: "Synonym mode is available for the Core 7 sets.", th: "โหมดคำพ้องใช้ได้กับชุด Core 7 ชุด" })}</p>}
             </div>
-            <div className="eyebrow mb-2 mt-4">{pick({ en: "Match with", th: "จับคู่กับ" })}</div>
-            <div className="grid grid-cols-2 gap-2">
-              <button onClick={() => setDir("en-th")} className={`btn py-2 ${dir === "en-th" ? "bg-brand-600 text-white" : "btn-ghost"}`}>
-                {pick({ en: "Thai meaning", th: "ความหมายไทย" })}
-              </button>
-              <button onClick={() => setDir("en-syn")} disabled={synOk < 5} className={`btn py-2 ${dir === "en-syn" ? "bg-brand-600 text-white" : "btn-ghost"}`}>
-                {pick({ en: "Synonym (EN)", th: "คำพ้องความหมาย" })}
-              </button>
-            </div>
-            {synOk < 5 && <p className="mt-1 text-[11px] text-slate-400">{pick({ en: "Synonym mode is available for the Core 7 sets.", th: "โหมดคำพ้องใช้ได้กับชุด Core 7 ชุด" })}</p>}
           </div>
           {best && (
             <p className="mt-4 text-sm text-slate-500">
-              🏆 {pick({ en: "Best time", th: "สถิติดีที่สุด" })}: <b className="text-ink">{fmt(best)}</b>
+              🏆 {pick({ en: "Best time", th: "สถิติดีที่สุด" })} ({size} {pick({ en: "words", th: "คำ" })}): <b className="text-ink">{fmt(best)}</b>
             </p>
           )}
           <button onClick={start} className="btn-primary mt-5 w-full py-3 text-base">
@@ -240,7 +346,7 @@ function Game() {
             ["XP", `+${result.xp}`],
           ].map(([k, v]) => (
             <div key={k} className="card p-4">
-              <div className="text-xl font-extrabold text-brand-700 tabular-nums">{v}</div>
+              <div className="text-xl font-extrabold tabular-nums text-brand-700">{v}</div>
               <div className="text-xs text-slate-500">{k}</div>
             </div>
           ))}
@@ -285,19 +391,28 @@ function Game() {
   }
 
   // ---------- play ----------
-  const tileCls = (t: Tile, active: boolean) => {
-    const base = "flex min-h-[4.25rem] w-full items-center justify-center rounded-2xl px-3 py-2 text-center text-sm font-semibold leading-snug transition-all duration-200 sm:text-base";
-    if (t.state === "gone") return `${base} invisible`;
-    if (t.state === "ok") return `${base} scale-95 bg-emerald-100 text-emerald-700 ring-2 ring-emerald-400 opacity-70`;
+  const grid = layout === "grid";
+  const tileCls = (t: Tile) => {
+    const base = `flex w-full items-center justify-center rounded-2xl px-3 py-2 text-center leading-snug transition-all duration-200 ${
+      grid ? "h-full min-h-[4.5rem] text-sm sm:text-lg" : "min-h-[4.25rem] text-sm sm:text-base"
+    } ${t.side === "L" ? "font-bold" : "font-medium"}`;
+    if (t.state === "gone") return `${base} pointer-events-none scale-75 opacity-0`;
+    if (t.state === "ok") return `${base} scale-95 bg-emerald-100 text-emerald-700 ring-2 ring-emerald-400`;
     if (t.state === "bad") return `${base} animate-[shake_.35s] bg-rose-100 text-rose-700 ring-2 ring-rose-400`;
-    if (active) return `${base} -translate-y-0.5 bg-brand-50 text-brand-800 ring-2 ring-brand-500 shadow-glow`;
+    if (sel === t.key) return `${base} -translate-y-0.5 bg-brand-50 text-brand-800 ring-2 ring-brand-500 shadow-glow`;
     return `${base} bg-white text-ink shadow-[0_3px_0_0_rgba(15,23,42,.10)] ring-1 ring-slate-900/10 hover:bg-slate-50 active:translate-y-0.5`;
   };
-  return (
-    <main className="mx-auto max-w-2xl px-4 pb-16 pt-4">
-      <style>{`@keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}`}</style>
-      <div className="mb-3 flex items-center gap-3">
-        <button onClick={() => setPhase("setup")} className="btn-ghost px-3 py-1.5 text-xs">
+  const btn = (t: Tile) => (
+    <button key={t.key} onClick={() => click(t.key)} className={tileCls(t)}>
+      {t.text}
+    </button>
+  );
+  const nCols = tiles.length > 12 ? "grid-cols-4" : tiles.length > 8 ? "grid-cols-3 sm:grid-cols-4" : "grid-cols-2 sm:grid-cols-4";
+
+  const header = (
+    <>
+      <div className="mb-2 flex items-center gap-3">
+        <button onClick={() => setPhase("setup")} className="btn-ghost px-3 py-1.5 text-xs" aria-label="Quit">
           ✕
         </button>
         <div className="h-3 flex-1 overflow-hidden rounded-full bg-slate-200">
@@ -305,9 +420,9 @@ function Game() {
         </div>
         <div className="w-20 text-right font-mono text-lg font-bold tabular-nums">{fmt(elapsed)}</div>
       </div>
-      <div className="mb-4 flex justify-between text-xs font-semibold text-slate-500">
+      <div className="mb-3 flex justify-between text-xs font-semibold text-slate-500">
         <span>
-          {matched}/{total.current} {pick({ en: "matched", th: "คู่" })}
+          {pick({ en: "Set", th: "ชุด" })} {setIdx + 1}/{sets.current.length} · {matched}/{total.current} {pick({ en: "matched", th: "คู่" })}
         </span>
         {mistakes > 0 && (
           <span className="text-rose-500">
@@ -315,21 +430,29 @@ function Game() {
           </span>
         )}
       </div>
-      <div className="grid grid-cols-2 gap-3">
-        <div className="space-y-3">
-          {left.map((t, i) => (
-            <button key={`L${i}-${t.id}`} onClick={() => click("L", i)} className={tileCls(t, sel?.side === "L" && sel.i === i)}>
-              {t.text}
-            </button>
-          ))}
+    </>
+  );
+  const shake = <style>{`@keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}@keyframes dealin{from{opacity:0;transform:translateY(12px) scale(.97)}to{opacity:1;transform:none}}`}</style>;
+
+  if (grid)
+    return (
+      <div className="fixed inset-0 z-50 flex flex-col bg-[#f4f6fb] px-3 pb-3 pt-3 sm:px-6 sm:pb-6">
+        {shake}
+        <div className="mx-auto w-full max-w-5xl">{header}</div>
+        <div key={setIdx} className={`mx-auto grid w-full max-w-5xl flex-1 auto-rows-fr gap-2.5 sm:gap-4 ${nCols} animate-[dealin_.3s_ease-out]`}>
+          {tiles.map(btn)}
         </div>
-        <div className="space-y-3">
-          {right.map((t, i) => (
-            <button key={`R${i}-${t.id}`} onClick={() => click("R", i)} className={tileCls(t, sel?.side === "R" && sel.i === i)}>
-              {t.text}
-            </button>
-          ))}
-        </div>
+        {t0 == null && <p className="mt-2 text-center text-xs text-slate-400">{pick({ en: "The timer starts when you tap a card.", th: "นาฬิกาจะเริ่มเมื่อแตะการ์ดใบแรก" })}</p>}
+      </div>
+    );
+
+  return (
+    <main className="mx-auto max-w-2xl px-4 pb-16 pt-4">
+      {shake}
+      {header}
+      <div key={setIdx} className="grid grid-cols-2 gap-3 animate-[dealin_.3s_ease-out]">
+        <div className="space-y-3">{tiles.filter((t) => t.side === "L").map(btn)}</div>
+        <div className="space-y-3">{tiles.filter((t) => t.side === "R").map(btn)}</div>
       </div>
       {t0 == null && <p className="mt-5 text-center text-sm text-slate-400">{pick({ en: "The timer starts when you tap a tile.", th: "นาฬิกาจะเริ่มเมื่อแตะช่องแรก" })}</p>}
     </main>

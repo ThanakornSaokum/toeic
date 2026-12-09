@@ -5,6 +5,7 @@ import { DECKS, GROUPS, wordIdsOf, type Deck } from "@/lib/vocab";
 import { vocab, useVocabVersion, today } from "@/lib/vocabStore";
 import { useLang } from "@/lib/i18n";
 import GoalCard from "@/components/vocab/GoalCard";
+import ProgressPanel from "@/components/vocab/ProgressPanel";
 import { useMounted } from "@/lib/useMounted";
 
 const ICON: Record<string, string> = {
@@ -200,6 +201,11 @@ function VocabHome() {
           </section>
         );
       })}
+
+      <section className="mt-10">
+        <h2 className="mb-3 text-lg font-extrabold">{pick({ en: "Your progress", th: "พัฒนาการของคุณ" })}</h2>
+        <ProgressPanel />
+      </section>
 
       {sel.length > 0 && (
         <div className="fixed inset-x-0 bottom-4 z-40 px-4">

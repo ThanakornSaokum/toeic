@@ -18,6 +18,16 @@ export interface Day {
   matches: number;
   u: number;
 }
+export interface Activity {
+  xp: number;
+  vocabXp: number;
+  testXp: number;
+  reviews: number;
+  newWords: number;
+  matches: number;
+  tests: number;
+  questions: number;
+}
 export interface Profile {
   displayName?: string;
   targetScore?: number;
@@ -131,19 +141,62 @@ class VocabStore {
   level(id: string): Level {
     return levelOf(this.d.cards[id]);
   }
-  /** จำนวนวันติดต่อกันที่ได้ XP (นับถึงวันนี้ หรือเมื่อวานถ้าวันนี้ยังไม่ได้ทำ) */
-  streak(): number {
-    let n = 0;
+  /**
+   * กิจกรรมรายวันรวมทุกอย่าง: XP คำศัพท์ + XP จากการทำข้อสอบ (1 XP ต่อข้อที่ตอบถูก)
+   * ข้อสอบ sync ผ่านตาราง attempts อยู่แล้ว จึงคำนวณสดได้โดยไม่ต้องเก็บซ้ำ
+   */
+  activity(): Record<string, Activity> {
+    const out: Record<string, Activity> = {};
+    const get = (k: string) => (out[k] ??= { xp: 0, vocabXp: 0, testXp: 0, reviews: 0, newWords: 0, matches: 0, tests: 0, questions: 0 });
+    for (const [k, d] of Object.entries(this.d.days)) {
+      const a = get(k);
+      a.vocabXp += d.xp;
+      a.xp += d.xp;
+      a.reviews += d.reviews;
+      a.newWords += d.newWords;
+      a.matches += d.matches;
+    }
+    for (const t of storage.listAttempts()) {
+      const a = get(today(t.finishedAt));
+      a.tests++;
+      a.questions += t.questionNumbers.length;
+      a.testXp += t.correctNumbers.length;
+      a.xp += t.correctNumbers.length;
+    }
+    return out;
+  }
+  todayXp() {
+    return this.activity()[today()]?.xp ?? 0;
+  }
+  /** streak ปัจจุบัน (นับถึงวันนี้ หรือเมื่อวานถ้าวันนี้ยังไม่ได้ทำ) + streak ยาวสุด */
+  streakInfo() {
+    const act = this.activity();
+    const on = (k: string) => (act[k]?.xp ?? 0) > 0 || (act[k]?.tests ?? 0) > 0;
+    let current = 0;
     const t = new Date();
-    if (!(this.d.days[today(t.getTime())]?.xp > 0)) t.setDate(t.getDate() - 1);
-    while (this.d.days[today(t.getTime())]?.xp > 0) {
-      n++;
+    const todayDone = on(today(t.getTime()));
+    if (!todayDone) t.setDate(t.getDate() - 1);
+    while (on(today(t.getTime()))) {
+      current++;
       t.setDate(t.getDate() - 1);
     }
-    return n;
+    const keys = Object.keys(act).filter(on).sort();
+    let longest = 0;
+    let run = 0;
+    let prev = 0;
+    for (const k of keys) {
+      const ms = new Date(k + "T00:00:00").getTime();
+      run = prev && Math.round((ms - prev) / 86_400_000) === 1 ? run + 1 : 1;
+      longest = Math.max(longest, run);
+      prev = ms;
+    }
+    return { current, longest: Math.max(longest, current), activeDays: keys.length, todayDone };
+  }
+  streak(): number {
+    return this.streakInfo().current;
   }
   totalXp() {
-    return Object.values(this.d.days).reduce((s, d) => s + d.xp, 0);
+    return Object.values(this.activity()).reduce((s, d) => s + d.xp, 0);
   }
   /** สรุปสถานะของกลุ่มคำ */
   stats(ids: string[], now = Date.now()) {
