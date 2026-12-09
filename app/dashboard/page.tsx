@@ -7,6 +7,7 @@ import { PARTS, fmtTime } from "@/lib/toeic";
 import { testTitle } from "@/lib/books";
 import { useLang } from "@/lib/i18n";
 import { loadTest } from "@/lib/data";
+import GoalCard from "@/components/vocab/GoalCard";
 
 function pct(a: Attempt) {
   return Math.round((a.correctNumbers.length / a.questionNumbers.length) * 100);
@@ -93,6 +94,9 @@ export default function Dashboard() {
   return (
     <main className="mx-auto max-w-5xl px-4 pb-16 pt-6">
       <h1 className="mb-4 text-2xl font-extrabold">{t("dash.title")}</h1>
+      <div className="mb-4">
+        <GoalCard showVocabLink />
+      </div>
       <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
         {[
           [t("dash.attempts"), `${attempts.length} ${t("dash.times")}`],

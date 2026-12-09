@@ -1,0 +1,577 @@
+# TOEIC topic decks (headword lists follow memmoread's 12 TOEIC categories; meanings written for this app)
+# format: word ; pos ; Thai meaning   (a bare word = take details from core.txt)
+
+@ topic-business | General Business | ธุรกิจทั่วไป
+acquisition;n;การเข้าซื้อกิจการ, การได้มา
+ad;n;โฆษณา (ย่อ)
+advantage;n;ข้อได้เปรียบ, ประโยชน์
+advertise;v;โฆษณา
+advertisement;n;โฆษณา, ประกาศ
+advertiser;n;ผู้ลงโฆษณา
+advertising;n;การโฆษณา, ธุรกิจโฆษณา
+affiliate;n/v;บริษัทในเครือ; เข้าร่วมเป็นเครือ
+affiliated;adj;ในเครือ, ที่เกี่ยวเนื่อง
+agreement;n;ข้อตกลง, สัญญา
+analysis;n;การวิเคราะห์
+analyst
+analyze;v;วิเคราะห์
+auction
+benchmark;n;เกณฑ์มาตรฐาน, ตัวเปรียบเทียบ
+brainstorm;v;ระดมความคิด
+branch;n;สาขา
+brand;n;ตราสินค้า, แบรนด์
+broadcast;v/n;ออกอากาศ; รายการออกอากาศ
+broadcaster;n;ผู้ประกาศ, สถานีออกอากาศ
+brochure;n;แผ่นพับ, โบรชัวร์
+business;n;ธุรกิจ, กิจการ
+businessman;n;นักธุรกิจ
+campaign;n;แคมเปญ, การรณรงค์
+catalog;n;แคตตาล็อก, รายการสินค้า
+CEO;n;ประธานเจ้าหน้าที่บริหาร
+chairman;n;ประธาน (กรรมการ)
+chairperson;n;ประธาน (ที่ประชุม)
+chart;n;แผนภูมิ, ตาราง
+chief;n/adj;หัวหน้า; หลัก, สำคัญที่สุด
+client
+coalition;n;แนวร่วม, พันธมิตร
+codirector;n;ผู้อำนวยการร่วม
+collaborate
+collaboration;n;ความร่วมมือ
+commerce;n;การค้า, พาณิชย์
+commercial
+commission;n;ค่านายหน้า, คณะกรรมาธิการ
+commodity;n;สินค้าโภคภัณฑ์
+company;n;บริษัท
+compete;v;แข่งขัน
+competition;n;การแข่งขัน, คู่แข่ง
+competitive;adj;ที่แข่งขันได้, (ราคา) ถูกพอสู้ได้
+competitively;adv;อย่างสามารถแข่งขันได้
+competitor;n;คู่แข่ง
+consult;v;ปรึกษา
+consultant;n;ที่ปรึกษา
+consultation;n;การปรึกษาหารือ
+consumer;n;ผู้บริโภค
+copywriter;n;นักเขียนคำโฆษณา
+corporate;adj;เกี่ยวกับบริษัท, องค์กร
+corporation;n;บรรษัท, บริษัทขนาดใหญ่
+counterfeit;adj/n;ปลอม; ของปลอม
+counterpart;n;ผู้ที่มีตำแหน่งเทียบเท่า (ฝ่ายอื่น)
+coupon;n;คูปอง
+credibility;n;ความน่าเชื่อถือ
+custom;n/adj;ประเพณี; สั่งทำพิเศษ
+customer;n;ลูกค้า
+customize
+deal;n/v;ข้อตกลง; จัดการ (deal with)
+dealer;n;ตัวแทนจำหน่าย
+dealership;n;ร้านตัวแทนจำหน่าย (เช่น รถยนต์)
+decision;n;การตัดสินใจ
+decision-making;n;การตัดสินใจ (กระบวนการ)
+decline;v/n;ลดลง, ปฏิเสธ; การลดลง
+decrease;v/n;ลดลง; การลดลง
+deliverable;n;ผลงานที่ต้องส่งมอบ
+demand;n/v;ความต้องการ (ตลาด); เรียกร้อง
+demographic;n/adj;กลุ่มประชากร; ด้านประชากร
+design;n/v;การออกแบบ; ออกแบบ
+designer;n;นักออกแบบ
+develop;v;พัฒนา
+development;n;การพัฒนา
+diplomat;n;นักการทูต
+diplomatic;adj;ทางการทูต, มีชั้นเชิง
+director;n;ผู้อำนวยการ, กรรมการ
+diversify;v;กระจายความเสี่ยง, ขยายให้หลากหลาย
+diversity;n;ความหลากหลาย
+division;n;ฝ่าย, แผนก, การแบ่ง
+e-commerce;n;พาณิชย์อิเล็กทรอนิกส์
+economic;adj;ทางเศรษฐกิจ
+economics;n;เศรษฐศาสตร์
+economist;n;นักเศรษฐศาสตร์
+economy;n;เศรษฐกิจ
+endorse;v;รับรอง, สนับสนุน, เป็นพรีเซนเตอร์
+endorsement;n;การรับรอง, การสนับสนุน
+enterprise;n;องค์กรธุรกิจ, กิจการ
+entrepreneur;n;ผู้ประกอบการ
+establish
+establishment;n;การก่อตั้ง, สถานประกอบการ
+evaluate
+evaluation
+execute;v;ดำเนินการ, ปฏิบัติ
+execution;n;การดำเนินการ
+executive;n/adj;ผู้บริหาร; เกี่ยวกับการบริหาร
+expand
+expansion;n;การขยายตัว
+expansive;adj;กว้างขวาง
+expedite;v;เร่งดำเนินการ
+exploit;v;ใช้ประโยชน์, เอาเปรียบ
+export;v/n;ส่งออก; สินค้าส่งออก
+exporter;n;ผู้ส่งออก
+federal;adj;ของรัฐบาลกลาง
+feedback;n;ความคิดเห็นตอบกลับ
+firm;n/adj;บริษัท; มั่นคง, แน่นอน
+flyer;n;ใบปลิว
+forecast
+founder;n;ผู้ก่อตั้ง
+franchise;n;แฟรนไชส์, สิทธิ์ในการดำเนินกิจการ
+global;adj;ทั่วโลก
+globalization;n;โลกาภิวัตน์
+goal;n;เป้าหมาย
+governance;n;การกำกับดูแล
+growth;n;การเติบโต
+half-off;adj;ลดครึ่งราคา
+headline;n;พาดหัวข่าว
+hierarchy;n;ลำดับชั้น (องค์กร)
+impact;n/v;ผลกระทบ; ส่งผลกระทบ
+implement
+implementation;n;การนำไปปฏิบัติ
+in-store;adj;ภายในร้าน
+incorporate;v;รวมเข้า, จดทะเบียนเป็นบริษัท
+initiative;n;โครงการริเริ่ม, ความคิดริเริ่ม
+innovate;v;คิดค้นสิ่งใหม่
+innovation;n;นวัตกรรม
+innovative;adj;เป็นนวัตกรรม, สร้างสรรค์
+issue;n/v;ประเด็น, ฉบับ; ออก (เอกสาร)
+joint;adj;ร่วมกัน
+journal;n;วารสาร
+large-scale;adj;ขนาดใหญ่
+launch;v/n;เปิดตัว; การเปิดตัว
+lead;v/n;นำ; ผู้มีโอกาสเป็นลูกค้า, เบาะแส
+leader;n;ผู้นำ
+leadership;n;ความเป็นผู้นำ
+limited;adj;จำกัด
+listing;n;รายการ, ประกาศ (ขาย/เช่า)
+logistics;n;โลจิสติกส์
+logo;n;โลโก้
+loyal;adj;ภักดี
+loyalty;n;ความภักดี
+manage;v;จัดการ, บริหาร
+management;n;การบริหาร, ฝ่ายบริหาร
+manager;n;ผู้จัดการ
+managerial;adj;เกี่ยวกับการบริหาร
+mandate;n/v;คำสั่ง, อาณัติ; สั่งการ
+markdown;n;การลดราคา
+market;n/v;ตลาด; ทำการตลาด
+marketer;n;นักการตลาด
+marketing;n;การตลาด
+marketplace;n;ตลาด
+maximize;v;เพิ่มให้มากที่สุด
+media;n;สื่อ
+merchandise
+merchant;n;พ่อค้า
+merge;v;ควบรวม
+merger;n;การควบรวมกิจการ
+milestone;n;หมุดหมาย, ความสำเร็จสำคัญ
+mission;n;พันธกิจ, ภารกิจ
+monopoly;n;การผูกขาด
+multinational;adj;ข้ามชาติ
+negotiable;adj;ต่อรองได้
+negotiate;v;เจรจาต่อรอง
+negotiation;n;การเจรจา
+networking;n;การสร้างเครือข่ายสัมพันธ์
+niche;n;ตลาดเฉพาะกลุ่ม
+nonprofit;adj/n;ไม่แสวงหากำไร; องค์กรไม่แสวงหากำไร
+offer
+offering;n;สิ่งที่เสนอขาย, ผลิตภัณฑ์
+outlook;n;แนวโน้ม, มุมมอง
+outperform;v;ทำได้ดีกว่า
+outreach;n;การเข้าถึง (กลุ่มเป้าหมาย)
+outsell;v;ขายได้มากกว่า
+outsourcing;n;การจ้างภายนอก
+outstanding;adj;โดดเด่น; ค้างชำระ
+overestimate;v;ประเมินสูงเกินไป
+oversee;v;ควบคุมดูแล
+oversight;n;การกำกับดูแล; การมองข้าม
+partner;n;หุ้นส่วน
+partnership;n;ความเป็นหุ้นส่วน
+patent;n/v;สิทธิบัตร; จดสิทธิบัตร
+patronage;n;การอุดหนุน (ของลูกค้า)
+policy
+portfolio;n;แฟ้มผลงาน, กลุ่มการลงทุน
+presentation;n;การนำเสนอ
+press conference;n;การแถลงข่าว
+price;n/v;ราคา; ตั้งราคา
+privatization;n;การแปรรูปเป็นเอกชน
+product;n;ผลิตภัณฑ์
+profile;n;ประวัติย่อ, ข้อมูลโดยสังเขป
+promote;v;ส่งเสริม, เลื่อนตำแหน่ง
+promotion;n;การส่งเสริมการขาย, การเลื่อนตำแหน่ง
+promotional;adj;เพื่อการส่งเสริมการขาย
+proposal;n;ข้อเสนอ
+proprietary;adj;ที่เป็นกรรมสิทธิ์
+proprietor;n;เจ้าของกิจการ
+prospect;n;โอกาส, ลูกค้าที่คาดหวัง
+publication;n;สิ่งพิมพ์, การตีพิมพ์
+publicist;n;ผู้ประชาสัมพันธ์
+publicity;n;การประชาสัมพันธ์, ชื่อเสียงในสื่อ
+publicize;v;ประชาสัมพันธ์
+publish;v;ตีพิมพ์, เผยแพร่
+publisher;n;สำนักพิมพ์
+quotation
+quote;n/v;ใบเสนอราคา; เสนอราคา, อ้างอิง
+rally;v/n;ฟื้นตัว, รวมพล; การชุมนุม
+ranking;n;การจัดอันดับ
+rating;n;คะแนนนิยม, การจัดอันดับ
+readership;n;จำนวนผู้อ่าน
+recognition;n;การยอมรับ, การยกย่อง
+renegotiate;v;เจรจาใหม่
+report;n/v;รายงาน
+represent;v;เป็นตัวแทน
+representation;n;การเป็นตัวแทน
+representative;n;ตัวแทน
+resale;n;การขายต่อ
+research;n/v;การวิจัย; วิจัย
+resell;v;ขายต่อ
+restructure;v;ปรับโครงสร้าง
+retail;n/adj;การค้าปลีก
+retailer;n;ผู้ค้าปลีก
+royalty;n;ค่าลิขสิทธิ์
+sale;n;การขาย, การลดราคา
+salesclerk;n;พนักงานขายหน้าร้าน
+salesperson;n;พนักงานขาย
+scheme;n;แผนการ, โครงการ
+scope;n;ขอบเขต
+sector;n;ภาคส่วน
+segment;n;ส่วน, กลุ่ม (ตลาด)
+sell;v;ขาย
+sell out;phr v;ขายหมด
+seller;n;ผู้ขาย
+service;n;บริการ
+showcase;v/n;จัดแสดง; ตู้โชว์
+showroom;n;ห้องแสดงสินค้า
+slogan;n;คำขวัญ, สโลแกน
+solicit;v;ขอ, ชักชวน
+solicitor;n;ทนายความ (UK), ผู้ชักชวน
+specialize;v;เชี่ยวชาญเฉพาะด้าน
+spokesperson;n;โฆษก
+sponsor;n/v;ผู้สนับสนุน; สนับสนุน
+stake;n;หุ้นส่วน, ส่วนได้เสีย
+stakeholder;n;ผู้มีส่วนได้ส่วนเสีย
+stock;n;หุ้น, สินค้าในสต็อก
+strategic;adj;เชิงกลยุทธ์
+strategy
+streamline;v;ปรับให้คล่องตัว
+subsidiary;n;บริษัทลูก
+symposium;n;การประชุมวิชาการ
+tactic;n;ยุทธวิธี
+target;n/v;เป้าหมาย; มุ่งเป้า
+territory;n;อาณาเขต, เขตการขาย
+testimonial;n;คำรับรอง (จากลูกค้า)
+thrive;v;เจริญรุ่งเรือง
+tracking;n;การติดตาม
+trade;n/v;การค้า; ค้าขาย
+trademark;n;เครื่องหมายการค้า
+transparency;n;ความโปร่งใส
+treaty;n;สนธิสัญญา
+trend;n;แนวโน้ม
+turnaround;n;การพลิกฟื้น, เวลาดำเนินการ
+turnout;n;จำนวนผู้เข้าร่วม
+upfront;adj/adv;ล่วงหน้า (จ่ายก่อน)
+upturn;n;การปรับตัวดีขึ้น
+vend;v;ขาย
+venture;n;กิจการเสี่ยง, การร่วมทุน
+viable;adj;เป็นไปได้, ใช้การได้
+vision;n;วิสัยทัศน์
+wholesale;n/adj;การค้าส่ง
+wholesaler;n;ผู้ค้าส่ง
+workflow;n;ขั้นตอนการทำงาน
+
+@ topic-office | Office | สำนักงาน
+accessory;n;อุปกรณ์เสริม
+address;n/v;ที่อยู่; กล่าวปราศรัย, จัดการ (ปัญหา)
+adhesive;n/adj;กาว; ที่ยึดติด
+administrative;adj;ด้านการบริหาร/ธุรการ
+administrator;n;ผู้ดูแลระบบ, ผู้บริหาร
+agenda;n;วาระการประชุม
+air conditioner;n;เครื่องปรับอากาศ
+appliance
+archive;n/v;แฟ้มเก็บเอกสาร; จัดเก็บ
+atrium;n;โถงกลางอาคาร
+badge;n;บัตรประจำตัว, ป้ายชื่อ
+banner;n;ป้ายผ้า, แบนเนอร์
+bench;n;ม้านั่ง
+bin;n;ถัง, กล่องเก็บของ
+binder;n;แฟ้มห่วง
+blank;adj/n;ว่าง; ช่องว่าง
+board
+boardroom;n;ห้องประชุมกรรมการ
+bookcase;n;ตู้หนังสือ
+booklet;n;หนังสือเล่มเล็ก, คู่มือ
+bookshelf;n;ชั้นหนังสือ
+briefcase;n;กระเป๋าเอกสาร
+bulletin board;n;กระดานประกาศ
+cabinet;n;ตู้
+calendar;n;ปฏิทิน
+cartridge;n;ตลับหมึก
+ceiling;n;เพดาน
+checklist;n;รายการตรวจสอบ
+cleaner;n;พนักงานทำความสะอาด, น้ำยาทำความสะอาด
+clerical;adj;เกี่ยวกับงานเสมียน/ธุรการ
+clerk;n;เสมียน, พนักงาน
+clip;n;คลิปหนีบ
+clipboard;n;คลิปบอร์ด
+committee
+confer;v;ปรึกษาหารือ, มอบ (ปริญญา/รางวัล)
+conference;n;การประชุม
+confidential;adj;ลับ
+copy;n/v;สำเนา; ทำสำเนา
+copyright;n;ลิขสิทธิ์
+correspondence
+corridor;n;ทางเดิน
+cubicle;n;คอกทำงาน
+deadline;n;กำหนดเวลาส่ง
+delegate
+delegation;n;คณะผู้แทน, การมอบหมาย
+department;n;แผนก
+departmental;adj;ของแผนก
+designate;v;กำหนด, แต่งตั้ง
+desk;n;โต๊ะทำงาน
+directory
+document;n/v;เอกสาร; บันทึก
+documentation;n;เอกสารประกอบ
+draft;n/v;ร่าง; ร่าง (เอกสาร)
+drawer;n;ลิ้นชัก
+duplicate
+edit;v;แก้ไข, ตัดต่อ
+editor;n;บรรณาธิการ
+editorial;n/adj;บทบรรณาธิการ; ด้านบรรณาธิการ
+elevator;n;ลิฟต์
+enclose;v;แนบมาด้วย, ล้อมรอบ
+enclosure;n;สิ่งที่แนบมา
+envelope
+equipment;n;อุปกรณ์
+extension;n;เบอร์ต่อ, การขยายเวลา
+fax;n/v;แฟกซ์
+file;n/v;แฟ้ม; ยื่น, จัดเก็บ
+filing;n;การจัดเก็บเอกสาร
+fill out;phr v;กรอก (แบบฟอร์ม)
+fixture;n;อุปกรณ์ที่ติดตั้งถาวร
+floor;n;พื้น, ชั้น
+folder;n;แฟ้ม
+form;n;แบบฟอร์ม
+format;n;รูปแบบ
+furniture;n;เฟอร์นิเจอร์
+guideline;n;แนวทาง
+hallway;n;ทางเดินในอาคาร
+hand out;phr v;แจก
+handbook;n;คู่มือ
+handout;n;เอกสารแจก
+heading;n;หัวข้อ
+headquarters
+inbox;n;กล่องจดหมายเข้า
+ink;n;หมึก
+itemize;v;แจกแจงเป็นรายการ
+keynote;n;ปาฐกถาหลัก
+label;n/v;ฉลาก; ติดฉลาก
+layout;n;การจัดวาง, ผัง
+letter;n;จดหมาย
+lighting;n;แสงสว่าง, ระบบไฟ
+locker;n;ตู้ล็อกเกอร์
+loudspeaker;n;ลำโพง
+mail;n/v;ไปรษณีย์; ส่งไปรษณีย์
+mailing;n;การส่งไปรษณีย์
+maintenance;n;การบำรุงรักษา
+manual;n/adj;คู่มือ; ใช้มือ
+meeting;n;การประชุม
+memo;n;บันทึกภายใน
+misprint;n;การพิมพ์ผิด
+newsletter;n;จดหมายข่าว
+notepad;n;สมุดฉีก
+pamphlet;n;แผ่นพับ
+paperwork;n;งานเอกสาร
+partition;n;ฉากกั้น
+photocopier;n;เครื่องถ่ายเอกสาร
+photocopy;n/v;สำเนาถ่าย; ถ่ายเอกสาร
+planner;n;สมุดวางแผน, ผู้วางแผน
+post;v/n;ติดประกาศ, ส่ง; ตำแหน่ง
+postage;n;ค่าไปรษณีย์
+postal;adj;ทางไปรษณีย์
+poster;n;โปสเตอร์
+posting;n;ประกาศ (รับสมัครงาน)
+print;v;พิมพ์
+printer;n;เครื่องพิมพ์
+printout;n;เอกสารที่พิมพ์ออกมา
+procedure;n;ขั้นตอน
+projector;n;เครื่องฉาย
+proofread;v;พิสูจน์อักษร
+rack;n;ชั้นวาง, ราว
+rearrange;v;จัดใหม่
+reception;n;แผนกต้อนรับ, งานเลี้ยงรับรอง
+receptionist;n;พนักงานต้อนรับ
+record;n/v;บันทึก; บันทึก
+reference;n;การอ้างอิง, ผู้รับรอง
+register;v/n;ลงทะเบียน; ทะเบียน
+registration;n;การลงทะเบียน
+reorganize;v;จัดระเบียบใหม่
+reprint;v/n;พิมพ์ซ้ำ
+restroom;n;ห้องน้ำ
+schedule;n/v;ตารางเวลา; กำหนดเวลา
+secretary;n;เลขานุการ
+security;n;ความปลอดภัย, ฝ่ายรักษาความปลอดภัย
+seminar;n;สัมมนา
+send out;phr v;ส่งออกไป
+shelving;n;ชั้นวาง (โดยรวม)
+shred;v;ทำลายเอกสาร (ย่อย)
+signature;n;ลายเซ็น
+slide;n;สไลด์
+stamp;n/v;แสตมป์, ตราประทับ; ประทับตรา
+staple;n/v;ลวดเย็บ; เย็บกระดาษ
+stapler;n;ที่เย็บกระดาษ
+stationery;n;เครื่องเขียน
+stockroom;n;ห้องเก็บของ
+supplies;n;วัสดุสิ้นเปลือง, ของใช้
+tape;n;เทป
+telecommute;v;ทำงานจากที่บ้าน
+teleconference;n;การประชุมทางไกล
+template;n;แม่แบบ
+toner;n;ผงหมึก
+typographical;adj;เกี่ยวกับการพิมพ์ (typo)
+videoconference;n;การประชุมทางวิดีโอ
+voicemail;n;ข้อความเสียง
+warranty;n;การรับประกันสินค้า
+whiteboard;n;ไวต์บอร์ด
+worksheet;n;แบบฟอร์มทำงาน
+workspace;n;พื้นที่ทำงาน
+workstation;n;จุดทำงาน, โต๊ะคอมพิวเตอร์
+
+@ topic-finance | Finance & Accounting | การเงิน & บัญชี
+account;n;บัญชี, ลูกค้า (บัญชี)
+accountant;n;นักบัญชี
+accounting;n;การบัญชี
+accrue;v;สะสม, พอกพูน
+asset;n;สินทรัพย์
+assurance
+audit
+balance
+bank;n;ธนาคาร
+banker;n;นายธนาคาร
+banking;n;การธนาคาร
+beneficiary;n;ผู้รับผลประโยชน์
+bill;n/v;บิล; เรียกเก็บเงิน
+billing;n;การเรียกเก็บเงิน
+bond;n;พันธบัตร
+borrower;n;ผู้กู้
+broker;n;นายหน้า
+budget;n/v;งบประมาณ; ตั้งงบ
+budgetary;adj;ด้านงบประมาณ
+calculate
+calculation;n;การคำนวณ
+capital;n;เงินทุน
+cash;n/v;เงินสด; ขึ้นเงิน
+cashier;n;แคชเชียร์
+certificate;n;ใบรับรอง
+certify;v;รับรอง
+charge;n/v;ค่าธรรมเนียม; เรียกเก็บ
+check;n;เช็ค, ใบเสร็จ (ร้านอาหาร)
+checking account;n;บัญชีกระแสรายวัน
+claim;n/v;การเรียกร้อง; อ้างสิทธิ์
+compensate;v;ชดเชย
+compensation
+cost
+credit;n;เครดิต, ยอดเงินเข้า
+credit card;n;บัตรเครดิต
+currency
+debit;n/v;การหักบัญชี
+debt
+deduct
+deductible;adj/n;หักลดหย่อนได้; ส่วนแรกที่ต้องจ่ายเอง
+deduction;n;การหักลดหย่อน
+deficit
+deposit
+disclosure;n;การเปิดเผย (ข้อมูล)
+discount
+discrepancy;n;ความคลาดเคลื่อน
+earnings;n;รายได้, กำไร
+estimate;n/v;ประมาณการ
+exchange;n/v;การแลกเปลี่ยน; แลก
+expenditure;n;รายจ่าย
+expense;n;ค่าใช้จ่าย
+expiration;n;การหมดอายุ
+expire;v;หมดอายุ
+fee;n;ค่าธรรมเนียม
+finance;n/v;การเงิน; จัดหาเงินทุน
+financial;adj;ทางการเงิน
+financing;n;การจัดหาเงินทุน
+fiscal;adj;เกี่ยวกับงบประมาณ/การคลัง
+fraud
+fund;n/v;กองทุน; ให้ทุน
+fund-raiser;n;งานระดมทุน
+funding;n;เงินทุน
+grant;n/v;เงินทุนให้เปล่า; อนุญาต
+gross;adj;รวม (ก่อนหัก)
+income
+incur;v;ก่อให้เกิด (ค่าใช้จ่าย)
+index;n;ดัชนี
+inflation
+installment;n;งวด (ผ่อนชำระ)
+insurance;n;ประกันภัย
+insure;v;ทำประกัน
+interest
+invest
+investment;n;การลงทุน
+investor;n;นักลงทุน
+invoice
+lend;v;ให้กู้, ให้ยืม
+lender;n;ผู้ให้กู้
+loan
+loss;n;การขาดทุน, ความสูญเสีย
+margin;n;ส่วนต่าง (กำไร), ขอบ
+miscalculation;n;การคำนวณผิด
+monetary;adj;ทางการเงิน
+overcharge;v;เก็บเงินเกิน
+overdue;adj;เกินกำหนด
+overhead;n;ค่าใช้จ่ายดำเนินงาน
+overspend;v;ใช้จ่ายเกิน
+owe;v;เป็นหนี้
+paycheck;n;เช็คเงินเดือน
+payment;n;การชำระเงิน
+payroll;n;บัญชีเงินเดือน
+penalty;n;ค่าปรับ
+pension;n;เงินบำนาญ
+premium;n/adj;เบี้ยประกัน; ระดับพรีเมียม
+prepaid;adj;จ่ายล่วงหน้า
+proceeds;n;รายได้ (จากการขาย/งาน)
+profit;n;กำไร
+profitability;n;ความสามารถในการทำกำไร
+profitable;adj;มีกำไร
+projection;n;การคาดการณ์
+prosperity;n;ความรุ่งเรือง
+quarter;n;ไตรมาส
+quarterly;adj;รายไตรมาส
+rate;n;อัตรา
+ratio;n;อัตราส่วน
+rebate;n;เงินคืน
+receipt;n;ใบเสร็จ
+recession;n;ภาวะเศรษฐกิจถดถอย
+refund;n/v;เงินคืน; คืนเงิน
+refundable;adj;ขอคืนเงินได้
+reimburse;v;ชดใช้เงินคืน
+reimbursement
+reinvest;v;ลงทุนซ้ำ
+repay;v;ชำระคืน
+repayment;n;การชำระคืน
+revenue
+salary
+settlement;n;การชำระหนี้, ข้อยุติ
+share;n/v;หุ้น; แบ่งปัน
+shareholder;n;ผู้ถือหุ้น
+short-term;adj;ระยะสั้น
+shortfall;n;การขาดแคลน
+speculate;v;เก็งกำไร, คาดเดา
+spending;n;การใช้จ่าย
+statement;n;ใบแจ้งยอด, แถลงการณ์
+stockholder;n;ผู้ถือหุ้น
+subsidize;v;อุดหนุน
+subsidy;n;เงินอุดหนุน
+subtotal;n;ยอดรวมย่อย
+sum;n;จำนวนเงิน, ผลรวม
+surcharge;n;ค่าธรรมเนียมเพิ่ม
+tax;n;ภาษี
+taxpayer;n;ผู้เสียภาษี
+teller;n;พนักงานธนาคาร
+transaction
+treasury;n;คลัง
+trustee;n;ผู้ดูแลทรัพย์สิน
+turnover;n;ยอดขาย, อัตราการลาออก
+valuation;n;การประเมินมูลค่า
+voucher;n;บัตรกำนัล
+withdraw;v;ถอน (เงิน)
+withdrawal;n;การถอนเงิน
+withhold;v;หักไว้, ระงับ

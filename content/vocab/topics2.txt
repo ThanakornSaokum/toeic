@@ -1,0 +1,595 @@
+@ topic-technical | Technical & IT | เทคนิค & ไอที
+access;n/v;การเข้าถึง; เข้าถึง
+app;n;แอปพลิเคชัน
+audiovisual;adj;โสตทัศน์
+automate;v;ทำให้เป็นอัตโนมัติ
+automatic;adj;อัตโนมัติ
+backup;n;ข้อมูลสำรอง
+broadband;n;อินเทอร์เน็ตความเร็วสูง
+browser;n;เบราว์เซอร์
+bug;n;ข้อผิดพลาดของโปรแกรม
+cable;n;สายเคเบิล
+cellular;adj;เกี่ยวกับโทรศัพท์มือถือ
+charger;n;ที่ชาร์จ
+circuit;n;วงจร
+code;n;รหัส, โค้ด
+compression;n;การบีบอัด
+compute;v;คำนวณ
+configuration;n;การตั้งค่า
+connectivity;n;การเชื่อมต่อ
+console;n;แผงควบคุม
+data;n;ข้อมูล
+database;n;ฐานข้อมูล
+default;n;ค่าเริ่มต้น
+delete;v;ลบ
+deploy;v;นำไปใช้งาน, ติดตั้ง
+desktop;n;คอมพิวเตอร์ตั้งโต๊ะ
+developer;n;นักพัฒนา
+device;n;อุปกรณ์
+digital;adj;ดิจิทัล
+disconnect;v;ตัดการเชื่อมต่อ
+disk;n;ดิสก์
+domain;n;โดเมน, ขอบเขต
+download;v;ดาวน์โหลด
+electrical;adj;เกี่ยวกับไฟฟ้า
+electrician;n;ช่างไฟฟ้า
+electricity;n;ไฟฟ้า
+electronic;adj;อิเล็กทรอนิกส์
+encryption;n;การเข้ารหัส
+engine;n;เครื่องยนต์
+engineer;n;วิศวกร
+engineering;n;วิศวกรรม
+experiment;n/v;การทดลอง; ทดลอง
+experimental;adj;เชิงทดลอง
+filter;n/v;ตัวกรอง; กรอง
+flowchart;n;ผังงาน
+fuse;n;ฟิวส์
+grid;n;ตาราง, โครงข่าย (ไฟฟ้า)
+hardware;n;ฮาร์ดแวร์
+headphone;n;หูฟัง
+homepage;n;หน้าแรกเว็บไซต์
+install;v;ติดตั้ง
+installation;n;การติดตั้ง
+interface;n;ส่วนต่อประสาน
+intranet;n;เครือข่ายภายในองค์กร
+keyboard;n;แป้นพิมพ์
+keypad;n;แป้นกดตัวเลข
+keyword;n;คำสำคัญ
+laboratory;n;ห้องปฏิบัติการ
+laptop;n;แล็ปท็อป
+link;n/v;ลิงก์; เชื่อมโยง
+log in;phr v;เข้าสู่ระบบ
+mechanic;n;ช่างเครื่อง
+mechanical;adj;เกี่ยวกับเครื่องจักร
+module;n;โมดูล, ส่วนประกอบ
+multimedia;n;มัลติมีเดีย
+navigate;v;นำทาง, ใช้งาน (เว็บ)
+navigation;n;การนำทาง
+network;n;เครือข่าย
+offline;adj;ออฟไลน์
+online;adj;ออนไลน์
+overheat;v;ร้อนเกินไป
+password;n;รหัสผ่าน
+plug;n/v;ปลั๊ก; เสียบปลั๊ก
+precision;n;ความแม่นยำ
+processor;n;หน่วยประมวลผล
+programmer;n;โปรแกรมเมอร์
+protocol;n;โปรโตคอล, ระเบียบปฏิบัติ
+prototype;n;ต้นแบบ
+recharge;v;ชาร์จใหม่
+rechargeable;adj;ชาร์จได้
+reset;v;ตั้งค่าใหม่
+router;n;เราเตอร์
+satellite;n;ดาวเทียม
+scan;v;สแกน
+scanner;n;เครื่องสแกน
+screen;n;หน้าจอ
+searchable;adj;ค้นหาได้
+sensor;n;เซ็นเซอร์
+server;n;เซิร์ฟเวอร์
+shutdown;n;การปิดระบบ
+simulate;v;จำลอง
+simulation;n;การจำลอง
+software;n;ซอฟต์แวร์
+spreadsheet;n;สเปรดชีต
+surveillance;n;การเฝ้าระวัง
+technical;adj;ทางเทคนิค
+technician;n;ช่างเทคนิค
+technological;adj;ทางเทคโนโลยี
+technology;n;เทคโนโลยี
+telecommunication;n;โทรคมนาคม
+transmission;n;การส่ง (สัญญาณ)
+transmit;v;ส่ง (สัญญาณ)
+troubleshoot;v;แก้ไขปัญหา
+tutorial;n;บทเรียนสอนใช้งาน
+uninstall;v;ถอนการติดตั้ง
+unplug;v;ถอดปลั๊ก
+unsubscribe;v;ยกเลิกการสมัครรับ
+update;v/n;อัปเดต
+upgrade;v/n;อัปเกรด
+upload;v;อัปโหลด
+user;n;ผู้ใช้
+username;n;ชื่อผู้ใช้
+virtual;adj;เสมือน
+virus;n;ไวรัส
+website;n;เว็บไซต์
+wire;n;สายไฟ
+wireless;adj;ไร้สาย
+wiring;n;การเดินสายไฟ
+
+@ topic-entertainment | Entertainment | บันเทิง
+album;n;อัลบั้ม
+amusement;n;ความบันเทิง
+animation;n;แอนิเมชัน
+arena;n;สนามกีฬาในร่ม, เวที
+artifact;n;โบราณวัตถุ
+artist;n;ศิลปิน
+artistic;adj;ทางศิลปะ
+artwork;n;งานศิลปะ
+athlete;n;นักกีฬา
+athletic;adj;ทางกรีฑา/กีฬา
+attraction;n;สถานที่ท่องเที่ยว, สิ่งดึงดูด
+audition;n/v;การออดิชัน
+auditorium
+ballroom;n;ห้องบอลรูม
+band;n;วงดนตรี
+casino;n;คาสิโน
+championship;n;การแข่งขันชิงแชมป์
+choir;n;คณะนักร้องประสานเสียง
+cinema;n;โรงภาพยนตร์
+circus;n;ละครสัตว์
+classical;adj;คลาสสิก
+club;n;สโมสร
+clubhouse;n;คลับเฮาส์
+comedian;n;นักแสดงตลก
+comedy;n;ภาพยนตร์/ละครตลก
+concert;n;คอนเสิร์ต
+convention;n;การประชุมใหญ่, งานมหกรรม
+costar;n;นักแสดงร่วม
+curator;n;ภัณฑารักษ์
+dancer;n;นักเต้น
+drama;n;ละคร
+entertain;v;ให้ความบันเทิง, รับรอง (แขก)
+entertainer;n;นักแสดง, ผู้ให้ความบันเทิง
+entertainment;n;ความบันเทิง
+event;n;งาน, เหตุการณ์
+exhibit;n/v;สิ่งที่จัดแสดง; จัดแสดง
+exhibition;n;นิทรรศการ
+expo;n;งานแสดงสินค้า
+exposition;n;นิทรรศการ, การอธิบาย
+festival;n;เทศกาล
+film;n/v;ภาพยนตร์; ถ่ายทำ
+filmmaker;n;ผู้สร้างภาพยนตร์
+finale;n;ฉากจบ
+fireworks;n;ดอกไม้ไฟ
+gala;n;งานกาลา
+gallery;n;หอศิลป์
+lyric;n;เนื้อเพลง
+mural;n;ภาพจิตรกรรมฝาผนัง
+museum;n;พิพิธภัณฑ์
+musical;n/adj;ละครเพลง; เกี่ยวกับดนตรี
+musician;n;นักดนตรี
+national park;n;อุทยานแห่งชาติ
+opera;n;อุปรากร
+orchestra;n;วงออร์เคสตรา
+parade;n;ขบวนพาเหรด
+pavilion;n;ศาลา, อาคารจัดแสดง
+premiere;n;รอบปฐมทัศน์
+quartet;n;วงสี่ชิ้น
+raffle;n;การจับฉลาก
+recital;n;การแสดงเดี่ยว (ดนตรี)
+rehearsal;n;การซ้อม
+rehearse;v;ซ้อม
+souvenir;n;ของที่ระลึก
+spectacular;adj;ตระการตา
+spectator;n;ผู้ชม
+sponsorship;n;การสนับสนุน
+symphony;n;ซิมโฟนี
+televise;v;ถ่ายทอดทางโทรทัศน์
+theater;n;โรงละคร
+theatrical;adj;เกี่ยวกับละคร
+tournament;n;การแข่งขัน
+trophy;n;ถ้วยรางวัล
+venue;n;สถานที่จัดงาน
+
+@ topic-travel | Travel | การเดินทาง
+aboard;adv/prep;บนยานพาหนะ
+abroad;adv;ต่างประเทศ
+accommodate
+accommodation;n;ที่พัก
+aircraft;n;อากาศยาน
+airfare;n;ค่าตั๋วเครื่องบิน
+airline;n;สายการบิน
+arrival
+aviation;n;การบิน
+baggage
+boarding pass;n;บัตรผ่านขึ้นเครื่อง
+cabin;n;ห้องโดยสาร, กระท่อม
+charter;v/n;เช่าเหมา
+check in;phr v;เช็กอิน
+checkout;n;การเช็กเอาต์, จุดชำระเงิน
+commute;v/n;เดินทางไปทำงาน
+commuter
+concourse;n;โถงผู้โดยสาร
+cruise;n;การล่องเรือ
+depart;v;ออกเดินทาง
+departure
+destination
+detour;n;ทางเลี่ยง
+disembark;v;ลงจาก (เรือ/เครื่องบิน)
+embark;v;ขึ้น (เรือ/เครื่อง), เริ่มต้น
+escort;v/n;คุ้มกัน, พาไป; ผู้นำทาง
+expressway;n;ทางด่วน
+fare;n;ค่าโดยสาร
+ferry;n;เรือข้ามฟาก
+harbor;n;ท่าเรือ
+highway;n;ทางหลวง
+inn;n;โรงแรมเล็ก
+itinerary
+journey;n;การเดินทาง
+landing;n;การลงจอด
+layover;n;การแวะพักระหว่างทาง
+luggage;n;กระเป๋าเดินทาง
+mileage;n;ระยะไมล์
+nonrefundable;adj;ไม่คืนเงิน
+nonstop;adj;บินตรง, ไม่แวะ
+overbook;v;รับจองเกิน
+overnight;adj/adv;ค้างคืน
+overseas;adj/adv;ต่างประเทศ
+passenger;n;ผู้โดยสาร
+passport;n;หนังสือเดินทาง
+pier;n;ท่าเทียบเรือ
+pilot;n;นักบิน
+platform;n;ชานชาลา
+port;n;ท่าเรือ
+railway;n;ทางรถไฟ
+reservation;n;การจอง
+resort;n;รีสอร์ต
+route;n;เส้นทาง
+runway;n;ทางวิ่งเครื่องบิน
+sail;v;แล่นเรือ
+seaside;n;ชายทะเล
+shuttle;n;รถรับส่ง
+sightseeing;n;การเที่ยวชม
+stow;v;เก็บ (สัมภาระ)
+subway;n;รถไฟใต้ดิน
+suitcase;n;กระเป๋าเดินทาง
+terminal;n;อาคารผู้โดยสาร
+toll;n;ค่าผ่านทาง
+tour;n/v;ทัวร์; ท่องเที่ยว
+tourism;n;การท่องเที่ยว
+tourist;n;นักท่องเที่ยว
+transit;n;การผ่าน, การขนส่ง
+transport;v/n;ขนส่ง
+transportation;n;การขนส่ง
+travel;v/n;เดินทาง
+traveler;n;นักเดินทาง
+trip;n;การเดินทาง, ทริป
+vacation;n;วันหยุดพักร้อน
+visa;n;วีซ่า
+
+@ topic-personnel | Personnel | บุคลากร
+advancement;n;ความก้าวหน้า
+applicant;n;ผู้สมัคร
+apprentice;n;เด็กฝึกงาน
+apprenticeship;n;การฝึกงาน
+assistant
+benefit
+bonus;n;โบนัส
+candidate
+career;n;อาชีพการงาน
+certification;n;การรับรอง, ใบรับรอง
+coach;n/v;ผู้ฝึกสอน; ฝึกสอน
+counselor;n;ที่ปรึกษา
+coworker;n;เพื่อนร่วมงาน
+credential;n;คุณวุฒิ, หลักฐานคุณสมบัติ
+diploma;n;ประกาศนียบัตร
+dismissal;n;การไล่ออก
+employ;v;จ้าง
+employee;n;ลูกจ้าง, พนักงาน
+employer;n;นายจ้าง
+employment;n;การจ้างงาน
+enroll;v;ลงทะเบียนเรียน
+enrollment;n;การลงทะเบียน
+freelance;adj;อิสระ, ฟรีแลนซ์
+full-time;adj;เต็มเวลา
+graduate;n/v;ผู้สำเร็จการศึกษา; จบการศึกษา
+harassment;n;การล่วงละเมิด, การคุกคาม
+hire
+incentive
+intern;n;นักศึกษาฝึกงาน
+internship;n;การฝึกงาน
+interview;n/v;การสัมภาษณ์
+job;n;งาน
+junior;adj;ระดับต้น, รุ่นน้อง
+labor;n;แรงงาน
+layoff;n;การปลดพนักงาน
+leave;n;การลา
+manpower;n;กำลังคน
+overtime;n;การทำงานล่วงเวลา
+part-time;adj;นอกเวลา
+perk;n;สิทธิพิเศษ
+personnel;n;บุคลากร, ฝ่ายบุคคล
+placement;n;การจัดวางตำแหน่งงาน
+qualification;n;คุณสมบัติ
+qualified;adj;มีคุณสมบัติ
+qualify;v;มีคุณสมบัติ
+raise;n/v;การขึ้นเงินเดือน; ยกขึ้น
+rank;n/v;ตำแหน่ง, ยศ; จัดอันดับ
+reassignment;n;การย้ายงาน
+recruit
+recruiter;n;ผู้สรรหาบุคลากร
+recruitment;n;การสรรหา
+relocation;n;การย้ายที่ทำงาน
+resign;v;ลาออก
+resignation;n;การลาออก
+résumé;n;ประวัติย่อ
+retire;v;เกษียณ
+retiree;n;ผู้เกษียณ
+retirement;n;การเกษียณ
+roster;n;รายชื่อ, ตารางเวร
+senior;adj;อาวุโส
+seniority;n;ความอาวุโส
+staff;n;พนักงาน
+subordinate;n;ผู้ใต้บังคับบัญชา
+superintendent;n;ผู้ควบคุมดูแล
+supervise;v;ควบคุมดูแล
+supervision;n;การควบคุมดูแล
+supervisor;n;หัวหน้างาน
+tenure;n;วาระการดำรงตำแหน่ง
+termination;n;การเลิกจ้าง
+time off;n;วันหยุด, การลา
+timecard;n;บัตรลงเวลา
+trainee;n;ผู้รับการฝึกอบรม
+trainer;n;ผู้ฝึกอบรม
+training;n;การฝึกอบรม
+transcript;n;ใบแสดงผลการเรียน
+tuition;n;ค่าเล่าเรียน
+understaffed;adj;พนักงานไม่พอ
+unemployed;adj;ว่างงาน
+unemployment;n;การว่างงาน
+union;n;สหภาพแรงงาน
+vacancy;n;ตำแหน่งว่าง, ห้องว่าง
+wage;n;ค่าจ้าง
+welfare;n;สวัสดิการ
+workforce;n;แรงงาน, กำลังคน
+
+@ topic-dining | Dining | ร้านอาหาร
+appetizer;n;อาหารเรียกน้ำย่อย
+bake;v;อบ
+bakery;n;ร้านเบเกอรี่
+banquet
+barbecue;n;บาร์บีคิว
+beverage
+bistro;n;ร้านอาหารเล็กๆ
+buffet;n;บุฟเฟต์
+cafeteria;n;โรงอาหาร
+canteen;n;โรงอาหาร
+cater;v;จัดเลี้ยง
+caterer;n;ผู้รับจัดเลี้ยง
+catering;n;การจัดเลี้ยง
+chef;n;พ่อครัว
+chop;v;สับ
+cookbook;n;ตำราอาหาร
+cuisine;n;อาหาร (แบบเฉพาะชาติ)
+culinary;adj;เกี่ยวกับการทำอาหาร
+delicacy;n;อาหารชั้นเลิศ
+delicious;adj;อร่อย
+dessert;n;ของหวาน
+dine;v;รับประทานอาหาร
+diner;n;ผู้รับประทาน, ร้านอาหาร
+gourmet;adj/n;อาหารชั้นดี; นักชิม
+host;n/v;เจ้าภาพ; จัดงาน
+ingredient;n;ส่วนผสม
+kitchenware;n;เครื่องครัว
+luncheon;n;อาหารกลางวัน (ทางการ)
+menu;n;เมนู
+napkin;n;ผ้าเช็ดปาก
+oven;n;เตาอบ
+pastry;n;ขนมอบ
+picnic;n;ปิกนิก
+plate;n;จาน
+platter;n;จานใหญ่
+portion;n;ส่วน, ปริมาณ
+recipe;n;สูตรอาหาร
+refreshment;n;ของว่าง, เครื่องดื่ม
+reservation
+restaurant;n;ร้านอาหาร
+restaurateur;n;เจ้าของร้านอาหาร
+sauce;n;ซอส
+sauté;v;ผัด
+seafood;n;อาหารทะเล
+seating;n;ที่นั่ง
+snack;n;ของว่าง
+tableware;n;ภาชนะบนโต๊ะอาหาร
+topping;n;หน้า (อาหาร)
+utensil;n;เครื่องใช้ในครัว
+vegetarian;n/adj;มังสวิรัติ
+waiter;n;บริกร
+waitstaff;n;พนักงานเสิร์ฟ
+
+@ topic-health | Health | สุขภาพ
+allergic;adj;แพ้
+allergy;n;อาการแพ้
+ambulance;n;รถพยาบาล
+checkup;n;การตรวจสุขภาพ
+chronic;adj;เรื้อรัง
+clinic;n;คลินิก
+clinical;adj;ทางคลินิก
+cure;n/v;การรักษา; รักษา
+dental;adj;เกี่ยวกับฟัน
+dentist;n;ทันตแพทย์
+diagnose;v;วินิจฉัย
+diagnosis;n;การวินิจฉัย
+disability;n;ความพิการ
+disease;n;โรค
+dosage;n;ขนาดยา
+dose;n;ปริมาณยา
+fitness;n;ความฟิต, การออกกำลังกาย
+heal;v;รักษาให้หาย
+healthcare;n;การดูแลสุขภาพ
+hospital;n;โรงพยาบาล
+hygiene;n;สุขอนามัย
+illness;n;ความเจ็บป่วย
+immune;adj;มีภูมิคุ้มกัน
+infection;n;การติดเชื้อ
+injection;n;การฉีดยา
+medical;adj;ทางการแพทย์
+medication;n;ยา
+medicine;n;ยา, การแพทย์
+nurse;n;พยาบาล
+nutrition;n;โภชนาการ
+nutritionist;n;นักโภชนาการ
+patient;n/adj;ผู้ป่วย; อดทน
+pharmaceutical;adj/n;ทางเภสัชกรรม; ยา
+pharmacist;n;เภสัชกร
+pharmacy;n;ร้านขายยา
+physician;n;แพทย์
+prescribe;v;สั่งจ่ายยา
+prescription;n;ใบสั่งยา
+recuperation;n;การพักฟื้น
+rehabilitation;n;การฟื้นฟูสมรรถภาพ
+surgeon;n;ศัลยแพทย์
+surgery;n;การผ่าตัด
+symptom;n;อาการ
+therapist;n;นักบำบัด
+therapy;n;การบำบัด
+treatment;n;การรักษา
+veterinarian;n;สัตวแพทย์
+vitamin;n;วิตามิน
+ward;n;หอผู้ป่วย
+
+@ topic-manufacturing | Manufacturing | การผลิต
+assemble
+assembly;n;การประกอบ, การชุมนุม
+batch;n;ชุด, ล็อต (การผลิต)
+blueprint;n;พิมพ์เขียว
+component;n;ส่วนประกอบ
+construction
+container;n;ตู้คอนเทนเนอร์, ภาชนะ
+contamination;n;การปนเปื้อน
+conveyor;n;สายพานลำเลียง
+crane;n;ปั้นจั่น
+crate;n;ลังไม้
+defect
+defective;adj;ชำรุด, มีตำหนิ
+dismantle;v;รื้อถอน
+distribute
+distribution;n;การจัดจำหน่าย
+dock;n;ท่าขนถ่ายสินค้า
+durability;n;ความทนทาน
+factory;n;โรงงาน
+forklift;n;รถยก
+fuel;n;เชื้อเพลิง
+gauge;n/v;เครื่องวัด; วัด
+hazard;n;อันตราย
+hazardous;adj;เป็นอันตราย
+industrial;adj;ทางอุตสาหกรรม
+industry;n;อุตสาหกรรม
+inspect;v;ตรวจสอบ
+inspection
+inspector;n;ผู้ตรวจสอบ
+inventory
+load;v/n;บรรทุก; สิ่งบรรทุก
+loading;n;การขนขึ้น
+machinery;n;เครื่องจักร
+manufacture;v;ผลิต
+manufacturer
+manufacturing;n;การผลิต
+materials;n;วัสดุ
+output;n;ผลผลิต
+packaging;n;บรรจุภัณฑ์
+plant;n;โรงงาน, พืช
+production;n;การผลิต
+quality;n;คุณภาพ
+raw;adj;ดิบ (วัตถุดิบ)
+recycle;v;รีไซเคิล
+restock;v;เติมสต็อก
+spoilage;n;การเน่าเสีย
+storage;n;การเก็บรักษา, ที่เก็บ
+storeroom;n;ห้องเก็บของ
+textile;n;สิ่งทอ
+unload;v;ขนลง
+vessel;n;เรือ, ภาชนะ
+warehouse;n;คลังสินค้า
+workbench;n;โต๊ะช่าง
+
+@ topic-housing | Housing | ที่อยู่อาศัย
+amenity;n;สิ่งอำนวยความสะดวก
+apartment;n;อพาร์ตเมนต์
+basement;n;ชั้นใต้ดิน
+closet;n;ตู้เสื้อผ้า
+condominium;n;คอนโดมิเนียม
+cottage;n;บ้านหลังเล็ก
+disrepair;n;สภาพทรุดโทรม
+dormitory;n;หอพัก
+drain;n/v;ท่อระบายน้ำ; ระบายน้ำ
+driveway;n;ทางเข้าบ้าน (รถ)
+estate;n;ที่ดิน, ทรัพย์สิน
+exterior;n/adj;ภายนอก
+furnish;v;ตกแต่ง (ใส่เฟอร์นิเจอร์)
+furnishing;n;เครื่องเรือน
+garage;n;โรงรถ
+heating;n;ระบบทำความร้อน
+housekeeping;n;งานแม่บ้าน
+housing;n;ที่อยู่อาศัย
+landlord;n;เจ้าของที่ให้เช่า
+lease;n/v;สัญญาเช่า; ให้เช่า
+lodging;n;ที่พัก
+mortgage;n;การจำนอง, สินเชื่อบ้าน
+occupancy;n;การเข้าพัก, อัตราการเข้าพัก
+occupant;n;ผู้อยู่อาศัย
+parking;n;ที่จอดรถ
+patio;n;ลานบ้าน
+plumber;n;ช่างประปา
+plumbing;n;ระบบประปา
+porch;n;ระเบียงหน้าบ้าน
+property;n;ทรัพย์สิน, อสังหาริมทรัพย์
+real estate;n;อสังหาริมทรัพย์
+remodel;v;ปรับปรุงใหม่
+renovate
+renovation;n;การปรับปรุง
+rent;n/v;ค่าเช่า; เช่า
+rental;n/adj;การเช่า; ให้เช่า
+renter;n;ผู้เช่า
+repair;n/v;การซ่อม; ซ่อม
+residence;n;ที่พักอาศัย
+resident;n;ผู้อยู่อาศัย
+residential;adj;เกี่ยวกับที่อยู่อาศัย
+roof;n;หลังคา
+shelter;n;ที่พักพิง
+sprinkler;n;หัวฉีดน้ำ
+tenant;n;ผู้เช่า
+upkeep;n;การบำรุงรักษา
+utility;n;สาธารณูปโภค (ค่าน้ำ/ไฟ)
+vacate;v;ย้ายออก, ปล่อยว่าง
+
+@ topic-purchasing | Purchasing & Shipping | การจัดซื้อ & จัดส่ง
+bid;n/v;การเสนอราคา; ประมูล
+buyer;n;ผู้ซื้อ
+cargo;n;สินค้าบรรทุก
+contract;n/v;สัญญา; ทำสัญญา
+contractor;n;ผู้รับเหมา
+courier;n;พนักงานส่งเอกสาร
+deliver;v;ส่ง
+delivery;n;การจัดส่ง
+dispatch;v/n;ส่งออกไป; การส่ง
+distributor;n;ผู้จัดจำหน่าย
+freight;n;การขนส่งสินค้า, ค่าระวาง
+goods;n;สินค้า
+guarantee;n/v;การรับประกัน; รับประกัน
+import;v/n;นำเข้า; สินค้านำเข้า
+order;n/v;คำสั่งซื้อ; สั่ง
+out of stock;adj phr;สินค้าหมด
+package;n;พัสดุ
+parcel;n;พัสดุ
+preorder;n/v;การสั่งจองล่วงหน้า
+procure;v;จัดหา
+procurement;n;การจัดซื้อจัดจ้าง
+purchase;n/v;การซื้อ; ซื้อ
+ship;v;ส่ง (สินค้า)
+shipment;n;การขนส่ง, สินค้าที่ส่ง
+shipping;n;การจัดส่ง
+supplier;n;ผู้จัดหาสินค้า
+tender;n;การประกวดราคา
+vendor;n;ผู้ขาย

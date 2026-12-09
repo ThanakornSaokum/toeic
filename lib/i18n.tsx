@@ -6,6 +6,7 @@ export type Lang = "en" | "th";
 const dict = {
   // nav
   "nav.home": { en: "Tests", th: "ข้อสอบ" },
+  "nav.vocab": { en: "Vocabulary", th: "คำศัพท์" },
   "nav.guide": { en: "TOEIC Guide", th: "คู่มือ TOEIC" },
   "nav.stats": { en: "Dashboard", th: "สถิติ" },
   "nav.mistakes": { en: "Mistakes", th: "ข้อที่ผิด" },

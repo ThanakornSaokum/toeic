@@ -4,6 +4,7 @@ import type { Session } from "@supabase/supabase-js";
 import { authEnabled, getSupabase } from "./supabase";
 import { storage } from "./storage";
 import { flushOutbox, pullAll } from "./sync";
+import { vocab } from "./vocabStore";
 
 export type SyncStatus = "loading" | "guest" | "syncing" | "synced" | "offline";
 
@@ -50,7 +51,9 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     const run = async () => {
       if (pull) setStatus("syncing");
       let ok = await flushOutbox(sb, uid);
+      if (ok) ok = await vocab.flush(sb, uid).catch(() => false);
       if (ok && pull) ok = await pullAll(sb, uid);
+      if (ok && pull) ok = await vocab.pull(sb, uid).catch(() => false);
       if (storage.userId === uid) setStatus(ok ? "synced" : "offline");
     };
     busy.current = run().finally(() => {
@@ -70,6 +73,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
       const uid = u?.id ?? null;
       if (uid !== storage.userId) {
         storage.setUser(uid); // ถ้ามีข้อมูล guest จะย้ายเข้าบัญชีนี้
+        vocab.adoptGuest();
         setUser(u ? { id: u.id, email: u.email ?? "" } : null);
         if (uid) await sync(true);
         else setStatus("guest");
@@ -145,7 +149,8 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     if (!sb || !uid) return;
     clearTimeout(timer.current);
     await busy.current;
-    const flushed = await flushOutbox(sb, uid).catch(() => false);
+    const flushed =
+      (await flushOutbox(sb, uid).catch(() => false)) && (await vocab.flush(sb, uid).catch(() => false)) && !vocab.hasDirty();
     await sb.auth.signOut();
     storage.setUser(null);
     // sync ครบแล้ว → ลบแคชออกจากเครื่อง (เครื่องสาธารณะจะไม่เหลือข้อมูล)

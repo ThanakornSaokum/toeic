@@ -14,7 +14,7 @@ export default function NavBar() {
     return (
       <Link
         href={href}
-        className={`whitespace-nowrap rounded-full px-3 py-1.5 text-sm font-semibold transition ${
+        className={`whitespace-nowrap rounded-full px-2.5 py-1.5 text-[13px] font-semibold sm:px-3 sm:text-sm transition ${
           active ? "bg-brand-50 text-brand-700" : "text-slate-600 hover:bg-slate-100"
         }`}
       >
@@ -33,6 +33,7 @@ export default function NavBar() {
         </Link>
         <nav className="hidden items-center gap-1 md:flex">
           {item("/", t("nav.home"))}
+          {item("/vocab", t("nav.vocab"))}
           {item("/guide", t("nav.guide"))}
           {item("/dashboard", t("nav.stats"))}
           {item("/mistakes", t("nav.mistakes"))}
@@ -40,8 +41,9 @@ export default function NavBar() {
         <LangToggle />
         <UserMenu />
       </div>
-      <nav className="flex items-center justify-around gap-1 border-t border-slate-900/5 px-2 py-1.5 md:hidden">
+      <nav className="flex items-center justify-around gap-0.5 overflow-x-auto border-t border-slate-900/5 px-2 py-1.5 md:hidden">
         {item("/", t("nav.home"))}
+        {item("/vocab", t("nav.vocab"))}
         {item("/guide", t("nav.guide"))}
         {item("/dashboard", t("nav.stats"))}
         {item("/mistakes", t("nav.mistakes"))}

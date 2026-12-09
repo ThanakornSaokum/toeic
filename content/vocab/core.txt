@@ -1,0 +1,215 @@
+# TOEIC Core 7 sets — detailed cards
+# format: word | pos | Thai meaning | synonyms | example (EN) | example (TH)
+# headwords follow opendurian's 7 TOEIC topic sets; meanings, synonyms and sentences are written for this app.
+
+@ core-business | Set 1 · Business | ชุด 1 · ธุรกิจ
+abide by | phr v | ปฏิบัติตาม, ยึดถือ (กฎ/ข้อตกลง) | comply with, follow, obey | All vendors must abide by the safety regulations while on site. | ผู้ขายทุกรายต้องปฏิบัติตามกฎความปลอดภัยขณะอยู่ในพื้นที่
+assurance | n | การรับประกัน, ความมั่นใจ | guarantee, promise, pledge | The manager gave us her assurance that the order would arrive by Friday. | ผู้จัดการยืนยันกับเราว่าคำสั่งซื้อจะมาถึงภายในวันศุกร์
+correspondence | n | การติดต่อทางจดหมาย/อีเมล, จดหมายโต้ตอบ | communication, letters, mail | Please keep copies of all correspondence with the client. | กรุณาเก็บสำเนาจดหมายโต้ตอบทั้งหมดกับลูกค้าไว้
+characteristic of | adj phr | เป็นลักษณะเฉพาะของ | typical of, distinctive of | Quick delivery is characteristic of our new courier service. | การส่งของรวดเร็วเป็นลักษณะเด่นของบริการขนส่งใหม่ของเรา
+collaborative | adj | ที่ร่วมมือกัน | cooperative, joint, team-based | The design was the result of a collaborative effort between two departments. | งานออกแบบนี้เป็นผลจากความร่วมมือของสองแผนก
+considerably | adv | อย่างมาก, อย่างมีนัยสำคัญ | significantly, substantially, greatly | Sales rose considerably after the advertising campaign. | ยอดขายเพิ่มขึ้นอย่างมากหลังแคมเปญโฆษณา
+determine | v | กำหนด, ตัดสิน, หาคำตอบ | decide, establish, find out | An inspector will determine the cause of the delay. | ผู้ตรวจสอบจะหาสาเหตุของความล่าช้า
+distinct | adj | แตกต่างชัดเจน, โดดเด่น | different, separate, clear | The two products serve distinct groups of customers. | สินค้าสองตัวนี้รองรับกลุ่มลูกค้าที่แตกต่างกันชัดเจน
+establish | v | ก่อตั้ง, สร้าง, จัดตั้ง | found, set up, create | The company was established in 1998 in Osaka. | บริษัทก่อตั้งเมื่อปี 1998 ที่โอซากะ
+obligate | v | บังคับ, ผูกมัด (ทางกฎหมาย/สัญญา) | require, bind, oblige | The contract obligates the supplier to replace damaged items. | สัญญาบังคับให้ผู้จัดส่งต้องเปลี่ยนสินค้าที่เสียหาย
+resolve | v | แก้ไข (ปัญหา), ตัดสินใจแน่วแน่ | settle, solve, fix | Our technicians resolved the network problem within an hour. | ช่างของเราแก้ปัญหาเครือข่ายได้ภายในหนึ่งชั่วโมง
+specific | adj | เฉพาะเจาะจง, ชัดเจน | particular, precise, exact | Please give specific instructions for the delivery address. | กรุณาให้คำแนะนำที่ชัดเจนสำหรับที่อยู่จัดส่ง
+attract | v | ดึงดูด | draw, appeal to, lure | The new store design is meant to attract younger shoppers. | การออกแบบร้านใหม่มีจุดประสงค์เพื่อดึงดูดผู้ซื้อวัยหนุ่มสาว
+consume | v | บริโภค, ใช้ (ทรัพยากร/เวลา) | use up, spend, eat | The old printers consume too much electricity. | เครื่องพิมพ์รุ่นเก่ากินไฟมากเกินไป
+convince | v | โน้มน้าว, ทำให้เชื่อ | persuade, assure, win over | She convinced the board to invest in the project. | เธอโน้มน้าวคณะกรรมการให้ลงทุนในโครงการ
+productive | adj | ที่ให้ผลดี, มีประสิทธิผล | efficient, fruitful, effective | It was a productive meeting, and we agreed on a budget. | เป็นการประชุมที่ได้ผล และเราตกลงงบประมาณกันได้
+satisfaction | n | ความพึงพอใจ | contentment, fulfillment, approval | Customer satisfaction is our top priority. | ความพึงพอใจของลูกค้าคือสิ่งสำคัญที่สุดของเรา
+consequence | n | ผลที่ตามมา | result, outcome, effect | As a consequence of the storm, all flights were canceled. | ผลจากพายุทำให้เที่ยวบินทั้งหมดถูกยกเลิก
+consider | v | พิจารณา, ไตร่ตรอง | think about, weigh, regard | We are considering opening a branch in Bangkok. | เรากำลังพิจารณาเปิดสาขาในกรุงเทพฯ
+reputation | n | ชื่อเสียง | name, standing, image | The hotel has an excellent reputation for service. | โรงแรมนี้มีชื่อเสียงดีเยี่ยมด้านการบริการ
+advance | n/v | ความก้าวหน้า; ก้าวหน้า, (in advance) ล่วงหน้า | progress, improvement, move forward | Please register in advance to receive a discount. | กรุณาลงทะเบียนล่วงหน้าเพื่อรับส่วนลด
+evaluate | v | ประเมิน | assess, appraise, judge | Supervisors evaluate each employee's performance twice a year. | หัวหน้าประเมินผลงานพนักงานแต่ละคนปีละสองครั้ง
+gather | v | รวบรวม, ชุมนุม | collect, assemble, compile | The team gathered feedback from over 500 customers. | ทีมรวบรวมความคิดเห็นจากลูกค้ากว่า 500 คน
+offer | v/n | เสนอ; ข้อเสนอ | provide, propose, deal | The store is offering free shipping this week. | ร้านเสนอส่งฟรีในสัปดาห์นี้
+primarily | adv | โดยหลัก, ส่วนใหญ่ | mainly, chiefly, mostly | The workshop is primarily for new employees. | เวิร์กช็อปนี้จัดขึ้นสำหรับพนักงานใหม่เป็นหลัก
+strategy | n | กลยุทธ์ | plan, approach, tactic | Our marketing strategy focuses on social media. | กลยุทธ์การตลาดของเราเน้นที่โซเชียลมีเดีย
+substitution | n | การแทนที่, การทดแทน | replacement, swap, alternative | No substitutions are allowed on the lunch menu. | ไม่สามารถเปลี่ยนรายการอาหารในเมนูมื้อกลางวันได้
+accommodate | v | รองรับ, จัดที่พักให้, ปรับให้เข้ากับ | hold, house, adapt to | The conference room can accommodate up to 50 people. | ห้องประชุมรองรับได้สูงสุด 50 คน
+association | n | สมาคม, ความเกี่ยวข้อง | organization, society, connection | He is a member of the National Restaurant Association. | เขาเป็นสมาชิกสมาคมร้านอาหารแห่งชาติ
+client | n | ลูกค้า (ที่ใช้บริการ) | customer, patron, account | Ms. Tan is meeting a new client this afternoon. | คุณแทนจะพบลูกค้ารายใหม่บ่ายนี้
+advantageous | adj | ที่ได้เปรียบ, เป็นประโยชน์ | beneficial, favorable, helpful | The new location is advantageous for international shipping. | ทำเลใหม่ได้เปรียบสำหรับการขนส่งระหว่างประเทศ
+renowned | adj | มีชื่อเสียง, เลื่องลือ | famous, celebrated, well-known | The museum was designed by a renowned architect. | พิพิธภัณฑ์นี้ออกแบบโดยสถาปนิกชื่อดัง
+declare | v | ประกาศ, แถลง, สำแดง (ศุลกากร) | announce, state, proclaim | Travelers must declare any goods worth over $800. | ผู้เดินทางต้องสำแดงสินค้าที่มีมูลค่าเกิน 800 ดอลลาร์
+approve | v | อนุมัติ, เห็นด้วย | authorize, accept, endorse | The director approved the budget for next year. | ผู้อำนวยการอนุมัติงบประมาณสำหรับปีหน้า
+current | adj | ปัจจุบัน | present, existing, ongoing | Our current contract expires in June. | สัญญาปัจจุบันของเราหมดอายุในเดือนมิถุนายน
+commercial | adj/n | เชิงพาณิชย์; โฆษณา (ทีวี/วิทยุ) | business, trade, advertisement | The building is zoned for commercial use only. | อาคารนี้อยู่ในเขตสำหรับใช้เชิงพาณิชย์เท่านั้น
+downturn | n | ภาวะตกต่ำ, การชะลอตัว | decline, slump, recession | Many retailers closed stores during the economic downturn. | ผู้ค้าปลีกหลายรายปิดร้านในช่วงเศรษฐกิจตกต่ำ
+unveil | v | เปิดตัว, เปิดเผย | reveal, launch, introduce | The company will unveil its new smartphone next month. | บริษัทจะเปิดตัวสมาร์ตโฟนรุ่นใหม่เดือนหน้า
+grocery | n | ร้านขายของชำ, ของชำ | supermarket, food store, provisions | The grocery on Main Street stays open until midnight. | ร้านขายของชำบนถนนเมนเปิดถึงเที่ยงคืน
+soaring | adj | พุ่งสูงขึ้น | rising, rocketing, skyrocketing | Soaring fuel prices have increased shipping costs. | ราคาน้ำมันที่พุ่งสูงทำให้ค่าขนส่งเพิ่มขึ้น
+strategically | adv | อย่างมีกลยุทธ์, ในทำเลที่เหมาะ | tactically, deliberately, carefully | The warehouse is strategically located near the port. | คลังสินค้าตั้งอยู่ในทำเลยุทธศาสตร์ใกล้ท่าเรือ
+rapidly | adv | อย่างรวดเร็ว | quickly, swiftly, fast | Online sales are growing rapidly. | ยอดขายออนไลน์เติบโตอย่างรวดเร็ว
+obtain | v | ได้รับ, ได้มา | get, acquire, gain | Visitors must obtain a pass at the front desk. | ผู้มาติดต่อต้องรับบัตรผ่านที่เคาน์เตอร์ด้านหน้า
+charity | n | องค์กรการกุศล, การกุศล | nonprofit, foundation, donation | All proceeds from the event will go to charity. | รายได้ทั้งหมดจากงานจะมอบให้การกุศล
+calculate | v | คำนวณ | compute, work out, figure | The software calculates shipping costs automatically. | ซอฟต์แวร์คำนวณค่าจัดส่งโดยอัตโนมัติ
+additional | adj | เพิ่มเติม | extra, further, more | Additional chairs will be brought in for the seminar. | จะนำเก้าอี้เพิ่มเข้ามาสำหรับสัมมนา
+take over as | phr v | รับตำแหน่ง...แทน | succeed, replace, assume the role of | Mr. Lee will take over as CEO in January. | คุณลีจะรับตำแหน่งซีอีโอแทนในเดือนมกราคม
+
+@ core-office | Set 2 · Office | ชุด 2 · สำนักงาน
+allocate | v | จัดสรร, แบ่งสรร | assign, distribute, allot | We allocated $5,000 for new office furniture. | เราจัดสรรงบ 5,000 ดอลลาร์สำหรับเฟอร์นิเจอร์สำนักงานใหม่
+compatible | adj | เข้ากันได้, ใช้ร่วมกันได้ | consistent, matching, suited | This ink cartridge is compatible with most laser printers. | ตลับหมึกนี้ใช้ได้กับเครื่องพิมพ์เลเซอร์ส่วนใหญ่
+duplicate | v/n/adj | ทำสำเนา; สำเนา; ซ้ำกัน | copy, replicate, double | Please make a duplicate of the signed agreement. | กรุณาทำสำเนาข้อตกลงที่ลงนามแล้ว
+affordable | adj | ราคาที่จ่ายได้, ไม่แพง | inexpensive, reasonable, economical | The apartment complex offers affordable housing for young workers. | โครงการอพาร์ตเมนต์นี้มีที่พักราคาย่อมเยาสำหรับคนทำงานรุ่นใหม่
+capacity | n | ความจุ, ขีดความสามารถ, ตำแหน่ง/บทบาท | volume, ability, role | The factory is running at full capacity. | โรงงานเดินเครื่องเต็มกำลังการผลิต
+durable | adj | ทนทาน | sturdy, long-lasting, tough | These bags are made of durable material. | กระเป๋าเหล่านี้ทำจากวัสดุที่ทนทาน
+inventory | n | สินค้าคงคลัง, รายการสต็อก | stock, supply, list | We take inventory at the end of every month. | เราตรวจนับสต็อกทุกสิ้นเดือน
+casually | adv | อย่างสบายๆ, ไม่เป็นทางการ | informally, relaxedly | Employees may dress casually on Fridays. | พนักงานแต่งกายลำลองได้ในวันศุกร์
+outdated | adj | ล้าสมัย | obsolete, old-fashioned, out-of-date | The training manual is outdated and needs revising. | คู่มือฝึกอบรมล้าสมัยและต้องปรับปรุง
+facilitate | v | อำนวยความสะดวก, ทำให้ง่ายขึ้น | ease, assist, enable | The new software will facilitate communication between offices. | ซอฟต์แวร์ใหม่จะช่วยให้การสื่อสารระหว่างสำนักงานง่ายขึ้น
+task | n | งาน, ภาระหน้าที่ | job, assignment, duty | Each intern is given a task on the first day. | นักศึกษาฝึกงานแต่ละคนได้รับมอบหมายงานในวันแรก
+urgent | adj | ด่วน, เร่งด่วน | pressing, critical, immediate | Please reply as soon as possible; the matter is urgent. | กรุณาตอบกลับโดยเร็ว เรื่องนี้ด่วน
+annual | adj | ประจำปี | yearly, once a year | The annual shareholders' meeting is held in March. | การประชุมผู้ถือหุ้นประจำปีจัดขึ้นในเดือนมีนาคม
+opposition | n | การคัดค้าน, ฝ่ายตรงข้าม | resistance, objection, rival | There was strong opposition to the new parking fees. | มีการคัดค้านค่าจอดรถใหม่อย่างหนัก
+omit | v | ละเว้น, ตัดออก | leave out, exclude, skip | His name was accidentally omitted from the list. | ชื่อของเขาถูกตัดออกจากรายชื่อโดยไม่ตั้งใจ
+collaborate | v | ร่วมมือ, ทำงานร่วมกัน | cooperate, work together, team up | The two firms collaborated on the new advertising campaign. | สองบริษัทร่วมมือกันทำแคมเปญโฆษณาใหม่
+banquet | n | งานเลี้ยง (อย่างเป็นทางการ) | dinner, feast, gala | The awards banquet will be held at the Grand Hotel. | งานเลี้ยงมอบรางวัลจะจัดที่โรงแรมแกรนด์
+revenue | n | รายได้ | income, earnings, proceeds | Revenue increased by 12 percent in the third quarter. | รายได้เพิ่มขึ้น 12 เปอร์เซ็นต์ในไตรมาสที่ 3
+renovate | v | ปรับปรุง, ซ่อมแซมใหม่ | refurbish, remodel, restore | The lobby is being renovated, so please use the side entrance. | ล็อบบี้กำลังปรับปรุง กรุณาใช้ทางเข้าด้านข้าง
+construction | n | การก่อสร้าง | building, development, assembly | Construction of the new wing will begin in May. | การก่อสร้างอาคารส่วนต่อขยายจะเริ่มในเดือนพฤษภาคม
+discuss | v | อภิปราย, หารือ | talk about, debate, review | We will discuss the budget at tomorrow's meeting. | เราจะหารือเรื่องงบประมาณในการประชุมพรุ่งนี้
+assume | v | สันนิษฐาน, รับ (ตำแหน่ง/หน้าที่) | suppose, presume, take on | Ms. Park will assume responsibility for the Tokyo office. | คุณปาร์คจะรับผิดชอบสำนักงานโตเกียว
+demonstrate | v | สาธิต, แสดงให้เห็น | show, present, prove | The sales rep demonstrated how the machine works. | ตัวแทนขายสาธิตวิธีการทำงานของเครื่อง
+headquarters | n | สำนักงานใหญ่ | head office, main office, base | The company's headquarters is located in Singapore. | สำนักงานใหญ่ของบริษัทตั้งอยู่ที่สิงคโปร์
+assistant | n | ผู้ช่วย | aide, helper, deputy | My assistant will send you the meeting schedule. | ผู้ช่วยของฉันจะส่งตารางการประชุมให้คุณ
+official | adj/n | อย่างเป็นทางการ; เจ้าหน้าที่ | formal, authorized; officer | The official announcement will be made on Monday. | การประกาศอย่างเป็นทางการจะมีขึ้นในวันจันทร์
+activate | v | เปิดใช้งาน | turn on, enable, start | Call this number to activate your new credit card. | โทรเบอร์นี้เพื่อเปิดใช้งานบัตรเครดิตใหม่ของคุณ
+inform | v | แจ้ง, บอกให้ทราบ | notify, tell, advise | Please inform the front desk if you will check out late. | กรุณาแจ้งเคาน์เตอร์ต้อนรับหากคุณจะเช็กเอาต์ช้า
+temporary | adj | ชั่วคราว | short-term, provisional, interim | We hired temporary staff for the holiday season. | เราจ้างพนักงานชั่วคราวสำหรับช่วงเทศกาล
+atmosphere | n | บรรยากาศ | environment, mood, ambience | The café has a relaxed atmosphere. | คาเฟ่มีบรรยากาศสบายๆ
+frank | adj | ตรงไปตรงมา | honest, direct, candid | We had a frank discussion about the project's problems. | เราคุยกันอย่างตรงไปตรงมาถึงปัญหาของโครงการ
+courteous | adj | สุภาพ, มีมารยาท | polite, respectful, considerate | All staff members are trained to be courteous to guests. | พนักงานทุกคนได้รับการอบรมให้สุภาพกับแขก
+region | n | ภูมิภาค, เขต | area, zone, district | Sales in the northern region have improved. | ยอดขายในภูมิภาคเหนือดีขึ้น
+aware | adj | ตระหนัก, รับรู้ | conscious, informed, mindful | Are you aware that the deadline has been moved? | คุณทราบไหมว่ากำหนดส่งถูกเลื่อนแล้ว
+inspection | n | การตรวจสอบ | examination, check, review | The elevators passed the safety inspection. | ลิฟต์ผ่านการตรวจสอบความปลอดภัย
+
+@ core-hr | Set 3 · Human Resources | ชุด 3 · ทรัพยากรบุคคล
+candidate | n | ผู้สมัคร | applicant, nominee, contender | We interviewed five candidates for the position. | เราสัมภาษณ์ผู้สมัครห้าคนสำหรับตำแหน่งนี้
+recruit | v/n | รับสมัคร, สรรหา; พนักงานใหม่ | hire, enlist; new hire | The firm plans to recruit 30 engineers this year. | บริษัทวางแผนจะรับวิศวกร 30 คนในปีนี้
+attribute | v/n | ถือว่าเป็นผลจาก; คุณสมบัติ | credit, ascribe; quality, trait | She attributes her success to hard work. | เธอเชื่อว่าความสำเร็จมาจากการทำงานหนัก
+compensation | n | ค่าตอบแทน, ค่าชดเชย | pay, salary, reimbursement | The compensation package includes health insurance. | แพ็กเกจค่าตอบแทนรวมประกันสุขภาพด้วย
+compromise | n/v | การประนีประนอม; ประนีประนอม, ทำให้เสียหาย | agreement, middle ground; settle | Both sides reached a compromise on the delivery date. | ทั้งสองฝ่ายประนีประนอมกันได้เรื่องวันส่งของ
+dependable | adj | ไว้ใจได้ | reliable, trustworthy, responsible | We need a dependable person to manage the store. | เราต้องการคนที่ไว้ใจได้มาดูแลร้าน
+describe | v | บรรยาย, อธิบายลักษณะ | explain, depict, outline | Please describe your previous work experience. | กรุณาอธิบายประสบการณ์ทำงานที่ผ่านมาของคุณ
+deserve | v | สมควรได้รับ | merit, earn, be worthy of | The team deserves credit for finishing early. | ทีมสมควรได้รับคำชมที่ทำเสร็จก่อนกำหนด
+directory | n | สมุดรายชื่อ, ไดเรกทอรี | list, index, listing | Check the staff directory for his extension number. | ดูเบอร์ต่อภายในของเขาในสมุดรายชื่อพนักงาน
+eligible | adj | มีสิทธิ์, มีคุณสมบัติเหมาะสม | qualified, entitled, suitable | Full-time employees are eligible for paid leave. | พนักงานประจำมีสิทธิ์ลาโดยได้รับค่าจ้าง
+effective | adj | มีประสิทธิผล, มีผลบังคับใช้ | successful, efficient; in effect | The new policy becomes effective on July 1. | นโยบายใหม่มีผลบังคับใช้วันที่ 1 กรกฎาคม
+enthusiastic | adj | กระตือรือร้น | eager, keen, passionate | We are looking for enthusiastic sales associates. | เรากำลังมองหาพนักงานขายที่กระตือรือร้น
+evaluation | n | การประเมินผล | assessment, appraisal, review | Your performance evaluation is scheduled for next week. | การประเมินผลงานของคุณมีกำหนดสัปดาห์หน้า
+expert | n/adj | ผู้เชี่ยวชาญ; เชี่ยวชาญ | specialist, professional; skilled | We invited an expert in data security to speak. | เราเชิญผู้เชี่ยวชาญด้านความปลอดภัยข้อมูลมาบรรยาย
+flaw | n | ข้อบกพร่อง | defect, fault, weakness | Engineers found a flaw in the design. | วิศวกรพบข้อบกพร่องในการออกแบบ
+fluent | adj | คล่อง (ภาษา) | articulate, proficient | Applicants must be fluent in English and Japanese. | ผู้สมัครต้องพูดภาษาอังกฤษและญี่ปุ่นได้คล่อง
+fulfill | v | ทำให้สำเร็จ, บรรลุ, ปฏิบัติตาม | complete, meet, satisfy | We were unable to fulfill the order on time. | เราไม่สามารถจัดส่งคำสั่งซื้อได้ทันเวลา
+hire | v | จ้าง | employ, recruit, take on | The restaurant is hiring part-time servers. | ร้านอาหารกำลังรับพนักงานเสิร์ฟพาร์ตไทม์
+impartial | adj | เป็นกลาง, ไม่ลำเอียง | neutral, fair, unbiased | An impartial panel will judge the competition. | คณะกรรมการที่เป็นกลางจะตัดสินการแข่งขัน
+impress | v | ทำให้ประทับใจ | amaze, affect, influence | Her presentation impressed the clients. | การนำเสนอของเธอทำให้ลูกค้าประทับใจ
+incentive | n | สิ่งจูงใจ | motivation, bonus, reward | Employees receive a cash incentive for meeting sales targets. | พนักงานได้รับเงินจูงใจเมื่อทำยอดขายถึงเป้า
+income | n | รายได้ | earnings, salary, revenue | Rent should not exceed one-third of your income. | ค่าเช่าไม่ควรเกินหนึ่งในสามของรายได้
+application | n | ใบสมัคร, การสมัคร, การนำไปใช้ | form, request; use | Submit your application by May 15. | ส่งใบสมัครภายในวันที่ 15 พฤษภาคม
+manner | n | ลักษณะ, วิธีการ, กิริยามารยาท | way, method, behavior | Complaints should be handled in a professional manner. | ข้อร้องเรียนควรได้รับการจัดการอย่างมืออาชีพ
+orientation | n | การปฐมนิเทศ | introduction, induction, training | New employees attend a two-day orientation. | พนักงานใหม่เข้ารับการปฐมนิเทศสองวัน
+permit | n/v | ใบอนุญาต; อนุญาต | license, pass; allow | You need a parking permit to use this lot. | คุณต้องมีใบอนุญาตจอดรถเพื่อใช้ลานนี้
+personal | adj | ส่วนตัว | private, individual, own | Please do not use office phones for personal calls. | กรุณาอย่าใช้โทรศัพท์สำนักงานโทรเรื่องส่วนตัว
+policy | n | นโยบาย | rule, guideline, procedure | Our return policy allows refunds within 30 days. | นโยบายคืนสินค้าของเราอนุญาตให้คืนเงินภายใน 30 วัน
+benefit | n/v | ผลประโยชน์, สวัสดิการ; ได้ประโยชน์ | advantage, perk; gain | The job offers excellent benefits, including a pension plan. | งานนี้มีสวัสดิการดีเยี่ยม รวมถึงแผนบำนาญ
+salary | n | เงินเดือน | pay, wage, earnings | The starting salary is negotiable. | เงินเดือนเริ่มต้นต่อรองได้
+reimbursement | n | การเบิกเงินคืน, เงินชดใช้ | repayment, refund, compensation | Submit receipts for reimbursement of travel expenses. | ส่งใบเสร็จเพื่อเบิกค่าใช้จ่ายในการเดินทาง
+
+@ core-purchasing | Set 4 · Purchasing | ชุด 4 · การจัดซื้อ
+appliance | n | เครื่องใช้ไฟฟ้า (ในบ้าน) | device, machine, gadget | The store sells kitchen appliances at discount prices. | ร้านขายเครื่องใช้ไฟฟ้าในครัวราคาลดพิเศษ
+alter | v | เปลี่ยนแปลง, แก้ (เสื้อผ้า) | change, modify, adjust | The tailor can alter the jacket by Thursday. | ช่างตัดเสื้อแก้แจ็กเก็ตได้ภายในวันพฤหัส
+advanced | adj | ก้าวหน้า, ขั้นสูง | sophisticated, modern, high-level | The lab uses the most advanced equipment available. | ห้องแล็บใช้อุปกรณ์ที่ทันสมัยที่สุด
+bargain | n/v | ของถูก, ข้อตกลง; ต่อรองราคา | deal, discount; negotiate | At that price, the sofa is a real bargain. | ราคานั้นถือว่าโซฟาตัวนี้คุ้มมาก
+break down | phr v | (เครื่อง) เสีย, แยกย่อย | fail, stop working; itemize | The delivery truck broke down on the highway. | รถส่งของเสียบนทางหลวง
+compare | v | เปรียบเทียบ | contrast, weigh, match | Compare prices online before you buy. | เปรียบเทียบราคาออนไลน์ก่อนซื้อ
+convenient | adj | สะดวก | handy, accessible, suitable | The hotel is convenient to the airport. | โรงแรมอยู่ในที่ที่สะดวกต่อการไปสนามบิน
+cost | n/v | ค่าใช้จ่าย, ราคา; มีราคา | price, expense, charge | The repair will cost about $200. | การซ่อมจะมีค่าใช้จ่ายประมาณ 200 ดอลลาร์
+customize | v | ปรับแต่งตามความต้องการ | tailor, personalize, adapt | Customers can customize the color and size of their order. | ลูกค้าปรับแต่งสีและขนาดของสินค้าที่สั่งได้
+defect | n | ข้อบกพร่อง, ตำหนิ | flaw, fault, imperfection | Every item is checked for defects before shipping. | สินค้าทุกชิ้นถูกตรวจหาตำหนิก่อนจัดส่ง
+discount | n/v | ส่วนลด; ลดราคา | reduction, markdown; reduce | Members receive a 10 percent discount. | สมาชิกได้รับส่วนลด 10 เปอร์เซ็นต์
+distribute | v | แจกจ่าย, กระจาย (สินค้า) | hand out, deliver, circulate | Please distribute the handouts before the lecture. | กรุณาแจกเอกสารก่อนการบรรยาย
+envelope | n | ซองจดหมาย | cover, packet | Enclose a stamped envelope with your request. | แนบซองติดแสตมป์มากับคำขอของคุณ
+expiration date | n | วันหมดอายุ | expiry date, end date | Check the expiration date on your passport. | ตรวจสอบวันหมดอายุของหนังสือเดินทาง
+inclusive | adj | รวมทุกอย่าง, ครอบคลุม | all-in, comprehensive, including | The price is inclusive of tax and delivery. | ราคานี้รวมภาษีและค่าจัดส่งแล้ว
+inquiry | n | การสอบถาม, คำถาม | question, query, request | Thank you for your inquiry about our services. | ขอบคุณสำหรับการสอบถามเกี่ยวกับบริการของเรา
+instruction | n | คำแนะนำ, คำสั่ง | direction, guideline, order | Read the instructions carefully before assembling. | อ่านคำแนะนำให้ละเอียดก่อนประกอบ
+invoice | n/v | ใบแจ้งหนี้; ออกใบแจ้งหนี้ | bill, statement; charge | Payment is due 30 days after the invoice date. | ต้องชำระภายใน 30 วันหลังวันที่ในใบแจ้งหนี้
+manufacturer | n | ผู้ผลิต | maker, producer, builder | Contact the manufacturer for warranty repairs. | ติดต่อผู้ผลิตเพื่อซ่อมตามการรับประกัน
+merchandise | n | สินค้า | goods, products, stock | Damaged merchandise may be returned for a full refund. | สินค้าชำรุดคืนได้และรับเงินคืนเต็มจำนวน
+quotation | n | ใบเสนอราคา, คำพูดที่ยกมา | estimate, quote, bid | Please send us a quotation for 500 units. | กรุณาส่งใบเสนอราคาสำหรับ 500 ชิ้นมาให้เรา
+satisfactory | adj | น่าพอใจ, ผ่านเกณฑ์ | acceptable, adequate, sufficient | The results of the test were satisfactory. | ผลการทดสอบอยู่ในเกณฑ์น่าพอใจ
+short | adj | สั้น, ขาด (short of = ไม่พอ) | brief; lacking, insufficient | We are short of staff this week. | สัปดาห์นี้เราขาดพนักงาน
+shrinking | adj | หดตัว, ลดลง | decreasing, declining, dwindling | Printers face a shrinking market for paper catalogs. | โรงพิมพ์เผชิญกับตลาดแคตตาล็อกกระดาษที่หดตัว
+
+@ core-finance | Set 5 · Finance | ชุด 5 · การเงิน
+accuracy | n | ความแม่นยำ, ความถูกต้อง | precision, correctness, exactness | Please check the accuracy of these figures. | กรุณาตรวจความถูกต้องของตัวเลขเหล่านี้
+analyst | n | นักวิเคราะห์ | examiner, researcher, specialist | Financial analysts expect profits to rise. | นักวิเคราะห์การเงินคาดว่ากำไรจะเพิ่มขึ้น
+affect | v | ส่งผลกระทบต่อ | influence, impact, change | The strike may affect delivery schedules. | การนัดหยุดงานอาจกระทบตารางการจัดส่ง
+adviser | n | ที่ปรึกษา | consultant, counselor, mentor | She works as a financial adviser for small businesses. | เธอเป็นที่ปรึกษาทางการเงินให้ธุรกิจขนาดเล็ก
+auction | n/v | การประมูล; ประมูลขาย | sale, bidding; sell | The painting sold for $2 million at auction. | ภาพวาดขายได้ 2 ล้านดอลลาร์ในการประมูล
+audit | n/v | การตรวจสอบบัญชี; ตรวจสอบบัญชี | inspection, review; examine | An external firm will audit our accounts next month. | บริษัทภายนอกจะตรวจสอบบัญชีของเราเดือนหน้า
+balance | n | ยอดคงเหลือ, ความสมดุล | remainder, rest; equilibrium | The remaining balance is due upon delivery. | ยอดคงเหลือต้องชำระเมื่อส่งของ
+bankruptcy | n | การล้มละลาย | insolvency, ruin, failure | The airline filed for bankruptcy last year. | สายการบินยื่นล้มละลายเมื่อปีที่แล้ว
+commit | v | ผูกมัด, ทุ่มเท, ให้คำมั่น | pledge, dedicate, devote | The city has committed $3 million to the park project. | เมืองให้คำมั่นทุ่มงบ 3 ล้านดอลลาร์ให้โครงการสวนสาธารณะ
+currency | n | สกุลเงิน | money, cash, legal tender | You can exchange currency at the airport. | คุณแลกเงินตราต่างประเทศได้ที่สนามบิน
+debt | n | หนี้ | liability, loan, obligation | The company has paid off most of its debt. | บริษัทชำระหนี้ส่วนใหญ่แล้ว
+deduct | v | หัก (เงิน) | subtract, take off, withhold | Taxes are deducted from your paycheck each month. | ภาษีถูกหักจากเงินเดือนของคุณทุกเดือน
+deficit | n | การขาดดุล | shortfall, loss, deficiency | The department is operating at a deficit. | แผนกนี้ดำเนินงานแบบขาดดุล
+deposit | n/v | เงินมัดจำ, เงินฝาก; ฝากเงิน | down payment; bank | A 20 percent deposit is required to reserve the hall. | ต้องวางมัดจำ 20 เปอร์เซ็นต์เพื่อจองห้องจัดงาน
+forecast | n/v | การพยากรณ์; คาดการณ์ | prediction, projection; predict | The sales forecast for next year looks positive. | การคาดการณ์ยอดขายปีหน้าดูเป็นบวก
+fraud | n | การฉ้อโกง | deception, scam, swindle | The bank uses software to detect credit card fraud. | ธนาคารใช้ซอฟต์แวร์ตรวจจับการฉ้อโกงบัตรเครดิต
+inflation | n | ภาวะเงินเฟ้อ | price rise, increase | Inflation has pushed up the cost of raw materials. | เงินเฟ้อทำให้ต้นทุนวัตถุดิบสูงขึ้น
+interest | n | ดอกเบี้ย, ความสนใจ | charge, return; attention | The loan has an interest rate of 4 percent. | เงินกู้นี้มีอัตราดอกเบี้ย 4 เปอร์เซ็นต์
+invest | v | ลงทุน | fund, finance, put money into | The firm plans to invest heavily in solar energy. | บริษัทวางแผนลงทุนอย่างหนักในพลังงานแสงอาทิตย์
+loan | n/v | เงินกู้; ให้ยืม | credit, advance; lend | She took out a loan to expand her bakery. | เธอกู้เงินเพื่อขยายร้านเบเกอรี่
+transaction | n | การทำธุรกรรม | deal, transfer, exchange | Every transaction is recorded in the system. | ทุกธุรกรรมถูกบันทึกในระบบ
+
+@ core-management | Set 6 · Management | ชุด 6 · การบริหาร
+accidental | adj | โดยบังเอิญ, ไม่ตั้งใจ | unintentional, chance, unexpected | The data loss was accidental. | การสูญหายของข้อมูลเกิดขึ้นโดยไม่ตั้งใจ
+assessment | n | การประเมิน | evaluation, appraisal, analysis | A risk assessment must be completed before the project starts. | ต้องประเมินความเสี่ยงให้เสร็จก่อนเริ่มโครงการ
+assure | v | รับรอง, ทำให้มั่นใจ | guarantee, promise, reassure | I can assure you that your data is safe. | ฉันรับรองได้ว่าข้อมูลของคุณปลอดภัย
+acutely | adv | อย่างรุนแรง, อย่างชัดแจ้ง | keenly, sharply, intensely | Managers are acutely aware of the budget problems. | ผู้จัดการตระหนักดีถึงปัญหางบประมาณ
+assemble | v | ประกอบ, รวมตัว | put together, build; gather | Volunteers assembled in the lobby at 8 a.m. | อาสาสมัครรวมตัวกันที่ล็อบบี้ตอน 8 โมงเช้า
+committee | n | คณะกรรมการ | board, panel, council | The planning committee meets every Tuesday. | คณะกรรมการวางแผนประชุมทุกวันอังคาร
+conclude | v | สรุป, จบ, ตัดสินว่า | end, finish; decide | The conference concluded with a speech by the CEO. | การประชุมปิดท้ายด้วยสุนทรพจน์ของซีอีโอ
+conduct | v/n | ดำเนินการ, จัด; ความประพฤติ | carry out, run; behavior | We conducted a survey of 1,000 shoppers. | เราทำแบบสำรวจผู้ซื้อ 1,000 คน
+delegate | v/n | มอบหมาย (งาน); ผู้แทน | assign, entrust; representative | Good managers know how to delegate tasks. | ผู้จัดการที่ดีรู้วิธีมอบหมายงาน
+discussion | n | การอภิปราย, การหารือ | talk, conversation, debate | The proposal is still under discussion. | ข้อเสนอยังอยู่ระหว่างการพิจารณาหารือ
+drastically | adv | อย่างรุนแรง, อย่างมาก | severely, radically, sharply | Costs have been drastically reduced. | ต้นทุนถูกลดลงอย่างมาก
+expand | v | ขยาย | enlarge, grow, extend | The chain plans to expand into Vietnam. | เครือร้านวางแผนขยายไปเวียดนาม
+figure out | phr v | หาคำตอบ, เข้าใจ | work out, solve, understand | We need to figure out why sales dropped. | เราต้องหาให้ได้ว่าทำไมยอดขายถึงลดลง
+generate | v | ก่อให้เกิด, สร้าง | produce, create, bring in | The new product line generated $5 million in sales. | สินค้าไลน์ใหม่สร้างยอดขาย 5 ล้านดอลลาร์
+implement | v | นำไปใช้, ดำเนินการ | carry out, execute, apply | The company will implement the new system in April. | บริษัทจะเริ่มใช้ระบบใหม่ในเดือนเมษายน
+institute | v/n | ก่อตั้ง, เริ่มใช้; สถาบัน | introduce, establish; organization | The hospital instituted a new visiting policy. | โรงพยาบาลเริ่มใช้นโยบายการเยี่ยมไข้ใหม่
+interfere | v | แทรกแซง, รบกวน | intervene, disrupt, hinder | Construction noise may interfere with the meeting. | เสียงก่อสร้างอาจรบกวนการประชุม
+lengthy | adj | ยาว, ยืดเยื้อ | long, extended, prolonged | After a lengthy discussion, the board approved the plan. | หลังการหารือที่ยืดเยื้อ คณะกรรมการอนุมัติแผน
+minimize | v | ลดให้น้อยที่สุด | reduce, decrease, lessen | We want to minimize delays for our customers. | เราต้องการลดความล่าช้าต่อลูกค้าให้น้อยที่สุด
+priority | n | สิ่งที่สำคัญเป็นอันดับแรก | precedence, first concern | Safety is our highest priority. | ความปลอดภัยคือสิ่งสำคัญที่สุดของเรา
+
+@ core-travel | Set 7 · Travel & Entertainment | ชุด 7 · ท่องเที่ยวและบันเทิง
+aisle | n | ทางเดิน (ระหว่างแถวที่นั่ง/ชั้นวาง) | passage, walkway, corridor | Would you prefer a window or an aisle seat? | คุณต้องการที่นั่งริมหน้าต่างหรือริมทางเดิน
+amateur | adj/n | สมัครเล่น; มือสมัครเล่น | nonprofessional, hobbyist | The festival features work by amateur photographers. | เทศกาลนี้จัดแสดงผลงานของช่างภาพสมัครเล่น
+announcement | n | ประกาศ | notice, statement, declaration | Please listen for the boarding announcement. | กรุณาฟังประกาศเรียกขึ้นเครื่อง
+apologize | v | ขอโทษ | say sorry, express regret | We apologize for the inconvenience. | เราขออภัยในความไม่สะดวก
+apology | n | คำขอโทษ | regret, excuse | Please accept our apology for the delay. | กรุณารับคำขอโทษของเราสำหรับความล่าช้า
+applaud | v | ปรบมือ, ชื่นชม | clap, praise, cheer | The audience applauded at the end of the concert. | ผู้ชมปรบมือเมื่อคอนเสิร์ตจบ
+arrival | n | การมาถึง | coming, entrance, landing | Check the arrival time on the board. | ดูเวลาที่มาถึงบนกระดาน
+arrive | v | มาถึง | reach, get to, land | The train will arrive at platform 3. | รถไฟจะมาถึงชานชาลาที่ 3
+audience | n | ผู้ชม, ผู้ฟัง | spectators, viewers, crowd | The show attracted an audience of 5,000. | การแสดงดึงดูดผู้ชมได้ 5,000 คน
+auditorium | n | หอประชุม | hall, theater, assembly room | The lecture will take place in the main auditorium. | การบรรยายจะจัดที่หอประชุมใหญ่
+baggage | n | สัมภาระ | luggage, bags | Each passenger may check two pieces of baggage. | ผู้โดยสารแต่ละคนโหลดสัมภาระได้สองชิ้น
+beverage | n | เครื่องดื่ม | drink, refreshment | Snacks and beverages will be served during the break. | จะมีของว่างและเครื่องดื่มเสิร์ฟระหว่างพัก
+board | v/n | ขึ้น (ยานพาหนะ); คณะกรรมการ, กระดาน | get on, embark; committee | Passengers may now board the plane. | ผู้โดยสารขึ้นเครื่องได้แล้ว
+cancellation | n | การยกเลิก | annulment, calling off | Cancellations must be made 24 hours in advance. | ต้องยกเลิกล่วงหน้า 24 ชั่วโมง
+commuter | n | ผู้เดินทางไปทำงานเป็นประจำ | traveler, passenger | The early train is crowded with commuters. | รถไฟเที่ยวเช้าแน่นไปด้วยคนเดินทางไปทำงาน
+complaint | n | ข้อร้องเรียน | grievance, protest, criticism | We received a complaint about the noise. | เราได้รับข้อร้องเรียนเรื่องเสียงดัง
+complimentary | adj | ฟรี (ที่ให้บริการ), ที่ชมเชย | free, courtesy; flattering | Guests enjoy a complimentary breakfast. | แขกได้รับอาหารเช้าฟรี
+departure | n | การออกเดินทาง | leaving, exit, takeoff | Please arrive two hours before departure. | กรุณามาถึงก่อนเวลาออกเดินทางสองชั่วโมง
+destination | n | จุดหมายปลายทาง | stop, terminus, goal | Kyoto is a popular destination for tourists. | เกียวโตเป็นจุดหมายยอดนิยมของนักท่องเที่ยว
+itinerary | n | กำหนดการเดินทาง | schedule, route, travel plan | Your travel itinerary has been emailed to you. | กำหนดการเดินทางของคุณถูกส่งทางอีเมลแล้ว

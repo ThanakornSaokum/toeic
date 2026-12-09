@@ -1,4 +1,5 @@
 -- TOEIC Practice — Supabase schema
+-- ฟีเจอร์คำศัพท์/โปรไฟล์ผู้ใช้: รันไฟล์ supabase/002_profiles_vocab.sql ต่อจากไฟล์นี้
 -- วิธีใช้: Supabase Dashboard → SQL Editor → New query → วางทั้งไฟล์ → Run
 -- รันซ้ำได้ (idempotent)
 
