@@ -5,7 +5,6 @@ import { DECKS, GROUPS, wordIdsOf, type Deck } from "@/lib/vocab";
 import { vocab, useVocabVersion, today } from "@/lib/vocabStore";
 import { useLang } from "@/lib/i18n";
 import GoalCard from "@/components/vocab/GoalCard";
-import ProgressPanel from "@/components/vocab/ProgressPanel";
 import { useMounted } from "@/lib/useMounted";
 
 const ICON: Record<string, string> = {
@@ -46,12 +45,15 @@ function DeckCard({ d, sel, toggle }: { d: Deck; sel: boolean; toggle: () => voi
   const s = vocab.stats(d.words);
   const q = `?d=${d.id}`;
   return (
-    <div className={`card flex flex-col p-4 transition ${sel ? "ring-2 ring-brand-500" : ""}`}>
-      <div className="flex items-start gap-3">
-        <div className="grid h-11 w-11 shrink-0 place-items-center rounded-2xl bg-gradient-to-br from-brand-50 to-violet-100 text-xl">{ICON[d.id] ?? "📘"}</div>
+    <div className={`card flex flex-col p-3.5 transition sm:p-4 ${sel ? "ring-2 ring-brand-500" : ""}`}>
+      <div className="flex items-center gap-3">
+        <div className="grid h-10 w-10 shrink-0 place-items-center rounded-2xl bg-gradient-to-br from-brand-50 to-violet-100 text-xl">{ICON[d.id] ?? "📘"}</div>
         <div className="min-w-0 flex-1">
           <div className="font-bold leading-tight">{pick(d)}</div>
-          <div className="text-xs text-slate-500">{lang === "th" ? d.en : d.th} · {d.words.length} {pick({ en: "words", th: "คำ" })}</div>
+          <div className="truncate text-xs text-slate-500">
+            {lang === "th" ? d.en : d.th} · {d.words.length} {pick({ en: "words", th: "คำ" })}
+            {s.due > 0 && <span className="chip ml-1.5 bg-rose-50 px-1.5 text-rose-600">{s.due} {pick({ en: "due", th: "ถึงรอบ" })}</span>}
+          </div>
         </div>
         <label className="grid h-7 w-7 cursor-pointer place-items-center rounded-lg ring-1 ring-slate-900/10 hover:bg-slate-50" title={pick({ en: "Select", th: "เลือก" })}>
           <input type="checkbox" checked={sel} onChange={toggle} className="h-4 w-4 accent-indigo-600" />
@@ -59,12 +61,11 @@ function DeckCard({ d, sel, toggle }: { d: Deck; sel: boolean; toggle: () => voi
       </div>
       <div className="mt-3">
         <ProgressBar s={s} />
-        <div className="mt-1.5 flex justify-between text-[11px] font-semibold text-slate-500">
+        <div className="mt-1.5 hidden justify-between text-[11px] font-semibold text-slate-500 sm:flex">
           <span>
             <span className="text-emerald-600">{s.mastered}</span> {pick({ en: "mastered", th: "จำแม่น" })} · <span className="text-teal-600">{s.young}</span> {pick({ en: "learned", th: "จำได้" })} ·{" "}
             <span className="text-amber-600">{s.learning}</span> {pick({ en: "learning", th: "กำลังจำ" })}
           </span>
-          {s.due > 0 && <span className="chip bg-rose-50 text-rose-600">{s.due} {pick({ en: "due", th: "ถึงรอบ" })}</span>}
         </div>
       </div>
       <div className="mt-3 grid grid-cols-3 gap-2">
@@ -117,6 +118,7 @@ function VocabHome() {
   useVocabVersion();
   const { pick } = useLang();
   const [sel, setSel] = useState<string[]>([]);
+  const [tab, setTab] = useState<string>(GROUPS[0].id);
   const all = useMemo(() => wordIdsOf(DECKS.map((d) => d.id)), []);
   const s = vocab.stats(all);
   const allQ = `?d=${DECKS.map((d) => d.id).join(",")}`;
@@ -175,12 +177,27 @@ function VocabHome() {
         <span className="flex items-center gap-1.5"><i className="h-2.5 w-2.5 rounded-full bg-slate-200" />{pick({ en: "New", th: "ยังไม่เรียน" })}</span>
       </div>
 
-      {GROUPS.map((g) => {
+      {/* แสดงทีละกลุ่ม (แท็บ) → หน้าไม่ยาวเกินไปบนมือถือ */}
+      <div className="sticky top-[57px] z-20 -mx-4 mt-6 bg-gradient-to-b from-[#f4f6fb] via-[#f4f6fb]/95 to-transparent px-4 pb-3 pt-2">
+        <div className="grid grid-cols-2 gap-1 rounded-2xl bg-slate-200/70 p-1 text-sm font-bold">
+          {GROUPS.map((g) => (
+            <button
+              key={g.id}
+              onClick={() => setTab(g.id)}
+              className={`truncate rounded-xl px-2 py-2 transition ${tab === g.id ? "bg-white text-brand-700 shadow-sm" : "text-slate-500"}`}
+            >
+              {pick(g)}
+            </button>
+          ))}
+        </div>
+      </div>
+
+      {GROUPS.filter((g) => g.id === tab).map((g) => {
         const decks = DECKS.filter((d) => d.group === g.id);
         const ids = decks.map((d) => d.id);
         const allSel = ids.every((id) => sel.includes(id));
         return (
-          <section key={g.id} className="mt-8">
+          <section key={g.id} className="mt-1">
             <div className="mb-3 flex flex-wrap items-end justify-between gap-2">
               <div>
                 <h2 className="text-lg font-extrabold">{pick(g)}</h2>
@@ -202,13 +219,19 @@ function VocabHome() {
         );
       })}
 
-      <section className="mt-10">
-        <h2 className="mb-3 text-lg font-extrabold">{pick({ en: "Your progress", th: "พัฒนาการของคุณ" })}</h2>
-        <ProgressPanel />
-      </section>
+      <Link href="/dashboard" className="card mt-8 flex items-center gap-3 p-4 transition hover:ring-brand-300">
+        <span className="grid h-10 w-10 place-items-center rounded-2xl bg-brand-50 text-xl">📊</span>
+        <span className="min-w-0 flex-1">
+          <span className="block font-bold">{pick({ en: "Your progress", th: "พัฒนาการของคุณ" })}</span>
+          <span className="block truncate text-xs text-slate-500">
+            {pick({ en: "Streak calendar, words learned, achievements", th: "ปฏิทิน streak, คำที่จำได้, เหรียญรางวัล" })}
+          </span>
+        </span>
+        <span className="text-slate-400">→</span>
+      </Link>
 
       {sel.length > 0 && (
-        <div className="fixed inset-x-0 bottom-4 z-40 px-4">
+        <div className="fixed inset-x-0 bottom-[calc(4.5rem+env(safe-area-inset-bottom))] z-40 px-4 md:bottom-4">
           <div className="mx-auto flex max-w-3xl flex-wrap items-center gap-2 rounded-3xl bg-ink/95 p-3 text-white shadow-2xl backdrop-blur">
             <div className="mr-auto px-2 text-sm">
               <b>{sel.length}</b> {pick({ en: "categories", th: "หมวด" })} · <b>{wordIdsOf(sel).length}</b> {pick({ en: "words", th: "คำ" })}

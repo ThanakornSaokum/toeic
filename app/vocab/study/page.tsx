@@ -57,6 +57,8 @@ function Study() {
   const [err, setErr] = useState(false);
   const [queue, setQueue] = useState<Item[] | null>(null);
   const [flipped, setFlipped] = useState(false);
+  /** เปลี่ยนทุกครั้งที่ไปการ์ดถัดไป → remount การ์ดใหม่แบบไม่มีแอนิเมชันหมุนกลับ (กันเห็นเฉลยของการ์ดถัดไป) */
+  const [seq, setSeq] = useState(0);
   const [reverse, setReverse] = useState(false);
   const [autoSpeak, setAutoSpeak] = useState(true);
   const [done, setDone] = useState({ n: 0, ok: 0, xp: 0, newLearned: 0 });
@@ -106,6 +108,8 @@ function Study() {
         xp: d.xp + xp,
         newLearned: d.newLearned + (cur.kind === "new" && next?.s === 2 ? 1 : 0),
       }));
+      setFlipped(false);
+      setSeq((s) => s + 1);
       setQueue((q) => {
         if (!q) return q;
         const rest = q.slice(1);
@@ -265,6 +269,7 @@ function Study() {
 
       <div className="[perspective:1600px]">
         <div
+          key={seq}
           onClick={() => setFlipped((f) => !f)}
           className={`relative min-h-[26rem] cursor-pointer transition-transform duration-500 [transform-style:preserve-3d] ${flipped ? "[transform:rotateY(180deg)]" : ""}`}
         >

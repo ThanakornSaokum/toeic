@@ -50,6 +50,7 @@ export default function Dashboard() {
   const { t, lang } = useLang();
   const [partOf, setPartOf] = useState<Record<string, number>>({}); // `${testId}-${n}` -> part
   const [confirmClear, setConfirmClear] = useState(false);
+  const [tab, setTab] = useState<"vocab" | "tests">("vocab");
   const version = useStorageVersion(); // เปลี่ยนเมื่อ sync จาก cloud เสร็จ
 
   useEffect(() => {
@@ -98,10 +99,28 @@ export default function Dashboard() {
       <div className="mb-4">
         <GoalCard showVocabLink />
       </div>
-      <div className="mb-6">
-        <ProgressPanel />
+      {/* แบ่งเป็นแท็บ → ไม่ต้องเลื่อนยาวเพื่อหาผลสอบ */}
+      <div className="sticky top-[57px] z-20 -mx-4 mb-4 bg-gradient-to-b from-[#f4f6fb] via-[#f4f6fb]/95 to-transparent px-4 pb-3 pt-2">
+        <div className="grid grid-cols-2 gap-1 rounded-2xl bg-slate-200/70 p-1 text-sm font-bold">
+          {(
+            [
+              ["vocab", lang === "th" ? "คำศัพท์ & streak" : "Vocabulary & streak"],
+              ["tests", lang === "th" ? `ผลสอบ (${attempts.length})` : `Test results (${attempts.length})`],
+            ] as const
+          ).map(([k, label]) => (
+            <button
+              key={k}
+              onClick={() => setTab(k)}
+              className={`truncate rounded-xl px-2 py-2 transition ${tab === k ? "bg-white text-brand-700 shadow-sm" : "text-slate-500"}`}
+            >
+              {label}
+            </button>
+          ))}
+        </div>
       </div>
-      <h2 className="mb-3 text-lg font-extrabold">{lang === "th" ? "ผลสอบ" : "Test results"}</h2>
+      {tab === "vocab" && <ProgressPanel />}
+      {tab === "tests" && (
+      <>
       <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
         {[
           [t("dash.attempts"), `${attempts.length} ${t("dash.times")}`],
@@ -219,6 +238,9 @@ export default function Dashboard() {
           })}
         </ul>
       </div>
+
+      </>
+      )}
 
       {confirmClear && (
         <div className="fixed inset-0 z-50 grid place-items-center bg-black/40 p-4" onClick={() => setConfirmClear(false)}>

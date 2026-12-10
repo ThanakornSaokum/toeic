@@ -4,7 +4,7 @@ import { useRouter } from "next/navigation";
 import Link from "next/link";
 import { useTest } from "@/lib/data";
 import type { Attempt, Choice, Group, Mode, PartNo } from "@/lib/types";
-import { LC_SECONDS, RC_SECONDS, fmtTime, partInfo } from "@/lib/toeic";
+import { LC_LIMIT_SECONDS, RC_SECONDS, fmtTime, partInfo } from "@/lib/toeic";
 import { useLang } from "@/lib/i18n";
 import { testTitle } from "@/lib/books";
 import LangToggle from "./LangToggle";
@@ -50,7 +50,7 @@ export default function Runner({ testId, mode, part }: Props) {
   }, [test, qNums]);
 
   const hasLC = groups.some((g) => g.part <= 4);
-  const timeLimit = mode === "full" ? LC_SECONDS + RC_SECONDS : mode === "lc" ? LC_SECONDS : mode === "rc" ? RC_SECONDS : 0;
+  const timeLimit = mode === "full" ? LC_LIMIT_SECONDS + RC_SECONDS : mode === "lc" ? LC_LIMIT_SECONDS : mode === "rc" ? RC_SECONDS : 0;
   const examAudio = (mode === "full" || mode === "lc") && hasLC;
 
   // โหลด draft (รอ sync รอบแรกก่อน เพื่อให้ทำต่อจากเครื่องอื่นได้)
@@ -126,15 +126,15 @@ export default function Runner({ testId, mode, part }: Props) {
     topRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
   };
 
-  // โหมดสอบจริง: ตามเสียงไปยังข้อปัจจุบันอัตโนมัติ
+  // โหมดสอบจริง: ตามเสียงไปยังข้อปัจจุบันอัตโนมัติ — เลื่อน "ไปข้างหน้า" เท่านั้น
+  // (เดิมเลื่อนย้อนได้: ตอบ Part 2 เสร็จแล้วกดข้อถัดไปก่อนเสียงถึง → เสียงเข้าช่วงข้อเดิมแล้วดึงหน้ากลับ)
   const lastAuto = useRef(-1);
   const onAudioTime = (t: number) => {
     if (!follow) return;
     const idx = groups.findIndex((g) => g.audio && t >= g.audio[0] - 0.5 && t < g.audio[1]);
-    if (idx >= 0 && idx !== lastAuto.current) {
-      lastAuto.current = idx;
-      setScreen(idx);
-    }
+    if (idx < 0 || idx === lastAuto.current) return;
+    lastAuto.current = idx;
+    setScreen((s) => (idx > s ? idx : s));
   };
 
   if (error) return <div className="p-8 text-center text-red-600">{error}</div>;
@@ -167,7 +167,7 @@ export default function Runner({ testId, mode, part }: Props) {
   const gQuestions = questions.filter((q) => g.questionNumbers.includes(q.number));
   const answered = qNums.filter((n) => answers[n]).length;
   const remaining = timeLimit ? timeLimit - elapsed : 0;
-  const lcLeft = mode === "full" && elapsed < LC_SECONDS;
+  const lcLeft = mode === "full" && elapsed < LC_LIMIT_SECONDS;
   const isLastScreen = screen === groups.length - 1;
   const firstRC = groups.findIndex((x) => x.part >= 5);
 

@@ -13,7 +13,7 @@ import { useMounted } from "@/lib/useMounted";
  * - กระดานแสดงครบทั้งชุด (เช่น 6 คู่) จับคู่ถูกแล้วคู่นั้นหายไป ช่องว่างค้างไว้
  *   → ไม่มีคู่ใหม่โผล่มาแทนที่ ผู้เล่นจึงเดาจากตำแหน่ง/จังหวะไม่ได้
  * - เคลียร์ครบทั้งชุดแล้วจึงขึ้นชุดใหม่ (สลับตำแหน่งใหม่ทั้งหมด)
- * - 2 รูปแบบ: "columns" = 2 คอลัมน์แบบ Duolingo · "grid" = การ์ดปนกันเต็มจอ
+ * - 2 รูปแบบ: "columns" = 2 คอลัมน์ (ซ้าย-ขวา) · "grid" = การ์ดปนกันเต็มจอ
  */
 const PENALTY = 2000;
 
@@ -162,9 +162,21 @@ function Game() {
 
   const elapsed = t0 == null ? 0 : Math.max(0, now - t0) + mistakes * PENALTY;
 
-  const finish = () => {
+  // timer ของแอนิเมชัน — ยกเลิกทั้งหมดเมื่อออกจากเกม (เดิมกด Quit ระหว่างรอชุดถัดไปแล้วเด้งไปหน้าสรุปผล)
+  const timers = useRef<ReturnType<typeof setTimeout>[]>([]);
+  const later = (fn: () => void, ms: number) => void timers.current.push(setTimeout(fn, ms));
+  useEffect(() => {
+    if (phase === "play") return;
+    timers.current.forEach(clearTimeout);
+    timers.current = [];
+    lock.current = false;
+  }, [phase]);
+  useEffect(() => () => timers.current.forEach(clearTimeout), []);
+
+  /** endAt = เวลาที่จับคู่สุดท้ายสำเร็จ (ไม่รวมช่วงแอนิเมชัน) */
+  const finish = (endAt = Date.now()) => {
     const mist = mistakesRef.current;
-    const ms = Date.now() - (t0 ?? Date.now()) + mist * PENALTY;
+    const ms = endAt - (t0 ?? endAt) + mist * PENALTY;
     const prev = vocab.profile().settings.best[bestKey];
     const acc = total.current / (total.current + mist);
     const xp = total.current + 5 + (mist === 0 ? 5 : 0) + Math.round(acc * 5);
@@ -201,14 +213,15 @@ function Game() {
       const m = matched + 1;
       setMatched(m);
       const cleared = tiles.every((t) => pair.includes(t.key) || t.state === "ok" || t.state === "gone");
-      setTimeout(() => setTiles((a) => a.map((t) => (pair.includes(t.key) ? { ...t, state: "gone" } : t))), 280);
+      later(() => setTiles((a) => a.map((t) => (pair.includes(t.key) ? { ...t, state: "gone" } : t))), 280);
       if (cleared) {
         lock.current = true;
         const ni = setIdx + 1;
-        setTimeout(() => {
+        const endAt = Date.now();
+        later(() => {
           lock.current = false;
           if (ni < sets.current.length) dealSet(ni);
-          else finish();
+          else finish(endAt);
         }, 560);
       }
     } else {
@@ -217,7 +230,7 @@ function Game() {
       setMistakes((x) => x + 1);
       setMissed((x) => [...new Set([...x, L.id, R.id])]);
       setTiles((a) => a.map((t) => (pair.includes(t.key) ? { ...t, state: "bad" } : t)));
-      setTimeout(() => {
+      later(() => {
         setTiles((a) => a.map((t) => (t.state === "bad" ? { ...t, state: "idle" } : t)));
         lock.current = false;
       }, 450);
@@ -263,7 +276,7 @@ function Game() {
               <div className="grid grid-cols-2 gap-2">
                 {(
                   [
-                    ["columns", { en: "2 columns", th: "2 คอลัมน์" }, { en: "Duolingo style", th: "แบบ Duolingo" }],
+                    ["columns", { en: "2 columns", th: "2 คอลัมน์" }, { en: "Classic", th: "แบบคลาสสิก" }],
                     ["grid", { en: "Full-screen grid", th: "การ์ดเต็มจอ" }, { en: "Words & meanings mixed", th: "คำและความหมายปนกัน" }],
                   ] as [Layout, { en: string; th: string }, { en: string; th: string }][]
                 ).map(([k, name, sub]) => (

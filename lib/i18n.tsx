@@ -20,7 +20,7 @@ const dict = {
   "home.tests": { en: "tests", th: "ชุด" },
   "home.questions": { en: "questions", th: "ข้อ" },
   "home.open": { en: "Open", th: "เข้าดู" },
-  "home.feature1": { en: "Real-exam timing (120 min)", th: "จับเวลาเหมือนสอบจริง 120 นาที" },
+  "home.feature1": { en: "Real-exam timing (2 h 5 min)", th: "จับเวลาเหมือนสอบจริง 2 ชม. 5 นาที" },
   "home.feature2": { en: "Practice by Part 1–7", th: "ฝึกแยก Part 1–7" },
   "home.feature3": { en: "Official-style score conversion", th: "แปลงคะแนนตามตารางมาตรฐาน" },
   "home.feature4": { en: "Sign in to sync progress across devices", th: "เข้าสู่ระบบเพื่อซิงก์สถิติทุกอุปกรณ์" },
@@ -41,7 +41,7 @@ const dict = {
   "home.how4": { en: "Unfinished tests are auto-saved in your browser.", th: "ทำค้างไว้ได้ ระบบบันทึกอัตโนมัติในเบราว์เซอร์" },
   // book
   "book.back": { en: "All books", th: "หมวดทั้งหมด" },
-  "book.full": { en: "Full Simulation · 120 min", th: "Full Simulation · 120 นาที" },
+  "book.full": { en: "Full Simulation · 125 min", th: "Full Simulation · 125 นาที" },
   "book.lc": { en: "Listening · 45 min", th: "Listening · 45 นาที" },
   "book.rc": { en: "Reading · 75 min", th: "Reading · 75 นาที" },
   "book.byPart": { en: "Practice by part (untimed)", th: "ฝึกราย Part (ไม่จับเวลา)" },

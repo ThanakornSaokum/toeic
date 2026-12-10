@@ -15,6 +15,11 @@ export const sectionOfPart = (p: number): Section => (p <= 4 ? "LC" : "RC");
 
 export const LC_SECONDS = 45 * 60;
 export const RC_SECONDS = 75 * 60;
+/**
+ * เวลาที่ให้ทำ Listening ในเว็บ: ไฟล์เสียงบางชุดยาวถึง ~46 นาที (เกิน 45 นาทีทางการ)
+ * จึงเผื่อเป็น 50 นาที → Full test = 2 ชม. 5 นาที (หมดเวลาก่อนเสียงจบไม่ได้)
+ */
+export const LC_LIMIT_SECONDS = 50 * 60;
 
 // ตารางแปลงคะแนน (จำนวนข้อถูก 0–100 → คะแนน 5–495) ตามตารางที่ผู้ใช้กำหนด
 // index = จำนวนข้อถูก
