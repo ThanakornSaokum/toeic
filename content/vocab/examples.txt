@@ -1,0 +1,1074 @@
+# ประโยคตัวอย่างสำหรับคำที่ยังไม่มีตัวอย่าง — format: word-id | example EN | example TH
+acquisition | The acquisition of the smaller firm was completed last quarter. | การเข้าซื้อกิจการบริษัทที่เล็กกว่าเสร็จสิ้นเมื่อไตรมาสที่แล้ว
+ad | We placed an ad in the local newspaper to attract new customers. | เราลงโฆษณาในหนังสือพิมพ์ท้องถิ่นเพื่อดึงดูดลูกค้าใหม่
+advantage | Our main advantage is fast delivery at a low price. | ข้อได้เปรียบหลักของเราคือการจัดส่งที่รวดเร็วในราคาต่ำ
+advertise | The company plans to advertise its new service on social media. | บริษัทวางแผนจะโฆษณาบริการใหม่บนโซเชียลมีเดีย
+advertisement | The advertisement for the sales position was posted online yesterday. | ประกาศรับสมัครตำแหน่งพนักงานขายถูกโพสต์ทางออนไลน์เมื่อวานนี้
+advertiser | The magazine lost a major advertiser after the price increase. | นิตยสารเสียผู้ลงโฆษณารายใหญ่ไปหลังจากขึ้นราคา
+advertising | The firm spent more on advertising this year than ever before. | ปีนี้บริษัทใช้เงินกับการโฆษณามากกว่าที่เคยเป็นมา
+affiliate | The hotel is an affiliate of a large international chain. | โรงแรมนี้เป็นบริษัทในเครือของเครือโรงแรมนานาชาติขนาดใหญ่
+affiliated | Staff at affiliated companies can also join the training program. | พนักงานของบริษัทในเครือสามารถเข้าร่วมโครงการฝึกอบรมได้เช่นกัน
+agreement | Both parties signed the agreement after a long discussion. | ทั้งสองฝ่ายลงนามในข้อตกลงหลังจากหารือกันเป็นเวลานาน
+analysis | The analysis shows that sales are highest on weekends. | การวิเคราะห์แสดงให้เห็นว่ายอดขายสูงสุดในวันหยุดสุดสัปดาห์
+analyze | Our team will analyze the survey results before the meeting. | ทีมของเราจะวิเคราะห์ผลสำรวจก่อนการประชุม
+benchmark | Last year's profits will serve as a benchmark for this year. | กำไรของปีที่แล้วจะใช้เป็นเกณฑ์เปรียบเทียบสำหรับปีนี้
+brainstorm | Let's brainstorm ideas for the new product name. | มาระดมความคิดตั้งชื่อผลิตภัณฑ์ใหม่กันเถอะ
+branch | The bank is opening a new branch near the train station. | ธนาคารกำลังจะเปิดสาขาใหม่ใกล้สถานีรถไฟ
+brand | The brand is well known for its quality and reliability. | แบรนด์นี้มีชื่อเสียงด้านคุณภาพและความน่าเชื่อถือ
+broadcast | The press conference will be broadcast live at noon. | การแถลงข่าวจะถ่ายทอดสดตอนเที่ยง
+broadcaster | The national broadcaster covered the trade fair all week. | สถานีโทรทัศน์แห่งชาติรายงานข่าวงานแสดงสินค้าตลอดทั้งสัปดาห์
+brochure | Please pick up a brochure at the front desk for more details. | กรุณารับแผ่นพับที่แผนกต้อนรับเพื่อดูรายละเอียดเพิ่มเติม
+business | Her business has grown steadily over the past five years. | ธุรกิจของเธอเติบโตอย่างต่อเนื่องตลอดห้าปีที่ผ่านมา
+businessman | The businessman flew to Singapore to meet potential investors. | นักธุรกิจคนนั้นบินไปสิงคโปร์เพื่อพบนักลงทุนที่มีศักยภาพ
+campaign | The marketing campaign increased online orders by 30 percent. | แคมเปญการตลาดทำให้คำสั่งซื้อออนไลน์เพิ่มขึ้น 30 เปอร์เซ็นต์
+catalog | Customers can browse our full catalog on the website. | ลูกค้าสามารถดูแคตตาล็อกสินค้าทั้งหมดของเราได้บนเว็บไซต์
+ceo | The CEO announced a new strategy at the annual meeting. | ประธานเจ้าหน้าที่บริหารประกาศกลยุทธ์ใหม่ในการประชุมประจำปี
+chairman | The chairman opened the board meeting at nine o'clock. | ประธานกรรมการเปิดการประชุมคณะกรรมการตอนเก้าโมง
+chairperson | The chairperson asked everyone to keep their comments brief. | ประธานที่ประชุมขอให้ทุกคนแสดงความเห็นอย่างกระชับ
+chart | The chart shows a steady rise in sales since January. | แผนภูมิแสดงยอดขายที่เพิ่มขึ้นอย่างต่อเนื่องตั้งแต่เดือนมกราคม
+chief | The chief financial officer will present the budget tomorrow. | ประธานเจ้าหน้าที่ฝ่ายการเงินจะนำเสนองบประมาณพรุ่งนี้
+coalition | A coalition of local businesses supported the new park project. | แนวร่วมธุรกิจท้องถิ่นสนับสนุนโครงการสวนสาธารณะแห่งใหม่
+codirector | She works as a codirector of the research center. | เธอทำงานเป็นผู้อำนวยการร่วมของศูนย์วิจัย
+collaboration | The app was developed in collaboration with a local university. | แอปนี้พัฒนาขึ้นโดยความร่วมมือกับมหาวิทยาลัยในท้องถิ่น
+commerce | The city is a major center of trade and commerce. | เมืองนี้เป็นศูนย์กลางการค้าและพาณิชย์ที่สำคัญ
+commission | Sales staff earn a commission on every car they sell. | พนักงานขายได้รับค่านายหน้าจากรถทุกคันที่ขายได้
+commodity | Coffee is one of the most traded commodities in the world. | กาแฟเป็นหนึ่งในสินค้าโภคภัณฑ์ที่มีการซื้อขายมากที่สุดในโลก
+company | The company employs more than 500 people. | บริษัทนี้มีพนักงานมากกว่า 500 คน
+compete | Small shops find it hard to compete with large online stores. | ร้านเล็ก ๆ พบว่าการแข่งขันกับร้านค้าออนไลน์รายใหญ่เป็นเรื่องยาก
+competition | Competition in the smartphone market is very strong. | การแข่งขันในตลาดสมาร์ทโฟนรุนแรงมาก
+competitive | We offer competitive prices on all office supplies. | เรามีราคาที่แข่งขันได้สำหรับอุปกรณ์สำนักงานทุกชนิด
+competitively | The new laptops are competitively priced for students. | แล็ปท็อปรุ่นใหม่ตั้งราคาไว้อย่างแข่งขันได้สำหรับนักศึกษา
+competitor | Our main competitor lowered its prices last month. | คู่แข่งหลักของเราลดราคาลงเมื่อเดือนที่แล้ว
+consult | Please consult your manager before making any changes. | กรุณาปรึกษาผู้จัดการของคุณก่อนทำการเปลี่ยนแปลงใด ๆ
+consultant | The company hired a consultant to improve its workflow. | บริษัทจ้างที่ปรึกษาเพื่อปรับปรุงขั้นตอนการทำงาน
+consultation | Free consultations are available for new clients. | ลูกค้าใหม่สามารถรับคำปรึกษาได้ฟรี
+consumer | Consumers are buying more products online than in stores. | ผู้บริโภคซื้อสินค้าทางออนไลน์มากกว่าในร้านค้า
+copywriter | The copywriter wrote a catchy slogan for the campaign. | นักเขียนคำโฆษณาเขียนสโลแกนที่ติดหูสำหรับแคมเปญ
+corporate | The corporate office is located in the city center. | สำนักงานใหญ่ของบริษัทตั้งอยู่ใจกลางเมือง
+corporation | The corporation has factories in five countries. | บรรษัทนี้มีโรงงานในห้าประเทศ
+counterfeit | Customs officers seized a shipment of counterfeit watches. | เจ้าหน้าที่ศุลกากรยึดนาฬิกาปลอมได้ทั้งล็อต
+counterpart | The sales manager met her counterpart from the Tokyo office. | ผู้จัดการฝ่ายขายได้พบกับผู้ที่มีตำแหน่งเทียบเท่ากันจากสำนักงานโตเกียว
+coupon | Bring this coupon to receive 20 percent off your purchase. | นำคูปองนี้มาเพื่อรับส่วนลด 20 เปอร์เซ็นต์
+credibility | Late deliveries can damage a company's credibility. | การส่งของล่าช้าอาจทำลายความน่าเชื่อถือของบริษัท
+custom | We build custom furniture to fit any office space. | เราสร้างเฟอร์นิเจอร์สั่งทำพิเศษให้เข้ากับพื้นที่สำนักงานทุกแบบ
+customer | Every customer receives a free gift this weekend. | ลูกค้าทุกคนจะได้รับของขวัญฟรีในสุดสัปดาห์นี้
+deal | The two companies finally reached a deal on Friday. | ในที่สุดทั้งสองบริษัทก็บรรลุข้อตกลงกันเมื่อวันศุกร์
+dealer | Contact your local dealer for a test drive. | ติดต่อตัวแทนจำหน่ายใกล้บ้านเพื่อทดลองขับ
+dealership | He bought his new car at a dealership downtown. | เขาซื้อรถคันใหม่จากโชว์รูมตัวแทนจำหน่ายในตัวเมือง
+decision | The final decision will be made by the board. | การตัดสินใจขั้นสุดท้ายจะทำโดยคณะกรรมการ
+decision-making | Employees want to be included in the decision-making process. | พนักงานต้องการมีส่วนร่วมในกระบวนการตัดสินใจ
+decline | Sales declined slightly during the rainy season. | ยอดขายลดลงเล็กน้อยในช่วงฤดูฝน
+decrease | The new system helped decrease costs by ten percent. | ระบบใหม่ช่วยลดต้นทุนลงสิบเปอร์เซ็นต์
+deliverable | The first deliverable is due at the end of the month. | ผลงานชิ้นแรกที่ต้องส่งมอบมีกำหนดส่งปลายเดือน
+demand | Demand for electric cars has risen sharply this year. | ความต้องการรถยนต์ไฟฟ้าเพิ่มขึ้นอย่างมากในปีนี้
+demographic | Young professionals are our target demographic. | คนวัยทำงานรุ่นใหม่คือกลุ่มประชากรเป้าหมายของเรา
+design | The new office design includes more natural light. | การออกแบบสำนักงานใหม่มีแสงธรรมชาติเข้ามามากขึ้น
+designer | A designer is creating a new logo for the company. | นักออกแบบกำลังสร้างโลโก้ใหม่ให้บริษัท
+develop | The team is developing a mobile app for customers. | ทีมกำลังพัฒนาแอปมือถือสำหรับลูกค้า
+development | The development of the new software took two years. | การพัฒนาซอฟต์แวร์ใหม่ใช้เวลาสองปี
+diplomat | The diplomat attended the trade conference in Bangkok. | นักการทูตเข้าร่วมการประชุมการค้าที่กรุงเทพฯ
+diplomatic | She gave a diplomatic answer to the difficult question. | เธอตอบคำถามยาก ๆ อย่างมีชั้นเชิง
+director | The director approved the budget for the new project. | ผู้อำนวยการอนุมัติงบประมาณสำหรับโครงการใหม่
+diversify | The company plans to diversify into the healthcare market. | บริษัทวางแผนขยายธุรกิจเข้าสู่ตลาดด้านสุขภาพ
+diversity | The firm values diversity in its workforce. | บริษัทให้ความสำคัญกับความหลากหลายของพนักงาน
+division | She was promoted to head of the sales division. | เธอได้รับการเลื่อนตำแหน่งเป็นหัวหน้าฝ่ายขาย
+e-commerce | E-commerce has changed the way people shop. | พาณิชย์อิเล็กทรอนิกส์ได้เปลี่ยนวิธีการซื้อของของผู้คน
+economic | The report predicts strong economic growth next year. | รายงานคาดการณ์ว่าเศรษฐกิจจะเติบโตแข็งแกร่งในปีหน้า
+economics | He studied economics before joining the bank. | เขาเรียนเศรษฐศาสตร์ก่อนเข้าทำงานที่ธนาคาร
+economist | The economist expects interest rates to remain stable. | นักเศรษฐศาสตร์คาดว่าอัตราดอกเบี้ยจะคงที่
+economy | Tourism is important to the local economy. | การท่องเที่ยวมีความสำคัญต่อเศรษฐกิจท้องถิ่น
+endorse | A famous athlete agreed to endorse the sports drink. | นักกีฬาชื่อดังตกลงเป็นพรีเซนเตอร์ให้เครื่องดื่มเกลือแร่
+endorsement | The product received an endorsement from a health organization. | ผลิตภัณฑ์ได้รับการรับรองจากองค์กรด้านสุขภาพ
+enterprise | The software is designed for large enterprises. | ซอฟต์แวร์นี้ออกแบบมาสำหรับองค์กรธุรกิจขนาดใหญ่
+entrepreneur | The young entrepreneur started her business from home. | ผู้ประกอบการสาวเริ่มต้นธุรกิจจากที่บ้าน
+establishment | The restaurant is a popular establishment among office workers. | ร้านอาหารแห่งนี้เป็นสถานประกอบการที่ได้รับความนิยมในหมู่พนักงานออฟฟิศ
+execute | The team executed the plan without any problems. | ทีมดำเนินการตามแผนโดยไม่มีปัญหาใด ๆ
+execution | Good execution is just as important as a good idea. | การลงมือทำที่ดีสำคัญพอ ๆ กับไอเดียที่ดี
+executive | Several executives attended the meeting with the investors. | ผู้บริหารหลายคนเข้าร่วมประชุมกับนักลงทุน
+expansion | The expansion of the factory will create 200 new jobs. | การขยายโรงงานจะสร้างงานใหม่ 200 ตำแหน่ง
+expansive | The hotel lobby has an expansive view of the ocean. | ล็อบบี้ของโรงแรมมีวิวทะเลที่กว้างไกล
+expedite | We can expedite your order for an additional fee. | เราสามารถเร่งดำเนินการคำสั่งซื้อของคุณได้โดยมีค่าธรรมเนียมเพิ่มเติม
+exploit | The company aims to exploit new opportunities in Asia. | บริษัทตั้งเป้าใช้ประโยชน์จากโอกาสใหม่ ๆ ในเอเชีย
+export | Thailand exports large amounts of rice every year. | ประเทศไทยส่งออกข้าวจำนวนมากทุกปี
+exporter | The country is a leading exporter of rubber. | ประเทศนี้เป็นผู้ส่งออกยางพารารายใหญ่
+federal | The project received funding from the federal government. | โครงการได้รับเงินทุนจากรัฐบาลกลาง
+feedback | We welcome your feedback on our new menu. | เรายินดีรับความคิดเห็นของคุณเกี่ยวกับเมนูใหม่
+firm | She works for a law firm in the city. | เธอทำงานให้กับบริษัทกฎหมายแห่งหนึ่งในเมือง
+flyer | We handed out flyers to promote the grand opening. | เราแจกใบปลิวเพื่อโปรโมตงานเปิดร้าน
+founder | The founder of the company still works in the office every day. | ผู้ก่อตั้งบริษัทยังคงเข้าทำงานที่สำนักงานทุกวัน
+franchise | He bought a franchise of a popular coffee chain. | เขาซื้อแฟรนไชส์ร้านกาแฟเครือที่ได้รับความนิยม
+global | The company has a global network of suppliers. | บริษัทมีเครือข่ายซัพพลายเออร์ทั่วโลก
+globalization | Globalization has opened new markets for small businesses. | โลกาภิวัตน์ได้เปิดตลาดใหม่ให้ธุรกิจขนาดเล็ก
+goal | Our goal is to double sales within three years. | เป้าหมายของเราคือเพิ่มยอดขายเป็นสองเท่าภายในสามปี
+governance | Strong governance helps protect shareholders' interests. | การกำกับดูแลที่ดีช่วยปกป้องผลประโยชน์ของผู้ถือหุ้น
+growth | The company reported strong growth in the second quarter. | บริษัทรายงานการเติบโตที่แข็งแกร่งในไตรมาสที่สอง
+half-off | All winter coats are half-off this weekend. | เสื้อโค้ทฤดูหนาวทุกตัวลดครึ่งราคาในสุดสัปดาห์นี้
+headline | The merger made headlines in all the business papers. | การควบรวมกิจการขึ้นพาดหัวข่าวในหนังสือพิมพ์ธุรกิจทุกฉบับ
+hierarchy | The company has a flat hierarchy with few managers. | บริษัทมีลำดับชั้นแบบแบนราบซึ่งมีผู้จัดการไม่มาก
+impact | The new policy had a positive impact on staff morale. | นโยบายใหม่ส่งผลดีต่อขวัญกำลังใจของพนักงาน
+implementation | The implementation of the new system will take six months. | การนำระบบใหม่มาใช้จะใช้เวลาหกเดือน
+in-store | In-store shoppers can get a free coffee today. | ลูกค้าที่มาซื้อของภายในร้านรับกาแฟฟรีได้วันนี้
+incorporate | We will incorporate your suggestions into the final design. | เราจะนำข้อเสนอแนะของคุณไปรวมไว้ในแบบสุดท้าย
+initiative | The recycling initiative was proposed by the staff. | โครงการรีไซเคิลนี้เสนอโดยพนักงาน
+innovate | Companies must innovate to stay ahead of competitors. | บริษัทต้องคิดค้นสิ่งใหม่เพื่อนำหน้าคู่แข่ง
+innovation | The award recognizes innovation in green technology. | รางวัลนี้มอบให้แก่นวัตกรรมด้านเทคโนโลยีสีเขียว
+innovative | The team came up with an innovative solution. | ทีมคิดค้นวิธีแก้ปัญหาที่สร้างสรรค์ขึ้นมา
+issue | The manager will discuss the budget issue at the meeting. | ผู้จัดการจะหารือประเด็นงบประมาณในที่ประชุม
+joint | The two firms launched a joint venture in Vietnam. | สองบริษัทร่วมกันเปิดกิจการร่วมค้าในเวียดนาม
+journal | Her research was published in a business journal. | งานวิจัยของเธอได้รับการตีพิมพ์ในวารสารธุรกิจ
+large-scale | The city is planning a large-scale renovation of the station. | เมืองกำลังวางแผนปรับปรุงสถานีครั้งใหญ่
+launch | The company will launch its new phone next month. | บริษัทจะเปิดตัวโทรศัพท์รุ่นใหม่เดือนหน้า
+lead | She will lead the project team from next week. | เธอจะเป็นผู้นำทีมโครงการตั้งแต่สัปดาห์หน้า
+leader | He is a respected leader in the travel industry. | เขาเป็นผู้นำที่ได้รับความเคารพในอุตสาหกรรมการท่องเที่ยว
+leadership | The company grew quickly under her leadership. | บริษัทเติบโตอย่างรวดเร็วภายใต้การนำของเธอ
+limited | Seats are limited, so please register early. | ที่นั่งมีจำกัด กรุณาลงทะเบียนแต่เนิ่น ๆ
+listing | The job listing was removed after the position was filled. | ประกาศรับสมัครงานถูกลบหลังจากได้คนแล้ว
+logistics | The logistics team handles all international shipments. | ทีมโลจิสติกส์ดูแลการขนส่งระหว่างประเทศทั้งหมด
+logo | The new logo will appear on all company products. | โลโก้ใหม่จะปรากฏบนผลิตภัณฑ์ทุกชิ้นของบริษัท
+loyal | We reward loyal customers with special discounts. | เรามอบส่วนลดพิเศษให้ลูกค้าประจำที่ภักดี
+loyalty | Members of our loyalty program earn points on every purchase. | สมาชิกโปรแกรมสะสมแต้มของเราได้รับแต้มทุกครั้งที่ซื้อ
+manage | She manages a team of twelve engineers. | เธอบริหารทีมวิศวกรสิบสองคน
+management | Management has approved the new work schedule. | ฝ่ายบริหารอนุมัติตารางงานใหม่แล้ว
+manager | Please speak to the store manager about refunds. | กรุณาติดต่อผู้จัดการร้านเรื่องการคืนเงิน
+managerial | He has ten years of managerial experience. | เขามีประสบการณ์ด้านการบริหารสิบปี
+mandate | The new law mandates safety training for all workers. | กฎหมายใหม่กำหนดให้พนักงานทุกคนต้องผ่านการอบรมความปลอดภัย
+markdown | Several items are on markdown at the end of the season. | สินค้าหลายรายการลดราคาในช่วงปลายฤดูกาล
+market | The company wants to enter the Japanese market. | บริษัทต้องการเข้าสู่ตลาดญี่ปุ่น
+marketer | Marketers use data to understand customer behavior. | นักการตลาดใช้ข้อมูลเพื่อทำความเข้าใจพฤติกรรมลูกค้า
+marketing | She works in the marketing department. | เธอทำงานในฝ่ายการตลาด
+marketplace | The online marketplace connects buyers and sellers. | ตลาดออนไลน์เชื่อมผู้ซื้อกับผู้ขายเข้าด้วยกัน
+maximize | We rearranged the shelves to maximize space. | เราจัดชั้นวางใหม่เพื่อใช้พื้นที่ให้ได้มากที่สุด
+media | The news was widely reported in the media. | ข่าวนี้ได้รับการรายงานอย่างกว้างขวางในสื่อ
+merchant | Local merchants sell fresh fruit at the market. | พ่อค้าในท้องถิ่นขายผลไม้สดที่ตลาด
+merge | The two banks will merge next year. | ธนาคารทั้งสองแห่งจะควบรวมกันในปีหน้า
+merger | The merger created the largest airline in the region. | การควบรวมกิจการทำให้เกิดสายการบินที่ใหญ่ที่สุดในภูมิภาค
+milestone | Reaching one million users was an important milestone. | การมีผู้ใช้ครบหนึ่งล้านคนเป็นความสำเร็จที่สำคัญ
+mission | Our mission is to provide clean water to every home. | พันธกิจของเราคือการจัดหาน้ำสะอาดให้ทุกบ้าน
+monopoly | The company had a monopoly on train services for years. | บริษัทผูกขาดการให้บริการรถไฟมาหลายปี
+multinational | She works for a multinational company with offices in Asia. | เธอทำงานให้บริษัทข้ามชาติที่มีสำนักงานในเอเชีย
+negotiable | The salary for this position is negotiable. | เงินเดือนสำหรับตำแหน่งนี้ต่อรองได้
+negotiate | We need to negotiate a better price with the supplier. | เราต้องเจรจาต่อรองราคาที่ดีกว่ากับซัพพลายเออร์
+negotiation | The negotiations lasted for three days. | การเจรจาดำเนินไปเป็นเวลาสามวัน
+networking | Trade fairs are a great opportunity for networking. | งานแสดงสินค้าเป็นโอกาสที่ดีในการสร้างเครือข่ายสัมพันธ์
+niche | The shop found a profitable niche selling eco-friendly packaging. | ร้านค้าพบตลาดเฉพาะกลุ่มที่ทำกำไรได้ดีจากการขายบรรจุภัณฑ์รักษ์โลก
+nonprofit | She volunteers for a nonprofit that helps local students. | เธอเป็นอาสาสมัครให้องค์กรไม่แสวงหากำไรที่ช่วยเหลือนักเรียนในท้องถิ่น
+offering | The new insurance plan is our most popular offering. | แผนประกันใหม่เป็นผลิตภัณฑ์ที่ได้รับความนิยมที่สุดของเรา
+outlook | The outlook for the tourism industry is very positive. | แนวโน้มของอุตสาหกรรมการท่องเที่ยวเป็นไปในทางบวกมาก
+outperform | Our online store outperformed the physical shops this year. | ปีนี้ร้านค้าออนไลน์ของเราทำผลงานได้ดีกว่าหน้าร้าน
+outreach | The library's outreach program brings books to rural schools. | โครงการเข้าถึงชุมชนของห้องสมุดนำหนังสือไปให้โรงเรียนในชนบท
+outsell | The new model outsold all other cars last month. | รุ่นใหม่ขายได้มากกว่ารถคันอื่นทั้งหมดเมื่อเดือนที่แล้ว
+outsourcing | Outsourcing customer support helped the company save money. | การจ้างภายนอกดูแลฝ่ายบริการลูกค้าช่วยให้บริษัทประหยัดเงิน
+outstanding | Please pay the outstanding balance by Friday. | กรุณาชำระยอดค้างชำระภายในวันศุกร์
+overestimate | We overestimated the number of guests and ordered too much food. | เราประเมินจำนวนแขกสูงเกินไปและสั่งอาหารมากเกินไป
+oversee | Ms. Chan will oversee the construction of the new branch. | คุณชานจะควบคุมดูแลการก่อสร้างสาขาใหม่
+oversight | Due to an oversight, the invoice was sent to the wrong address. | เนื่องจากการมองข้าม ใบแจ้งหนี้จึงถูกส่งไปผิดที่อยู่
+partner | He became a partner in the law firm last year. | เขากลายเป็นหุ้นส่วนในบริษัทกฎหมายเมื่อปีที่แล้ว
+partnership | The partnership with the airline will benefit both companies. | ความเป็นหุ้นส่วนกับสายการบินจะเป็นประโยชน์ต่อทั้งสองบริษัท
+patent | The company holds a patent on the new battery design. | บริษัทถือสิทธิบัตรการออกแบบแบตเตอรี่แบบใหม่
+patronage | Thank you for your continued patronage. | ขอขอบคุณที่อุดหนุนเรามาอย่างต่อเนื่อง
+portfolio | Please bring your portfolio to the design interview. | กรุณานำแฟ้มผลงานมาในการสัมภาษณ์งานออกแบบ
+presentation | Her presentation on market trends impressed the clients. | การนำเสนอเรื่องแนวโน้มตลาดของเธอสร้างความประทับใจให้ลูกค้า
+press-conference | The mayor will hold a press conference this afternoon. | นายกเทศมนตรีจะจัดการแถลงข่าวบ่ายนี้
+price | The price of the tickets includes lunch and dinner. | ราคาตั๋วรวมอาหารกลางวันและอาหารเย็นแล้ว
+privatization | The privatization of the postal service was widely debated. | การแปรรูปกิจการไปรษณีย์เป็นเอกชนถูกถกเถียงกันอย่างกว้างขวาง
+product | The product will be available in stores next week. | ผลิตภัณฑ์นี้จะวางจำหน่ายในร้านค้าสัปดาห์หน้า
+profile | Please update your profile with your current job title. | กรุณาอัปเดตข้อมูลส่วนตัวด้วยตำแหน่งงานปัจจุบันของคุณ
+promote | The festival was created to promote local artists. | เทศกาลนี้จัดขึ้นเพื่อส่งเสริมศิลปินท้องถิ่น
+promotion | The store is running a promotion on all kitchen items. | ร้านกำลังจัดโปรโมชันสินค้าในครัวทุกชนิด
+promotional | We gave out promotional pens at the trade show. | เราแจกปากกาส่งเสริมการขายในงานแสดงสินค้า
+proposal | The committee approved the proposal for a new parking lot. | คณะกรรมการอนุมัติข้อเสนอสร้างลานจอดรถแห่งใหม่
+proprietary | The company uses proprietary software to manage orders. | บริษัทใช้ซอฟต์แวร์ที่เป็นกรรมสิทธิ์ของตนเองในการจัดการคำสั่งซื้อ
+proprietor | The proprietor of the bakery greets every customer personally. | เจ้าของร้านเบเกอรี่ทักทายลูกค้าทุกคนด้วยตัวเอง
+prospect | The prospect of a pay raise motivated the staff. | โอกาสที่จะได้ขึ้นเงินเดือนเป็นแรงจูงใจให้พนักงาน
+publication | The magazine celebrated its 100th publication this month. | นิตยสารฉลองการตีพิมพ์ฉบับที่ 100 ในเดือนนี้
+publicist | The actor's publicist arranged several interviews. | ผู้ประชาสัมพันธ์ของนักแสดงจัดการสัมภาษณ์หลายรายการ
+publicity | The charity event received a lot of publicity. | งานการกุศลได้รับการประชาสัมพันธ์จากสื่ออย่างมาก
+publicize | The museum used posters to publicize the new exhibition. | พิพิธภัณฑ์ใช้โปสเตอร์ประชาสัมพันธ์นิทรรศการใหม่
+publish | The company publishes its annual report every March. | บริษัทเผยแพร่รายงานประจำปีทุกเดือนมีนาคม
+publisher | The publisher agreed to print 5,000 copies of the book. | สำนักพิมพ์ตกลงพิมพ์หนังสือ 5,000 เล่ม
+quote | The supplier sent us a quote for 200 chairs. | ซัพพลายเออร์ส่งใบเสนอราคาเก้าอี้ 200 ตัวมาให้เรา
+rally | Stock prices rallied after the positive news. | ราคาหุ้นฟื้นตัวหลังจากมีข่าวดี
+ranking | The hotel moved up in the national rankings this year. | โรงแรมขยับอันดับขึ้นในการจัดอันดับระดับประเทศปีนี้
+rating | The restaurant has a high rating on travel websites. | ร้านอาหารนี้ได้คะแนนสูงบนเว็บไซต์ท่องเที่ยว
+readership | The newspaper's online readership has doubled. | จำนวนผู้อ่านออนไลน์ของหนังสือพิมพ์เพิ่มขึ้นเป็นสองเท่า
+recognition | She received recognition for her years of service. | เธอได้รับการยกย่องจากการทำงานมาหลายปี
+renegotiate | We asked the landlord to renegotiate the rent. | เราขอให้เจ้าของที่เจรจาค่าเช่าใหม่
+report | The sales report is due on Monday morning. | รายงานยอดขายต้องส่งเช้าวันจันทร์
+represent | Mr. Lee will represent our company at the conference. | คุณลีจะเป็นตัวแทนบริษัทของเราในการประชุม
+representation | The union provides legal representation for its members. | สหภาพจัดหาตัวแทนทางกฎหมายให้สมาชิก
+representative | A customer service representative will call you back. | พนักงานบริการลูกค้าจะโทรกลับหาคุณ
+resale | These tickets are not for resale. | ตั๋วเหล่านี้ห้ามนำไปขายต่อ
+research | The research team is testing a new medicine. | ทีมวิจัยกำลังทดสอบยาตัวใหม่
+resell | The store resells used electronics at low prices. | ร้านนี้ขายต่อเครื่องใช้ไฟฟ้ามือสองในราคาถูก
+restructure | The company will restructure its sales department. | บริษัทจะปรับโครงสร้างฝ่ายขาย
+retail | She has ten years of experience in retail. | เธอมีประสบการณ์ในธุรกิจค้าปลีกสิบปี
+retailer | The retailer opened three new stores this year. | ผู้ค้าปลีกรายนี้เปิดร้านใหม่สามสาขาในปีนี้
+royalty | The author receives a royalty for every book sold. | ผู้เขียนได้รับค่าลิขสิทธิ์จากหนังสือทุกเล่มที่ขายได้
+sale | All shoes are on sale until Sunday. | รองเท้าทุกคู่ลดราคาจนถึงวันอาทิตย์
+salesclerk | The salesclerk helped me find the right size. | พนักงานขายช่วยฉันหาไซซ์ที่พอดี
+salesperson | Our top salesperson won a trip to Hawaii. | พนักงานขายยอดเยี่ยมของเราได้รางวัลเที่ยวฮาวาย
+scheme | The government introduced a scheme to support small businesses. | รัฐบาลออกโครงการสนับสนุนธุรกิจขนาดเล็ก
+scope | The scope of the project has grown since January. | ขอบเขตของโครงการขยายใหญ่ขึ้นตั้งแต่เดือนมกราคม
+sector | Jobs in the technology sector are growing fast. | งานในภาคเทคโนโลยีกำลังเติบโตอย่างรวดเร็ว
+segment | Young families are our fastest-growing customer segment. | ครอบครัวรุ่นใหม่เป็นกลุ่มลูกค้าที่เติบโตเร็วที่สุดของเรา
+sell | The shop sells handmade bags and jewelry. | ร้านนี้ขายกระเป๋าและเครื่องประดับทำมือ
+sell-out | Concert tickets sold out within an hour. | ตั๋วคอนเสิร์ตขายหมดภายในหนึ่งชั่วโมง
+seller | The seller agreed to lower the price of the house. | ผู้ขายตกลงลดราคาบ้าน
+service | The hotel is known for its excellent service. | โรงแรมนี้มีชื่อเสียงเรื่องบริการที่ยอดเยี่ยม
+showcase | The fair will showcase products from 50 countries. | งานนี้จะจัดแสดงสินค้าจาก 50 ประเทศ
+showroom | Visit our showroom to see the latest furniture designs. | เชิญชมห้องแสดงสินค้าของเราเพื่อดูเฟอร์นิเจอร์ดีไซน์ล่าสุด
+slogan | The company's new slogan is short and easy to remember. | สโลแกนใหม่ของบริษัทสั้นและจำง่าย
+solicit | The city is soliciting ideas from residents for the new park. | เมืองกำลังขอความคิดเห็นจากผู้อยู่อาศัยสำหรับสวนสาธารณะแห่งใหม่
+solicitor | She asked a solicitor to review the contract. | เธอขอให้ทนายความตรวจสอบสัญญา
+specialize | The clinic specializes in children's health. | คลินิกนี้เชี่ยวชาญด้านสุขภาพเด็ก
+spokesperson | A spokesperson for the airline apologized for the delay. | โฆษกของสายการบินขออภัยที่เกิดความล่าช้า
+sponsor | A local bank agreed to sponsor the marathon. | ธนาคารท้องถิ่นตกลงเป็นผู้สนับสนุนงานวิ่งมาราธอน
+stake | The investor bought a 20 percent stake in the company. | นักลงทุนซื้อหุ้นร้อยละ 20 ของบริษัท
+stakeholder | All stakeholders were invited to review the plan. | ผู้มีส่วนได้ส่วนเสียทุกคนได้รับเชิญให้ตรวจสอบแผน
+stock | The item you ordered is currently out of stock. | สินค้าที่คุณสั่งหมดสต็อกในขณะนี้
+strategic | Opening an office in Seoul was a strategic decision. | การเปิดสำนักงานในโซลเป็นการตัดสินใจเชิงกลยุทธ์
+streamline | The new software will streamline the ordering process. | ซอฟต์แวร์ใหม่จะช่วยให้ขั้นตอนการสั่งซื้อคล่องตัวขึ้น
+subsidiary | The firm set up a subsidiary in Malaysia. | บริษัทตั้งบริษัทลูกในมาเลเซีย
+symposium | Experts from ten countries spoke at the symposium. | ผู้เชี่ยวชาญจากสิบประเทศบรรยายในการประชุมวิชาการ
+tactic | Offering free samples is a common sales tactic. | การแจกตัวอย่างฟรีเป็นยุทธวิธีการขายที่ใช้กันทั่วไป
+target | We exceeded our sales target for the third month in a row. | เราทำยอดขายเกินเป้าหมายเป็นเดือนที่สามติดต่อกัน
+territory | Each sales representative covers a different territory. | พนักงานขายแต่ละคนดูแลเขตการขายที่ต่างกัน
+testimonial | Customer testimonials are displayed on our home page. | คำรับรองจากลูกค้าแสดงอยู่บนหน้าแรกของเรา
+thrive | Small cafés thrive in busy business districts. | ร้านกาแฟเล็ก ๆ เจริญรุ่งเรืองในย่านธุรกิจที่พลุกพล่าน
+tracking | Use the tracking number to check your delivery status. | ใช้หมายเลขติดตามพัสดุเพื่อตรวจสอบสถานะการจัดส่ง
+trade | Trade between the two countries increased last year. | การค้าระหว่างสองประเทศเพิ่มขึ้นเมื่อปีที่แล้ว
+trademark | The company's name is a registered trademark. | ชื่อบริษัทเป็นเครื่องหมายการค้าจดทะเบียน
+transparency | Investors expect transparency in financial reporting. | นักลงทุนคาดหวังความโปร่งใสในการรายงานทางการเงิน
+treaty | The two nations signed a trade treaty last spring. | สองประเทศลงนามสนธิสัญญาการค้าเมื่อฤดูใบไม้ผลิที่ผ่านมา
+trend | Working from home is a growing trend. | การทำงานจากบ้านเป็นแนวโน้มที่เพิ่มขึ้น
+turnaround | The new CEO led a remarkable turnaround of the company. | ซีอีโอคนใหม่นำการพลิกฟื้นบริษัทได้อย่างน่าทึ่ง
+turnout | The turnout at the job fair was higher than expected. | จำนวนผู้เข้าร่วมงานมหกรรมจัดหางานสูงกว่าที่คาดไว้
+upfront | Customers must pay half of the cost upfront. | ลูกค้าต้องจ่ายครึ่งหนึ่งของราคาล่วงหน้า
+upturn | Analysts expect an upturn in the housing market. | นักวิเคราะห์คาดว่าตลาดที่อยู่อาศัยจะปรับตัวดีขึ้น
+vend | Street merchants vend snacks outside the station. | พ่อค้าแม่ค้าริมทางขายขนมอยู่หน้าสถานี
+venture | The new venture will focus on online education. | กิจการใหม่จะมุ่งเน้นด้านการศึกษาออนไลน์
+viable | The bank decided the plan was not financially viable. | ธนาคารตัดสินว่าแผนนี้ไม่สามารถทำได้ในทางการเงิน
+vision | The founder shared her vision for the company's future. | ผู้ก่อตั้งแบ่งปันวิสัยทัศน์เกี่ยวกับอนาคตของบริษัท
+wholesale | We buy coffee beans at wholesale prices. | เราซื้อเมล็ดกาแฟในราคาขายส่ง
+wholesaler | The wholesaler supplies vegetables to many restaurants. | ผู้ค้าส่งรายนี้จัดส่งผักให้ร้านอาหารหลายแห่ง
+workflow | The new system improved our team's workflow. | ระบบใหม่ช่วยปรับปรุงขั้นตอนการทำงานของทีมเรา
+accessory | The phone comes with a free charging accessory. | โทรศัพท์มาพร้อมอุปกรณ์เสริมสำหรับชาร์จฟรี
+address | The manager addressed the staff about the new policy. | ผู้จัดการกล่าวกับพนักงานเรื่องนโยบายใหม่
+adhesive | Use strong adhesive tape to seal the boxes. | ใช้เทปกาวแบบเหนียวพิเศษปิดกล่อง
+administrative | She handles all administrative tasks for the department. | เธอดูแลงานธุรการทั้งหมดของแผนก
+administrator | Contact the system administrator if you forget your password. | ติดต่อผู้ดูแลระบบหากคุณลืมรหัสผ่าน
+agenda | The first item on the agenda is the budget review. | วาระแรกของการประชุมคือการทบทวนงบประมาณ
+air-conditioner | The air conditioner in the meeting room is being repaired. | เครื่องปรับอากาศในห้องประชุมกำลังซ่อมอยู่
+archive | Old contracts are stored in the archive on the basement level. | สัญญาเก่าถูกเก็บไว้ในห้องเก็บเอกสารที่ชั้นใต้ดิน
+atrium | Lunch will be served in the atrium of the main building. | อาหารกลางวันจะเสิร์ฟที่โถงกลางของอาคารหลัก
+badge | Visitors must wear a badge at all times. | ผู้มาติดต่อต้องติดบัตรตลอดเวลา
+banner | A large banner was hung above the entrance. | ป้ายผ้าขนาดใหญ่ถูกแขวนไว้เหนือทางเข้า
+bench | Two people are sitting on a bench in the park. | มีคนสองคนนั่งอยู่บนม้านั่งในสวน
+bin | Please put used paper in the recycling bin. | กรุณาทิ้งกระดาษที่ใช้แล้วลงในถังรีไซเคิล
+binder | The training materials are in the blue binder. | เอกสารฝึกอบรมอยู่ในแฟ้มห่วงสีน้ำเงิน
+blank | Please leave this section blank. | กรุณาเว้นส่วนนี้ไว้ว่าง
+boardroom | The directors are meeting in the boardroom. | คณะกรรมการกำลังประชุมอยู่ในห้องประชุมกรรมการ
+bookcase | The bookcase is filled with old reports. | ตู้หนังสือเต็มไปด้วยรายงานเก่า
+booklet | Each guest received a booklet with the event schedule. | แขกแต่ละคนได้รับคู่มือที่มีกำหนดการงาน
+bookshelf | The dictionaries are on the top bookshelf. | พจนานุกรมอยู่บนชั้นหนังสือชั้นบนสุด
+briefcase | He left his briefcase on the train. | เขาลืมกระเป๋าเอกสารไว้บนรถไฟ
+bulletin-board | The schedule is posted on the bulletin board. | ตารางเวลาติดอยู่บนกระดานประกาศ
+cabinet | The files are kept in a locked cabinet. | แฟ้มถูกเก็บไว้ในตู้ที่ล็อกกุญแจ
+calendar | Please mark the meeting date on your calendar. | กรุณาทำเครื่องหมายวันประชุมในปฏิทินของคุณ
+cartridge | The printer needs a new ink cartridge. | เครื่องพิมพ์ต้องเปลี่ยนตลับหมึกใหม่
+ceiling | The lights in the ceiling were replaced last week. | ไฟบนเพดานถูกเปลี่ยนเมื่อสัปดาห์ที่แล้ว
+checklist | Follow the checklist before closing the store. | ทำตามรายการตรวจสอบก่อนปิดร้าน
+cleaner | The cleaner comes every evening after six. | พนักงานทำความสะอาดมาทุกเย็นหลังหกโมง
+clerical | The position involves mostly clerical work. | ตำแหน่งนี้ส่วนใหญ่เป็นงานธุรการ
+clerk | Ask the clerk at the front desk for a receipt. | ขอใบเสร็จจากพนักงานที่เคาน์เตอร์ด้านหน้า
+clip | Attach the photos with a paper clip. | แนบรูปถ่ายด้วยคลิปหนีบกระดาษ
+clipboard | The inspector carried a clipboard during the tour. | ผู้ตรวจถือคลิปบอร์ดระหว่างเดินตรวจ
+confer | The manager conferred with his team before deciding. | ผู้จัดการปรึกษาหารือกับทีมก่อนตัดสินใจ
+conference | The annual conference will be held in Bangkok. | การประชุมประจำปีจะจัดขึ้นที่กรุงเทพฯ
+confidential | This information is confidential and must not be shared. | ข้อมูลนี้เป็นความลับและห้ามเผยแพร่
+copy | Please make three copies of this report. | กรุณาทำสำเนารายงานนี้สามชุด
+copyright | The photos are protected by copyright. | รูปถ่ายเหล่านี้ได้รับความคุ้มครองตามลิขสิทธิ์
+corridor | The restrooms are at the end of the corridor. | ห้องน้ำอยู่สุดทางเดิน
+cubicle | Each employee has a cubicle with a computer. | พนักงานแต่ละคนมีคอกทำงานพร้อมคอมพิวเตอร์
+deadline | The deadline for applications is March 31. | กำหนดส่งใบสมัครคือวันที่ 31 มีนาคม
+delegation | A delegation from Japan visited the factory. | คณะผู้แทนจากญี่ปุ่นมาเยี่ยมชมโรงงาน
+department | Which department do you work in? | คุณทำงานอยู่แผนกไหน
+departmental | The departmental meeting has been moved to Thursday. | การประชุมแผนกถูกเลื่อนไปเป็นวันพฤหัสบดี
+designate | This area is designated for smoking. | พื้นที่นี้กำหนดไว้สำหรับสูบบุหรี่
+desk | Please leave the documents on my desk. | กรุณาวางเอกสารไว้บนโต๊ะทำงานของฉัน
+document | Please sign the document and return it by email. | กรุณาลงนามในเอกสารแล้วส่งกลับทางอีเมล
+documentation | The software comes with detailed documentation. | ซอฟต์แวร์มาพร้อมเอกสารประกอบที่ละเอียด
+draft | I sent you the first draft of the proposal. | ฉันส่งร่างแรกของข้อเสนอให้คุณแล้ว
+drawer | The spare keys are in the top drawer of my desk. | กุญแจสำรองอยู่ในลิ้นชักบนสุดของโต๊ะฉัน
+edit | Please edit the report before sending it to the client. | กรุณาแก้ไขรายงานก่อนส่งให้ลูกค้า
+editor | The editor asked the writer to shorten the article. | บรรณาธิการขอให้ผู้เขียนตัดบทความให้สั้นลง
+editorial | The newspaper's editorial supported the new transit plan. | บทบรรณาธิการของหนังสือพิมพ์สนับสนุนแผนขนส่งมวลชนใหม่
+elevator | The elevator is out of service, so please use the stairs. | ลิฟต์ใช้งานไม่ได้ กรุณาใช้บันได
+enclose | I have enclosed a copy of my résumé with this letter. | ฉันได้แนบสำเนาประวัติย่อมากับจดหมายฉบับนี้
+enclosure | Please check the enclosure for the price list. | กรุณาดูรายการราคาในเอกสารที่แนบมา
+equipment | All safety equipment must be checked every month. | อุปกรณ์ความปลอดภัยทั้งหมดต้องได้รับการตรวจสอบทุกเดือน
+extension | You can reach me at extension 204. | คุณติดต่อฉันได้ที่เบอร์ต่อ 204
+fax | Please fax the signed form to our office. | กรุณาแฟกซ์แบบฟอร์มที่ลงนามแล้วมาที่สำนักงานเรา
+file | Please file these invoices by date. | กรุณาจัดเก็บใบแจ้งหนี้เหล่านี้ตามวันที่
+filing | The new assistant will handle all the filing. | ผู้ช่วยคนใหม่จะดูแลการจัดเก็บเอกสารทั้งหมด
+fill-out | Please fill out this form and return it to the front desk. | กรุณากรอกแบบฟอร์มนี้แล้วส่งคืนที่เคาน์เตอร์ด้านหน้า
+fixture | The new light fixtures make the lobby much brighter. | โคมไฟที่ติดตั้งใหม่ทำให้ล็อบบี้สว่างขึ้นมาก
+floor | The accounting office is on the fifth floor. | สำนักงานบัญชีอยู่ที่ชั้นห้า
+folder | Save the photos in a separate folder. | บันทึกรูปถ่ายไว้ในโฟลเดอร์แยกต่างหาก
+form | Submit the form online by Friday. | ส่งแบบฟอร์มทางออนไลน์ภายในวันศุกร์
+format | Please send the file in PDF format. | กรุณาส่งไฟล์ในรูปแบบ PDF
+furniture | New office furniture will arrive next week. | เฟอร์นิเจอร์สำนักงานชุดใหม่จะมาถึงสัปดาห์หน้า
+guideline | Follow the safety guidelines when using the machine. | ปฏิบัติตามแนวทางความปลอดภัยเมื่อใช้เครื่องจักร
+hallway | Boxes are stacked along the hallway. | กล่องถูกวางซ้อนกันตามทางเดิน
+hand-out | Volunteers will hand out maps at the entrance. | อาสาสมัครจะแจกแผนที่ที่ทางเข้า
+handbook | All new employees receive a copy of the handbook. | พนักงานใหม่ทุกคนจะได้รับคู่มือพนักงานหนึ่งเล่ม
+handout | The speaker gave everyone a handout with key points. | ผู้บรรยายแจกเอกสารสรุปประเด็นสำคัญให้ทุกคน
+heading | Each section of the report needs a clear heading. | แต่ละส่วนของรายงานต้องมีหัวข้อที่ชัดเจน
+inbox | My inbox is full of messages after the holiday. | กล่องจดหมายของฉันเต็มไปด้วยข้อความหลังวันหยุด
+ink | The printer is running out of ink. | เครื่องพิมพ์หมึกใกล้หมดแล้ว
+itemize | Please itemize your travel expenses on the form. | กรุณาแจกแจงค่าเดินทางเป็นรายการในแบบฟอร์ม
+keynote | The CEO will give the keynote speech at the conference. | ซีอีโอจะกล่าวปาฐกถาหลักในการประชุม
+label | Label each box with the customer's name. | ติดฉลากชื่อลูกค้าบนกล่องแต่ละใบ
+layout | We changed the layout of the store to attract shoppers. | เราเปลี่ยนการจัดวางร้านเพื่อดึงดูดลูกค้า
+letter | She wrote a letter of recommendation for her assistant. | เธอเขียนจดหมายรับรองให้ผู้ช่วยของเธอ
+lighting | Good lighting makes the office more comfortable. | แสงสว่างที่ดีทำให้สำนักงานน่าทำงานมากขึ้น
+locker | Staff can keep their bags in a locker. | พนักงานสามารถเก็บกระเป๋าไว้ในตู้ล็อกเกอร์
+loudspeaker | The announcement was made over the loudspeaker. | มีการประกาศผ่านลำโพง
+mail | The package arrived in this morning's mail. | พัสดุมาถึงพร้อมไปรษณีย์เมื่อเช้านี้
+mailing | The mailing of the catalogs will begin next week. | การส่งแคตตาล็อกทางไปรษณีย์จะเริ่มสัปดาห์หน้า
+maintenance | The pool is closed for maintenance today. | สระว่ายน้ำปิดซ่อมบำรุงวันนี้
+manual | Read the user manual before installing the software. | อ่านคู่มือผู้ใช้ก่อนติดตั้งซอฟต์แวร์
+meeting | The meeting has been moved to 3 p.m. | การประชุมถูกเลื่อนไปเป็นบ่ายสามโมง
+memo | The manager sent a memo about the new dress code. | ผู้จัดการส่งบันทึกภายในเรื่องระเบียบการแต่งกายใหม่
+misprint | There is a misprint in the price on page six. | มีการพิมพ์ราคาผิดที่หน้าหก
+newsletter | Subscribe to our newsletter for monthly updates. | สมัครรับจดหมายข่าวของเราเพื่อรับข่าวสารทุกเดือน
+notepad | She wrote the phone number on a notepad. | เธอจดเบอร์โทรศัพท์ไว้บนสมุดฉีก
+pamphlet | The pamphlet explains how to apply for a permit. | แผ่นพับอธิบายวิธีการยื่นขอใบอนุญาต
+paperwork | I need to finish some paperwork before I leave. | ฉันต้องทำงานเอกสารให้เสร็จก่อนกลับ
+partition | A glass partition separates the two work areas. | ฉากกั้นกระจกแบ่งพื้นที่ทำงานสองส่วน
+photocopier | The photocopier on the third floor is jammed. | เครื่องถ่ายเอกสารที่ชั้นสามกระดาษติด
+photocopy | Please photocopy your ID card for our records. | กรุณาถ่ายสำเนาบัตรประชาชนไว้เป็นหลักฐาน
+planner | The event planner booked a hotel for the guests. | ผู้วางแผนจัดงานจองโรงแรมให้แขก
+post | The job opening will be posted on our website. | ตำแหน่งงานว่างจะถูกประกาศบนเว็บไซต์ของเรา
+postage | The price includes postage and packing. | ราคานี้รวมค่าไปรษณีย์และค่าบรรจุหีบห่อแล้ว
+postal | Please include your postal code in the address. | กรุณาใส่รหัสไปรษณีย์ในที่อยู่ด้วย
+poster | Posters for the concert are on every wall. | โปสเตอร์คอนเสิร์ตติดอยู่ทุกผนัง
+posting | The job posting received over 100 applications. | ประกาศรับสมัครงานมีผู้สมัครกว่า 100 คน
+print | Could you print the agenda for tomorrow's meeting? | ช่วยพิมพ์วาระการประชุมพรุ่งนี้ได้ไหม
+printer | The printer in our office prints in color. | เครื่องพิมพ์ในสำนักงานของเราพิมพ์สีได้
+printout | Bring a printout of your ticket to the airport. | นำตั๋วที่พิมพ์ออกมาไปที่สนามบินด้วย
+procedure | Please follow the standard procedure for refunds. | กรุณาปฏิบัติตามขั้นตอนมาตรฐานในการคืนเงิน
+projector | The projector is not connected to the laptop. | เครื่องฉายยังไม่ได้เชื่อมต่อกับแล็ปท็อป
+proofread | Please proofread the brochure before it goes to print. | กรุณาพิสูจน์อักษรแผ่นพับก่อนส่งพิมพ์
+rack | Coats can be hung on the rack by the door. | แขวนเสื้อโค้ทได้ที่ราวข้างประตู
+rearrange | We rearranged the desks to make more space. | เราจัดโต๊ะใหม่เพื่อให้มีพื้นที่มากขึ้น
+reception | Please leave the package at reception. | กรุณาฝากพัสดุไว้ที่แผนกต้อนรับ
+receptionist | The receptionist will show you to the meeting room. | พนักงานต้อนรับจะพาคุณไปที่ห้องประชุม
+record | Keep a record of all your business expenses. | เก็บบันทึกค่าใช้จ่ายทางธุรกิจทั้งหมดของคุณ
+reference | She listed her former manager as a reference. | เธอระบุผู้จัดการคนเก่าเป็นผู้รับรอง
+register | You must register online before attending the workshop. | คุณต้องลงทะเบียนออนไลน์ก่อนเข้าร่วมเวิร์กช็อป
+registration | Registration for the conference closes on May 1. | การลงทะเบียนเข้าร่วมประชุมปิดวันที่ 1 พฤษภาคม
+reorganize | The library reorganized its shelves by topic. | ห้องสมุดจัดระเบียบชั้นหนังสือใหม่ตามหัวข้อ
+reprint | The book was so popular that it was reprinted twice. | หนังสือได้รับความนิยมมากจนพิมพ์ซ้ำสองครั้ง
+restroom | The restroom is next to the elevator. | ห้องน้ำอยู่ข้างลิฟต์
+schedule | The project is running ahead of schedule. | โครงการดำเนินไปเร็วกว่ากำหนด
+secretary | The secretary arranged the meeting for next Tuesday. | เลขานุการนัดประชุมไว้วันอังคารหน้า
+security | All visitors must check in with security. | ผู้มาติดต่อทุกคนต้องลงชื่อกับฝ่ายรักษาความปลอดภัย
+seminar | The seminar on tax planning starts at ten. | สัมมนาเรื่องการวางแผนภาษีเริ่มสิบโมง
+send-out | We will send out the invitations next week. | เราจะส่งบัตรเชิญออกไปสัปดาห์หน้า
+shelving | New shelving was installed in the storage room. | มีการติดตั้งชั้นวางใหม่ในห้องเก็บของ
+shred | Please shred any documents with customer information. | กรุณาย่อยทำลายเอกสารที่มีข้อมูลลูกค้า
+signature | The contract needs your signature on page three. | สัญญาต้องมีลายเซ็นของคุณที่หน้าสาม
+slide | The next slide shows our sales figures. | สไลด์ถัดไปแสดงตัวเลขยอดขายของเรา
+stamp | Don't forget to put a stamp on the envelope. | อย่าลืมติดแสตมป์บนซองจดหมาย
+staple | Please staple the pages together. | กรุณาเย็บกระดาษเข้าด้วยกัน
+stapler | Can I borrow your stapler? | ขอยืมที่เย็บกระดาษหน่อยได้ไหม
+stationery | The store sells stationery and office supplies. | ร้านนี้ขายเครื่องเขียนและอุปกรณ์สำนักงาน
+stockroom | Extra paper is kept in the stockroom. | กระดาษสำรองเก็บไว้ในห้องเก็บของ
+supplies | We need to order more office supplies. | เราต้องสั่งอุปกรณ์สำนักงานเพิ่ม
+tape | Seal the box with tape before shipping. | ปิดกล่องด้วยเทปก่อนส่ง
+telecommute | Many employees telecommute two days a week. | พนักงานหลายคนทำงานจากที่บ้านสัปดาห์ละสองวัน
+teleconference | The teleconference with the Paris office starts at 4 p.m. | การประชุมทางไกลกับสำนักงานปารีสเริ่มสี่โมงเย็น
+template | Use this template for all client letters. | ใช้แม่แบบนี้สำหรับจดหมายถึงลูกค้าทุกฉบับ
+toner | The copier needs a new toner cartridge. | เครื่องถ่ายเอกสารต้องเปลี่ยนตลับผงหมึกใหม่
+typographical | The report contained several typographical errors. | รายงานมีข้อผิดพลาดในการพิมพ์หลายจุด
+videoconference | The interview will be held by videoconference. | การสัมภาษณ์จะจัดผ่านการประชุมทางวิดีโอ
+voicemail | I left a message on your voicemail. | ฉันฝากข้อความเสียงไว้ให้คุณแล้ว
+warranty | The washing machine comes with a two-year warranty. | เครื่องซักผ้ามีการรับประกันสองปี
+whiteboard | The manager drew a chart on the whiteboard. | ผู้จัดการวาดแผนภูมิบนไวต์บอร์ด
+worksheet | Complete the worksheet before the training session. | ทำแบบฝึกหัดให้เสร็จก่อนการอบรม
+workspace | The new office offers a bright and open workspace. | สำนักงานใหม่มีพื้นที่ทำงานที่สว่างและโปร่ง
+workstation | Each workstation has two monitors. | แต่ละจุดทำงานมีจอสองจอ
+account | You can check your account balance online. | คุณสามารถตรวจสอบยอดเงินในบัญชีทางออนไลน์
+accountant | The accountant is preparing the annual tax return. | นักบัญชีกำลังเตรียมแบบยื่นภาษีประจำปี
+accounting | She has a degree in accounting. | เธอจบปริญญาด้านการบัญชี
+accrue | Interest will accrue on the unpaid balance. | ดอกเบี้ยจะสะสมบนยอดที่ยังไม่ได้ชำระ
+asset | Our employees are our most valuable asset. | พนักงานคือสินทรัพย์ที่มีค่าที่สุดของเรา
+bank | I need to go to the bank to deposit a check. | ฉันต้องไปธนาคารเพื่อฝากเช็ค
+banker | The banker explained the different loan options. | นายธนาคารอธิบายทางเลือกสินเชื่อแบบต่าง ๆ
+banking | Online banking lets you pay bills from home. | ธนาคารออนไลน์ช่วยให้คุณจ่ายบิลได้จากที่บ้าน
+beneficiary | She named her son as the beneficiary of the policy. | เธอระบุให้ลูกชายเป็นผู้รับผลประโยชน์ของกรมธรรม์
+bill | The electricity bill is due at the end of the month. | ค่าไฟต้องชำระภายในสิ้นเดือน
+billing | Please contact the billing department about the error. | กรุณาติดต่อฝ่ายเรียกเก็บเงินเรื่องข้อผิดพลาด
+bond | Government bonds are a safe long-term investment. | พันธบัตรรัฐบาลเป็นการลงทุนระยะยาวที่ปลอดภัย
+borrower | The borrower must repay the loan within five years. | ผู้กู้ต้องชำระคืนเงินกู้ภายในห้าปี
+broker | A broker helped us find a buyer for the building. | นายหน้าช่วยเราหาผู้ซื้ออาคาร
+budget | The project was completed under budget. | โครงการเสร็จสิ้นโดยใช้เงินต่ำกว่างบประมาณ
+budgetary | Budgetary limits prevented us from hiring more staff. | ข้อจำกัดด้านงบประมาณทำให้เราจ้างพนักงานเพิ่มไม่ได้
+calculation | My calculation shows we will need 50 more chairs. | การคำนวณของฉันแสดงว่าเราต้องการเก้าอี้เพิ่มอีก 50 ตัว
+capital | The company raised capital to build a new factory. | บริษัทระดมเงินทุนเพื่อสร้างโรงงานใหม่
+cash | The shop only accepts cash. | ร้านนี้รับเฉพาะเงินสด
+cashier | Please pay the cashier at the front of the store. | กรุณาชำระเงินกับแคชเชียร์ที่ด้านหน้าร้าน
+certificate | Participants receive a certificate at the end of the course. | ผู้เข้าร่วมจะได้รับใบรับรองเมื่อจบหลักสูตร
+certify | The inspector certified that the building was safe. | ผู้ตรวจสอบรับรองว่าอาคารปลอดภัย
+charge | There is no charge for delivery within the city. | ไม่มีค่าธรรมเนียมการจัดส่งภายในเมือง
+check | Could we have the check, please? | ขอเช็กบิลด้วยครับ
+checking-account | Your salary will be paid into your checking account. | เงินเดือนของคุณจะโอนเข้าบัญชีกระแสรายวัน
+claim | Submit your insurance claim within 30 days. | ยื่นเรื่องเรียกร้องค่าสินไหมภายใน 30 วัน
+compensate | The airline will compensate passengers for the delay. | สายการบินจะชดเชยให้ผู้โดยสารสำหรับความล่าช้า
+credit | The refund will appear as a credit on your statement. | เงินคืนจะแสดงเป็นยอดเงินเข้าในใบแจ้งยอดของคุณ
+credit-card | You can pay by credit card or bank transfer. | คุณสามารถชำระด้วยบัตรเครดิตหรือโอนผ่านธนาคาร
+debit | The amount will be debited from your account tomorrow. | จำนวนเงินจะถูกหักจากบัญชีของคุณพรุ่งนี้
+deductible | Business travel costs are tax deductible. | ค่าเดินทางเพื่อธุรกิจนำไปหักลดหย่อนภาษีได้
+deduction | Charitable donations qualify for a tax deduction. | เงินบริจาคเพื่อการกุศลใช้หักลดหย่อนภาษีได้
+disclosure | The law requires full disclosure of financial risks. | กฎหมายกำหนดให้เปิดเผยความเสี่ยงทางการเงินอย่างครบถ้วน
+discrepancy | There is a discrepancy between the invoice and the order. | มีความคลาดเคลื่อนระหว่างใบแจ้งหนี้กับคำสั่งซื้อ
+earnings | The company's earnings rose by 15 percent. | รายได้ของบริษัทเพิ่มขึ้น 15 เปอร์เซ็นต์
+estimate | The contractor gave us an estimate for the repairs. | ผู้รับเหมาให้ราคาประเมินค่าซ่อมแก่เรา
+exchange | You can exchange the item within 14 days. | คุณสามารถเปลี่ยนสินค้าได้ภายใน 14 วัน
+expenditure | The city reduced its expenditure on new roads. | เมืองลดรายจ่ายในการสร้างถนนใหม่
+expense | Travel expenses will be paid by the company. | บริษัทจะเป็นผู้จ่ายค่าเดินทาง
+expiration | Check the expiration date on your passport. | ตรวจสอบวันหมดอายุบนหนังสือเดินทางของคุณ
+expire | My gym membership expires next month. | สมาชิกฟิตเนสของฉันจะหมดอายุเดือนหน้า
+fee | There is a small fee for late registration. | มีค่าธรรมเนียมเล็กน้อยสำหรับการลงทะเบียนล่าช้า
+finance | She works in the finance department. | เธอทำงานในฝ่ายการเงิน
+financial | The company is in a strong financial position. | บริษัทอยู่ในสถานะทางการเงินที่แข็งแกร่ง
+financing | The bank approved financing for the new store. | ธนาคารอนุมัติเงินทุนสำหรับร้านใหม่
+fiscal | The fiscal year ends on September 30. | ปีงบประมาณสิ้นสุดวันที่ 30 กันยายน
+fund | The fund supports young artists in the region. | กองทุนนี้สนับสนุนศิลปินรุ่นใหม่ในภูมิภาค
+fund-raiser | The school held a fund-raiser to buy new computers. | โรงเรียนจัดงานระดมทุนเพื่อซื้อคอมพิวเตอร์ใหม่
+funding | The research project needs more funding. | โครงการวิจัยต้องการเงินทุนเพิ่ม
+grant | The museum received a grant to restore old paintings. | พิพิธภัณฑ์ได้รับเงินทุนให้เปล่าเพื่อบูรณะภาพวาดเก่า
+gross | The company's gross income was higher than expected. | รายได้รวมของบริษัทสูงกว่าที่คาดไว้
+incur | Customers who cancel late will incur a fee. | ลูกค้าที่ยกเลิกล่าช้าจะต้องเสียค่าธรรมเนียม
+index | The stock index rose for the third day in a row. | ดัชนีหุ้นปรับตัวขึ้นเป็นวันที่สามติดต่อกัน
+installment | You can pay for the sofa in six monthly installments. | คุณสามารถผ่อนชำระโซฟาได้หกงวดรายเดือน
+insurance | The rental price includes car insurance. | ราคาเช่ารวมประกันภัยรถยนต์แล้ว
+insure | We insured the shipment against damage. | เราทำประกันความเสียหายให้กับสินค้าที่ขนส่ง
+investment | Buying new machines was a good investment. | การซื้อเครื่องจักรใหม่เป็นการลงทุนที่ดี
+investor | Several investors are interested in the project. | นักลงทุนหลายรายสนใจโครงการนี้
+lend | The bank agreed to lend us money for the expansion. | ธนาคารตกลงให้เรากู้เงินเพื่อขยายกิจการ
+lender | The lender offered a lower interest rate. | ผู้ให้กู้เสนออัตราดอกเบี้ยที่ต่ำลง
+loss | The store reported a loss for the first time in years. | ร้านค้ารายงานการขาดทุนเป็นครั้งแรกในรอบหลายปี
+margin | Higher costs have reduced our profit margin. | ต้นทุนที่สูงขึ้นทำให้ส่วนต่างกำไรของเราลดลง
+miscalculation | A miscalculation caused the project to go over budget. | การคำนวณผิดทำให้โครงการใช้เงินเกินงบประมาณ
+monetary | The central bank changed its monetary policy. | ธนาคารกลางเปลี่ยนนโยบายการเงิน
+overcharge | The hotel overcharged us for the room service. | โรงแรมเก็บเงินค่ารูมเซอร์วิสเกินจากเรา
+overdue | Your library books are two weeks overdue. | หนังสือห้องสมุดของคุณเกินกำหนดคืนมาสองสัปดาห์แล้ว
+overhead | Moving to a smaller office will reduce overhead. | การย้ายไปสำนักงานที่เล็กลงจะช่วยลดค่าใช้จ่ายดำเนินงาน
+overspend | Try not to overspend on office decorations. | พยายามอย่าใช้จ่ายเกินกับการตกแต่งสำนักงาน
+owe | We still owe the supplier for last month's order. | เรายังค้างจ่ายซัพพลายเออร์สำหรับคำสั่งซื้อเดือนที่แล้ว
+paycheck | Employees receive their paycheck every two weeks. | พนักงานได้รับเงินเดือนทุกสองสัปดาห์
+payment | Payment is due within 30 days of delivery. | ต้องชำระเงินภายใน 30 วันหลังการส่งมอบ
+payroll | The payroll department processes salaries on the 25th. | ฝ่ายเงินเดือนดำเนินการจ่ายเงินเดือนทุกวันที่ 25
+penalty | There is a penalty for paying the bill late. | มีค่าปรับหากชำระบิลล่าช้า
+pension | He will receive a pension when he retires. | เขาจะได้รับเงินบำนาญเมื่อเกษียณ
+premium | The insurance premium increased this year. | เบี้ยประกันเพิ่มขึ้นในปีนี้
+prepaid | The tickets are prepaid and cannot be refunded. | ตั๋วชำระเงินล่วงหน้าแล้วและขอคืนเงินไม่ได้
+proceeds | All proceeds from the event will go to charity. | รายได้ทั้งหมดจากงานจะมอบให้การกุศล
+profit | The store made a profit in its first year. | ร้านทำกำไรได้ตั้งแต่ปีแรก
+profitability | The new pricing improved our profitability. | การตั้งราคาใหม่ช่วยเพิ่มความสามารถในการทำกำไรของเรา
+profitable | Online sales have become very profitable. | การขายออนไลน์มีกำไรมาก
+projection | Sales projections for next year look promising. | การคาดการณ์ยอดขายปีหน้าดูมีแนวโน้มดี
+prosperity | The new factory brought prosperity to the town. | โรงงานใหม่นำความรุ่งเรืองมาสู่เมือง
+quarter | Profits increased in the third quarter. | กำไรเพิ่มขึ้นในไตรมาสที่สาม
+quarterly | The quarterly report will be released on Monday. | รายงานรายไตรมาสจะเผยแพร่วันจันทร์
+rate | The hotel offers a special rate for groups. | โรงแรมมีอัตราพิเศษสำหรับลูกค้ากลุ่ม
+ratio | The ratio of staff to customers is one to ten. | อัตราส่วนพนักงานต่อลูกค้าคือหนึ่งต่อสิบ
+rebate | Buyers can get a $50 rebate on this printer. | ผู้ซื้อรับเงินคืน 50 ดอลลาร์สำหรับเครื่องพิมพ์นี้
+receipt | Keep your receipt in case you need to return the item. | เก็บใบเสร็จไว้เผื่อต้องคืนสินค้า
+recession | Many companies cut jobs during the recession. | หลายบริษัทลดพนักงานในช่วงเศรษฐกิจถดถอย
+refund | You will receive a full refund if the item is damaged. | คุณจะได้รับเงินคืนเต็มจำนวนหากสินค้าเสียหาย
+refundable | The deposit is refundable if you cancel early. | เงินมัดจำขอคืนได้หากยกเลิกล่วงหน้า
+reimburse | The company will reimburse you for travel costs. | บริษัทจะชดใช้ค่าเดินทางคืนให้คุณ
+reinvest | The owners reinvest most of their profits in the business. | เจ้าของนำกำไรส่วนใหญ่กลับไปลงทุนซ้ำในธุรกิจ
+repay | He repaid the loan in two years. | เขาชำระเงินกู้คืนภายในสองปี
+repayment | Loan repayments begin one month after approval. | การชำระคืนเงินกู้เริ่มหนึ่งเดือนหลังอนุมัติ
+settlement | The two companies reached a settlement out of court. | ทั้งสองบริษัทบรรลุข้อยุติกันนอกศาล
+share | She bought 100 shares of the airline. | เธอซื้อหุ้นสายการบิน 100 หุ้น
+shareholder | Shareholders will vote on the proposal next week. | ผู้ถือหุ้นจะลงมติเรื่องข้อเสนอสัปดาห์หน้า
+short-term | We hired three short-term workers for the holiday season. | เราจ้างพนักงานระยะสั้นสามคนสำหรับช่วงเทศกาล
+shortfall | A shortfall in funding delayed the project. | การขาดแคลนเงินทุนทำให้โครงการล่าช้า
+speculate | Analysts speculate that prices will rise again. | นักวิเคราะห์คาดว่าราคาจะสูงขึ้นอีก
+spending | Consumer spending increases during the holidays. | การใช้จ่ายของผู้บริโภคเพิ่มขึ้นในช่วงวันหยุด
+statement | Your monthly statement will be sent by email. | ใบแจ้งยอดรายเดือนของคุณจะส่งทางอีเมล
+stockholder | The stockholders approved the merger. | ผู้ถือหุ้นอนุมัติการควบรวมกิจการ
+subsidize | The government subsidizes public transportation. | รัฐบาลอุดหนุนระบบขนส่งสาธารณะ
+subsidy | Farmers receive a subsidy for growing rice. | เกษตรกรได้รับเงินอุดหนุนจากการปลูกข้าว
+subtotal | The subtotal does not include tax. | ยอดรวมย่อยยังไม่รวมภาษี
+sum | A large sum of money was donated to the hospital. | มีผู้บริจาคเงินจำนวนมากให้โรงพยาบาล
+surcharge | A fuel surcharge has been added to the ticket price. | มีการเพิ่มค่าธรรมเนียมน้ำมันเข้าไปในราคาตั๋ว
+tax | The price includes a 7 percent sales tax. | ราคานี้รวมภาษีขาย 7 เปอร์เซ็นต์แล้ว
+taxpayer | The new bridge was built with taxpayers' money. | สะพานใหม่สร้างด้วยเงินของผู้เสียภาษี
+teller | The teller counted the cash twice. | พนักงานธนาคารนับเงินสดสองรอบ
+treasury | The city treasury has enough funds for the project. | คลังของเมืองมีเงินพอสำหรับโครงการนี้
+trustee | A trustee manages the family's investments. | ผู้ดูแลทรัพย์สินบริหารการลงทุนของครอบครัว
+turnover | The restaurant has a high staff turnover. | ร้านอาหารนี้มีอัตราการลาออกของพนักงานสูง
+valuation | The valuation of the company has doubled in a year. | มูลค่าประเมินของบริษัทเพิ่มขึ้นเป็นสองเท่าในหนึ่งปี
+voucher | Guests received a voucher for a free breakfast. | แขกได้รับบัตรกำนัลอาหารเช้าฟรี
+withdraw | You can withdraw cash at any of our branches. | คุณสามารถถอนเงินสดได้ที่สาขาใดก็ได้ของเรา
+withdrawal | There is no fee for withdrawals at our ATMs. | ไม่มีค่าธรรมเนียมการถอนเงินที่ตู้เอทีเอ็มของเรา
+withhold | Tax is withheld from your salary every month. | ภาษีถูกหักจากเงินเดือนของคุณทุกเดือน
+access | Employees need a card to access the building. | พนักงานต้องใช้บัตรเพื่อเข้าอาคาร
+app | Customers can order food through our app. | ลูกค้าสามารถสั่งอาหารผ่านแอปของเรา
+audiovisual | The conference room has modern audiovisual equipment. | ห้องประชุมมีอุปกรณ์โสตทัศน์ที่ทันสมัย
+automate | The factory automated its packaging process. | โรงงานทำให้กระบวนการบรรจุภัณฑ์เป็นระบบอัตโนมัติ
+automatic | The doors are automatic and open when you approach. | ประตูเป็นแบบอัตโนมัติและเปิดเมื่อคุณเดินเข้าใกล้
+backup | Always keep a backup of important files. | เก็บข้อมูลสำรองของไฟล์สำคัญไว้เสมอ
+broadband | All rooms have free broadband internet. | ทุกห้องมีอินเทอร์เน็ตความเร็วสูงฟรี
+browser | Please update your browser to view the website. | กรุณาอัปเดตเบราว์เซอร์เพื่อดูเว็บไซต์
+bug | The developers fixed a bug in the payment system. | นักพัฒนาแก้ไขข้อผิดพลาดในระบบชำระเงิน
+cable | Connect the cable to the back of the monitor. | ต่อสายเคเบิลเข้ากับด้านหลังของจอ
+cellular | Cellular service is weak in the basement. | สัญญาณโทรศัพท์มือถือในชั้นใต้ดินอ่อน
+charger | I forgot my phone charger at the hotel. | ฉันลืมที่ชาร์จโทรศัพท์ไว้ที่โรงแรม
+circuit | The engineer checked the electrical circuit. | วิศวกรตรวจสอบวงจรไฟฟ้า
+code | Enter the code sent to your phone. | ใส่รหัสที่ส่งไปยังโทรศัพท์ของคุณ
+compression | File compression makes it easier to send large files. | การบีบอัดไฟล์ทำให้ส่งไฟล์ขนาดใหญ่ได้ง่ายขึ้น
+compute | The software computes shipping costs automatically. | ซอฟต์แวร์คำนวณค่าจัดส่งโดยอัตโนมัติ
+configuration | The technician changed the network configuration. | ช่างเทคนิคเปลี่ยนการตั้งค่าเครือข่าย
+connectivity | The hotel improved its Wi-Fi connectivity. | โรงแรมปรับปรุงการเชื่อมต่อ Wi-Fi
+console | The pilot checked the instruments on the console. | นักบินตรวจสอบเครื่องมือบนแผงควบคุม
+data | The data shows that most customers shop on weekends. | ข้อมูลแสดงว่าลูกค้าส่วนใหญ่ซื้อของวันหยุดสุดสัปดาห์
+database | Customer details are stored in a secure database. | ข้อมูลลูกค้าถูกเก็บไว้ในฐานข้อมูลที่ปลอดภัย
+default | The default language of the app is English. | ภาษาเริ่มต้นของแอปคือภาษาอังกฤษ
+delete | Please delete old emails to free up space. | กรุณาลบอีเมลเก่าเพื่อเพิ่มพื้นที่
+deploy | The new software will be deployed next month. | ซอฟต์แวร์ใหม่จะนำไปใช้งานเดือนหน้า
+desktop | Save the file to your desktop. | บันทึกไฟล์ไว้ที่หน้าจอเดสก์ท็อปของคุณ
+developer | The developer is testing the new website. | นักพัฒนากำลังทดสอบเว็บไซต์ใหม่
+device | Please turn off all electronic devices during the flight. | กรุณาปิดอุปกรณ์อิเล็กทรอนิกส์ทั้งหมดระหว่างเที่ยวบิน
+digital | The magazine is also available in digital format. | นิตยสารนี้มีในรูปแบบดิจิทัลด้วย
+disconnect | Disconnect the power before cleaning the machine. | ตัดไฟก่อนทำความสะอาดเครื่อง
+disk | Copy the files onto an external disk. | คัดลอกไฟล์ลงดิสก์ภายนอก
+domain | The company bought a new domain for its website. | บริษัทซื้อโดเมนใหม่สำหรับเว็บไซต์
+download | You can download the form from our website. | คุณสามารถดาวน์โหลดแบบฟอร์มได้จากเว็บไซต์ของเรา
+electrical | An electrical problem caused the power outage. | ปัญหาทางไฟฟ้าทำให้ไฟดับ
+electrician | We called an electrician to fix the lights. | เราเรียกช่างไฟฟ้ามาซ่อมไฟ
+electricity | The new air conditioners use less electricity. | เครื่องปรับอากาศรุ่นใหม่ใช้ไฟฟ้าน้อยลง
+electronic | Please submit your application in electronic form. | กรุณาส่งใบสมัครในรูปแบบอิเล็กทรอนิกส์
+encryption | Encryption protects customers' payment details. | การเข้ารหัสช่วยปกป้องข้อมูลการชำระเงินของลูกค้า
+engine | The mechanic is repairing the truck's engine. | ช่างกำลังซ่อมเครื่องยนต์ของรถบรรทุก
+engineer | An engineer will inspect the bridge tomorrow. | วิศวกรจะตรวจสอบสะพานพรุ่งนี้
+engineering | She is the head of the engineering team. | เธอเป็นหัวหน้าทีมวิศวกรรม
+experiment | The scientists ran an experiment on the new material. | นักวิทยาศาสตร์ทำการทดลองกับวัสดุชนิดใหม่
+experimental | The drug is still in the experimental stage. | ยานี้ยังอยู่ในขั้นทดลอง
+filter | Replace the air filter every three months. | เปลี่ยนไส้กรองอากาศทุกสามเดือน
+flowchart | The flowchart shows each step of the process. | ผังงานแสดงแต่ละขั้นตอนของกระบวนการ
+fuse | The electrician replaced the broken fuse. | ช่างไฟฟ้าเปลี่ยนฟิวส์ที่ขาด
+grid | The solar panels are connected to the power grid. | แผงโซลาร์เชื่อมต่อกับโครงข่ายไฟฟ้า
+hardware | We need to upgrade our computer hardware. | เราต้องอัปเกรดฮาร์ดแวร์คอมพิวเตอร์
+headphone | Please use headphones when listening to music in the office. | กรุณาใช้หูฟังเมื่อฟังเพลงในสำนักงาน
+homepage | The sale is announced on our homepage. | การลดราคาประกาศไว้บนหน้าแรกของเว็บไซต์เรา
+install | A technician will install the new printer tomorrow. | ช่างเทคนิคจะติดตั้งเครื่องพิมพ์ใหม่พรุ่งนี้
+installation | Installation of the software takes ten minutes. | การติดตั้งซอฟต์แวร์ใช้เวลาสิบนาที
+interface | The app has a simple, user-friendly interface. | แอปมีหน้าจอใช้งานที่เรียบง่ายและใช้ง่าย
+intranet | The holiday schedule is posted on the company intranet. | ตารางวันหยุดประกาศไว้บนเครือข่ายภายในของบริษัท
+keyboard | My keyboard stopped working this morning. | แป้นพิมพ์ของฉันใช้งานไม่ได้เมื่อเช้านี้
+keypad | Enter your PIN on the keypad. | ใส่รหัส PIN บนแป้นกดตัวเลข
+keyword | Type a keyword to search the catalog. | พิมพ์คำสำคัญเพื่อค้นหาในแคตตาล็อก
+laboratory | The samples were sent to a laboratory for testing. | ตัวอย่างถูกส่งไปห้องปฏิบัติการเพื่อทดสอบ
+laptop | Each new employee receives a company laptop. | พนักงานใหม่ทุกคนได้รับแล็ปท็อปของบริษัท
+link | Click the link in the email to confirm your order. | คลิกลิงก์ในอีเมลเพื่อยืนยันคำสั่งซื้อ
+log-in | Please log in to your account to see your orders. | กรุณาเข้าสู่ระบบบัญชีเพื่อดูคำสั่งซื้อของคุณ
+mechanic | The mechanic said the car will be ready by noon. | ช่างบอกว่ารถจะเสร็จภายในเที่ยง
+mechanical | The flight was delayed due to a mechanical problem. | เที่ยวบินล่าช้าเนื่องจากปัญหาทางเครื่องยนต์
+module | The training course has five online modules. | หลักสูตรอบรมมีห้าโมดูลออนไลน์
+multimedia | The museum uses multimedia displays. | พิพิธภัณฑ์ใช้จอแสดงผลแบบมัลติมีเดีย
+navigate | The new website is easier to navigate. | เว็บไซต์ใหม่ใช้งานได้ง่ายขึ้น
+navigation | The car has a built-in navigation system. | รถมีระบบนำทางในตัว
+network | The office network will be down for an hour. | เครือข่ายสำนักงานจะใช้งานไม่ได้หนึ่งชั่วโมง
+offline | The website will be offline during the update. | เว็บไซต์จะออฟไลน์ระหว่างการอัปเดต
+online | Tickets can be purchased online. | สามารถซื้อตั๋วทางออนไลน์ได้
+overheat | Do not let the machine overheat. | อย่าปล่อยให้เครื่องร้อนเกินไป
+password | Change your password every three months. | เปลี่ยนรหัสผ่านทุกสามเดือน
+plug | Plug the printer into the wall socket. | เสียบปลั๊กเครื่องพิมพ์เข้ากับเต้ารับบนผนัง
+precision | The parts are made with great precision. | ชิ้นส่วนผลิตขึ้นด้วยความแม่นยำสูง
+processor | The new laptop has a faster processor. | แล็ปท็อปรุ่นใหม่มีหน่วยประมวลผลที่เร็วกว่า
+programmer | The programmer wrote the code for the app. | โปรแกรมเมอร์เขียนโค้ดสำหรับแอป
+protocol | Staff must follow the safety protocol at all times. | พนักงานต้องปฏิบัติตามระเบียบความปลอดภัยตลอดเวลา
+prototype | The engineers built a prototype of the new car. | วิศวกรสร้างต้นแบบรถยนต์รุ่นใหม่
+recharge | Recharge the battery before using the drill. | ชาร์จแบตเตอรี่ใหม่ก่อนใช้สว่าน
+rechargeable | The camera uses rechargeable batteries. | กล้องใช้แบตเตอรี่แบบชาร์จได้
+reset | Click here to reset your password. | คลิกที่นี่เพื่อตั้งรหัสผ่านใหม่
+router | Restart the router if the internet connection is slow. | รีสตาร์ตเราเตอร์หากการเชื่อมต่ออินเทอร์เน็ตช้า
+satellite | The event was broadcast by satellite to 40 countries. | งานนี้ถ่ายทอดผ่านดาวเทียมไปยัง 40 ประเทศ
+scan | Please scan the receipts and email them to me. | กรุณาสแกนใบเสร็จแล้วส่งอีเมลมาให้ฉัน
+scanner | The scanner is next to the photocopier. | เครื่องสแกนอยู่ข้างเครื่องถ่ายเอกสาร
+screen | The schedule is shown on the screen in the lobby. | ตารางเวลาแสดงอยู่บนหน้าจอในล็อบบี้
+searchable | All past reports are now searchable online. | รายงานเก่าทั้งหมดค้นหาได้ทางออนไลน์แล้ว
+sensor | A motion sensor turns on the lights automatically. | เซ็นเซอร์ตรวจจับการเคลื่อนไหวเปิดไฟโดยอัตโนมัติ
+server | The website was down because the server crashed. | เว็บไซต์ล่มเพราะเซิร์ฟเวอร์ขัดข้อง
+shutdown | The system shutdown is scheduled for Saturday night. | การปิดระบบกำหนดไว้คืนวันเสาร์
+simulate | The program simulates real flight conditions. | โปรแกรมจำลองสภาพการบินจริง
+simulation | Pilots practice emergencies in a simulation. | นักบินฝึกรับมือเหตุฉุกเฉินในการจำลอง
+software | The new software makes billing much faster. | ซอฟต์แวร์ใหม่ทำให้การออกบิลเร็วขึ้นมาก
+spreadsheet | She entered the sales figures into a spreadsheet. | เธอกรอกตัวเลขยอดขายลงในสเปรดชีต
+surveillance | Surveillance cameras monitor the parking lot. | กล้องวงจรปิดเฝ้าระวังลานจอดรถ
+technical | Call our technical support team if you have problems. | โทรหาทีมสนับสนุนด้านเทคนิคหากคุณมีปัญหา
+technician | A technician is coming to repair the copier. | ช่างเทคนิคกำลังจะมาซ่อมเครื่องถ่ายเอกสาร
+technological | Technological changes have transformed the industry. | การเปลี่ยนแปลงทางเทคโนโลยีได้พลิกโฉมอุตสาหกรรม
+technology | The school invests heavily in new technology. | โรงเรียนลงทุนอย่างมากในเทคโนโลยีใหม่
+telecommunication | She works for a large telecommunication company. | เธอทำงานให้บริษัทโทรคมนาคมขนาดใหญ่
+transmission | The storm interrupted the TV transmission. | พายุทำให้การส่งสัญญาณโทรทัศน์ขัดข้อง
+transmit | The sensors transmit data to a central computer. | เซ็นเซอร์ส่งข้อมูลไปยังคอมพิวเตอร์ส่วนกลาง
+troubleshoot | The IT team will troubleshoot the network problem. | ทีมไอทีจะแก้ไขปัญหาเครือข่าย
+tutorial | Watch the video tutorial to learn the basics. | ดูวิดีโอสอนการใช้งานเพื่อเรียนรู้พื้นฐาน
+uninstall | Uninstall the old version before installing the new one. | ถอนการติดตั้งเวอร์ชันเก่าก่อนติดตั้งเวอร์ชันใหม่
+unplug | Unplug the coffee maker before you leave. | ถอดปลั๊กเครื่องชงกาแฟก่อนออกไป
+unsubscribe | You can unsubscribe from our emails at any time. | คุณสามารถยกเลิกการรับอีเมลของเราได้ทุกเมื่อ
+update | Please update your contact information. | กรุณาอัปเดตข้อมูลติดต่อของคุณ
+upgrade | We upgraded to a larger room at no extra cost. | เราได้อัปเกรดเป็นห้องที่ใหญ่ขึ้นโดยไม่เสียค่าใช้จ่ายเพิ่ม
+upload | Upload your photos to the shared folder. | อัปโหลดรูปของคุณไปยังโฟลเดอร์ที่แชร์ไว้
+user | The app has over a million users. | แอปนี้มีผู้ใช้กว่าหนึ่งล้านคน
+username | Enter your username and password to log in. | ใส่ชื่อผู้ใช้และรหัสผ่านเพื่อเข้าสู่ระบบ
+virtual | The company held a virtual tour of its new factory. | บริษัทจัดทัวร์เสมือนจริงชมโรงงานใหม่
+virus | The antivirus program found a virus on my laptop. | โปรแกรมป้องกันไวรัสพบไวรัสในแล็ปท็อปของฉัน
+website | Visit our website for more information. | เยี่ยมชมเว็บไซต์ของเราเพื่อดูข้อมูลเพิ่มเติม
+wire | A loose wire caused the machine to stop. | สายไฟที่หลวมทำให้เครื่องหยุดทำงาน
+wireless | The café offers free wireless internet. | ร้านกาแฟมีอินเทอร์เน็ตไร้สายให้ใช้ฟรี
+wiring | The old building needs new wiring. | อาคารเก่าต้องเดินสายไฟใหม่
+album | The band released its new album last week. | วงดนตรีออกอัลบั้มใหม่เมื่อสัปดาห์ที่แล้ว
+amusement | The resort offers many amusements for children. | รีสอร์ตมีเครื่องเล่นและความบันเทิงมากมายสำหรับเด็ก
+animation | The film uses computer animation. | ภาพยนตร์เรื่องนี้ใช้แอนิเมชันคอมพิวเตอร์
+arena | The concert will take place at the city arena. | คอนเสิร์ตจะจัดขึ้นที่สนามกีฬาในร่มของเมือง
+artifact | The museum displays artifacts from ancient Egypt. | พิพิธภัณฑ์จัดแสดงโบราณวัตถุจากอียิปต์โบราณ
+artist | A local artist painted the mural in the lobby. | ศิลปินท้องถิ่นวาดภาพฝาผนังในล็อบบี้
+artistic | The hotel has an artistic design inspired by nature. | โรงแรมมีการออกแบบเชิงศิลปะที่ได้แรงบันดาลใจจากธรรมชาติ
+artwork | The artwork will be sold at an auction. | งานศิลปะจะถูกนำออกประมูล
+athlete | Several famous athletes attended the opening ceremony. | นักกีฬาชื่อดังหลายคนเข้าร่วมพิธีเปิด
+athletic | The school has excellent athletic facilities. | โรงเรียนมีสิ่งอำนวยความสะดวกด้านกีฬาที่ยอดเยี่ยม
+attraction | The old castle is the town's main tourist attraction. | ปราสาทเก่าเป็นสถานที่ท่องเที่ยวหลักของเมือง
+audition | Auditions for the play will be held on Saturday. | การออดิชันสำหรับละครจะจัดขึ้นวันเสาร์
+ballroom | The awards dinner will be held in the hotel ballroom. | งานเลี้ยงมอบรางวัลจะจัดที่ห้องบอลรูมของโรงแรม
+band | A jazz band played at the company party. | วงดนตรีแจ๊สเล่นในงานเลี้ยงบริษัท
+casino | The resort includes a hotel, a casino, and a spa. | รีสอร์ตประกอบด้วยโรงแรม คาสิโน และสปา
+championship | Our team won the regional championship. | ทีมของเราชนะการแข่งขันชิงแชมป์ระดับภูมิภาค
+choir | The children's choir sang at the opening event. | คณะนักร้องประสานเสียงเด็กร้องเพลงในงานเปิด
+cinema | The new cinema has ten screens. | โรงภาพยนตร์แห่งใหม่มีสิบโรง
+circus | The circus is coming to town next month. | คณะละครสัตว์จะมาที่เมืองเดือนหน้า
+classical | The orchestra performs classical music every Sunday. | วงออร์เคสตราแสดงดนตรีคลาสสิกทุกวันอาทิตย์
+club | She joined the company's hiking club. | เธอเข้าร่วมชมรมเดินป่าของบริษัท
+clubhouse | Members can relax in the clubhouse after golf. | สมาชิกพักผ่อนในคลับเฮาส์ได้หลังเล่นกอล์ฟ
+comedian | The comedian made everyone laugh at the dinner. | นักแสดงตลกทำให้ทุกคนหัวเราะในงานเลี้ยง
+comedy | The new comedy is showing at the downtown theater. | ละครตลกเรื่องใหม่กำลังแสดงที่โรงละครกลางเมือง
+concert | Tickets for the concert go on sale Friday. | ตั๋วคอนเสิร์ตเริ่มขายวันศุกร์
+convention | The convention center can hold 5,000 people. | ศูนย์ประชุมจุคนได้ 5,000 คน
+costar | The actor thanked his costar during the awards speech. | นักแสดงกล่าวขอบคุณนักแสดงร่วมในสุนทรพจน์รับรางวัล
+curator | The curator chose the paintings for the exhibition. | ภัณฑารักษ์เลือกภาพวาดสำหรับนิทรรศการ
+dancer | The dancers practiced for weeks before the show. | นักเต้นซ้อมเป็นสัปดาห์ก่อนการแสดง
+drama | She studied drama at university. | เธอเรียนการละครที่มหาวิทยาลัย
+entertain | The magician entertained the guests at the party. | นักมายากลให้ความบันเทิงแก่แขกในงานเลี้ยง
+entertainer | The hotel hired an entertainer for the children's party. | โรงแรมจ้างนักแสดงมาให้ความบันเทิงในงานปาร์ตี้เด็ก
+entertainment | Live music will provide entertainment during dinner. | ดนตรีสดจะให้ความบันเทิงระหว่างอาหารค่ำ
+event | The company's annual event will be held outdoors. | งานประจำปีของบริษัทจะจัดกลางแจ้ง
+exhibit | The new exhibit features modern furniture. | นิทรรศการใหม่จัดแสดงเฟอร์นิเจอร์สมัยใหม่
+exhibition | The photo exhibition runs until the end of June. | นิทรรศการภาพถ่ายจัดถึงสิ้นเดือนมิถุนายน
+expo | Over 300 companies took part in the technology expo. | กว่า 300 บริษัทเข้าร่วมงานแสดงสินค้าเทคโนโลยี
+exposition | The world exposition attracted millions of visitors. | งานนิทรรศการโลกดึงดูดผู้เข้าชมหลายล้านคน
+festival | The food festival takes place every October. | เทศกาลอาหารจัดขึ้นทุกเดือนตุลาคม
+film | The film was shot in Thailand. | ภาพยนตร์เรื่องนี้ถ่ายทำในประเทศไทย
+filmmaker | The filmmaker won an award for her documentary. | ผู้สร้างภาพยนตร์ได้รับรางวัลจากสารคดีของเธอ
+finale | The show ended with a spectacular finale. | การแสดงจบลงด้วยฉากปิดที่ตระการตา
+fireworks | The festival closed with a fireworks display. | เทศกาลปิดท้ายด้วยการแสดงดอกไม้ไฟ
+gala | The charity gala raised over a million dollars. | งานกาลาการกุศลระดมทุนได้กว่าหนึ่งล้านดอลลาร์
+gallery | The gallery is open from Tuesday to Sunday. | หอศิลป์เปิดวันอังคารถึงวันอาทิตย์
+lyric | The singer wrote the lyrics for every song on the album. | นักร้องเขียนเนื้อเพลงทุกเพลงในอัลบั้ม
+mural | A colorful mural covers the wall of the station. | ภาพจิตรกรรมฝาผนังหลากสีคลุมผนังสถานี
+museum | The museum offers free entry on Sundays. | พิพิธภัณฑ์เปิดให้เข้าชมฟรีวันอาทิตย์
+musical | We watched a musical on Broadway. | เราดูละครเพลงที่บรอดเวย์
+musician | The musician performed at the hotel restaurant. | นักดนตรีแสดงที่ห้องอาหารของโรงแรม
+national-park | The national park is home to many rare birds. | อุทยานแห่งชาติเป็นที่อยู่ของนกหายากหลายชนิด
+opera | They have tickets for the opera on Saturday. | พวกเขามีตั๋วดูอุปรากรวันเสาร์
+orchestra | The city orchestra will perform at the park. | วงออร์เคสตราของเมืองจะแสดงที่สวนสาธารณะ
+parade | The parade will close Main Street for three hours. | ขบวนพาเหรดจะทำให้ถนนสายหลักปิดสามชั่วโมง
+pavilion | Each country has its own pavilion at the fair. | แต่ละประเทศมีอาคารจัดแสดงของตนเองในงาน
+premiere | The film's premiere was held in London. | รอบปฐมทัศน์ของภาพยนตร์จัดที่ลอนดอน
+quartet | A string quartet played during the wedding dinner. | วงเครื่องสายสี่ชิ้นบรรเลงระหว่างงานเลี้ยงแต่งงาน
+raffle | Prizes in the raffle include a free hotel stay. | ของรางวัลในการจับฉลากรวมถึงห้องพักโรงแรมฟรี
+recital | Her piano recital is on Friday evening. | การแสดงเปียโนเดี่ยวของเธอจัดขึ้นเย็นวันศุกร์
+rehearsal | The final rehearsal will take place on Thursday. | การซ้อมใหญ่ครั้งสุดท้ายจะจัดขึ้นวันพฤหัสบดี
+rehearse | The speakers rehearsed their presentations twice. | ผู้บรรยายซ้อมการนำเสนอสองรอบ
+souvenir | We bought souvenirs at the airport gift shop. | เราซื้อของที่ระลึกที่ร้านขายของในสนามบิน
+spectacular | The hotel offers spectacular views of the mountains. | โรงแรมมีวิวภูเขาที่ตระการตา
+spectator | Thousands of spectators watched the race. | ผู้ชมหลายพันคนชมการแข่งขัน
+sponsorship | The team is looking for sponsorship for next season. | ทีมกำลังหาผู้สนับสนุนสำหรับฤดูกาลหน้า
+symphony | The orchestra played a symphony by Beethoven. | วงออร์เคสตราบรรเลงซิมโฟนีของเบโทเฟน
+televise | The final match will be televised live. | การแข่งขันนัดชิงจะถ่ายทอดสดทางโทรทัศน์
+theater | The theater is closed for renovations. | โรงละครปิดปรับปรุง
+theatrical | The company produces theatrical shows for children. | บริษัทผลิตการแสดงละครสำหรับเด็ก
+tournament | The golf tournament starts on Friday. | การแข่งขันกอล์ฟเริ่มวันศุกร์
+trophy | The winning team received a large trophy. | ทีมที่ชนะได้รับถ้วยรางวัลใบใหญ่
+venue | The venue for the conference has changed. | สถานที่จัดการประชุมเปลี่ยนไปแล้ว
+aboard | All passengers are now aboard the ship. | ผู้โดยสารทุกคนขึ้นเรือแล้ว
+abroad | She often travels abroad for business. | เธอเดินทางไปต่างประเทศเพื่อธุรกิจบ่อย ๆ
+accommodation | The price includes flights and accommodation. | ราคานี้รวมตั๋วเครื่องบินและที่พักแล้ว
+aircraft | The airline ordered ten new aircraft. | สายการบินสั่งซื้อเครื่องบินใหม่สิบลำ
+airfare | Airfares usually rise during the holidays. | ค่าตั๋วเครื่องบินมักแพงขึ้นช่วงวันหยุด
+airline | The airline offers free meals on long flights. | สายการบินมีอาหารฟรีบนเที่ยวบินระยะไกล
+aviation | He has worked in aviation for twenty years. | เขาทำงานในวงการการบินมายี่สิบปี
+boarding-pass | Please show your boarding pass at the gate. | กรุณาแสดงบัตรผ่านขึ้นเครื่องที่ประตู
+cabin | Please keep your bags in the overhead cabin storage. | กรุณาเก็บกระเป๋าไว้ในช่องเก็บสัมภาระเหนือห้องโดยสาร
+charter | The company chartered a bus for the staff trip. | บริษัทเช่าเหมารถบัสสำหรับทริปพนักงาน
+check-in | Guests can check in after 2 p.m. | แขกสามารถเช็กอินได้หลังบ่ายสองโมง
+checkout | Checkout time is 11 a.m. | เวลาเช็กเอาต์คือ 11 โมงเช้า
+commute | His commute to work takes about an hour. | การเดินทางไปทำงานของเขาใช้เวลาประมาณหนึ่งชั่วโมง
+concourse | Shops and cafés line the airport concourse. | ร้านค้าและร้านกาแฟเรียงรายตามโถงผู้โดยสารของสนามบิน
+cruise | They went on a cruise around the islands. | พวกเขาไปล่องเรือรอบหมู่เกาะ
+depart | The train departs at 8:15 from platform 3. | รถไฟออกเวลา 8:15 จากชานชาลาที่ 3
+detour | Road work forced drivers to take a detour. | งานซ่อมถนนทำให้ผู้ขับขี่ต้องใช้ทางเลี่ยง
+disembark | Passengers may disembark once the plane stops. | ผู้โดยสารลงจากเครื่องได้เมื่อเครื่องบินจอดสนิท
+embark | Passengers will embark at the main pier. | ผู้โดยสารจะขึ้นเรือที่ท่าเรือหลัก
+escort | A guide will escort the visitors through the factory. | ไกด์จะพาผู้มาเยือนชมโรงงาน
+expressway | Take the expressway to avoid city traffic. | ใช้ทางด่วนเพื่อเลี่ยงการจราจรในเมือง
+fare | The bus fare increased by ten percent. | ค่าโดยสารรถบัสเพิ่มขึ้นสิบเปอร์เซ็นต์
+ferry | We took the ferry to the island. | เรานั่งเรือข้ามฟากไปเกาะ
+harbor | Several fishing boats are docked in the harbor. | เรือประมงหลายลำจอดอยู่ในท่าเรือ
+highway | The highway was closed because of an accident. | ทางหลวงถูกปิดเพราะเกิดอุบัติเหตุ
+inn | We stayed at a small inn near the lake. | เราพักที่โรงแรมเล็ก ๆ ใกล้ทะเลสาบ
+journey | The journey from Bangkok to Chiang Mai takes ten hours by train. | การเดินทางจากกรุงเทพฯ ไปเชียงใหม่ด้วยรถไฟใช้เวลาสิบชั่วโมง
+landing | The plane made a smooth landing in heavy rain. | เครื่องบินลงจอดอย่างนุ่มนวลท่ามกลางฝนตกหนัก
+layover | We have a three-hour layover in Tokyo. | เรามีเวลาแวะพักที่โตเกียวสามชั่วโมง
+luggage | Each passenger may bring one piece of luggage. | ผู้โดยสารแต่ละคนนำกระเป๋าเดินทางได้หนึ่งใบ
+mileage | The rental car has unlimited mileage. | รถเช่าคันนี้ไม่จำกัดระยะไมล์
+nonrefundable | This ticket is nonrefundable. | ตั๋วใบนี้ไม่สามารถขอคืนเงินได้
+nonstop | There is a nonstop flight to Seoul every morning. | มีเที่ยวบินตรงไปโซลทุกเช้า
+overbook | The airline overbooked the flight, so some passengers had to wait. | สายการบินรับจองเกินที่นั่ง ผู้โดยสารบางคนจึงต้องรอ
+overnight | We will stay overnight in Singapore. | เราจะค้างคืนที่สิงคโปร์
+overseas | The company plans to expand overseas. | บริษัทวางแผนขยายกิจการไปต่างประเทศ
+passenger | Passengers should arrive two hours before departure. | ผู้โดยสารควรมาถึงก่อนเวลาออกเดินทางสองชั่วโมง
+passport | Your passport must be valid for six months. | หนังสือเดินทางของคุณต้องมีอายุเหลืออย่างน้อยหกเดือน
+pier | The tour boat leaves from Pier 5. | เรือนำเที่ยวออกจากท่าเทียบเรือที่ 5
+pilot | The pilot announced that we would land soon. | นักบินประกาศว่าเราจะลงจอดในไม่ช้า
+platform | The train to Ayutthaya leaves from platform 2. | รถไฟไปอยุธยาออกจากชานชาลาที่ 2
+port | The ship will arrive at the port tomorrow morning. | เรือจะเข้าเทียบท่าพรุ่งนี้เช้า
+railway | The new railway connects the airport to the city center. | ทางรถไฟสายใหม่เชื่อมสนามบินกับใจกลางเมือง
+reservation | I'd like to make a reservation for four people at seven. | ฉันขอจองโต๊ะสำหรับสี่คนตอนหนึ่งทุ่ม
+resort | The resort has three pools and a private beach. | รีสอร์ตมีสระว่ายน้ำสามสระและชายหาดส่วนตัว
+route | The bus route was changed because of construction. | เส้นทางรถบัสถูกเปลี่ยนเพราะมีการก่อสร้าง
+runway | The plane is waiting on the runway for takeoff. | เครื่องบินกำลังรอขึ้นบินอยู่บนทางวิ่ง
+sail | The boat will sail to the island at dawn. | เรือจะแล่นไปยังเกาะตอนรุ่งเช้า
+seaside | They spent the weekend at a seaside hotel. | พวกเขาใช้เวลาสุดสัปดาห์ที่โรงแรมริมทะเล
+shuttle | A free shuttle runs between the hotel and the airport. | มีรถรับส่งฟรีระหว่างโรงแรมกับสนามบิน
+sightseeing | We spent the afternoon sightseeing in the old town. | เราใช้เวลาช่วงบ่ายเที่ยวชมเมืองเก่า
+stow | Please stow your bags under the seat in front of you. | กรุณาเก็บกระเป๋าไว้ใต้ที่นั่งด้านหน้าคุณ
+subway | Taking the subway is the fastest way downtown. | การนั่งรถไฟใต้ดินเป็นวิธีที่เร็วที่สุดในการเข้าเมือง
+suitcase | Her suitcase was too heavy to carry upstairs. | กระเป๋าเดินทางของเธอหนักเกินกว่าจะยกขึ้นบันได
+terminal | International flights leave from Terminal 2. | เที่ยวบินระหว่างประเทศออกจากอาคารผู้โดยสาร 2
+toll | Drivers must pay a toll to use the bridge. | ผู้ขับขี่ต้องจ่ายค่าผ่านทางเพื่อใช้สะพาน
+tour | The factory tour lasts about an hour. | ทัวร์ชมโรงงานใช้เวลาประมาณหนึ่งชั่วโมง
+tourism | Tourism is the island's main source of income. | การท่องเที่ยวเป็นแหล่งรายได้หลักของเกาะ
+tourist | The museum is popular with foreign tourists. | พิพิธภัณฑ์ได้รับความนิยมจากนักท่องเที่ยวต่างชาติ
+transit | Some items were damaged in transit. | สินค้าบางชิ้นเสียหายระหว่างการขนส่ง
+transport | The goods will be transported by truck. | สินค้าจะขนส่งด้วยรถบรรทุก
+transportation | The fee includes transportation to the venue. | ค่าธรรมเนียมนี้รวมค่าเดินทางไปยังสถานที่จัดงานแล้ว
+travel | He travels to Singapore twice a month for work. | เขาเดินทางไปสิงคโปร์เดือนละสองครั้งเพื่อทำงาน
+traveler | Business travelers can use the airport lounge. | นักเดินทางเพื่อธุรกิจสามารถใช้ห้องรับรองในสนามบินได้
+trip | The sales trip to Japan was very successful. | การเดินทางไปขายงานที่ญี่ปุ่นประสบความสำเร็จมาก
+vacation | She is on vacation until next Monday. | เธอลาพักร้อนจนถึงวันจันทร์หน้า
+visa | You need a visa to work in this country. | คุณต้องมีวีซ่าเพื่อทำงานในประเทศนี้
+advancement | The company offers many opportunities for advancement. | บริษัทมีโอกาสก้าวหน้าในหน้าที่การงานมากมาย
+applicant | Each applicant must submit two references. | ผู้สมัครแต่ละคนต้องส่งรายชื่อผู้รับรองสองคน
+apprentice | He started as an apprentice in a car repair shop. | เขาเริ่มต้นเป็นเด็กฝึกงานในอู่ซ่อมรถ
+apprenticeship | The apprenticeship lasts two years. | การฝึกงานใช้เวลาสองปี
+bonus | All staff received a year-end bonus. | พนักงานทุกคนได้รับโบนัสสิ้นปี
+career | She began her career as a sales assistant. | เธอเริ่มต้นอาชีพการงานในตำแหน่งผู้ช่วยฝ่ายขาย
+certification | The job requires a teaching certification. | งานนี้ต้องมีใบรับรองการสอน
+coach | A business coach helped him improve his presentation skills. | โค้ชธุรกิจช่วยให้เขาพัฒนาทักษะการนำเสนอ
+counselor | A career counselor can help you choose a field. | ที่ปรึกษาด้านอาชีพช่วยคุณเลือกสายงานได้
+coworker | My coworkers organized a farewell lunch for me. | เพื่อนร่วมงานจัดงานเลี้ยงอาหารกลางวันอำลาให้ฉัน
+credential | Please bring your credentials to the interview. | กรุณานำหลักฐานคุณวุฒิมาในวันสัมภาษณ์
+diploma | Applicants must have a high school diploma. | ผู้สมัครต้องมีประกาศนียบัตรมัธยมปลาย
+dismissal | The dismissal of the manager surprised the staff. | การไล่ผู้จัดการออกทำให้พนักงานประหลาดใจ
+employ | The factory employs over 300 workers. | โรงงานจ้างคนงานกว่า 300 คน
+employee | Every employee must attend the safety training. | พนักงานทุกคนต้องเข้าร่วมการอบรมความปลอดภัย
+employer | My employer pays for my health insurance. | นายจ้างของฉันจ่ายค่าประกันสุขภาพให้
+employment | The new mall will create employment for local people. | ห้างใหม่จะสร้างการจ้างงานให้คนในท้องถิ่น
+enroll | You can enroll in the course online. | คุณสามารถลงทะเบียนเรียนหลักสูตรได้ทางออนไลน์
+enrollment | Enrollment in the training program is free for staff. | การลงทะเบียนเข้าโครงการฝึกอบรมฟรีสำหรับพนักงาน
+freelance | She works as a freelance designer. | เธอทำงานเป็นนักออกแบบอิสระ
+full-time | We are hiring two full-time accountants. | เรากำลังรับสมัครนักบัญชีเต็มเวลาสองตำแหน่ง
+graduate | The company hires many recent graduates. | บริษัทจ้างผู้จบการศึกษาใหม่จำนวนมาก
+harassment | The company has a strict policy against harassment. | บริษัทมีนโยบายเข้มงวดต่อต้านการคุกคาม
+intern | The intern helped prepare the conference materials. | นักศึกษาฝึกงานช่วยเตรียมเอกสารการประชุม
+internship | He completed a summer internship at a bank. | เขาฝึกงานภาคฤดูร้อนที่ธนาคารจนจบ
+interview | The interview is scheduled for Tuesday at ten. | การสัมภาษณ์กำหนดไว้วันอังคารสิบโมง
+job | She found a new job at an advertising agency. | เธอได้งานใหม่ที่บริษัทโฆษณา
+junior | He was promoted from junior to senior designer. | เขาได้เลื่อนตำแหน่งจากนักออกแบบระดับต้นเป็นระดับอาวุโส
+labor | Labor costs make up half of our expenses. | ค่าแรงคิดเป็นครึ่งหนึ่งของค่าใช้จ่ายเรา
+layoff | The factory announced layoffs due to falling orders. | โรงงานประกาศปลดพนักงานเนื่องจากคำสั่งซื้อลดลง
+leave | She is on maternity leave until March. | เธอลาคลอดจนถึงเดือนมีนาคม
+manpower | We lack the manpower to finish the project on time. | เราขาดกำลังคนที่จะทำโครงการให้เสร็จตรงเวลา
+overtime | Staff worked overtime to finish the orders. | พนักงานทำงานล่วงเวลาเพื่อให้คำสั่งซื้อเสร็จ
+part-time | The café is hiring part-time workers for weekends. | ร้านกาแฟรับสมัครพนักงานนอกเวลาช่วงสุดสัปดาห์
+perk | Free lunch is one of the perks of working here. | อาหารกลางวันฟรีเป็นสิทธิพิเศษอย่างหนึ่งของการทำงานที่นี่
+personnel | All personnel must wear safety helmets on site. | บุคลากรทุกคนต้องสวมหมวกนิรภัยในพื้นที่
+placement | The agency helps graduates with job placement. | บริษัทจัดหางานช่วยผู้จบการศึกษาหางานทำ
+qualification | What qualifications do you need for this job? | งานนี้ต้องมีคุณสมบัติอะไรบ้าง
+qualified | We are looking for a qualified electrician. | เรากำลังมองหาช่างไฟฟ้าที่มีคุณสมบัติเหมาะสม
+qualify | Members qualify for free shipping. | สมาชิกมีสิทธิ์ได้รับการจัดส่งฟรี
+raise | She asked her manager for a raise. | เธอขอขึ้นเงินเดือนกับผู้จัดการ
+rank | He rose through the ranks to become director. | เขาไต่เต้าตามตำแหน่งจนได้เป็นผู้อำนวยการ
+reassignment | His reassignment to the Osaka office starts in May. | การย้ายงานของเขาไปสำนักงานโอซากาเริ่มเดือนพฤษภาคม
+recruiter | A recruiter contacted her about a sales position. | ผู้สรรหาบุคลากรติดต่อเธอเรื่องตำแหน่งงานขาย
+recruitment | Recruitment for summer staff begins in April. | การสรรหาพนักงานช่วงฤดูร้อนเริ่มในเดือนเมษายน
+relocation | The company will pay your relocation costs. | บริษัทจะจ่ายค่าย้ายที่อยู่ให้คุณ
+resign | He resigned to start his own business. | เขาลาออกเพื่อไปเปิดธุรกิจของตัวเอง
+resignation | She handed in her resignation on Friday. | เธอยื่นใบลาออกเมื่อวันศุกร์
+resume | Please email your résumé and cover letter. | กรุณาส่งประวัติย่อและจดหมายสมัครงานทางอีเมล
+retire | Mr. Park will retire at the end of the year. | คุณปาร์คจะเกษียณตอนสิ้นปี
+retiree | Many retirees volunteer at the local library. | ผู้เกษียณหลายคนเป็นอาสาสมัครที่ห้องสมุดท้องถิ่น
+retirement | A party was held to celebrate her retirement. | มีการจัดงานเลี้ยงฉลองการเกษียณของเธอ
+roster | Check the roster to see your shifts. | ดูตารางเวรเพื่อตรวจสอบกะทำงานของคุณ
+senior | She is a senior engineer at the firm. | เธอเป็นวิศวกรอาวุโสของบริษัท
+seniority | Vacation days increase with seniority. | วันลาพักร้อนเพิ่มขึ้นตามอายุงาน
+staff | The hotel staff were very friendly. | พนักงานโรงแรมเป็นมิตรมาก
+subordinate | A good manager listens to subordinates. | ผู้จัดการที่ดีรับฟังผู้ใต้บังคับบัญชา
+superintendent | The building superintendent fixed the heating. | ผู้ดูแลอาคารซ่อมระบบทำความร้อน
+supervise | She supervises a team of ten sales staff. | เธอควบคุมดูแลทีมพนักงานขายสิบคน
+supervision | New workers operate machines under supervision. | พนักงานใหม่ใช้เครื่องจักรภายใต้การควบคุมดูแล
+supervisor | Report any problems to your supervisor. | แจ้งปัญหาทุกอย่างกับหัวหน้างานของคุณ
+tenure | During his tenure, the company doubled in size. | ระหว่างที่เขาดำรงตำแหน่ง บริษัทขยายตัวเป็นสองเท่า
+termination | The contract allows termination with 30 days' notice. | สัญญาอนุญาตให้บอกเลิกได้โดยแจ้งล่วงหน้า 30 วัน
+time-off | Employees can request time off through the app. | พนักงานสามารถขอวันหยุดผ่านแอปได้
+timecard | Remember to punch your timecard when you arrive. | อย่าลืมตอกบัตรลงเวลาเมื่อมาถึง
+trainee | Each trainee is paired with an experienced worker. | ผู้รับการฝึกอบรมแต่ละคนจับคู่กับพนักงานที่มีประสบการณ์
+trainer | The trainer showed us how to use the new system. | ผู้ฝึกอบรมสอนวิธีใช้ระบบใหม่ให้เรา
+training | All new staff must complete a week of training. | พนักงานใหม่ทุกคนต้องผ่านการฝึกอบรมหนึ่งสัปดาห์
+transcript | The university sent my transcript to the employer. | มหาวิทยาลัยส่งใบแสดงผลการเรียนของฉันไปให้นายจ้าง
+tuition | The company pays tuition for employees taking courses. | บริษัทจ่ายค่าเล่าเรียนให้พนักงานที่ลงเรียนหลักสูตร
+understaffed | The restaurant is understaffed on weekends. | ร้านอาหารมีพนักงานไม่พอในช่วงสุดสัปดาห์
+unemployed | He was unemployed for three months before finding work. | เขาว่างงานสามเดือนก่อนจะหางานได้
+unemployment | Unemployment fell to its lowest level in ten years. | อัตราการว่างงานลดลงต่ำสุดในรอบสิบปี
+union | The union negotiated higher wages for workers. | สหภาพแรงงานเจรจาขึ้นค่าจ้างให้คนงาน
+vacancy | There is a vacancy in the accounting department. | มีตำแหน่งว่างในฝ่ายบัญชี
+wage | The minimum wage will increase next year. | ค่าจ้างขั้นต่ำจะเพิ่มขึ้นในปีหน้า
+welfare | The company cares about the welfare of its staff. | บริษัทใส่ใจสวัสดิภาพของพนักงาน
+workforce | Women make up half of the company's workforce. | ผู้หญิงคิดเป็นครึ่งหนึ่งของแรงงานในบริษัท
+appetizer | We ordered spring rolls as an appetizer. | เราสั่งปอเปี๊ยะเป็นอาหารเรียกน้ำย่อย
+bake | The bakery bakes fresh bread every morning. | ร้านเบเกอรี่อบขนมปังสดทุกเช้า
+bakery | The bakery on the corner sells great croissants. | ร้านเบเกอรี่ตรงหัวมุมขายครัวซองต์อร่อยมาก
+barbecue | The company is having a barbecue for staff on Saturday. | บริษัทจัดงานบาร์บีคิวให้พนักงานวันเสาร์
+bistro | We had lunch at a small bistro near the office. | เราทานมื้อกลางวันที่ร้านอาหารเล็ก ๆ ใกล้สำนักงาน
+buffet | Breakfast is served as a buffet from 6 to 10 a.m. | อาหารเช้าเป็นแบบบุฟเฟต์ตั้งแต่หกโมงถึงสิบโมง
+cafeteria | The cafeteria is on the ground floor. | โรงอาหารอยู่ที่ชั้นล่าง
+canteen | Workers eat lunch in the factory canteen. | คนงานทานอาหารกลางวันในโรงอาหารของโรงงาน
+cater | A local restaurant will cater the event. | ร้านอาหารท้องถิ่นจะจัดเลี้ยงในงานนี้
+caterer | The caterer will arrive at noon to set up. | ผู้รับจัดเลี้ยงจะมาเตรียมงานตอนเที่ยง
+catering | We hired a catering company for the conference. | เราจ้างบริษัทจัดเลี้ยงสำหรับการประชุม
+chef | The chef prepared a special menu for the guests. | พ่อครัวเตรียมเมนูพิเศษสำหรับแขก
+chop | Chop the onions into small pieces. | สับหัวหอมเป็นชิ้นเล็ก ๆ
+cookbook | The chef published a cookbook of Thai recipes. | พ่อครัวตีพิมพ์ตำราอาหารไทย
+cuisine | The restaurant serves traditional Italian cuisine. | ร้านอาหารนี้เสิร์ฟอาหารอิตาเลียนแบบดั้งเดิม
+culinary | She attended a culinary school in Paris. | เธอเรียนที่โรงเรียนสอนทำอาหารในปารีส
+delicacy | Fresh oysters are a local delicacy. | หอยนางรมสดเป็นอาหารเลิศรสของท้องถิ่น
+delicious | The soup was delicious. | ซุปอร่อยมาก
+dessert | Would you like to see the dessert menu? | คุณอยากดูเมนูของหวานไหม
+dine | Guests can dine on the terrace in the evening. | แขกสามารถรับประทานอาหารที่ระเบียงได้ในตอนเย็น
+diner | The restaurant can seat 80 diners. | ร้านอาหารรองรับผู้มารับประทานได้ 80 คน
+gourmet | The shop sells gourmet coffee and chocolate. | ร้านนี้ขายกาแฟและช็อกโกแลตชั้นดี
+host | The city will host the conference next year. | เมืองนี้จะเป็นเจ้าภาพจัดการประชุมปีหน้า
+ingredient | We use only fresh ingredients in our dishes. | เราใช้แต่ส่วนผสมสดในอาหารของเรา
+kitchenware | The store has a large kitchenware section. | ร้านนี้มีแผนกเครื่องครัวขนาดใหญ่
+luncheon | The awards luncheon will be held at noon. | งานเลี้ยงอาหารกลางวันมอบรางวัลจะจัดตอนเที่ยง
+menu | The restaurant changes its menu every season. | ร้านอาหารเปลี่ยนเมนูทุกฤดูกาล
+napkin | The waiter brought us extra napkins. | บริกรนำผ้าเช็ดปากมาเพิ่มให้เรา
+oven | Preheat the oven to 180 degrees. | อุ่นเตาอบไว้ที่ 180 องศา
+pastry | The café is famous for its fresh pastries. | ร้านกาแฟมีชื่อเสียงเรื่องขนมอบสดใหม่
+picnic | The staff picnic will be held in the park. | ปิกนิกของพนักงานจะจัดที่สวนสาธารณะ
+plate | The waiter cleared the plates from the table. | บริกรเก็บจานออกจากโต๊ะ
+platter | A platter of fruit was served after dinner. | มีผลไม้จานใหญ่เสิร์ฟหลังอาหารค่ำ
+portion | The portions at this restaurant are very large. | อาหารที่ร้านนี้ให้ปริมาณเยอะมาก
+recipe | This recipe has been in my family for years. | สูตรอาหารนี้อยู่ในครอบครัวฉันมาหลายปี
+refreshment | Refreshments will be served during the break. | จะมีของว่างและเครื่องดื่มเสิร์ฟระหว่างพัก
+restaurant | The hotel restaurant is open until midnight. | ห้องอาหารของโรงแรมเปิดถึงเที่ยงคืน
+restaurateur | The restaurateur opened his third restaurant this year. | เจ้าของร้านอาหารเปิดร้านที่สามในปีนี้
+sauce | The fish is served with a lemon sauce. | ปลาเสิร์ฟพร้อมซอสมะนาว
+saute | Sauté the vegetables in a little oil. | ผัดผักกับน้ำมันเล็กน้อย
+seafood | The restaurant is known for its fresh seafood. | ร้านอาหารนี้มีชื่อเสียงด้านอาหารทะเลสด
+seating | Seating is limited, so please arrive early. | ที่นั่งมีจำกัด กรุณามาแต่เนิ่น ๆ
+snack | Snacks and drinks are available in the break room. | มีขนมและเครื่องดื่มในห้องพักพนักงาน
+tableware | The hotel bought new tableware for the restaurant. | โรงแรมซื้อภาชนะบนโต๊ะอาหารชุดใหม่สำหรับห้องอาหาร
+topping | You can choose three toppings for your pizza. | คุณเลือกหน้าพิซซ่าได้สามอย่าง
+utensil | Clean all kitchen utensils after use. | ทำความสะอาดเครื่องใช้ในครัวทุกชิ้นหลังใช้งาน
+vegetarian | The menu includes several vegetarian dishes. | เมนูมีอาหารมังสวิรัติหลายรายการ
+waiter | The waiter recommended the fish of the day. | บริกรแนะนำปลาประจำวัน
+waitstaff | The waitstaff wear black uniforms. | พนักงานเสิร์ฟสวมเครื่องแบบสีดำ
+allergic | Please tell us if you are allergic to nuts. | กรุณาแจ้งเราหากคุณแพ้ถั่ว
+allergy | He has a food allergy to shellfish. | เขามีอาการแพ้อาหารประเภทหอย
+ambulance | An ambulance arrived within ten minutes. | รถพยาบาลมาถึงภายในสิบนาที
+checkup | Employees get a free health checkup every year. | พนักงานได้ตรวจสุขภาพฟรีทุกปี
+chronic | The clinic treats patients with chronic back pain. | คลินิกรักษาผู้ป่วยที่มีอาการปวดหลังเรื้อรัง
+clinic | The clinic is open on Saturday mornings. | คลินิกเปิดวันเสาร์ช่วงเช้า
+clinical | The new drug is in clinical trials. | ยาใหม่อยู่ระหว่างการทดลองทางคลินิก
+cure | Scientists are still searching for a cure for the disease. | นักวิทยาศาสตร์ยังคงค้นหาวิธีรักษาโรคนี้
+dental | The insurance plan does not cover dental care. | แผนประกันนี้ไม่ครอบคลุมการดูแลสุขภาพฟัน
+dentist | I have an appointment with the dentist on Friday. | ฉันมีนัดกับทันตแพทย์วันศุกร์
+diagnose | The doctor diagnosed the problem quickly. | แพทย์วินิจฉัยปัญหาได้อย่างรวดเร็ว
+diagnosis | An early diagnosis makes treatment much easier. | การวินิจฉัยตั้งแต่เนิ่น ๆ ทำให้การรักษาง่ายขึ้นมาก
+disability | The building is accessible to people with disabilities. | อาคารนี้รองรับผู้พิการ
+disease | Regular exercise lowers the risk of heart disease. | การออกกำลังกายสม่ำเสมอช่วยลดความเสี่ยงโรคหัวใจ
+dosage | Do not take more than the recommended dosage. | อย่ารับประทานยาเกินขนาดที่แนะนำ
+dose | Take one dose of the medicine after each meal. | รับประทานยาหนึ่งครั้งหลังอาหารทุกมื้อ
+fitness | The hotel has a fitness center on the top floor. | โรงแรมมีศูนย์ออกกำลังกายอยู่ชั้นบนสุด
+heal | The cut on his hand healed in a week. | แผลที่มือของเขาหายภายในหนึ่งสัปดาห์
+healthcare | The company offers healthcare benefits to all employees. | บริษัทให้สวัสดิการด้านการดูแลสุขภาพแก่พนักงานทุกคน
+hospital | She was taken to the hospital after the accident. | เธอถูกนำส่งโรงพยาบาลหลังเกิดอุบัติเหตุ
+hygiene | Good hygiene is important in food preparation. | สุขอนามัยที่ดีสำคัญมากในการเตรียมอาหาร
+illness | He missed three days of work due to illness. | เขาขาดงานสามวันเพราะเจ็บป่วย
+immune | Some people are immune to the virus. | บางคนมีภูมิคุ้มกันต่อไวรัสนี้
+infection | Wash the wound to prevent infection. | ล้างแผลเพื่อป้องกันการติดเชื้อ
+injection | The nurse gave him an injection in the arm. | พยาบาลฉีดยาที่แขนให้เขา
+medical | Employees must have a medical examination before starting work. | พนักงานต้องตรวจร่างกายทางการแพทย์ก่อนเริ่มงาน
+medication | Are you currently taking any medication? | ตอนนี้คุณกำลังรับประทานยาอะไรอยู่ไหม
+medicine | Keep all medicine out of reach of children. | เก็บยาทั้งหมดให้พ้นมือเด็ก
+nurse | The nurse will take your blood pressure first. | พยาบาลจะวัดความดันโลหิตให้คุณก่อน
+nutrition | The seminar focuses on nutrition and healthy eating. | สัมมนาเน้นเรื่องโภชนาการและการกินเพื่อสุขภาพ
+nutritionist | A nutritionist helped him plan a healthy diet. | นักโภชนาการช่วยเขาวางแผนอาหารเพื่อสุขภาพ
+patient | The doctor sees about thirty patients a day. | แพทย์ตรวจผู้ป่วยประมาณสามสิบคนต่อวัน
+pharmaceutical | She works for a large pharmaceutical company. | เธอทำงานให้บริษัทเภสัชกรรมขนาดใหญ่
+pharmacist | Ask the pharmacist if you have questions about the medicine. | ถามเภสัชกรหากคุณมีคำถามเกี่ยวกับยา
+pharmacy | The pharmacy is open 24 hours a day. | ร้านขายยาเปิด 24 ชั่วโมง
+physician | Consult your physician before starting a new diet. | ปรึกษาแพทย์ก่อนเริ่มควบคุมอาหารแบบใหม่
+prescribe | The doctor prescribed antibiotics for the infection. | แพทย์สั่งจ่ายยาปฏิชีวนะรักษาการติดเชื้อ
+prescription | You need a prescription to buy this medicine. | คุณต้องมีใบสั่งยาเพื่อซื้อยานี้
+recuperation | He took two weeks off for recuperation after surgery. | เขาลาหยุดสองสัปดาห์เพื่อพักฟื้นหลังผ่าตัด
+rehabilitation | She is in rehabilitation after a knee injury. | เธออยู่ระหว่างการฟื้นฟูสมรรถภาพหลังบาดเจ็บที่เข่า
+surgeon | The surgeon performed the operation successfully. | ศัลยแพทย์ผ่าตัดได้สำเร็จ
+surgery | He is recovering from heart surgery. | เขากำลังพักฟื้นจากการผ่าตัดหัวใจ
+symptom | Call your doctor if the symptoms continue. | โทรหาแพทย์ของคุณหากอาการยังไม่หาย
+therapist | She sees a physical therapist twice a week. | เธอไปพบนักกายภาพบำบัดสัปดาห์ละสองครั้ง
+therapy | Physical therapy helped him walk again. | กายภาพบำบัดช่วยให้เขากลับมาเดินได้อีกครั้ง
+treatment | The clinic offers treatment for sports injuries. | คลินิกให้การรักษาอาการบาดเจ็บจากการเล่นกีฬา
+veterinarian | Take your dog to the veterinarian once a year. | พาสุนัขของคุณไปหาสัตวแพทย์ปีละครั้ง
+vitamin | Fresh fruit is a good source of vitamins. | ผลไม้สดเป็นแหล่งวิตามินที่ดี
+ward | Visitors are not allowed in the ward after 8 p.m. | ไม่อนุญาตให้ผู้มาเยี่ยมเข้าหอผู้ป่วยหลังสองทุ่ม
+assembly | The assembly of each car takes about ten hours. | การประกอบรถแต่ละคันใช้เวลาประมาณสิบชั่วโมง
+batch | The first batch of products will ship on Monday. | สินค้าล็อตแรกจะจัดส่งวันจันทร์
+blueprint | The architect showed us the blueprints for the new office. | สถาปนิกให้เราดูพิมพ์เขียวของสำนักงานใหม่
+component | The factory imports most of its electronic components. | โรงงานนำเข้าชิ้นส่วนอิเล็กทรอนิกส์ส่วนใหญ่
+container | The goods were shipped in two large containers. | สินค้าถูกขนส่งในตู้คอนเทนเนอร์ขนาดใหญ่สองตู้
+contamination | Strict rules prevent contamination of the food. | กฎที่เข้มงวดป้องกันการปนเปื้อนของอาหาร
+conveyor | Boxes move along the conveyor to the packing area. | กล่องเคลื่อนไปตามสายพานลำเลียงสู่พื้นที่บรรจุ
+crane | A crane lifted the steel beams onto the roof. | ปั้นจั่นยกคานเหล็กขึ้นไปบนหลังคา
+crate | The bottles were packed in wooden crates. | ขวดถูกบรรจุในลังไม้
+defective | Defective items can be returned for a full refund. | สินค้าชำรุดสามารถคืนและรับเงินคืนเต็มจำนวน
+dismantle | Workers dismantled the old machine for parts. | คนงานรื้อเครื่องจักรเก่าเพื่อนำชิ้นส่วนไปใช้
+distribution | The company handles distribution across Asia. | บริษัทดูแลการจัดจำหน่ายทั่วเอเชีย
+dock | The truck is waiting at the loading dock. | รถบรรทุกรออยู่ที่ท่าขนถ่ายสินค้า
+durability | The bags are tested for durability. | กระเป๋าผ่านการทดสอบความทนทาน
+factory | The factory produces 5,000 units a day. | โรงงานผลิตสินค้าวันละ 5,000 ชิ้น
+forklift | Only trained staff may drive the forklift. | เฉพาะพนักงานที่ผ่านการอบรมเท่านั้นที่ขับรถยกได้
+fuel | Rising fuel prices have increased shipping costs. | ราคาน้ำมันเชื้อเพลิงที่สูงขึ้นทำให้ค่าขนส่งเพิ่มขึ้น
+gauge | Check the pressure gauge before starting the machine. | ตรวจเครื่องวัดแรงดันก่อนเปิดเครื่องจักร
+hazard | Wet floors are a safety hazard. | พื้นเปียกเป็นอันตรายต่อความปลอดภัย
+hazardous | Hazardous materials must be stored separately. | วัสดุอันตรายต้องจัดเก็บแยกต่างหาก
+industrial | The new plant is in an industrial area outside the city. | โรงงานใหม่ตั้งอยู่ในเขตอุตสาหกรรมนอกเมือง
+industry | She has worked in the fashion industry for ten years. | เธอทำงานในอุตสาหกรรมแฟชั่นมาสิบปี
+inspect | Every product is inspected before shipping. | สินค้าทุกชิ้นได้รับการตรวจสอบก่อนจัดส่ง
+inspector | A safety inspector will visit the site tomorrow. | ผู้ตรวจสอบความปลอดภัยจะมาที่ไซต์งานพรุ่งนี้
+load | Workers are loading the boxes onto the truck. | คนงานกำลังขนกล่องขึ้นรถบรรทุก
+loading | Loading will begin at 6 a.m. | การขนสินค้าขึ้นจะเริ่มตอนหกโมงเช้า
+machinery | The company invested in new machinery this year. | บริษัทลงทุนซื้อเครื่องจักรใหม่ในปีนี้
+manufacture | The company manufactures parts for cars. | บริษัทผลิตชิ้นส่วนรถยนต์
+manufacturing | Manufacturing costs have risen by ten percent. | ต้นทุนการผลิตเพิ่มขึ้นสิบเปอร์เซ็นต์
+materials | We need more building materials to finish the job. | เราต้องการวัสดุก่อสร้างเพิ่มเพื่อทำงานให้เสร็จ
+output | The factory increased its output by 20 percent. | โรงงานเพิ่มผลผลิตขึ้นร้อยละ 20
+packaging | The new packaging is made from recycled paper. | บรรจุภัณฑ์ใหม่ทำจากกระดาษรีไซเคิล
+plant | The company is building a new plant in Vietnam. | บริษัทกำลังสร้างโรงงานใหม่ในเวียดนาม
+production | Production will stop for maintenance next week. | การผลิตจะหยุดเพื่อซ่อมบำรุงสัปดาห์หน้า
+quality | We never compromise on quality. | เราไม่เคยลดมาตรฐานด้านคุณภาพ
+raw | The price of raw materials has gone up. | ราคาวัตถุดิบสูงขึ้น
+recycle | The office recycles all of its paper. | สำนักงานรีไซเคิลกระดาษทั้งหมด
+restock | The shelves are restocked every night. | ชั้นวางสินค้าได้รับการเติมสต็อกทุกคืน
+spoilage | Cold storage reduces spoilage of fresh food. | ห้องเย็นช่วยลดการเน่าเสียของอาหารสด
+storage | The boxes are kept in a storage room downstairs. | กล่องถูกเก็บไว้ในห้องเก็บของชั้นล่าง
+storeroom | Extra paper is in the storeroom. | กระดาษสำรองอยู่ในห้องเก็บของ
+textile | The region is famous for its textile industry. | ภูมิภาคนี้มีชื่อเสียงด้านอุตสาหกรรมสิ่งทอ
+unload | Please unload the delivery at the back entrance. | กรุณาขนสินค้าลงที่ทางเข้าด้านหลัง
+vessel | The vessel is carrying cargo to Japan. | เรือลำนี้บรรทุกสินค้าไปญี่ปุ่น
+warehouse | The goods are stored in our warehouse. | สินค้าเก็บไว้ในคลังสินค้าของเรา
+workbench | Tools must be returned to the workbench after use. | ต้องนำเครื่องมือกลับไปวางที่โต๊ะช่างหลังใช้งาน
+amenity | The apartment has amenities such as a gym and pool. | อพาร์ตเมนต์มีสิ่งอำนวยความสะดวก เช่น ยิมและสระว่ายน้ำ
+apartment | She rented an apartment near the office. | เธอเช่าอพาร์ตเมนต์ใกล้สำนักงาน
+basement | The parking lot is in the basement. | ที่จอดรถอยู่ชั้นใต้ดิน
+closet | Each room has a large closet. | แต่ละห้องมีตู้เสื้อผ้าขนาดใหญ่
+condominium | They bought a condominium in the city center. | พวกเขาซื้อคอนโดมิเนียมในใจกลางเมือง
+cottage | We rented a small cottage by the lake. | เราเช่าบ้านหลังเล็กริมทะเลสาบ
+disrepair | The old building has fallen into disrepair. | อาคารเก่าอยู่ในสภาพทรุดโทรม
+dormitory | New employees can stay in the company dormitory. | พนักงานใหม่สามารถพักในหอพักของบริษัทได้
+drain | The kitchen drain is blocked. | ท่อระบายน้ำในครัวอุดตัน
+driveway | Please do not park in the driveway. | กรุณาอย่าจอดรถขวางทางเข้าบ้าน
+estate | He works for a real estate agency. | เขาทำงานให้บริษัทนายหน้าอสังหาริมทรัพย์
+exterior | The exterior of the building will be painted. | ภายนอกของอาคารจะได้รับการทาสีใหม่
+furnish | The office is fully furnished. | สำนักงานตกแต่งพร้อมเฟอร์นิเจอร์ครบ
+furnishing | The rent includes all furnishings. | ค่าเช่ารวมเครื่องเรือนทั้งหมดแล้ว
+garage | The house has a garage for two cars. | บ้านหลังนี้มีโรงรถสำหรับรถสองคัน
+heating | The heating system will be repaired tomorrow. | ระบบทำความร้อนจะได้รับการซ่อมพรุ่งนี้
+housekeeping | Call housekeeping if you need extra towels. | โทรหาแผนกแม่บ้านหากต้องการผ้าเช็ดตัวเพิ่ม
+housing | The city needs more affordable housing. | เมืองนี้ต้องการที่อยู่อาศัยราคาไม่แพงเพิ่มขึ้น
+landlord | The landlord agreed to fix the leaking roof. | เจ้าของที่ตกลงจะซ่อมหลังคาที่รั่ว
+lease | We signed a two-year lease for the office. | เราเซ็นสัญญาเช่าสำนักงานสองปี
+lodging | The price includes meals and lodging. | ราคารวมอาหารและที่พักแล้ว
+mortgage | They took out a mortgage to buy the house. | พวกเขากู้สินเชื่อบ้านเพื่อซื้อบ้าน
+occupancy | Hotel occupancy is high during the holidays. | อัตราการเข้าพักของโรงแรมสูงในช่วงวันหยุด
+occupant | All occupants must leave the building during the drill. | ผู้อยู่ในอาคารทุกคนต้องออกจากอาคารระหว่างการซ้อม
+parking | Free parking is available for guests. | มีที่จอดรถฟรีสำหรับแขก
+patio | We had dinner on the patio. | เราทานอาหารเย็นที่ลานบ้าน
+plumber | We called a plumber to fix the leak. | เราเรียกช่างประปามาซ่อมจุดรั่ว
+plumbing | The plumbing in the old building needs to be replaced. | ระบบประปาในอาคารเก่าต้องเปลี่ยนใหม่
+porch | A package was left on the porch. | มีพัสดุวางไว้ที่ระเบียงหน้าบ้าน
+property | The company owns several properties downtown. | บริษัทเป็นเจ้าของอสังหาริมทรัพย์หลายแห่งในตัวเมือง
+real-estate | Real estate prices have risen sharply this year. | ราคาอสังหาริมทรัพย์เพิ่มขึ้นอย่างมากในปีนี้
+remodel | They are remodeling the kitchen. | พวกเขากำลังปรับปรุงห้องครัวใหม่
+renovation | The lobby is closed for renovation. | ล็อบบี้ปิดเพื่อปรับปรุง
+rent | The rent is due on the first of each month. | ค่าเช่าต้องชำระทุกวันที่หนึ่งของเดือน
+rental | Car rental is available at the airport. | มีบริการเช่ารถที่สนามบิน
+renter | Renters must give one month's notice before moving out. | ผู้เช่าต้องแจ้งล่วงหน้าหนึ่งเดือนก่อนย้ายออก
+repair | The elevator is under repair. | ลิฟต์อยู่ระหว่างการซ่อม
+residence | The ambassador's residence is near the park. | ที่พักของเอกอัครราชทูตอยู่ใกล้สวนสาธารณะ
+resident | Residents are invited to a meeting about the new park. | ผู้อยู่อาศัยได้รับเชิญให้เข้าประชุมเรื่องสวนสาธารณะใหม่
+residential | The new mall will be built near a residential area. | ห้างใหม่จะสร้างใกล้เขตที่อยู่อาศัย
+roof | Workers are repairing the roof. | คนงานกำลังซ่อมหลังคา
+shelter | People took shelter from the rain under the bridge. | ผู้คนหลบฝนอยู่ใต้สะพาน
+sprinkler | The sprinklers turned on when smoke was detected. | หัวฉีดน้ำทำงานเมื่อตรวจพบควัน
+tenant | The new tenant will move in next month. | ผู้เช่ารายใหม่จะย้ายเข้ามาเดือนหน้า
+upkeep | The upkeep of the garden is expensive. | การบำรุงรักษาสวนมีค่าใช้จ่ายสูง
+utility | The rent does not include utilities. | ค่าเช่าไม่รวมค่าน้ำค่าไฟ
+vacate | Guests must vacate their rooms by noon. | แขกต้องออกจากห้องพักภายในเที่ยงวัน
+bid | Three companies submitted bids for the project. | สามบริษัทยื่นเสนอราคาสำหรับโครงการนี้
+buyer | We found a buyer for the old equipment. | เราหาผู้ซื้ออุปกรณ์เก่าได้แล้ว
+cargo | The ship was carrying cargo from China. | เรือบรรทุกสินค้าจากจีน
+contract | Please read the contract carefully before signing. | กรุณาอ่านสัญญาอย่างละเอียดก่อนลงนาม
+contractor | The contractor promised to finish the work by June. | ผู้รับเหมาสัญญาว่าจะทำงานเสร็จภายในเดือนมิถุนายน
+courier | The documents will be sent by courier. | เอกสารจะส่งทางพนักงานส่งเอกสาร
+deliver | We can deliver your order within two days. | เราสามารถส่งคำสั่งซื้อของคุณได้ภายในสองวัน
+delivery | Delivery is free for orders over $50. | จัดส่งฟรีสำหรับคำสั่งซื้อเกิน 50 ดอลลาร์
+dispatch | Your order was dispatched this morning. | คำสั่งซื้อของคุณถูกส่งออกไปเมื่อเช้านี้
+distributor | We are looking for a distributor in Europe. | เรากำลังมองหาผู้จัดจำหน่ายในยุโรป
+freight | Freight charges are included in the price. | ค่าขนส่งสินค้ารวมอยู่ในราคาแล้ว
+goods | The goods arrived in perfect condition. | สินค้ามาถึงในสภาพสมบูรณ์
+guarantee | All our products come with a one-year guarantee. | สินค้าทุกชิ้นของเรามีการรับประกันหนึ่งปี
+import | The company imports coffee from Brazil. | บริษัทนำเข้ากาแฟจากบราซิล
+order | I'd like to place an order for 100 chairs. | ฉันต้องการสั่งซื้อเก้าอี้ 100 ตัว
+out-of-stock | The item is currently out of stock. | สินค้านี้หมดชั่วคราว
+package | Your package will arrive on Thursday. | พัสดุของคุณจะมาถึงวันพฤหัสบดี
+parcel | The parcel was left at the front desk. | พัสดุถูกฝากไว้ที่แผนกต้อนรับ
+preorder | Customers can preorder the new phone online. | ลูกค้าสามารถสั่งจองโทรศัพท์รุ่นใหม่ล่วงหน้าทางออนไลน์
+procure | The department must procure new computers this year. | แผนกต้องจัดหาคอมพิวเตอร์ใหม่ในปีนี้
+procurement | All purchases must go through the procurement office. | การซื้อทั้งหมดต้องผ่านฝ่ายจัดซื้อ
+purchase | Keep your receipt as proof of purchase. | เก็บใบเสร็จไว้เป็นหลักฐานการซื้อ
+ship | We ship orders to over 30 countries. | เราส่งสินค้าไปกว่า 30 ประเทศ
+shipment | The shipment was delayed by bad weather. | การขนส่งสินค้าล่าช้าเพราะสภาพอากาศไม่ดี
+shipping | Shipping takes three to five business days. | การจัดส่งใช้เวลาสามถึงห้าวันทำการ
+supplier | We changed suppliers to reduce costs. | เราเปลี่ยนผู้จัดหาสินค้าเพื่อลดต้นทุน
+tender | The city invited tenders for the new bridge. | เมืองเปิดประกวดราคาสร้างสะพานใหม่
+vendor | Food vendors will be set up outside the stadium. | ผู้ขายอาหารจะตั้งร้านนอกสนามกีฬา

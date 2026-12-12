@@ -1,7 +1,8 @@
 "use client";
 import { useMemo, useState } from "react";
 import Link from "next/link";
-import { DECKS, GROUPS, wordIdsOf, type Deck } from "@/lib/vocab";
+import { DECKS, GROUPS, deckById, wordIdsOf, type Deck } from "@/lib/vocab";
+import { GAMES, dailyDeck } from "@/lib/games";
 import { vocab, useVocabVersion, today } from "@/lib/vocabStore";
 import { useLang } from "@/lib/i18n";
 import GoalCard from "@/components/vocab/GoalCard";
@@ -40,7 +41,7 @@ function ProgressBar({ s }: { s: { new: number; learning: number; young: number;
   );
 }
 
-function DeckCard({ d, sel, toggle }: { d: Deck; sel: boolean; toggle: () => void }) {
+function DeckCard({ d, sel, toggle, onGames }: { d: Deck; sel: boolean; toggle: () => void; onGames: (q: string) => void }) {
   const { pick, lang } = useLang();
   const s = vocab.stats(d.words);
   const q = `?d=${d.id}`;
@@ -72,9 +73,9 @@ function DeckCard({ d, sel, toggle }: { d: Deck; sel: boolean; toggle: () => voi
         <Link href={`/vocab/study${q}`} className="btn-primary px-2 py-2 text-xs">
           {pick({ en: "Flashcards", th: "แฟลชการ์ด" })}
         </Link>
-        <Link href={`/vocab/match${q}`} className="btn bg-gradient-to-r from-teal-500 to-emerald-500 px-2 py-2 text-xs text-white shadow-soft hover:brightness-105">
-          {pick({ en: "Match", th: "จับคู่" })}
-        </Link>
+        <button onClick={() => onGames(q)} className="btn bg-gradient-to-r from-teal-500 to-emerald-500 px-2 py-2 text-xs text-white shadow-soft hover:brightness-105">
+          🎮 {pick({ en: "Games", th: "เกม" })}
+        </button>
         <Link href={`/vocab/browse${q}`} className="btn-ghost px-2 py-2 text-xs">
           {pick({ en: "Word list", th: "รายการคำ" })}
         </Link>
@@ -119,6 +120,8 @@ function VocabHome() {
   const { pick } = useLang();
   const [sel, setSel] = useState<string[]>([]);
   const [tab, setTab] = useState<string>(GROUPS[0].id);
+  /** query ของหมวดที่กำลังเลือกเกม (เปิด bottom sheet) */
+  const [gamesFor, setGamesFor] = useState<string | null>(null);
   const all = useMemo(() => wordIdsOf(DECKS.map((d) => d.id)), []);
   const s = vocab.stats(all);
   const allQ = `?d=${DECKS.map((d) => d.id).join(",")}`;
@@ -162,13 +165,15 @@ function VocabHome() {
             <Link href={`/vocab/study${allQ}&due=1`} className="btn bg-white px-4 py-2 text-sm text-brand-700 hover:bg-brand-50">
               {s.due > 0 ? pick({ en: `Review ${s.due} due cards`, th: `ทบทวน ${s.due} การ์ด` }) : pick({ en: "Nothing due — learn new words", th: "ไม่มีการ์ดค้าง — เรียนคำใหม่" })}
             </Link>
-            <Link href={`/vocab/match${allQ}`} className="btn bg-white/15 px-4 py-2 text-sm text-white ring-1 ring-white/30 hover:bg-white/25">
-              {pick({ en: "Quick match game", th: "เกมจับคู่ด่วน" })}
-            </Link>
+            <button onClick={() => setGamesFor(allQ)} className="btn bg-white/15 px-4 py-2 text-sm text-white ring-1 ring-white/30 hover:bg-white/25">
+              🎮 {pick({ en: "Play a game (all words)", th: "เล่นเกม (ทุกหมวด)" })}
+            </button>
           </div>
         </div>
         <Activity />
       </div>
+
+      <PlayHub onPick={setGamesFor} />
 
       <div className="mt-4 flex flex-wrap gap-4 text-xs text-slate-500">
         <span className="flex items-center gap-1.5"><i className="h-2.5 w-2.5 rounded-full bg-emerald-500" />{pick({ en: "Mastered (interval ≥ 21 days)", th: "จำแม่น (ทบทวนห่าง ≥ 21 วัน)" })}</span>
@@ -212,7 +217,7 @@ function VocabHome() {
             </div>
             <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
               {decks.map((d) => (
-                <DeckCard key={d.id} d={d} sel={sel.includes(d.id)} toggle={() => toggle(d.id)} />
+                <DeckCard key={d.id} d={d} sel={sel.includes(d.id)} toggle={() => toggle(d.id)} onGames={setGamesFor} />
               ))}
             </div>
           </section>
@@ -239,9 +244,9 @@ function VocabHome() {
             <Link href={`/vocab/study${selQ}`} className="btn-primary px-4 py-2 text-xs">
               {pick({ en: "Flashcards", th: "แฟลชการ์ด" })}
             </Link>
-            <Link href={`/vocab/match${selQ}`} className="btn bg-gradient-to-r from-teal-500 to-emerald-500 px-4 py-2 text-xs text-white">
-              {pick({ en: "Match game", th: "เกมจับคู่" })}
-            </Link>
+            <button onClick={() => setGamesFor(selQ)} className="btn bg-gradient-to-r from-teal-500 to-emerald-500 px-4 py-2 text-xs text-white">
+              🎮 {pick({ en: "Games", th: "เกม" })}
+            </button>
             <Link href={`/vocab/browse${selQ}`} className="btn bg-white/10 px-4 py-2 text-xs text-white ring-1 ring-white/20">
               {pick({ en: "Word list", th: "รายการคำ" })}
             </Link>
@@ -251,7 +256,73 @@ function VocabHome() {
           </div>
         </div>
       )}
+      {gamesFor && <GameSheet q={gamesFor} onClose={() => setGamesFor(null)} />}
     </main>
+  );
+}
+
+/** เลือกเกม/โหมดฝึก สำหรับหมวดที่เลือก (bottom sheet บนมือถือ) */
+function GameSheet({ q, onClose }: { q: string; onClose: () => void }) {
+  const { pick } = useLang();
+  const ids = new URLSearchParams(q).get("d")?.split(",") ?? [];
+  const title = ids.length === 1 ? pick(deckById(ids[0])!) : ids.length >= DECKS.length ? pick({ en: "All categories", th: "ทุกหมวด" }) : pick({ en: `${ids.length} categories`, th: `${ids.length} หมวด` });
+  return (
+    <div className="fixed inset-0 z-50 flex items-end bg-black/40 sm:items-center sm:justify-center" onClick={onClose}>
+      <div className="w-full rounded-t-3xl bg-white p-4 pb-[calc(1rem+env(safe-area-inset-bottom))] sm:max-w-md sm:rounded-3xl" onClick={(e) => e.stopPropagation()}>
+        <div className="mx-auto mb-3 h-1 w-10 rounded-full bg-slate-200 sm:hidden" />
+        <div className="mb-3 flex items-center justify-between">
+          <div>
+            <div className="eyebrow">{pick({ en: "Choose a game", th: "เลือกเกม" })}</div>
+            <div className="font-extrabold">{title}</div>
+          </div>
+          <button onClick={onClose} className="btn-ghost px-3 py-1.5 text-xs" aria-label="Close">✕</button>
+        </div>
+        <div className="space-y-2">
+          {GAMES.map((g) => (
+            <Link key={g.id} href={`${g.href}${q}`} className="flex items-center gap-3 rounded-2xl p-2.5 ring-1 ring-slate-900/5 transition hover:bg-slate-50">
+              <span className={`grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-gradient-to-br text-xl ${g.tone}`}>{g.icon}</span>
+              <span className="min-w-0 flex-1">
+                <span className="block font-bold">{pick(g)}</span>
+                <span className="block truncate text-xs text-slate-500">{pick(g.desc)}</span>
+              </span>
+              <span className="text-slate-300">›</span>
+            </Link>
+          ))}
+        </div>
+      </div>
+    </div>
+  );
+}
+
+/** เล่นเกม: ทุกหมวด หรือ หมวดสุ่มประจำวัน */
+function PlayHub({ onPick }: { onPick: (q: string) => void }) {
+  const { pick } = useLang();
+  const [reroll, setReroll] = useState(0);
+  const daily = deckById(dailyDeck(reroll))!;
+  const dq = `?d=${daily.id}`;
+  return (
+    <section className="mt-4 grid gap-3 sm:grid-cols-2">
+      <div className="card flex items-center gap-3 p-4">
+        <span className="grid h-12 w-12 shrink-0 place-items-center rounded-2xl bg-gradient-to-br from-amber-100 to-orange-100 text-2xl">🎲</span>
+        <div className="min-w-0 flex-1">
+          <div className="eyebrow">{pick({ en: "Today's random category", th: "หมวดสุ่มประจำวัน" })}</div>
+          <div className="truncate font-extrabold">{ICON[daily.id]} {pick(daily)}</div>
+        </div>
+        <button onClick={() => setReroll((r) => r + 1)} className="btn-ghost h-9 w-9 shrink-0 p-0" title={pick({ en: "Shuffle again", th: "สุ่มใหม่" })} aria-label="Shuffle">↻</button>
+        <button onClick={() => onPick(dq)} className="btn-primary shrink-0 px-3 py-2 text-xs">{pick({ en: "Play", th: "เล่น" })}</button>
+      </div>
+      <div className="card p-3">
+        <div className="eyebrow mb-2 px-1">{pick({ en: "Games · all categories mixed", th: "เกม · สุ่มคำจากทุกหมวด" })}</div>
+        <div className="grid grid-cols-5 gap-1.5">
+          {GAMES.map((g) => (
+            <Link key={g.id} href={`${g.href}?d=${DECKS.map((d) => d.id).join(",")}${g.id === "study" ? "&due=1" : ""}`} className="flex flex-col items-center gap-1 rounded-xl p-1.5 text-center hover:bg-slate-50" title={pick(g.desc)}>
+              <span className={`grid h-10 w-10 place-items-center rounded-xl bg-gradient-to-br text-lg ${g.tone}`}>{g.icon}</span>
+              <span className="line-clamp-2 text-[10.5px] font-semibold leading-tight text-slate-600">{pick("tile" in g ? g.tile : g)}</span>
+            </Link>
+          ))}
+        </div>
+      </div>
+    </section>
   );
 }
 

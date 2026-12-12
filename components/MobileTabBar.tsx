@@ -25,7 +25,7 @@ export const isActive = (path: string | null, href: string) =>
 
 /** หน้าที่ต้องการพื้นที่เต็มจอ (ทำข้อสอบ / ฝึกการ์ด / เกม) */
 export const isFocusPage = (path: string | null) =>
-  !!path && (path.startsWith("/test/") || path.startsWith("/vocab/study") || path.startsWith("/vocab/match"));
+  !!path && (path.startsWith("/test/") || /^\/vocab\/(study|match|type|cloze|triple)/.test(path));
 
 export default function MobileTabBar() {
   const path = usePathname();

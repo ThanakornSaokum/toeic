@@ -247,6 +247,11 @@ class VocabStore {
     this.save();
     return { best: isBest };
   }
+  /** จบเกมอื่น ๆ (พิมพ์ศัพท์ / เติมคำ / จับคู่ 3 อย่าง) — นับเป็นเกมที่เล่นจบในวันนั้น */
+  finishGame(xp: number) {
+    this.bump({ xp, matches: 1 });
+    this.save();
+  }
   updateProfile(p: Partial<Omit<Profile, "u" | "settings">> & { settings?: Partial<Profile["settings"]> }) {
     const cur = this.d.profile;
     this.d.profile = { ...cur, ...p, settings: { ...cur.settings, ...p.settings }, u: Date.now() };

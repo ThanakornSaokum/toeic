@@ -9,7 +9,7 @@ def slug(w):
 
 words, decks, errors = {}, [], []
 pending_bare = []
-for f in sorted(SRC.glob("*.txt"), key=lambda p: (p.name != "core.txt", p.name)):
+for f in sorted((p for p in SRC.glob("*.txt") if p.name != "examples.txt"), key=lambda p: (p.name != "core.txt", p.name)):
     deck = None
     for ln, raw in enumerate(f.read_text(encoding="utf-8").splitlines(), 1):
         line = raw.strip()
@@ -43,6 +43,22 @@ for f in sorted(SRC.glob("*.txt"), key=lambda p: (p.name != "core.txt", p.name))
 
 for fn, ln, wid in pending_bare:
     if wid not in words: errors.append(f"{fn}:{ln} bare word '{wid}' has no details")
+
+# ประโยคตัวอย่างเพิ่มเติม (tools/gen_examples.py) — ใช้กับคำที่ยังไม่มีตัวอย่างใน core/topics เท่านั้น
+EX = SRC / "examples.txt"
+if EX.exists():
+    added = 0
+    for ln, raw in enumerate(EX.read_text(encoding="utf-8").splitlines(), 1):
+        if not raw.strip() or raw.startswith("#"):
+            continue
+        p = [x.strip() for x in raw.split("|")]
+        if len(p) != 3:
+            errors.append(f"examples.txt:{ln} expected 3 fields"); continue
+        wid, ex, exth = p
+        if wid in words and not words[wid].get("x"):
+            words[wid]["x"], words[wid]["xt"] = ex, exth
+            added += 1
+    print(f"examples.txt: +{added} examples")
 
 # related forms: share a stem prefix
 ids = sorted(words)

@@ -20,14 +20,11 @@ export default function StreakChip() {
       title={title}
       aria-label={title}
       className={`flex shrink-0 items-center gap-1 rounded-full px-2.5 py-1 text-sm font-extrabold tabular-nums ring-1 transition ${
-        st.todayDone
-          ? "bg-orange-50 text-orange-600 ring-orange-200"
-          : st.current
-            ? "bg-white text-orange-500 ring-orange-200"
-            : "bg-slate-50 text-slate-400 ring-slate-900/5"
+        // สว่างเฉพาะเมื่อวันนี้ฝึกแล้ว — ยังไม่ได้ฝึกวันนี้ = สีเทา (แม้ streak ยังไม่ขาด)
+        st.todayDone ? "bg-orange-50 text-orange-600 ring-orange-200" : "bg-slate-50 text-slate-400 ring-slate-900/5"
       }`}
     >
-      <span className={st.current ? "" : "grayscale"}>🔥</span>
+      <span className={st.todayDone ? "" : "opacity-60 grayscale"}>🔥</span>
       {st.current}
     </Link>
   );
