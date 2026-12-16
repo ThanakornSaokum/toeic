@@ -1,4 +1,5 @@
 "use client";
+import QuestStrip from "@/components/QuestStrip";
 import { useMemo, useState } from "react";
 import Link from "next/link";
 import { DECKS, GROUPS, deckById, wordIdsOf, type Deck } from "@/lib/vocab";
@@ -143,6 +144,7 @@ function VocabHome() {
         </div>
       </div>
 
+      <QuestStrip className="mb-4" />
       <GoalCard />
 
       <div className="mt-4 grid gap-4 lg:grid-cols-[1.2fr_1fr]">
@@ -236,7 +238,7 @@ function VocabHome() {
       </Link>
 
       {sel.length > 0 && (
-        <div className="fixed inset-x-0 bottom-[calc(4.5rem+env(safe-area-inset-bottom))] z-40 px-4 md:bottom-4">
+        <div className="fixed inset-x-0 bottom-[calc(4.5rem+env(safe-area-inset-bottom))] z-40 px-4 lg:bottom-4">
           <div className="mx-auto flex max-w-3xl flex-wrap items-center gap-2 rounded-3xl bg-ink/95 p-3 text-white shadow-2xl backdrop-blur">
             <div className="mr-auto px-2 text-sm">
               <b>{sel.length}</b> {pick({ en: "categories", th: "หมวด" })} · <b>{wordIdsOf(sel).length}</b> {pick({ en: "words", th: "คำ" })}
@@ -301,7 +303,7 @@ function PlayHub({ onPick }: { onPick: (q: string) => void }) {
   const daily = deckById(dailyDeck(reroll))!;
   const dq = `?d=${daily.id}`;
   return (
-    <section className="mt-4 grid gap-3 sm:grid-cols-2">
+    <section id="games" className="mt-4 grid scroll-mt-20 gap-3 sm:grid-cols-2">
       <div className="card flex items-center gap-3 p-4">
         <span className="grid h-12 w-12 shrink-0 place-items-center rounded-2xl bg-gradient-to-br from-amber-100 to-orange-100 text-2xl">🎲</span>
         <div className="min-w-0 flex-1">

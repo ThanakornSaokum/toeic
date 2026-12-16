@@ -10,6 +10,8 @@ const dict = {
   "nav.guide": { en: "TOEIC Guide", th: "คู่มือ TOEIC" },
   "nav.stats": { en: "Dashboard", th: "สถิติ" },
   "nav.mistakes": { en: "Mistakes", th: "ข้อที่ผิด" },
+  "nav.quests": { en: "Quests", th: "ภารกิจ" },
+  "nav.more": { en: "More", th: "เพิ่มเติม" },
   // home
   "home.title": { en: "Master the TOEIC, one test at a time", th: "ฝึก TOEIC ให้เก่งขึ้นทีละชุด" },
   "home.subtitle": {

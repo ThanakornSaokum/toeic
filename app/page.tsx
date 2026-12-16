@@ -2,6 +2,7 @@
 import Link from "next/link";
 import { BOOKS, testsOf } from "@/lib/books";
 import { useLang } from "@/lib/i18n";
+import QuestStrip from "@/components/QuestStrip";
 
 export default function Home() {
   const { t, pick } = useLang();
@@ -22,6 +23,8 @@ export default function Home() {
           {t("home.guideCta")}
         </Link>
       </section>
+
+      <QuestStrip className="mt-4" />
 
       <h2 className="mb-3 mt-8 text-lg font-bold">{t("home.chooseBook")}</h2>
       <div className="grid gap-5 md:grid-cols-2">
