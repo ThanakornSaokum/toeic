@@ -5,6 +5,7 @@ import { distractors, findInSentence, pickWords, short } from "@/lib/games";
 import { vocab } from "@/lib/vocabStore";
 import { useLang } from "@/lib/i18n";
 import { EndCard, GameTop, NoDeck, SetupCard, useDeckTitle, useGameData } from "@/components/vocab/GameFrame";
+const GAME_ID = "cloze";
 
 /**
  * เติมคำในช่องว่าง (แบบข้อสอบ TOEIC Part 5) — ใช้ประโยคตัวอย่างของแต่ละคำ
@@ -69,7 +70,7 @@ function Game() {
     clearTimeout(timer.current);
     if (i + 1 >= qs.length) {
       xpRef.current += 5;
-      vocab.finishGame(xpRef.current);
+      vocab.finishGame(xpRef.current, GAME_ID);
       setScore((s) => ({ ...s, xp: xpRef.current }));
       setPhase("end");
       return;

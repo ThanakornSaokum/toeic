@@ -5,6 +5,7 @@ import { mainPos, pickWords, short } from "@/lib/games";
 import { vocab } from "@/lib/vocabStore";
 import { useLang } from "@/lib/i18n";
 import { EndCard, GameTop, NoDeck, SetupCard, useDeckTitle, useGameData } from "@/components/vocab/GameFrame";
+const GAME_ID = "triple";
 
 /**
  * จับคู่ 3 อย่าง: คำศัพท์อังกฤษ + ชนิดคำ + คำแปลไทย
@@ -89,7 +90,7 @@ function Game() {
           if (setIdx + 1 < sets.current.length) deal(setIdx + 1);
           else {
             xpRef.current += 5;
-            vocab.finishGame(xpRef.current);
+            vocab.finishGame(xpRef.current, GAME_ID);
             setScore((x) => ({ ...x, xp: xpRef.current }));
             setPhase("end");
           }

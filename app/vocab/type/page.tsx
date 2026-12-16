@@ -5,6 +5,7 @@ import { findInSentence, pickWords } from "@/lib/games";
 import { vocab } from "@/lib/vocabStore";
 import { useLang } from "@/lib/i18n";
 import { EndCard, GameTop, NoDeck, SetupCard, useDeckTitle, useGameData } from "@/components/vocab/GameFrame";
+const GAME_ID = "type";
 
 /**
  * เกมพิมพ์ศัพท์: เห็นความหมายไทย + ชนิดคำ + ประโยคตัวอย่างที่เว้นคำไว้ → พิมพ์คำศัพท์
@@ -60,7 +61,7 @@ function Game() {
     clearTimeout(timer.current);
     if (i + 1 >= round.length) {
       xpRef.current += 5; // โบนัสเล่นจบ
-      vocab.finishGame(xpRef.current);
+      vocab.finishGame(xpRef.current, GAME_ID);
       setScore((s) => ({ ...s, xp: xpRef.current }));
       setPhase("end");
       return;

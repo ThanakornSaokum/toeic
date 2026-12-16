@@ -16,6 +16,9 @@ export interface Day {
   reviews: number;
   newWords: number;
   matches: number;
+  /** ตัวนับเสริม (sync ในคอลัมน์ daily_activity.games): จำนวนรอบต่อเกม เช่น {type: 2},
+   *  "_q" = XP โบนัสจากภารกิจ, "c:<questId>" = รับรางวัลภารกิจนั้นแล้ว (นับเฉพาะในช่วงเวลาของภารกิจ) */
+  g?: Record<string, number>;
   u: number;
 }
 export interface Activity {
@@ -56,6 +59,7 @@ export const today = (t = Date.now()) => {
   const d = new Date(t);
   return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
 };
+type Counter = "xp" | "reviews" | "newWords" | "matches";
 const emptyDay = (): Day => ({ xp: 0, reviews: 0, newWords: 0, matches: 0, u: 0 });
 
 class VocabStore {
@@ -65,6 +69,8 @@ class VocabStore {
   private version = 0;
   /** ยังไม่ได้รัน migration บน Supabase → ข้ามการ sync คำศัพท์ (แต่ยังใช้งานในเครื่องได้) */
   serverMissing = false;
+  /** ยังไม่ได้รัน 003_quests.sql (ไม่มีคอลัมน์ games) → sync แบบเดิม ภารกิจยังเก็บในเครื่องได้ */
+  private noGamesCol = false;
 
   subscribe = (fn: () => void) => {
     this.listeners.add(fn);
@@ -210,11 +216,11 @@ class VocabStore {
   }
 
   // ---------- write ----------
-  private bump(patch: Partial<Omit<Day, "u">>) {
+  private bump(patch: Partial<Record<Counter, number>>) {
     const k = today();
     const cur = this.d.days[k] ?? emptyDay();
     const n = { ...cur, u: Date.now() };
-    for (const [f, v] of Object.entries(patch) as [keyof Omit<Day, "u">, number][]) n[f] = (n[f] ?? 0) + v;
+    for (const [f, v] of Object.entries(patch) as [Counter, number][]) n[f] = (n[f] ?? 0) + v;
     this.d.days[k] = n;
     this.dirtyDay(k);
   }
@@ -244,12 +250,28 @@ class VocabStore {
       this.touchProfile();
     }
     this.bump({ xp, matches: 1 });
+    this.bumpG({ match: 1 });
     this.save();
     return { best: isBest };
   }
   /** จบเกมอื่น ๆ (พิมพ์ศัพท์ / เติมคำ / จับคู่ 3 อย่าง) — นับเป็นเกมที่เล่นจบในวันนั้น */
-  finishGame(xp: number) {
+  finishGame(xp: number, game: string) {
     this.bump({ xp, matches: 1 });
+    this.bumpG({ [game]: 1 });
+    this.save();
+  }
+  private bumpG(patch: Record<string, number>) {
+    const k = today();
+    const cur = this.d.days[k] ?? emptyDay();
+    const g = { ...cur.g };
+    for (const [f, v] of Object.entries(patch)) g[f] = (g[f] ?? 0) + v;
+    this.d.days[k] = { ...cur, g, u: Date.now() };
+    this.dirtyDay(k);
+  }
+  /** รับรางวัลภารกิจ → XP โบนัสเข้าวันนี้ + บันทึกว่ารับแล้ว */
+  claimQuest(questId: string, xp: number) {
+    this.bump({ xp });
+    this.bumpG({ _q: xp, ["c:" + questId]: 1 });
     this.save();
   }
   updateProfile(p: Partial<Omit<Profile, "u" | "settings">> & { settings?: Partial<Profile["settings"]> }) {
@@ -279,7 +301,14 @@ class VocabStore {
     for (const [k, v] of Object.entries(g.days)) {
       const cur = d.days[k];
       d.days[k] = cur
-        ? { xp: cur.xp + v.xp, reviews: cur.reviews + v.reviews, newWords: cur.newWords + v.newWords, matches: cur.matches + v.matches, u: Date.now() }
+        ? {
+            xp: cur.xp + v.xp,
+            reviews: cur.reviews + v.reviews,
+            newWords: cur.newWords + v.newWords,
+            matches: cur.matches + v.matches,
+            g: mergeG(cur.g, v.g),
+            u: Date.now(),
+          }
         : v;
       this.dirtyDay(k);
     }
@@ -336,9 +365,17 @@ class VocabStore {
         .filter(([k]) => d.days[k])
         .map(([k]) => {
           const v = d.days[k];
-          return { user_id: uid, day: k, xp: v.xp, reviews: v.reviews, new_words: v.newWords, matches: v.matches, updated_ms: v.u, updated_at: now };
+          const row = { user_id: uid, day: k, xp: v.xp, reviews: v.reviews, new_words: v.newWords, matches: v.matches, updated_ms: v.u, updated_at: now };
+          return this.noGamesCol ? row : { ...row, games: v.g ?? {} };
         });
-      if (rows.length && !(await this.ok(sb.from("daily_activity").upsert(rows)))) return false;
+      if (rows.length) {
+        let r = await sb.from("daily_activity").upsert(rows);
+        if (r.error && !this.noGamesCol && isMissingCol(r.error)) {
+          this.warnGamesCol();
+          r = await sb.from("daily_activity").upsert(rows.map(({ games: _g, ...rest }: Record<string, unknown>) => rest));
+        }
+        if (!(await this.ok(Promise.resolve(r)))) return false;
+      }
       if (this.serverMissing) return true;
     }
     if (sentProfile !== null) {
@@ -389,10 +426,17 @@ class VocabStore {
         };
       if (data.length < 1000) break;
     }
-    const { data: days, error: e2 } = await sb
+    const cols = "day,xp,reviews,new_words,matches,updated_ms";
+    let { data: days, error: e2 } = await sb
       .from("daily_activity")
-      .select("day,xp,reviews,new_words,matches,updated_ms")
+      .select<string, { day: string; xp: number; reviews: number; new_words: number; matches: number; updated_ms: number; games?: Record<string, number> | null }>(
+        this.noGamesCol ? cols : cols + ",games",
+      )
       .eq("user_id", uid);
+    if (e2 && !this.noGamesCol && isMissingCol(e2)) {
+      this.warnGamesCol();
+      ({ data: days, error: e2 } = await sb.from("daily_activity").select<string, { day: string; xp: number; reviews: number; new_words: number; matches: number; updated_ms: number; games?: Record<string, number> | null }>(cols).eq("user_id", uid));
+    }
     if (e2) return this.fail(e2);
     const { data: prof, error: e3 } = await sb
       .from("profiles")
@@ -406,8 +450,17 @@ class VocabStore {
     const dc = new Set(d.dirty.cards);
     for (const [id, c] of Object.entries(cards)) if (!dc.has(id) || (d.cards[id]?.u ?? 0) < c.u) d.cards[id] = c;
     const dd = new Set(d.dirty.days);
-    for (const r of days) {
-      const v: Day = { xp: r.xp, reviews: r.reviews, newWords: r.new_words, matches: r.matches, u: Number(r.updated_ms) };
+    for (const r of days ?? []) {
+      const local = d.days[r.day];
+      const v: Day = {
+        xp: r.xp,
+        reviews: r.reviews,
+        newWords: r.new_words,
+        matches: r.matches,
+        // ไม่มีคอลัมน์ games บนเซิร์ฟเวอร์ → เก็บตัวนับในเครื่องไว้
+        g: r.games ?? local?.g,
+        u: Number(r.updated_ms),
+      };
       if (!dd.has(r.day) || (d.days[r.day]?.u ?? 0) < v.u) d.days[r.day] = v;
     }
     if (prof) {
@@ -431,6 +484,10 @@ class VocabStore {
     return true;
   }
 
+  private warnGamesCol() {
+    this.noGamesCol = true;
+    console.warn("[vocab] daily_activity.games missing — run supabase/003_quests.sql to sync quests");
+  }
   private async ok(q: PromiseLike<{ error: unknown }>): Promise<boolean> {
     const { error } = await q;
     return error ? this.fail(error) : true;
@@ -452,4 +509,16 @@ export const vocab = new VocabStore();
 
 export function useVocabVersion() {
   return useSyncExternalStore(vocab.subscribe, vocab.getVersion, () => 0);
+}
+
+function mergeG(a?: Record<string, number>, b?: Record<string, number>) {
+  if (!a && !b) return undefined;
+  const out = { ...a };
+  for (const [k, v] of Object.entries(b ?? {})) out[k] = k.startsWith("c:") ? Math.max(out[k] ?? 0, v) : (out[k] ?? 0) + v;
+  return out;
+}
+/** คอลัมน์ไม่มี (PostgREST PGRST204 / Postgres 42703) */
+function isMissingCol(e: unknown) {
+  const x = e as { code?: string; message?: string };
+  return x?.code === "PGRST204" || x?.code === "42703" || /column .*games|games.*column/i.test(x?.message ?? "");
 }
