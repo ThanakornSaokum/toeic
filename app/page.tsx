@@ -46,7 +46,7 @@ export default function Home() {
                     {ts.length} {t("home.tests")} · {q} {t("home.questions")}
                   </p>
                 </div>
-                <span className="btn-primary px-4 py-2 group-hover:brightness-110">{t("home.open")} →</span>
+                <span className="btn-primary shrink-0 whitespace-nowrap px-4 py-2 group-hover:brightness-110">{t("home.open")} →</span>
               </div>
             </Link>
           );
