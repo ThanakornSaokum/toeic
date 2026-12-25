@@ -10,6 +10,7 @@ export interface Word {
   s?: string[]; // synonyms
   x?: string; // example (EN)
   xt?: string; // example (TH)
+  src?: string; // ประโยคมาจากข้อสอบ: "<test id>-<ข้อ>" เช่น rw1-45
   r?: string[]; // related word ids (word family)
   d: string[]; // decks
 }
@@ -18,7 +19,7 @@ export interface Deck {
   id: string;
   en: string;
   th: string;
-  group: string; // core | topic
+  group: string; // core | topic | exam
   words: string[];
 }
 
@@ -30,6 +31,7 @@ export const GROUPS = [
     id: "core",
     en: "TOEIC Core 7 Sets",
     th: "ศัพท์ TOEIC ออกบ่อย 7 ชุด",
+    tab: { en: "Core 7", th: "ออกบ่อย" },
     desc: {
       en: "High-frequency words by topic — every card has synonyms and an example sentence.",
       th: "คำที่ออกสอบบ่อย แยกตามหัวข้อ — ทุกการ์ดมีคำพ้องความหมายและประโยคตัวอย่าง",
@@ -39,9 +41,20 @@ export const GROUPS = [
     id: "topic",
     en: "Vocabulary by Category",
     th: "คำศัพท์ตามหมวดหมู่",
+    tab: { en: "Categories", th: "ตามหมวด" },
     desc: {
       en: "12 TOEIC situations — business, office, finance, travel and more.",
       th: "12 สถานการณ์ใน TOEIC — ธุรกิจ สำนักงาน การเงิน การเดินทาง ฯลฯ",
+    },
+  },
+  {
+    id: "exam",
+    en: "From the Real Tests",
+    th: "ศัพท์จากข้อสอบจริง",
+    tab: { en: "Real tests", th: "จากข้อสอบ" },
+    desc: {
+      en: "Words found in all 28 tests in this app — most example sentences come straight from the tests.",
+      th: "คำที่เจอในข้อสอบทั้ง 28 ชุดในเว็บนี้ — ประโยคตัวอย่างส่วนใหญ่ยกมาจากข้อสอบจริง",
     },
   },
 ] as const;
@@ -52,6 +65,8 @@ const POS_TH: Record<string, string> = {
   adj: "คำคุณศัพท์",
   adv: "คำกริยาวิเศษณ์",
   prep: "คำบุพบท",
+  conj: "คำสันธาน",
+  phr: "วลี",
   "phr v": "กริยาวลี",
   "adj phr": "วลีคุณศัพท์",
 };
@@ -61,6 +76,8 @@ const POS_EN: Record<string, string> = {
   adj: "adjective",
   adv: "adverb",
   prep: "preposition",
+  conj: "conjunction",
+  phr: "phrase",
   "phr v": "phrasal verb",
   "adj phr": "adjective phrase",
 };

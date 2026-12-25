@@ -29,6 +29,29 @@ const ICON: Record<string, string> = {
   "topic-manufacturing": "🏭",
   "topic-housing": "🏠",
   "topic-purchasing": "📦",
+  "exam-photos": "📸",
+  "exam-objects": "🪑",
+  "exam-places": "🏗️",
+  "exam-nature": "🌿",
+  "exam-food": "🍳",
+  "exam-fashion": "👗",
+  "exam-health": "🏃",
+  "exam-arts": "🎨",
+  "exam-travel": "🚆",
+  "exam-jobs": "👩‍🔧",
+  "exam-office": "📋",
+  "exam-sales": "🏷️",
+  "exam-tech": "🔧",
+  "exam-verbs-a": "🎬",
+  "exam-verbs-f": "🚀",
+  "exam-nouns-a": "🧱",
+  "exam-nouns-m": "🧭",
+  "exam-adj-a": "🌈",
+  "exam-adj-i": "✨",
+  "exam-adverbs": "🎯",
+  "exam-connectors": "🔗",
+  "exam-phrasal": "🧲",
+  "exam-phrases": "💬",
 };
 
 function ProgressBar({ s }: { s: { new: number; learning: number; young: number; mastered: number; total: number } }) {
@@ -186,14 +209,14 @@ function VocabHome() {
 
       {/* แสดงทีละกลุ่ม (แท็บ) → หน้าไม่ยาวเกินไปบนมือถือ */}
       <div className="sticky top-[57px] z-20 -mx-4 mt-6 bg-gradient-to-b from-[#f4f6fb] via-[#f4f6fb]/95 to-transparent px-4 pb-3 pt-2">
-        <div className="grid grid-cols-2 gap-1 rounded-2xl bg-slate-200/70 p-1 text-sm font-bold">
+        <div className="grid grid-cols-3 gap-1 rounded-2xl bg-slate-200/70 p-1 text-xs font-bold sm:text-sm">
           {GROUPS.map((g) => (
             <button
               key={g.id}
               onClick={() => setTab(g.id)}
-              className={`truncate rounded-xl px-2 py-2 transition ${tab === g.id ? "bg-white text-brand-700 shadow-sm" : "text-slate-500"}`}
+              className={`rounded-xl px-1.5 py-2 leading-tight transition sm:px-2 ${tab === g.id ? "bg-white text-brand-700 shadow-sm" : "text-slate-500"}`}
             >
-              {pick(g)}
+              {pick(g.tab)}
             </button>
           ))}
         </div>

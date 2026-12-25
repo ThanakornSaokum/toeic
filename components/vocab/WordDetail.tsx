@@ -1,6 +1,7 @@
 "use client";
 import type { Word } from "@/lib/vocab";
 import { deckById, posLabel, speak } from "@/lib/vocab";
+import { bookOf, testMeta } from "@/lib/books";
 import { useLang } from "@/lib/i18n";
 
 /** ไฮไลต์คำศัพท์ในประโยคตัวอย่าง (รองรับรูปที่เติม -s/-ed/-ing และวลี) */
@@ -44,6 +45,20 @@ export function SpeakButton({ text, className = "" }: { text: string; className?
   );
 }
 
+/** ที่มาของประโยค: "rw1-45" → "ขาวแดง · Test 1 · ข้อ 45" */
+function Source({ src }: { src: string }) {
+  const { pick } = useLang();
+  const [id, n] = src.split("-");
+  const t = testMeta(id);
+  const b = t && bookOf(t.book);
+  if (!t || !b) return null;
+  return (
+    <p className="mt-1.5 text-xs text-slate-400">
+      📖 {pick({ en: "From", th: "จาก" })}{pick({ en: ` ${b.name.en}`, th: b.name.th })} · Test {t.number} · {pick({ en: "Q", th: "ข้อ " })}{n}
+    </p>
+  );
+}
+
 /** รายละเอียดคำ (ด้านหลังการ์ด / หน้า browse) */
 export default function WordDetail({ w, words, compact = false }: { w: Word; words?: Map<string, Word>; compact?: boolean }) {
   const { lang, pick } = useLang();
@@ -79,6 +94,7 @@ export default function WordDetail({ w, words, compact = false }: { w: Word; wor
             <Highlight text={w.x} word={w.w} />
           </p>
           {w.xt && <p className="mt-1.5 text-sm leading-relaxed text-slate-500">{w.xt}</p>}
+          {w.src && <Source src={w.src} />}
         </div>
       )}
 
