@@ -26,7 +26,7 @@ export default function Explanation({
           </span>
         )}
         <span className="chip bg-green-600 text-white">{t("exp.key")}: ({q.answer})</span>
-        {lang === "en" && <span className="chip bg-slate-100 text-slate-500">🇹🇭 {t("exp.thaiNote")}</span>}
+        {lang === "en" && Object.keys(e.distractors).length > 0 && <span className="chip bg-slate-100 text-slate-500">🇹🇭 {t("exp.thaiNote")}</span>}
       </div>
 
       {showOptions && (
@@ -51,7 +51,7 @@ export default function Explanation({
                   {isPick && !isAns && <span className="ml-2 text-red-600">✗</span>}
                 </div>
                 {isAns ? (
-                  <p className="mt-1 text-green-800">{e.why}</p>
+                  e.why && <p className="mt-1 text-green-800">{e.why}</p>
                 ) : (
                   e.distractors[l] && <p className="mt-1 text-gray-700">{e.distractors[l]}</p>
                 )}
@@ -61,7 +61,7 @@ export default function Explanation({
         </ul>
       )}
 
-      {!showOptions && <p className="rounded-xl bg-green-50 p-3 text-green-900 ring-1 ring-green-200">{e.why}</p>}
+      {!showOptions && e.why && <p className="rounded-xl bg-green-50 p-3 text-green-900 ring-1 ring-green-200">{e.why}</p>}
 
       {e.evidence && (
         <div className="rounded-xl bg-yellow-50 p-3 ring-1 ring-yellow-200">

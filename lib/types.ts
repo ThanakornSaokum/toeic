@@ -11,7 +11,7 @@ export interface Grammar {
 export interface Explanation {
   /** หลักฐานจาก script / บทความ (ภาษาอังกฤษ) */
   evidence?: string;
-  /** เหตุผลที่ข้อถูก */
+  /** เหตุผลที่ข้อถูก (ว่างได้ ถ้าชุดนั้นยังไม่มีคำอธิบาย) */
   why: string;
   /** เหตุผลที่ตัวเลือกอื่นผิด */
   distractors: Partial<Record<Choice, string>>;
