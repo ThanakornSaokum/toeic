@@ -1,4 +1,4 @@
-# TOEIC Practice — เขียวฟ้า & เทาเทา
+# TOEIC Practice — ข้อสอบ 6 เล่ม 28 ชุด
 
 เว็บฝึกทำข้อสอบ TOEIC Listening & Reading (มือถือ + คอมพิวเตอร์) — Next.js 15 (App Router) + TypeScript + Tailwind
 UI สองภาษา (English เป็นค่าเริ่มต้น / ไทย กดสลับที่มุมขวาบน) · คำอธิบายเฉลยเขียนเป็นภาษาไทย
@@ -8,6 +8,10 @@ UI สองภาษา (English เป็นค่าเริ่มต้น 
 | เขียวฟ้า (Green-Blue) | 1–2 | `gb1`, `gb2` | LC + RC |
 | เขียวฟ้า | 3 | `gb3` | LC อย่างเดียว |
 | เทาเทา (Grey-Grey) | 1–5 | `gg1` … `gg5` | LC + RC |
+| ขาวแดง (Red-White) | 1–5 | `rw1` … `rw5` | LC + RC · ยังไม่มีคำอธิบายรายข้อ |
+| ชมพูขาว (Pink-White) | 1–5 | `pw1` … `pw5` | LC + RC · ยังไม่มีคำอธิบายรายข้อ |
+| ฟ้าม่วง (Blue-Purple) | 1–5 | `bp1` … `bp5` | LC + RC · ยังไม่มีคำอธิบายรายข้อ |
+| ส้มฟ้า (Orange-Blue) | 1–5 | `ob1` … `ob5` | LC + RC · ยังไม่มีคำอธิบายรายข้อ |
 
 ## เริ่มใช้งาน
 ```bash
@@ -18,7 +22,7 @@ npm run build && npm start
 
 ## ไฟล์เสียง
 - วางไว้ที่ `public/audio/{id}.mp3` เช่น `gb1.mp3`, `gg3.mp3`
-- ไฟล์ใน `public/audio` ถูกบีบอัดแล้วเป็น **MP3 mono 24 kbps / 22.05 kHz** (~8 MB ต่อชุด รวม 8 ชุด ~63 MB) — เสียงพูดยังชัด และเวลาของแต่ละข้อไม่เปลี่ยน
+- ไฟล์ใน `public/audio` ถูกบีบอัดแล้วเป็น **MP3 mono 24 kbps / 22.05 kHz** (~8 MB ต่อชุด รวม 28 ชุด ~220 MB) — เสียงพูดยังชัด และเวลาของแต่ละข้อไม่เปลี่ยน
 - ไฟล์ต้นฉบับ 64 kbps เก็บไว้ที่ `audio-original/` (อยู่ใน `.gitignore` ไม่ขึ้น git)
 - ถ้าจะเพิ่มหนังสือเล่มอื่นจนไฟล์เสียงรวมใหญ่เกิน ~90 MB แนะนำย้ายเสียงไปไว้ที่อื่น (Vercel Blob, Cloudflare R2, GitHub Releases) แล้วตั้ง env
   ```
@@ -97,7 +101,7 @@ ffmpeg -i input.mp3 -ac 1 -ar 22050 -b:a 24k public/audio/gg1.mp3
 - `lib/srs.ts` (ตัวจัดรอบทบทวนแบบ Anki), `lib/vocabStore.ts` (ความคืบหน้าคำศัพท์ local-first + sync), `lib/vocab.ts`
 - `content/vocab/` + `tools/build_vocab.py` → `public/vocab/words.json`
 - `public/data/{id}.json` — ข้อสอบ + เฉลย + คำอธิบาย (สร้างจาก `content/`)
-- `public/images/` — รูป Part 1 และกราฟิก Part 3/4
+- `public/images/` — รูป Part 1 และกราฟิก Part 3/4 · `public/images/scans/` — ภาพต้นฉบับเอกสาร Part 7 ของ 4 เล่มใหม่ (~26 MB)
 - `content/*.txt` — ไฟล์เฉลย/คำอธิบาย (แก้ไขได้ด้วยมือ)
 - `tools/build_data.py` — แปลง `content/` + คีย์คำตอบ (`tools/src/keys`) + transcript → `public/data`
 
@@ -125,6 +129,8 @@ VOC: คำศัพท์ = ความหมาย; ...
 ## หมายเหตุ
 - เฉลยเทาเทาใช้คีย์จาก memmoread.website/toeic-book
 - transcript ของ Listening ชุดเทาเทาได้จากการถอดเสียงอัตโนมัติ (Whisper) อาจมีคำผิดเล็กน้อย
+- 4 เล่มใหม่ (`rw`, `pw`, `bp`, `ob`): โจทย์และบทความอ่านจากภาพสแกนด้วย OCR, บทพูดถอดด้วย Whisper, คีย์จาก memmoread.website แก้ข้อความได้ตรง ๆ ที่ `public/data/{id}.json` (`build_data.py` ไม่เขียนทับชุดเหล่านี้) เอกสาร Part 7 กดสลับดูภาพต้นฉบับได้
+- ชมพูขาว Test 3 ข้อ 9 และ Test 1 ข้อ 166: คีย์ต้นฉบับไม่มีคำตอบ จึงเลือกจากเนื้อหา (ทั้งคู่ตอบ C)
 - เทาเทา Test 4 ข้อ 54: คีย์ต้นฉบับระบุ D แต่บริบทชี้ชัดว่า B จึงใช้ B (มีหมายเหตุในคำอธิบาย)
 
 ## การคิดคะแนน
