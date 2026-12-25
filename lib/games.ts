@@ -98,6 +98,15 @@ export function findInSentence(sentence: string, head: string): { start: number;
   return m ? { start: m.index, end: m.index + m[0].length } : null;
 }
 
+const senses = (m: string) => m.replace(/\([^)]*\)/g, "").split(/[;,]/).map((x) => x.trim()).filter(Boolean);
+/** ความหมายใกล้กันจนเติมแทนกันได้ (disclose / reveal, restrict / restrict to) → ห้ามเป็นตัวหลอก */
+function tooClose(a: Word, b: Word): boolean {
+  if (a.s?.includes(b.w) || b.s?.includes(a.w)) return true;
+  if (a.w.startsWith(b.w + " ") || b.w.startsWith(a.w + " ")) return true;
+  const sa = senses(a.m);
+  return senses(b.m).some((x) => sa.includes(x));
+}
+
 /** ตัวหลอกที่ชนิดคำเดียวกันก่อน (ให้เดายากขึ้น เหมือนข้อสอบจริง) */
 export function distractors(target: Word, pool: Word[], n: number, key: (w: Word) => string): Word[] {
   const tk = key(target).toLowerCase();
@@ -107,7 +116,7 @@ export function distractors(target: Word, pool: Word[], n: number, key: (w: Word
   const out: Word[] = [];
   for (const w of [...same, ...other]) {
     const k = key(w).toLowerCase();
-    if (seen.has(k)) continue;
+    if (seen.has(k) || tooClose(target, w)) continue;
     seen.add(k);
     out.push(w);
     if (out.length === n) break;
