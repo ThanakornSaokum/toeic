@@ -1,0 +1,453 @@
+@ exam-jobs | Jobs & Careers | งาน & อาชีพ
+attendee;n;ผู้เข้าร่วมงาน
+participant;n;ผู้มีส่วนร่วม
+coordinator;n;ผู้ประสานงาน
+organizer;n;ผู้จัดงาน
+liaison;n;ผู้ประสานงานระหว่างหน่วยงาน
+specialist;n;ผู้เชี่ยวชาญ
+expertise;n;ความเชี่ยวชาญ
+instructor;n;ผู้สอน
+mentor;n/v;พี่เลี้ยง; ให้คำปรึกษา
+mentorship;n;การเป็นพี่เลี้ยง
+advisor;n;ที่ปรึกษา
+attorney;n;ทนายความ
+lawyer;n;นักกฎหมาย
+scientist;n;นักวิทยาศาสตร์
+biologist;n;นักชีววิทยา
+researcher;n;นักวิจัย
+freelancer;n;ผู้รับจ้างอิสระ
+owner;n;เจ้าของ
+ownership;n;ความเป็นเจ้าของ
+associate;n;เพื่อนร่วมงาน, ผู้ช่วย
+sales associate;n;พนักงานขาย
+agent;n;ตัวแทน, นายหน้า
+agency;n;หน่วยงานตัวแทน
+attendant;n;พนักงานบริการ
+security guard;n;เจ้าหน้าที่รักษาความปลอดภัย
+machinist;n;ช่างเครื่องกล
+surveyor;n;นักสำรวจ, ผู้สำรวจที่ดิน
+auditor;n;ผู้ตรวจสอบบัญชี
+translator;n;นักแปล
+colleague;n;เพื่อนร่วมงาน
+co-worker;n;ผู้ร่วมงาน
+peer;n;เพื่อนระดับเดียวกัน
+fellow;adj/n;เพื่อนร่วม (อาชีพ/สถานะ)
+predecessor;n;ผู้ดำรงตำแหน่งคนก่อน
+successor;n;ผู้สืบทอดตำแหน่ง
+veteran;n;ผู้มีประสบการณ์สูง
+newcomer;n;ผู้มาใหม่
+novice;n;มือใหม่
+beginner;n;ผู้เริ่มต้น
+new hire;n;พนักงานใหม่
+job seeker;n;ผู้หางาน
+job opening;n;ตำแหน่งงานว่าง
+job listing;n;ประกาศรับสมัครงาน
+job description;n;รายละเอียดงาน
+interviewer;n;ผู้สัมภาษณ์
+interviewee;n;ผู้ถูกสัมภาษณ์
+cover letter;n;จดหมายสมัครงาน
+referral;n;การแนะนำ/ส่งต่อ
+letter of recommendation;n;จดหมายรับรอง
+background check;n;การตรวจประวัติ
+credentials;n;คุณวุฒิ, ข้อมูลเข้าสู่ระบบ
+bachelor's degree;n;ปริญญาตรี
+master's degree;n;ปริญญาโท
+graduation;n;การสำเร็จการศึกษา
+scholarship;n;ทุนการศึกษา
+scholar;n;นักวิชาการ
+faculty;n;คณาจารย์
+professor;n;ศาสตราจารย์
+academic;adj;ทางวิชาการ
+semester;n;ภาคการศึกษา
+workshop;n;การอบรมเชิงปฏิบัติการ
+training session;n;รอบการอบรม
+hands-on;adj;ลงมือปฏิบัติจริง
+entry-level;adj;ระดับเริ่มต้น
+experienced;adj;มีประสบการณ์
+inexperienced;adj;ขาดประสบการณ์
+skilled;adj;มีทักษะ
+talented;adj;มีพรสวรรค์
+talent;n;พรสวรรค์, ผู้มีความสามารถ
+aptitude;n;ความถนัด
+proficiency;n;ความชำนาญ
+literacy;n;การอ่านออกเขียนได้
+capability;n;ขีดความสามารถ
+capable;adj;มีความสามารถ
+competent;adj;มีความสามารถเพียงพอ
+competence;n;สมรรถนะ
+experience;n/v;ประสบการณ์; ประสบ
+strength;n;จุดแข็ง
+weakness;n;จุดอ่อน
+workplace;n;ที่ทำงาน
+workload;n;ปริมาณงาน
+workday;n;วันทำงาน
+business day;n;วันทำการ
+shift;n;กะ, การเปลี่ยนแปลง
+night shift;n;กะกลางคืน
+work overtime;phr;ทำงานล่วงเวลา
+permanent;adj;ถาวร
+time sheet;n;ใบลงเวลาทำงาน
+paid leave;n;การลาแบบได้ค่าจ้าง
+day off;n;วันหยุด
+call in sick;phr;โทรลาป่วย
+on vacation;phr;ลาพักร้อนอยู่
+farewell;n;การอำลา
+motivation;n;แรงจูงใจ
+motivate;v;กระตุ้น, จูงใจ
+morale;n;ขวัญกำลังใจ
+teamwork;n;การทำงานเป็นทีม
+team building;n;กิจกรรมสร้างทีม
+collaborator;n;ผู้ร่วมงาน, ผู้ร่วมมือ
+occupation;n;อาชีพ
+occupational;adj;เกี่ยวกับอาชีพ
+profession;n;วิชาชีพ
+professional;adj/n;มืออาชีพ
+professionalism;n;ความเป็นมืออาชีพ
+expert advice;n;คำแนะนำจากผู้เชี่ยวชาญ
+supervisory;adj;ด้านการกำกับดูแล
+administer;v;บริหาร, จัดการ
+vice president;n;รองประธาน
+chair;n/v;ประธาน; เป็นประธาน
+board of directors;n;คณะกรรมการบริษัท
+panel;n;คณะผู้เชี่ยวชาญ, แผง
+appoint;v;แต่งตั้ง
+reassign;v;ย้ายงาน, มอบหมายใหม่
+get promoted;phr;ได้เลื่อนตำแหน่ง
+rise through the ranks;phr;ไต่เต้าตำแหน่ง
+human resources;n;ฝ่ายทรัพยากรบุคคล
+performance review;n;การประเมินผลงาน
+appraisal;n;การประเมิน
+employee handbook;n;คู่มือพนักงาน
+staffing;n;การจัดหาบุคลากร
+staff member;n;เจ้าหน้าที่, พนักงาน
+
+@ exam-office | Office, Documents & Meetings | เอกสาร ประชุม & สำนักงาน
+appointment;n;นัดหมาย
+reminder;n;ข้อความเตือน
+notice;n/v;ประกาศ, การแจ้งล่วงหน้า; สังเกต
+notification;n;การแจ้งเตือน
+invitation;n;คำเชิญ, บัตรเชิญ
+invitee;n;ผู้ได้รับเชิญ
+letterhead;n;หัวจดหมาย
+mailbox;n;ตู้จดหมาย, กล่องข้อความ
+recipient;n;ผู้รับ
+sender;n;ผู้ส่ง
+attachment;n;ไฟล์แนบ
+attach;v;แนบ
+enclosed;adj;ที่แนบมาด้วย
+forward;v/adv;ส่งต่อ; ไปข้างหน้า
+reply;v/n;ตอบกลับ; คำตอบ
+respond;v;ตอบสนอง
+response;n;การตอบกลับ
+inquire;v;สอบถาม
+inquire about;phr v;สอบถามเกี่ยวกับ
+enquiry;n;การสอบถาม
+questionnaire;n;แบบสอบถาม
+survey;n/v;แบบสำรวจ; สำรวจ
+respondent;n;ผู้ตอบแบบสอบถาม
+application form;n;แบบฟอร์มใบสมัคร
+fill in;phr v;กรอก, ทำแทนชั่วคราว
+initial;v/adj;เซ็นชื่อย่อ; เริ่มแรก
+copier;n;เครื่องถ่ายเอกสาร
+ink cartridge;n;ตลับหมึก
+notebook;n;สมุดจด
+bulletin;n;ประกาศข่าวสาร
+press release;n;ข่าวแจกสื่อมวลชน
+minutes;n;รายงานการประชุม, นาที
+meeting minutes;n;บันทึกการประชุม
+summary;n;บทสรุป
+summarize;v;สรุป
+outline;n/v;โครงร่าง; สรุปคร่าว ๆ
+overview;n;ภาพรวม
+introduction;n;การแนะนำ, บทนำ
+introductory;adj;เบื้องต้น, เป็นการแนะนำ
+conclusion;n;ข้อสรุป
+presenter;n;ผู้นำเสนอ
+diagram;n;แผนผัง
+graph;n;กราฟ
+caption;n;คำบรรยายภาพ
+category;n;หมวดหมู่
+categorize;v;จัดหมวดหมู่
+classify;v;จำแนกประเภท
+classification;n;การจำแนกประเภท
+alphabetical;adj;ตามตัวอักษร
+chronological;adj;ตามลำดับเวลา
+sequence;n;ลำดับ
+timeline;n;ลำดับเวลา, กำหนดการ
+timetable;n;ตารางเวลา
+time slot;n;ช่วงเวลาที่จัดไว้
+logbook;n;สมุดบันทึกประจำ
+conference room;n;ห้องประชุม
+conference call;n;การประชุมทางโทรศัพท์
+teleconferencing;n;การประชุมทางไกล
+office supplies;n;เครื่องใช้สำนักงาน
+supply room;n;ห้องเก็บวัสดุ
+supply closet;n;ตู้เก็บวัสดุ
+storage closet;n;ห้องเก็บของเล็ก
+business card;n;นามบัตร
+business trip;n;การเดินทางไปทำงาน
+expense report;n;รายงานค่าใช้จ่าย
+organizational chart;n;ผังองค์กร
+break room;n;ห้องพักพนักงาน
+lunch break;n;พักกลางวัน
+name tag;n;ป้ายชื่อ
+identification;n;เอกสารระบุตัวตน
+reschedule;v;เลื่อนนัด, กำหนดใหม่
+postpone;v;เลื่อนออกไป
+postponement;n;การเลื่อนกำหนด
+cancel;v;ยกเลิก
+overlap;v/n;ซ้อนทับกัน
+input;n;ความคิดเห็น, ข้อมูลนำเข้า
+suggestion;n;ข้อเสนอแนะ
+suggest;v;แนะนำ, เสนอ
+recommendation;n;คำแนะนำ
+recommend;v;แนะนำ
+opinion;n;ความคิดเห็น
+viewpoint;n;มุมมอง
+perspective;n;ทัศนะ, มุมมอง
+comment;n/v;ความเห็น; แสดงความเห็น
+remark;n/v;ข้อสังเกต; กล่าว
+mention;v;กล่าวถึง
+objective;n/adj;วัตถุประสงค์; เป็นกลาง
+prioritize;v;จัดลำดับความสำคัญ
+due date;n;วันครบกำหนด
+follow-up;n/adj;การติดตามผล
+progress report;n;รายงานความคืบหน้า
+make progress;phr;มีความคืบหน้า
+draw up;phr v;ร่าง (เอกสาร/สัญญา)
+look over;phr v;อ่านตรวจดูคร่าว ๆ
+read over;phr v;อ่านทบทวน
+go over;phr v;ทบทวน, อธิบาย
+write up;phr v;เขียนเรียบเรียง
+sign up;phr v;ลงทะเบียน
+sign up for;phr v;สมัครเข้าร่วม
+turn in;phr v;ส่ง (งาน)
+confidentiality;n;การรักษาความลับ
+
+@ exam-sales | Sales, Shopping & Money | การขาย ช้อปปิ้ง & เงิน
+shopper;n;ผู้ซื้อของ
+purchaser;n;ผู้ซื้อ
+provider;n;ผู้ให้บริการ
+importer;n;ผู้นำเข้า
+outlet;n;ร้านค้า, เต้าเสียบ
+power outlet;n;เต้ารับไฟฟ้า
+chain;n;เครือข่ายร้าน, โซ่
+flagship;n/adj;ร้าน/สินค้าเรือธง
+grand opening;n;พิธีเปิดร้านอย่างเป็นทางการ
+opening;n;การเปิด, ตำแหน่งว่าง
+clearance;n;การล้างสต็อก, การอนุญาต
+clearance sale;n;การลดราคาล้างสต็อก
+gift certificate;n;บัตรของขวัญ
+gift card;n;บัตรกำนัล
+redeem;v;แลกใช้ (คูปอง)
+half-price;adj/adv;ครึ่งราคา
+mark down;phr v;ลดราคาสินค้า
+on sale;phr;ลดราคาอยู่
+for sale;phr;มีไว้ขาย
+free of charge;phr;ไม่คิดค่าใช้จ่าย
+at no extra cost;phr;ไม่มีค่าใช้จ่ายเพิ่ม
+reasonable;adj;สมเหตุสมผล
+reasonably;adv;อย่างสมเหตุสมผล
+inexpensive;adj;ราคาไม่แพง
+costly;adj;มีราคาแพง
+pricey;adj;แพง
+steep;adj;ชัน, (ราคา) สูงมาก
+low-cost;adj;ต้นทุนต่ำ
+cost-effective;adj;คุ้มค่าใช้จ่าย
+economical;adj;ประหยัด
+economize;v;ประหยัด
+savings;n;เงินออม, ส่วนที่ประหยัดได้
+cash register;n;เครื่องคิดเงิน
+store credit;n;เครดิตไว้ซื้อของในร้าน
+restocking fee;n;ค่าธรรมเนียมรับคืนสินค้า
+shipping charge;n;ค่าจัดส่ง
+shipping fee;n;ค่าธรรมเนียมจัดส่ง
+place an order;phr;สั่งซื้อ
+fill an order;phr;จัดสินค้าตามคำสั่งซื้อ
+order form;n;ใบสั่งซื้อ
+back order;n;สินค้าค้างส่ง
+in stock;phr;มีสินค้าในสต็อก
+sold out;adj phr;ขายหมดแล้ว
+stock up;phr v;ซื้อตุน
+stock up on;phr v;ซื้อตุน (ของ)
+run out of;phr v;ใช้หมด
+loading dock;n;จุดขนถ่ายสินค้า
+bulk;n/adj;จำนวนมาก
+quantity;n;ปริมาณ
+item;n;รายการ, สินค้า
+assortment;n;การคละหลายชนิด
+array;n;ชุดหลากหลายที่จัดเรียงไว้
+a wide range of;phr;หลากหลาย, มากมายหลายแบบ
+selection;n;ตัวเลือกสินค้า, การคัดเลือก
+variety;n;ความหลากหลาย
+a variety of;phr;หลากหลาย
+catalogue;n;แคตตาล็อก
+price tag;n;ป้ายราคา
+flat fee;n;ค่าธรรมเนียมอัตราเดียว
+hourly rate;n;อัตรารายชั่วโมง
+special offer;n;ข้อเสนอพิเศษ
+discounted rate;n;อัตราลดพิเศษ
+customer base;n;ฐานลูกค้า
+clientele;n;กลุ่มลูกค้า
+patron;n;ลูกค้าประจำ, ผู้อุปถัมภ์
+loyalty program;n;โปรแกรมสะสมแต้มสมาชิก
+membership;n;การเป็นสมาชิก
+subscription;n;การสมัครสมาชิกรายเดือน
+subscribe;v;สมัครรับ
+subscribe to;phr v;สมัครรับ (บริการ/วารสาร)
+subscriber;n;ผู้สมัครรับ
+renewal;n;การต่ออายุ
+renew;v;ต่ออายุ
+customer satisfaction;n;ความพึงพอใจของลูกค้า
+customer service;n;ฝ่ายบริการลูกค้า
+satisfied;adj;พึงพอใจ
+dissatisfied;adj;ไม่พอใจ
+dissatisfaction;n;ความไม่พอใจ
+complain;v;ร้องเรียน, บ่น
+inconvenience;n/v;ความไม่สะดวก
+sales figures;n;ตัวเลขยอดขาย
+sales pitch;n;การพูดเสนอขาย
+top seller;n;สินค้าขายดีที่สุด
+market share;n;ส่วนแบ่งตลาด
+market research;n;การวิจัยตลาด
+target audience;n;กลุ่มเป้าหมาย
+focus group;n;กลุ่มสนทนาสำรวจความเห็น
+billboard;n;ป้ายโฆษณาใหญ่
+public relations;n;งานประชาสัมพันธ์
+advertising campaign;n;แคมเปญโฆษณา
+cash flow;n;กระแสเงินสด
+down payment;n;เงินดาวน์
+payable;adj;ที่ต้องชำระ
+unpaid;adj;ค้างชำระ
+prepay;v;จ่ายล่วงหน้า
+overpayment;n;การจ่ายเกิน
+late fee;n;ค่าปรับล่าช้า
+fine;n/adj;ค่าปรับ; ดี
+allowance;n;เบี้ยเลี้ยง, เงินช่วยเหลือ
+bank statement;n;รายการเดินบัญชี
+fiscal year;n;ปีงบประมาณ
+earn;v;ได้รับ (เงิน)
+gain;v/n;ได้รับ, เพิ่มขึ้น; ผลกำไร
+surplus;n;ส่วนเกิน
+shortage;n;การขาดแคลน
+tip;n;เคล็ดลับ, เงินทิป
+wealthy;adj;ร่ำรวย
+lucrative;adj;ทำกำไรดี
+valuable;adj;มีค่า
+worth;adj;มีมูลค่า, คุ้มค่า
+worthwhile;adj;คุ้มค่าที่จะทำ
+within budget;phr;ไม่เกินงบ
+under budget;phr;ใช้งบต่ำกว่าที่ตั้งไว้
+over budget;phr;เกินงบประมาณ
+cut costs;phr;ลดต้นทุน
+
+@ exam-tech | Products, Technology & Production | สินค้า เทคโนโลยี & การผลิต
+feature;n/v;คุณสมบัติเด่น; นำเสนอ
+function;n/v;หน้าที่, การทำงาน; ทำงาน
+functional;adj;ใช้งานได้
+functionality;n;ความสามารถในการใช้งาน
+specification;n;รายละเอียดคุณลักษณะ
+dimension;n;ขนาด, มิติ
+length;n;ความยาว
+width;n;ความกว้าง
+height;n;ความสูง
+depth;n;ความลึก
+weight;n;น้ำหนัก
+weigh;v;ชั่งน้ำหนัก, มีน้ำหนัก
+mock-up;n;แบบจำลอง
+sample;n;ตัวอย่าง
+trial;n;การทดลองใช้
+trial period;n;ช่วงทดลองใช้
+free trial;n;ทดลองใช้ฟรี
+beta testing;n;การทดสอบก่อนเปิดตัวจริง
+tester;n;ผู้ทดสอบ
+invention;n;สิ่งประดิษฐ์
+invent;v;ประดิษฐ์คิดค้น
+inventor;n;นักประดิษฐ์
+cutting-edge;adj;ล้ำสมัย
+state-of-the-art;adj;ทันสมัยที่สุด
+groundbreaking;adj;บุกเบิก, แหวกแนว
+revolutionary;adj;ปฏิวัติวงการ
+high-tech;adj;เทคโนโลยีสูง
+high-quality;adj;คุณภาพสูง
+top-quality;adj;คุณภาพเยี่ยม
+user-friendly;adj;ใช้งานง่าย
+custom-made;adj;สั่งทำพิเศษ
+personalize;v;ทำให้เป็นแบบเฉพาะบุคคล
+personalized;adj;เฉพาะบุคคล
+adjustable;adj;ปรับได้
+removable;adj;ถอดออกได้
+portable;adj;พกพาได้
+lightweight;adj;น้ำหนักเบา
+sturdy;adj;แข็งแรงทนทาน
+long-lasting;adj;ใช้ได้นาน
+fragile;adj;แตกหักง่าย
+delicate;adj;บอบบาง, ละเอียดอ่อน
+disposable;adj;ใช้แล้วทิ้ง
+flammable;adj;ติดไฟง่าย
+versatile;adj;ใช้ได้หลากหลาย
+battery;n;แบตเตอรี่
+battery-powered;adj;ใช้แบตเตอรี่
+electric;adj;ใช้ไฟฟ้า
+electronically;adv;ทางอิเล็กทรอนิกส์
+electronics;n;อุปกรณ์อิเล็กทรอนิกส์
+outage;n;ไฟฟ้า/ระบบดับ
+power outage;n;ไฟดับ
+switch;n/v;สวิตช์; เปลี่ยน
+plug in;phr v;เสียบปลั๊ก
+monitor;v/n;เฝ้าติดตาม; จอภาพ
+touchscreen;n;จอสัมผัส
+microphone;n;ไมโครโฟน
+headphones;n;หูฟัง
+headset;n;ชุดหูฟัง
+volume;n;ระดับเสียง, ปริมาณ, เล่ม
+robot;n;หุ่นยนต์
+robotics;n;วิทยาการหุ่นยนต์
+automated;adj;เป็นระบบอัตโนมัติ
+automation;n;ระบบอัตโนมัติ
+automatically;adv;โดยอัตโนมัติ
+manually;adv;ด้วยมือ
+instruction manual;n;คู่มือการใช้งาน
+instructions;n;คำแนะนำวิธีใช้
+troubleshooting;n;การแก้ปัญหาเบื้องต้น
+malfunction;n/v;การทำงานขัดข้อง; ขัดข้อง
+faulty;adj;ชำรุด, ผิดพลาด
+broken;adj;เสีย, แตก
+damage;n/v;ความเสียหาย; ทำให้เสียหาย
+breakdown;n;การเสีย, รายละเอียดแยกย่อย
+error message;n;ข้อความแจ้งข้อผิดพลาด
+crash;v/n;ระบบล่ม, ชน
+restart;v;เริ่มใหม่
+log on;phr v;ลงชื่อเข้าใช้
+access code;n;รหัสเข้าใช้
+webpage;n;หน้าเว็บ
+search engine;n;เครื่องมือค้นหา
+social media;n;โซเชียลมีเดีย
+mobile phone;n;โทรศัพท์มือถือ
+tablet;n;แท็บเล็ต, เม็ดยา
+technical support;n;ฝ่ายสนับสนุนทางเทคนิค
+tech support;n;ฝ่ายช่วยเหลือด้านไอที
+compatibility;n;ความเข้ากันได้
+assembly line;n;สายการประกอบ
+disassemble;v;ถอดแยกชิ้นส่วน
+manufacturing plant;n;โรงงานผลิต
+conveyor belt;n;สายพานลำเลียง
+valve;n;วาล์ว
+pump;n/v;ปั๊ม; สูบ
+gear;n;อุปกรณ์, เกียร์
+spare;adj;สำรอง
+raw material;n;วัตถุดิบ
+raw materials;n;วัตถุดิบ (หลายชนิด)
+chemical;n/adj;สารเคมี
+productivity;n;ผลิตภาพ
+efficiency;n;ประสิทธิภาพ
+overhaul;n/v;การปรับปรุงครั้งใหญ่
+safety regulations;n;กฎความปลอดภัย
+quality control;n;การควบคุมคุณภาพ
+scientific;adj;ทางวิทยาศาสตร์
+physics;n;ฟิสิกส์
+chemistry;n;เคมี
+biology;n;ชีววิทยา
+biotechnology;n;เทคโนโลยีชีวภาพ
+geology;n;ธรณีวิทยา
+astronomy;n;ดาราศาสตร์

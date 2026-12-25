@@ -1,0 +1,812 @@
+@ exam-verbs-a | Key Verbs A–E | กริยาสำคัญ A–E
+abandon;v;ละทิ้ง
+accelerate;v;เร่ง
+accept;v;ยอมรับ, ตอบรับ
+accompany;v;ไปเป็นเพื่อน, มาพร้อมกับ
+accomplish;v;ทำสำเร็จ
+accumulate;v;สะสม
+accustom;v;ทำให้เคยชิน
+achieve;v;บรรลุ
+acknowledge;v;ยอมรับ, แจ้งว่าได้รับแล้ว
+acquire;v;ได้มา, ซื้อกิจการ
+adapt;v;ปรับตัว, ดัดแปลง
+adhere;v;ยึดติด, ปฏิบัติตาม
+adhere to;phr v;ปฏิบัติตาม
+adjust;v;ปรับ
+admire;v;ชื่นชม
+admit;v;ยอมรับ, อนุญาตให้เข้า
+adopt;v;นำมาใช้, รับเลี้ยง
+advise;v;ให้คำแนะนำ
+advocate;v/n;สนับสนุน; ผู้สนับสนุน
+affix;v;ติด, แปะ
+afford;v;มีเงินพอซื้อ
+aim;v/n;มุ่งหวัง; เป้าหมาย
+alert;v/n;เตือน; การแจ้งเตือน
+alleviate;v;บรรเทา
+allow;v;อนุญาต
+alternate;v/adj;สลับกัน
+amaze;v;ทำให้ประหลาดใจ
+amuse;v;ทำให้ขบขัน
+announce;v;ประกาศ
+annoy;v;ทำให้รำคาญ
+anticipate;v;คาดการณ์
+appeal;v/n;ดึงดูดใจ; การร้องขอ
+appeal to;phr v;ดึงดูดใจ (ใคร)
+appear;v;ปรากฏ, ดูเหมือน
+appreciate;v;ซาบซึ้ง, เห็นคุณค่า
+approach;v/n;เข้าใกล้; แนวทาง
+argue;v;โต้แย้ง
+arise;v;เกิดขึ้น
+arrange;v;จัดเตรียม, จัดเรียง
+aspire;v;ใฝ่ฝัน
+assert;v;ยืนยันหนักแน่น
+assess;v;ประเมิน
+assign;v;มอบหมาย
+assist;v;ช่วยเหลือ
+associate with;phr v;เกี่ยวข้องกับ
+attain;v;บรรลุถึง
+attempt;v/n;พยายาม; ความพยายาม
+attend;v;เข้าร่วม
+attribute to;phr v;ถือว่าเป็นผลจาก
+authorize;v;ให้อำนาจ, อนุญาต
+avoid;v;หลีกเลี่ยง
+await;v;รอคอย
+award;v/n;มอบรางวัล; รางวัล
+behave;v;ประพฤติตัว
+belong;v;เป็นของ
+belong to;phr v;เป็นของ (ใคร)
+bend over;phr v;ก้มตัวลง
+boast;v;มี (สิ่งที่น่าภูมิใจ), โอ้อวด
+boost;v/n;เพิ่ม, กระตุ้น
+borrow;v;ขอยืม
+bother;v;รบกวน
+broaden;v;ขยายให้กว้างขึ้น
+browse;v;เลือกดู
+capture;v;จับภาพ, เก็บไว้
+cease;v;หยุด
+circulate;v;หมุนเวียน, เผยแพร่
+cite;v;อ้างอิง
+clarify;v;ทำให้ชัดเจน
+collect;v;เก็บรวบรวม
+combine;v;รวมเข้าด้วยกัน
+commemorate;v;รำลึกถึง
+commence;v;เริ่มต้น
+commend;v;ชมเชย
+communicate;v;สื่อสาร
+compel;v;บีบบังคับ
+compile;v;รวบรวม (ข้อมูล)
+complement;v;เสริมให้สมบูรณ์
+complete;v/adj;ทำให้เสร็จ; สมบูรณ์
+complicate;v;ทำให้ซับซ้อน
+compliment;v/n;ชมเชย; คำชม
+comply;v;ปฏิบัติตาม
+comprise;v;ประกอบด้วย
+conceal;v;ปกปิด
+concentrate;v;จดจ่อ
+concentrate on;phr v;จดจ่อกับ
+concern;n/v;ความกังวล; เกี่ยวข้องกับ
+condense;v;ย่อให้สั้น
+confide;v;เล่าความลับให้ฟัง
+confirm;v;ยืนยัน
+confuse;v;ทำให้สับสน
+congratulate;v;แสดงความยินดี
+connect;v;เชื่อมต่อ
+consent;v/n;ยินยอม; ความยินยอม
+consist;v;ประกอบด้วย (of)
+consist of;phr v;ประกอบด้วย
+constitute;v;ก่อให้เป็น, ประกอบเป็น
+construct;v;ก่อสร้าง
+contact;v/n;ติดต่อ; การติดต่อ
+contain;v;บรรจุ, มี
+contribute;v;มีส่วนช่วย
+contribute to;phr v;มีส่วนทำให้
+convert;v;แปลง, เปลี่ยน
+convey;v;ถ่ายทอด, สื่อ
+cooperate;v;ร่วมมือ
+coordinate;v;ประสานงาน
+correspond;v;ติดต่อทางจดหมาย, สอดคล้อง
+corrode;v;กัดกร่อน
+criticize;v;วิจารณ์
+deactivate;v;ปิดการใช้งาน
+dedicate;v;อุทิศ
+defer;v;เลื่อนออกไปก่อน
+define;v;ให้นิยาม
+delay;v/n;ทำให้ล่าช้า; ความล่าช้า
+delight;v/n;ทำให้ยินดี; ความยินดี
+deny;v;ปฏิเสธ
+depend;v;ขึ้นอยู่กับ
+depend on;phr v;ขึ้นอยู่กับ, พึ่งพา
+depict;v;วาด/แสดงให้เห็นภาพ
+descend;v;ลงมา, ลดระดับ
+desire;v/n;ปรารถนา; ความต้องการ
+detach;v;แยกออก
+detect;v;ตรวจพบ
+deteriorate;v;เสื่อมลง
+devise;v;คิดค้น (วิธี)
+devote;v;อุทิศ (เวลา)
+devote to;phr v;อุทิศให้กับ
+differ;v;แตกต่าง
+differ from;phr v;แตกต่างจาก
+direct;v/adj;กำกับ, แนะนำทาง; โดยตรง
+disappoint;v;ทำให้ผิดหวัง
+disagree;v;ไม่เห็นด้วย
+disclose;v;เปิดเผย
+discontinue;v;เลิกผลิต, ยุติ
+discourage;v;ทำให้ท้อใจ, ไม่สนับสนุน
+discover;v;ค้นพบ
+disrupt;v;ทำให้หยุดชะงัก
+dispose;v;กำจัด
+dispose of;phr v;กำจัดทิ้ง
+distinguish;v;แยกแยะ
+distract;v;ทำให้เสียสมาธิ
+disturb;v;รบกวน
+divide;v;แบ่ง
+dominate;v;ครอบงำ, ครองตลาด
+double;v/adj;เพิ่มเป็นสองเท่า; สองเท่า
+double-check;v;ตรวจซ้ำ
+doubt;v/n;สงสัย; ความสงสัย
+ease;v/n;ทำให้ง่ายขึ้น; ความสบาย
+educate;v;ให้ความรู้
+elect;v;เลือกตั้ง
+elevate;v;ยกระดับ
+elicit;v;ล้วงเอา, ทำให้เกิด (การตอบสนอง)
+eliminate;v;ขจัด
+embrace;v;เปิดรับ, โอบกอด
+emerge;v;ปรากฏขึ้น
+emphasize;v;เน้นย้ำ
+empower;v;เสริมพลัง/ให้อำนาจ
+enable;v;ทำให้สามารถ
+encounter;v/n;พบเจอ (ปัญหา)
+encourage;v;สนับสนุน, ให้กำลังใจ
+endure;v;อดทน, คงอยู่
+enforce;v;บังคับใช้
+engage;v;มีส่วนร่วม, ดึงความสนใจ
+engage in;phr v;มีส่วนร่วมใน
+enhance;v;เพิ่มคุณภาพ
+enlarge;v;ขยายใหญ่
+enrich;v;ทำให้สมบูรณ์ขึ้น
+enroll in;phr v;ลงทะเบียนเรียน (วิชา)
+ensure;v;ทำให้แน่ใจ
+entail;v;ทำให้ต้องมี, เกี่ยวข้องด้วย
+entice;v;ชักจูง, ล่อใจ
+entitle;v;ให้สิทธิ์
+equip;v;ติดตั้งอุปกรณ์ให้
+erase;v;ลบ
+erect;v;สร้าง/ตั้งขึ้น
+evolve;v;พัฒนาไปเรื่อย ๆ
+examine;v;ตรวจสอบ, พิจารณา
+exceed;v;เกินกว่า
+excel;v;เป็นเลิศ
+exclude;v;ไม่รวม
+exert;v;ออกแรง, ใช้ (อิทธิพล)
+exist;v;มีอยู่
+expect;v;คาดหวัง
+explore;v;สำรวจ
+expose;v;เปิดเผย, ให้สัมผัส
+express;v/adj;แสดงออก; ด่วน
+extend;v;ขยาย, ยื่นออกไป
+extract;v;สกัด, ดึงออก
+
+@ exam-verbs-f | Key Verbs F–Z | กริยาสำคัญ F–Z
+familiarize;v;ทำให้คุ้นเคย
+fascinate;v;ทำให้หลงใหล
+finalize;v;สรุปให้เสร็จสิ้น
+focus;v/n;มุ่งเน้น; จุดเน้น
+focus on;phr v;มุ่งเน้นไปที่
+force;v/n;บังคับ; แรง
+foresee;v;คาดเห็นล่วงหน้า
+formulate;v;กำหนด/คิดสูตร
+foster;v;ส่งเสริม
+halt;v/n;หยุด; การหยุด
+hesitate;v;ลังเล
+highlight;v/n;เน้น; จุดเด่น
+honor;v/n;ให้เกียรติ; เกียรติ
+identify;v;ระบุ
+ignore;v;เพิกเฉย
+imagine;v;จินตนาการ
+imply;v;บอกเป็นนัย
+impose;v;บังคับใช้ (ภาษี/กฎ)
+inaugurate;v;เปิดอย่างเป็นทางการ
+include;v;รวมถึง
+indicate;v;บ่งชี้
+induce;v;ชักนำ
+inflate;v;ทำให้พองตัว, เพิ่มสูงขึ้น
+influence;v/n;มีอิทธิพลต่อ; อิทธิพล
+inherit;v;ได้รับมรดก
+inhibit;v;ยับยั้ง
+initiate;v;ริเริ่ม
+insert;v;ใส่, สอดเข้าไป
+insist;v;ยืนกราน
+insist on;phr v;ยืนกรานที่จะ
+instruct;v;สั่ง, สอน
+integrate;v;บูรณาการ
+intend;v;ตั้งใจ
+intensify;v;ทำให้เข้มข้นขึ้น
+interact;v;มีปฏิสัมพันธ์
+interfere with;phr v;รบกวน, ขัดขวาง
+interrupt;v;ขัดจังหวะ
+introduce;v;แนะนำ, เปิดตัว
+investigate;v;สืบสวน
+involve;v;เกี่ยวข้อง
+isolate;v;แยกออกมา
+justify;v;ให้เหตุผลสนับสนุน
+lack;v/n;ขาด; การขาดแคลน
+lengthen;v;ทำให้ยาวขึ้น
+lessen;v;ทำให้น้อยลง
+lift;v;ยก
+limit;v/n;จำกัด; ขีดจำกัด
+linger;v;อ้อยอิ่ง, คงค้าง
+locate;v;หาที่ตั้ง, ตั้งอยู่
+maintain;v;รักษา, บำรุง
+measure;v/n;วัด; มาตรการ
+memorize;v;ท่องจำ
+mend;v;ซ่อมแซม
+mingle;v;พูดคุยปะปนกับผู้คน
+mislead;v;ทำให้เข้าใจผิด
+misplace;v;วางผิดที่, หาไม่เจอ
+misunderstand;v;เข้าใจผิด
+modernize;v;ทำให้ทันสมัย
+modify;v;ดัดแปลง
+mount;v;ติดตั้ง (บนผนัง)
+multiply;v;คูณ, เพิ่มจำนวน
+neglect;v;ละเลย
+nurture;v;ทะนุถนอม, บ่มเพาะ
+notify;v;แจ้ง
+object;v/n;คัดค้าน; วัตถุ
+object to;phr v;คัดค้าน
+oblige;v;บังคับ, ทำให้
+observe;v;สังเกต, ปฏิบัติตาม
+obstruct;v;กีดขวาง
+occupy;v;ครอบครอง (พื้นที่)
+occur;v;เกิดขึ้น
+offset;v;ชดเชย, หักล้าง
+operate;v;ใช้งาน, ดำเนินกิจการ
+oppose;v;ต่อต้าน
+opt;v;เลือก
+opt for;phr v;เลือกเอา
+optimize;v;ปรับให้เหมาะที่สุด
+organize;v;จัดระเบียบ, จัดงาน
+outsource;v;จ้างบริษัทภายนอก
+outweigh;v;มีน้ำหนักมากกว่า
+overcome;v;เอาชนะ (อุปสรรค)
+overhear;v;ได้ยินโดยบังเอิญ
+overload;v/n;ทำให้รับภาระเกิน
+overlook;v;มองข้าม, มองลงไปเห็น
+overwhelm;v;ท่วมท้น
+participate;v;มีส่วนร่วม
+participate in;phr v;เข้าร่วมใน
+patrol;v/n;ลาดตระเวน
+pause;v/n;หยุดชั่วคราว
+penalize;v;ลงโทษ
+penetrate;v;เจาะทะลุ
+persevere;v;เพียรพยายาม
+persuade;v;โน้มน้าว
+pertain;v;เกี่ยวข้อง
+pertain to;phr v;เกี่ยวข้องกับ
+possess;v;ครอบครอง
+praise;v/n;ยกย่อง; คำชมเชย
+precede;v;มาก่อน
+predict;v;ทำนาย
+prefer;v;ชอบมากกว่า
+pretend;v;แสร้งทำ
+prevent;v;ป้องกัน
+proceed;v;ดำเนินต่อไป
+prohibit;v;ห้าม
+prolong;v;ยืดเวลา
+prompt;v/adj;กระตุ้นให้; รวดเร็ว
+pronounce;v;ออกเสียง, ประกาศ
+propose;v;เสนอ
+prosper;v;เจริญรุ่งเรือง
+protect;v;ปกป้อง
+prove;v;พิสูจน์
+provoke;v;กระตุ้น, ยั่วยุ
+pursue;v;มุ่งทำ, ไล่ตาม
+react;v;ตอบสนอง
+react to;phr v;มีปฏิกิริยาต่อ
+realize;v;ตระหนัก
+reassess;v;ประเมินใหม่
+reassure;v;ทำให้มั่นใจ
+rebuild;v;สร้างใหม่
+recall;v/n;เรียกคืน, จำได้; การเรียกคืนสินค้า
+recline;v;เอนหลัง
+recognize;v;จำได้, ยกย่อง
+reconsider;v;พิจารณาใหม่
+recover;v;ฟื้นตัว
+redesign;v/n;ออกแบบใหม่
+redirect;v;เปลี่ยนเส้นทาง
+reduce;v;ลด
+refer;v;อ้างถึง
+refer to;phr v;อ้างอิงถึง
+refill;v/n;เติมใหม่; ไส้เติม
+refine;v;ปรับปรุงให้ดีขึ้น
+reflect;v;สะท้อน
+reformulate;v;ปรับสูตรใหม่
+refrain;v;งดเว้น
+refrain from;phr v;งดเว้นจาก
+refresh;v;ทำให้สดชื่น, ฟื้นความจำ
+refrigerate;v;แช่เย็น
+refuse;v;ปฏิเสธ
+regret;v/n;เสียใจ
+regulate;v;ควบคุม
+reinforce;v;เสริมแรง
+reject;v;ไม่รับ, ปฏิเสธ
+relate;v;เกี่ยวข้อง
+release;v/n;เปิดตัว, ปล่อย; การวางจำหน่าย
+relieve;v;บรรเทา
+relocate;v;ย้ายที่ตั้ง
+rely;v;พึ่งพา
+rely on;phr v;พึ่งพา (ใคร/อะไร)
+remain;v;ยังคง
+remind;v;เตือนความจำ
+remove;v;เอาออก
+render;v;ให้ (บริการ), ทำให้กลายเป็น
+reopen;v;เปิดใหม่อีกครั้ง
+replace;v;แทนที่, เปลี่ยน
+replicate;v;ทำซ้ำ
+request;v/n;ร้องขอ; คำขอ
+require;v;ต้องการ, กำหนดให้
+rescue;v;ช่วยชีวิต
+resemble;v;คล้ายกับ
+reserve;v;จอง, สงวน
+reside;v;พักอาศัย
+respect;v/n;เคารพ; ความเคารพ
+restrict;v;จำกัด
+retain;v;รักษาไว้
+retake;v;ทำ/สอบใหม่
+rethink;v;คิดทบทวนใหม่
+retrieve;v;นำกลับคืนมา
+reuse;v;ใช้ซ้ำ
+reveal;v;เปิดเผย
+reverse;v/n;กลับด้าน; ด้านตรงข้าม
+revise;v;แก้ไขปรับปรุง
+rotate;v;หมุน, สลับเวร
+ruin;v;ทำให้พัง
+sacrifice;v/n;เสียสละ
+safeguard;v;ปกป้องคุ้มครอง
+salvage;v;กอบกู้
+satisfy;v;ทำให้พอใจ
+secure;v/adj;ได้มา, ทำให้ปลอดภัย; มั่นคง
+seek;v;แสวงหา
+settle;v;ตกลง, ตั้งรกราก
+sharpen;v;ลับให้คม, ฝึกให้เก่ง
+shorten;v;ทำให้สั้นลง
+signal;v/n;ส่งสัญญาณ; สัญญาณ
+simplify;v;ทำให้ง่ายขึ้น
+skip;v;ข้าม
+socialize;v;เข้าสังคม
+solve;v;แก้ปัญหา
+specialize in;phr v;เชี่ยวชาญด้าน
+specify;v;ระบุเจาะจง
+stimulate;v;กระตุ้น
+strengthen;v;เสริมความแข็งแกร่ง
+strive;v;พยายามอย่างหนัก
+struggle;v/n;ดิ้นรน; การดิ้นรน
+submit;v;ยื่น, ส่ง
+substitute;v/n;ใช้แทน; สิ่งทดแทน
+succeed;v;ประสบความสำเร็จ
+succeed in;phr v;ประสบความสำเร็จใน
+suffer;v;ประสบ (ความเดือดร้อน)
+supplement;v/n;เสริม; อาหารเสริม
+suppose;v;สมมติ, คิดว่า
+surpass;v;เหนือกว่า
+surround;v;ล้อมรอบ
+suspect;v/n;สงสัย; ผู้ต้องสงสัย
+suspend;v;ระงับ, แขวน
+sustain;v;ทำให้ยั่งยืน, รักษาระดับ
+switch to;phr v;เปลี่ยนไปใช้
+tend;v;มีแนวโน้ม
+terminate;v;ยุติ, สิ้นสุด
+tighten;v;ทำให้แน่นขึ้น
+tolerate;v;ทนต่อ
+track;v/n;ติดตาม; ราง, ลู่
+transform;v;เปลี่ยนโฉม
+translate;v;แปล
+trigger;v;กระตุ้นให้เกิด
+undergo;v;เข้ารับ, ผ่าน (กระบวนการ)
+undertake;v;รับทำ
+urge;v;กระตุ้น, เรียกร้อง
+utilize;v;ใช้ประโยชน์
+validate;v;ตรวจสอบความถูกต้อง
+vary;v;แตกต่างกันไป
+verify;v;ตรวจสอบยืนยัน
+waive;v;ยกเว้น (ค่าธรรมเนียม)
+warn;v;เตือน
+weaken;v;ทำให้อ่อนลง
+widen;v;ขยายให้กว้าง
+withstand;v;ทนทานต่อ
+wonder;v;สงสัย, อยากรู้
+worsen;v;แย่ลง
+yield;v/n;ให้ผลผลิต; ผลผลิต
+
+@ exam-nouns-a | Key Nouns A–L | คำนามสำคัญ A–L
+ability;n;ความสามารถ
+absence;n;การขาด, การไม่อยู่
+abundance;n;ความอุดมสมบูรณ์
+acceptance;n;การยอมรับ
+accessibility;n;การเข้าถึงได้
+accident;n;อุบัติเหตุ
+accomplishment;n;ความสำเร็จ
+accordance;n;ความสอดคล้อง
+achievement;n;ผลสำเร็จ
+acquaintance;n;คนรู้จัก
+activity;n;กิจกรรม
+adaptation;n;การดัดแปลง
+addition;n;ส่วนเพิ่ม
+adjustment;n;การปรับ
+administration;n;การบริหาร
+admission;n;การเข้าชม, ค่าเข้า
+adversity;n;ความยากลำบาก
+advice;n;คำแนะนำ
+alternative;n/adj;ทางเลือกอื่น
+amendment;n;การแก้ไขเพิ่มเติม
+amenities;n;สิ่งอำนวยความสะดวก
+amount;n;จำนวน
+anecdote;n;เรื่องเล่าสั้น ๆ
+anticipation;n;การคาดหวังล่วงหน้า
+anxiety;n;ความวิตกกังวล
+appearance;n;รูปลักษณ์, การปรากฏตัว
+appreciation;n;ความซาบซึ้ง
+approval;n;การอนุมัติ
+approximation;n;ค่าประมาณ
+argument;n;ข้อโต้แย้ง
+arrangement;n;การจัดเตรียม
+aspect;n;แง่มุม
+assertion;n;การยืนยันความเห็น
+assignment;n;งานที่มอบหมาย
+assistance;n;ความช่วยเหลือ
+assumption;n;ข้อสันนิษฐาน
+attendance;n;การเข้าร่วม, จำนวนผู้เข้าร่วม
+attention;n;ความสนใจ
+attitude;n;ทัศนคติ
+authentication;n;การยืนยันตัวตน
+authority;n;อำนาจ, เจ้าหน้าที่
+availability;n;การมีอยู่/ว่างให้ใช้
+average;n/adj;ค่าเฉลี่ย; โดยเฉลี่ย
+awareness;n;ความตระหนักรู้
+background;n;ภูมิหลัง
+basis;n;พื้นฐาน
+behavior;n;พฤติกรรม
+belief;n;ความเชื่อ
+boundary;n;ขอบเขต
+burden;n;ภาระ
+bureau;n;สำนักงาน (หน่วยงาน)
+cause;n/v;สาเหตุ; ก่อให้เกิด
+caution;n/v;ความระมัดระวัง; เตือน
+challenge;n/v;ความท้าทาย; ท้าทาย
+characteristic;n/adj;ลักษณะเฉพาะ
+chore;n;งานบ้าน
+circumstances;n;สภาพการณ์
+citizen;n;พลเมือง
+clarification;n;การชี้แจง
+clarity;n;ความชัดเจน
+closure;n;การปิด
+collection;n;คอลเลกชัน, การเก็บรวบรวม
+combination;n;การผสมผสาน
+commentary;n;คำบรรยาย, บทวิจารณ์
+commitment;n;ความมุ่งมั่น, พันธะ
+community;n;ชุมชน
+comparison;n;การเปรียบเทียบ
+completion;n;การเสร็จสมบูรณ์
+complexity;n;ความซับซ้อน
+compliance;n;การปฏิบัติตามกฎ
+complication;n;ภาวะแทรกซ้อน, ความยุ่งยาก
+comprehension;n;ความเข้าใจ
+concept;n;แนวคิด
+concession;n;การยอมให้, ซุ้มขายของ
+confidence;n;ความมั่นใจ
+confirmation;n;การยืนยัน
+conflict;n/v;ความขัดแย้ง, เวลาชนกัน
+scheduling conflict;n;เวลานัดชนกัน
+confusion;n;ความสับสน
+connection;n;การเชื่อมต่อ
+consideration;n;การพิจารณา
+consistency;n;ความสม่ำเสมอ
+constraint;n;ข้อจำกัด
+consumption;n;การบริโภค, การใช้
+content;n;เนื้อหา
+contents;n;สิ่งที่บรรจุอยู่, สารบัญ
+contest;n;การประกวด
+contrast;n/v;ความแตกต่าง
+contribution;n;การมีส่วนช่วย, เงินสมทบ
+contributor;n;ผู้มีส่วนร่วม, ผู้เขียนบทความ
+convenience;n;ความสะดวก
+conversation;n;บทสนทนา
+conversion;n;การแปลง
+cooperation;n;ความร่วมมือ
+coordination;n;การประสานงาน
+correction;n;การแก้ไขให้ถูก
+council;n;สภา
+courtesy;n;ความสุภาพ, มารยาท
+coverage;n;ความคุ้มครอง, การรายงานข่าว
+creation;n;การสร้างสรรค์
+creativity;n;ความคิดสร้างสรรค์
+creator;n;ผู้สร้าง
+criterion;n;เกณฑ์
+criteria;n;เกณฑ์ (พหูพจน์)
+criticism;n;คำวิจารณ์
+decade;n;ทศวรรษ
+century;n;ศตวรรษ
+dedication;n;ความทุ่มเท
+demonstration;n;การสาธิต
+density;n;ความหนาแน่น
+description;n;คำอธิบายลักษณะ
+detail;n;รายละเอียด
+detection;n;การตรวจจับ
+difference;n;ความแตกต่าง
+difficulty;n;ความยากลำบาก
+disadvantage;n;ข้อเสีย
+disagreement;n;ความเห็นไม่ตรงกัน
+disappointment;n;ความผิดหวัง
+discovery;n;การค้นพบ
+disposal;n;การกำจัดทิ้ง
+dispute;n/v;ข้อพิพาท
+disruption;n;การหยุดชะงัก
+distance;n;ระยะทาง
+distinction;n;ความแตกต่าง, เกียรตินิยม
+distraction;n;สิ่งรบกวนสมาธิ
+downside;n;ข้อเสีย, ด้านลบ
+drawback;n;จุดด้อย
+duration;n;ระยะเวลา
+duty;n;หน้าที่
+edge;n;ขอบ, ความได้เปรียบ
+effect;n;ผลกระทบ
+effectiveness;n;ประสิทธิผล
+effort;n;ความพยายาม
+eligibility;n;การมีสิทธิ์
+emergence;n;การเกิดขึ้น
+emergency;n;เหตุฉุกเฉิน
+emphasis;n;การเน้นย้ำ
+encouragement;n;การให้กำลังใจ
+endeavor;n;ความพยายามมุ่งมั่น
+enhancement;n;การปรับปรุงให้ดีขึ้น
+enjoyment;n;ความเพลิดเพลิน
+entity;n;หน่วยงาน, นิติบุคคล
+entry;n;ผลงานเข้าประกวด, การเข้า
+era;n;ยุคสมัย
+errand;n;ธุระ
+run errands;phr;ออกไปทำธุระ
+error;n;ข้อผิดพลาด
+estimation;n;การประมาณ
+evidence;n;หลักฐาน
+examination;n;การตรวจ, การสอบ
+example;n;ตัวอย่าง
+exception;n;ข้อยกเว้น
+excess;n/adj;ส่วนเกิน
+excitement;n;ความตื่นเต้น
+exemption;n;การยกเว้น
+expectation;n;ความคาดหวัง
+explanation;n;คำอธิบาย
+exposure;n;การเปิดเผย/สัมผัส
+extent;n;ขอบเขต, ระดับ
+facility;n;สถานที่, สิ่งอำนวยความสะดวก
+factor;n;ปัจจัย
+failure;n;ความล้มเหลว
+familiarity;n;ความคุ้นเคย
+favor;n/v;ความช่วยเหลือ; ชื่นชอบ
+figure;n;ตัวเลข, บุคคล
+findings;n;ผลการวิจัย
+flexibility;n;ความยืดหยุ่น
+foundation;n;รากฐาน, มูลนิธิ
+fragment;n;ชิ้นส่วนแตก
+frequency;n;ความถี่
+friendliness;n;ความเป็นมิตร
+frustration;n;ความหงุดหงิด
+fundamentals;n;หลักพื้นฐาน
+gap;n;ช่องว่าง
+generation;n;รุ่น, ยุค
+genre;n;ประเภท (หนัง/เพลง)
+gratitude;n;ความกตัญญู, ความขอบคุณ
+guidance;n;การให้คำแนะนำ
+habit;n;นิสัย
+hesitation;n;ความลังเล
+hint;n;คำใบ้
+household;n;ครัวเรือน
+identity;n;ตัวตน
+image;n;ภาพลักษณ์
+importance;n;ความสำคัญ
+impression;n;ความประทับใจ
+improvement;n;การปรับปรุง
+incident;n;เหตุการณ์
+inclusion;n;การรวมเข้าไว้
+insight;n;ความเข้าใจลึกซึ้ง
+instance;n;กรณี, ตัวอย่าง
+instinct;n;สัญชาตญาณ
+institution;n;สถาบัน
+integration;n;การบูรณาการ
+intelligence;n;สติปัญญา
+intention;n;ความตั้งใจ
+interaction;n;ปฏิสัมพันธ์
+interruption;n;การขัดจังหวะ
+interval;n;ช่วงห่าง
+involvement;n;การมีส่วนเกี่ยวข้อง
+justification;n;เหตุผลรองรับ
+knowledge;n;ความรู้
+lateness;n;ความล่าช้า
+legislature;n;สภานิติบัญญัติ
+level;n;ระดับ
+lifestyle;n;รูปแบบการใช้ชีวิต
+lifetime;n;ตลอดชีวิต
+limitation;n;ข้อจำกัด
+litigation;n;การฟ้องร้อง
+location;n;ที่ตั้ง
+
+@ exam-nouns-m | Key Nouns M–Z | คำนามสำคัญ M–Z
+majority;n;ส่วนใหญ่
+matter;n/v;เรื่อง; มีความสำคัญ
+mayor;n;นายกเทศมนตรี
+means;n;วิธีการ
+measurement;n;การวัด, ขนาด
+memory;n;ความทรงจำ
+method;n;วิธีการ
+methodology;n;ระเบียบวิธี
+minister;n;รัฐมนตรี
+misunderstanding;n;ความเข้าใจผิด
+mobility;n;การเคลื่อนที่
+mode;n;รูปแบบ, โหมด
+modification;n;การดัดแปลง
+momentum;n;แรงส่ง
+movement;n;การเคลื่อนไหว
+mystery;n;ปริศนา
+nature;n;ธรรมชาติ, ลักษณะ
+neighbor;n;เพื่อนบ้าน
+novelty;n;ความแปลกใหม่
+objection;n;การคัดค้าน
+obligation;n;ภาระผูกพัน
+obstacle;n;อุปสรรค
+occasion;n;โอกาส, งาน
+occurrence;n;เหตุการณ์ที่เกิดขึ้น
+odor;n;กลิ่น (ไม่พึงประสงค์)
+operation;n;การดำเนินงาน
+operator;n;ผู้ควบคุมเครื่อง, พนักงานรับสาย
+opportunity;n;โอกาส
+option;n;ตัวเลือก
+ordinance;n;ข้อบัญญัติท้องถิ่น
+organization;n;องค์กร
+origin;n;ต้นกำเนิด
+outcome;n;ผลลัพธ์
+pace;n;จังหวะ, ความเร็ว
+participation;n;การมีส่วนร่วม
+passion;n;ความหลงใหล
+patience;n;ความอดทน
+peak;n;จุดสูงสุด
+perception;n;การรับรู้
+percentage;n;อัตราร้อยละ
+perfection;n;ความสมบูรณ์แบบ
+period;n;ช่วงเวลา
+permission;n;การอนุญาต
+perseverance;n;ความเพียรพยายาม
+persistence;n;ความไม่ย่อท้อ
+personality;n;บุคลิกภาพ
+phase;n;ระยะ, ช่วง
+phenomenon;n;ปรากฏการณ์
+philosophy;n;ปรัชญา
+popularity;n;ความนิยม
+population;n;ประชากร
+portal;n;เว็บพอร์ทัล
+position;n;ตำแหน่ง
+possession;n;ทรัพย์สิน, การครอบครอง
+possibility;n;ความเป็นไปได้
+potential;n/adj;ศักยภาพ; ที่อาจเป็นไปได้
+practice;n/v;การปฏิบัติ, สำนักงานแพทย์/ทนาย; ฝึกฝน
+precaution;n;การป้องกันไว้ก่อน
+prediction;n;การคาดการณ์
+preference;n;ความชอบ
+premises;n;บริเวณสถานที่
+preparation;n;การเตรียมการ
+prerequisite;n;เงื่อนไขที่ต้องมีก่อน
+presence;n;การปรากฏอยู่
+prestige;n;เกียรติศักดิ์
+preview;n;การดูตัวอย่างก่อน
+pride;n;ความภาคภูมิใจ
+principle;n;หลักการ
+privacy;n;ความเป็นส่วนตัว
+process;n/v;กระบวนการ; ดำเนินการ
+progress;n/v;ความคืบหน้า; คืบหน้า
+project;n/v;โครงการ; ฉาย, คาดการณ์
+prominence;n;ความโดดเด่น
+promise;n/v;คำสัญญา; สัญญา
+proof;n;หลักฐานยืนยัน
+proportion;n;สัดส่วน
+protection;n;การป้องกัน
+proximity;n;ความใกล้
+punctuality;n;ความตรงต่อเวลา
+purpose;n;จุดประสงค์
+pursuit;n;การมุ่งแสวงหา
+range;n/v;ช่วง, ขอบเขต; มีตั้งแต่
+reaction;n;ปฏิกิริยา
+readiness;n;ความพร้อม
+reality;n;ความเป็นจริง
+reassurance;n;การสร้างความมั่นใจ
+reduction;n;การลดลง
+reflection;n;ภาพสะท้อน, การใคร่ครวญ
+refusal;n;การปฏิเสธ
+regulation;n;กฎระเบียบ
+relation;n;ความสัมพันธ์
+relationship;n;ความสัมพันธ์ (ระหว่างกัน)
+relevance;n;ความเกี่ยวข้อง
+reliability;n;ความน่าเชื่อถือ
+reliance;n;การพึ่งพา
+relief;n;ความโล่งใจ, การบรรเทา
+remainder;n;ส่วนที่เหลือ
+remedy;n;วิธีแก้ไข, ยารักษา
+removal;n;การเอาออก
+reorganization;n;การปรับองค์กรใหม่
+repetition;n;การทำซ้ำ
+replacement;n;ของ/คนมาแทน
+requirement;n;ข้อกำหนด
+resistance;n;การต่อต้าน, ความต้านทาน
+resolution;n;มติ, ความละเอียดภาพ
+resource;n;ทรัพยากร
+responsibility;n;ความรับผิดชอบ
+restriction;n;ข้อห้าม, ข้อจำกัด
+result;n/v;ผลลัพธ์; ส่งผล
+retention;n;การรักษาไว้
+revision;n;การแก้ไขปรับปรุง
+reward;n/v;รางวัลตอบแทน; ให้รางวัล
+risk;n/v;ความเสี่ยง; เสี่ยง
+rival;n;คู่แข่ง
+role;n;บทบาท
+rotation;n;การหมุนเวียน
+routine;n/adj;กิจวัตร; เป็นประจำ
+rumor;n;ข่าวลือ
+scale;n;ขนาด, เครื่องชั่ง
+scenario;n;สถานการณ์จำลอง
+scrutiny;n;การตรวจสอบอย่างละเอียด
+section;n;ส่วน, แผนก
+sensitivity;n;ความอ่อนไหว
+sentiment;n;ความรู้สึก
+session;n;ช่วงการประชุม/อบรม
+setting;n;สภาพแวดล้อม, การตั้งค่า
+setup;n;การจัดเตรียม/ติดตั้ง
+shape;n;รูปร่าง
+significance;n;นัยสำคัญ
+silence;n;ความเงียบ
+similarity;n;ความคล้ายกัน
+site;n;สถานที่, ไซต์งาน
+situation;n;สถานการณ์
+skill;n;ทักษะ
+solution;n;วิธีแก้ปัญหา
+source;n;แหล่งที่มา
+span;n/v;ช่วงเวลา; ครอบคลุมช่วง
+specimen;n;ตัวอย่าง (ทดสอบ)
+speech;n;สุนทรพจน์
+standard;n/adj;มาตรฐาน
+statistics;n;สถิติ
+status;n;สถานะ
+structure;n;โครงสร้าง
+subject;n;หัวข้อ, วิชา
+submission;n;การส่งผลงาน
+substance;n;สาร, เนื้อหาสาระ
+success;n;ความสำเร็จ
+suite;n;ห้องชุด
+superiority;n;ความเหนือกว่า
+surface;n;พื้นผิว
+survival;n;การอยู่รอด
+symbol;n;สัญลักษณ์
+tactics;n;กลยุทธ์
+technique;n;เทคนิค
+tension;n;ความตึงเครียด
+term;n;เงื่อนไข, วาระ, ศัพท์
+terms;n;เงื่อนไขสัญญา
+theme;n;หัวข้อหลัก
+theory;n;ทฤษฎี
+thesis;n;วิทยานิพนธ์
+topic;n;หัวข้อ
+trait;n;ลักษณะนิสัย
+transformation;n;การเปลี่ยนโฉม
+transition;n;การเปลี่ยนผ่าน
+translation;n;การแปล
+trouble;n/v;ปัญหา, ความยุ่งยาก
+understanding;n;ความเข้าใจ
+uniqueness;n;ความเป็นเอกลักษณ์
+unit;n;หน่วย, ห้องชุด
+usage;n;การใช้งาน
+variable;n/adj;ตัวแปร; ไม่แน่นอน
+variation;n;ความแปรผัน
+version;n;ฉบับ, รุ่น
+visibility;n;ทัศนวิสัย, การมองเห็น
+vote;n/v;การลงคะแนน; ลงคะแนน
+waste;n/v;ของเสีย; สิ้นเปลือง
+willingness;n;ความเต็มใจ
+witness;n/v;พยาน; เห็นเหตุการณ์
+zone;n;เขต, โซน

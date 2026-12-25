@@ -1,0 +1,437 @@
+@ exam-food | Food & Cooking | อาหาร & การทำครัว
+meal;n;มื้ออาหาร
+refreshments;n;ของว่างและเครื่องดื่ม
+entree;n;อาหารจานหลัก
+main course;n;อาหารจานหลัก (คอร์ส)
+specialty;n;เมนูเด่น, ความเชี่ยวชาญเฉพาะ
+flavor;n;รสชาติ
+flavorful;adj;รสชาติกลมกล่อม
+savory;adj;รสเค็ม/กลมกล่อม (ไม่หวาน)
+spicy;adj;เผ็ด
+bittersweet;adj;หวานปนขม
+tasty;adj;อร่อย
+taste;v/n;ชิม; รสชาติ
+texture;n;เนื้อสัมผัส
+scent;n;กลิ่นหอม
+fragrance;n;กลิ่นหอม, น้ำหอม
+aromatic;adj;มีกลิ่นหอม
+frozen;adj;แช่แข็ง
+fresh;adj;สด
+freshly;adv;สด ๆ, เพิ่งทำเสร็จ
+freshness;n;ความสดใหม่
+homemade;adj;ทำเอง, ทำที่บ้าน
+organic;adj;ออร์แกนิก, อินทรีย์
+organically;adv;แบบอินทรีย์
+nutritious;adj;มีคุณค่าทางอาหาร
+nutritional;adj;ทางโภชนาการ
+nutrient;n;สารอาหาร
+protein;n;โปรตีน
+wholesome;adj;ดีต่อสุขภาพ
+dietary;adj;เกี่ยวกับอาหารการกิน
+dietary restriction;n;ข้อจำกัดด้านอาหาร
+diet;n;อาหารที่กินประจำ, การควบคุมอาหาร
+allergen;n;สารก่อภูมิแพ้
+flour;n;แป้ง
+baker;n;คนทำขนมปัง
+roast;v/adj;อบ, คั่ว
+grill;v/n;ย่าง; เตาย่าง
+fry;v;ทอด
+boil;v;ต้มเดือด
+steam;v/n;นึ่ง; ไอน้ำ
+slice;v/n;หั่นเป็นแผ่น; ชิ้นบาง
+blend;v/n;ผสมให้เข้ากัน; ส่วนผสม
+mixture;n;ส่วนผสม
+almond;n;อัลมอนด์
+walnut;n;วอลนัท
+nut;n;ถั่วเปลือกแข็ง
+bean;n;ถั่ว, เมล็ดกาแฟ
+cinnamon;n;อบเชย
+syrup;n;น้ำเชื่อม
+salmon;n;ปลาแซลมอน
+beef;n;เนื้อวัว
+leftover;n/adj;อาหารเหลือ; ที่เหลือ
+serving;n;ปริมาณต่อหนึ่งที่
+tablespoon;n;ช้อนโต๊ะ
+hungry;adj;หิว
+thirsty;adj;กระหายน้ำ
+treat;n/v;ของกินพิเศษ; รักษา, ปฏิบัติต่อ, เลี้ยง
+takeout;n;อาหารสั่งกลับบ้าน
+dine-in;adj;นั่งทานที่ร้าน
+lunch special;n;เมนูพิเศษมื้อกลางวัน
+grab a bite;phr;หาอะไรกินเร็ว ๆ
+grocery store;n;ร้านขายของชำ
+produce;n/v;ผักผลไม้สด; ผลิต
+vegetable;n;ผัก
+grocer;n;เจ้าของร้านชำ
+banquet hall;n;ห้องจัดเลี้ยง
+
+@ exam-fashion | Clothing, Materials & Style | เสื้อผ้า วัสดุ & สไตล์
+clothes;n;เสื้อผ้า
+garment;n;เสื้อผ้า (ชิ้น)
+attire;n;เครื่องแต่งกาย
+outfit;n;ชุดแต่งกาย
+outerwear;n;เสื้อผ้าสวมทับ
+sportswear;n;ชุดกีฬา
+footwear;n;รองเท้า (รวม)
+sandal;n;รองเท้าแตะรัดส้น
+boot;n;รองเท้าบูต
+sleeve;n;แขนเสื้อ
+pocket;n;กระเป๋าเสื้อ/กางเกง
+vest;n;เสื้อกั๊ก
+apron;n;ผ้ากันเปื้อน
+scarf;n;ผ้าพันคอ
+glove;n;ถุงมือ
+helmet;n;หมวกกันน็อก
+jewelry;n;เครื่องประดับ
+necklace;n;สร้อยคอ
+bracelet;n;กำไลข้อมือ
+earring;n;ต่างหู
+eyeglasses;n;แว่นสายตา
+sunglasses;n;แว่นกันแดด
+costume;n;ชุดการแสดง
+tailor;n/v;ช่างตัดเสื้อ; ปรับให้เหมาะ
+fabric;n;ผ้า
+cloth;n;ผืนผ้า
+cotton;n;ฝ้าย
+linen;n;ผ้าลินิน
+silk;n;ผ้าไหม
+leather;n;หนัง
+rubber;n;ยาง
+fiber;n;เส้นใย
+synthetic;adj;สังเคราะห์
+artificial;adj;เทียม, ประดิษฐ์
+genuine;adj;แท้, จริงใจ
+authentic;adj;แท้, ดั้งเดิม
+ceramic;adj/n;เซรามิก
+pottery;n;เครื่องปั้นดินเผา
+clay;n;ดินเหนียว
+marble;n;หินอ่อน
+brass;n;ทองเหลือง
+silver;n;เงิน (โลหะ)
+aluminum;n;อะลูมิเนียม
+metal;n;โลหะ
+plastic;n/adj;พลาสติก
+foam;n;โฟม, ฟอง
+vinyl;n;ไวนิล
+stainless;adj;ไม่เป็นสนิม
+dye;v/n;ย้อมสี; สีย้อม
+stain;n/v;รอยเปื้อน; ทำเปื้อน
+stain-resistant;adj;กันคราบ
+fade;v;ซีดจาง
+shrink;v;หดตัว
+tear;v/n;ฉีกขาด; รอยขาด
+worn;adj;สึก, เก่าจากการใช้
+waterproof;adj;กันน้ำ
+absorb;v;ดูดซับ
+laundry;n;การซักรีด, ผ้าที่ต้องซัก
+detergent;n;ผงซักฟอก
+dryer;n;เครื่องอบผ้า
+dry cleaner;n;ร้านซักแห้ง
+iron;v/n;รีดผ้า; เตารีด, เหล็ก
+pattern;n;ลวดลาย, รูปแบบ
+stripe;n;ลายทาง
+embroidery;n;การเย็บปักถักร้อย
+decorate;v;ตกแต่ง
+decoration;n;ของตกแต่ง
+decorative;adj;สำหรับตกแต่ง
+decorator;n;นักตกแต่ง
+decor;n;การตกแต่ง
+interior;n/adj;ภายใน
+interior design;n;การออกแบบภายใน
+interior designer;n;นักออกแบบภายใน
+elegant;adj;หรูหรา สง่างาม
+stylish;adj;มีสไตล์
+sleek;adj;เรียบหรู, เงางาม
+casual;adj;ลำลอง, ไม่เป็นทางการ
+formal;adj;เป็นทางการ
+informal;adj;ไม่เป็นทางการ
+old-fashioned;adj;ล้าสมัย, แบบเก่า
+vintage;adj;วินเทจ, เก่าย้อนยุค
+antique;n/adj;ของเก่า, โบราณ
+contemporary;adj;ร่วมสมัย
+classic;adj;คลาสสิก
+handmade;adj;ทำด้วยมือ
+handcrafted;adj;ทำด้วยมืออย่างประณีต
+craft;n/v;งานฝีมือ; ประดิษฐ์
+artisan;n;ช่างฝีมือ
+colorful;adj;สีสันสดใส
+bright;adj;สว่าง, สดใส
+pale;adj;สีอ่อน, ซีด
+color scheme;n;โทนสี
+fitting room;n;ห้องลองเสื้อ
+dress code;n;ระเบียบการแต่งกาย
+dress shirt;n;เสื้อเชิ้ตทางการ
+tight;adj;คับ, แน่น
+loose;adj;หลวม
+fit;v/adj;พอดีตัว; แข็งแรง
+size;n;ขนาด
+brand-new;adj;ใหม่เอี่ยม
+
+@ exam-health | Health, Sports & Leisure | สุขภาพ กีฬา & งานอดิเรก
+wellness;n;สุขภาวะ
+check-up;n;การตรวจเช็กสุขภาพ
+eye exam;n;การตรวจตา
+dental practice;n;คลินิกทันตกรรม
+teeth;n;ฟัน
+toothbrush;n;แปรงสีฟัน
+oral hygiene;n;สุขอนามัยช่องปาก
+sanitary;adj;ถูกสุขลักษณะ
+disinfect;v;ฆ่าเชื้อ
+injury;n;การบาดเจ็บ
+injure;v;ทำให้บาดเจ็บ
+hurt;v;เจ็บ, ทำร้าย
+sick;adj;ป่วย
+flu;n;ไข้หวัดใหญ่
+muscle;n;กล้ามเนื้อ
+shoulder;n;ไหล่
+wrist;n;ข้อมือ
+skin;n;ผิวหนัง
+hearing;n;การได้ยิน
+sleep;v/n;นอนหลับ
+rest;v/n;พักผ่อน; ส่วนที่เหลือ
+relax;v;ผ่อนคลาย
+stress;n/v;ความเครียด; เน้นย้ำ
+stressful;adj;ตึงเครียด
+soothing;adj;ช่วยให้ผ่อนคลาย
+lotion;n;โลชั่น
+shampoo;n;แชมพู
+cosmetics;n;เครื่องสำอาง
+hairstylist;n;ช่างทำผม
+salon;n;ร้านเสริมสวย
+haircut;n;การตัดผม
+fitness center;n;ฟิตเนส, ห้องออกกำลังกาย
+gym;n;โรงยิม
+workout;n;การออกกำลังกาย
+work out;phr v;ออกกำลังกาย, ได้ผลดี
+treadmill;n;ลู่วิ่ง
+yoga;n;โยคะ
+personal trainer;n;เทรนเนอร์ส่วนตัว
+champion;n;แชมป์
+semifinal;n;รอบรองชนะเลิศ
+league;n;ลีก
+opponent;n;คู่แข่ง, ฝ่ายตรงข้าม
+score;n/v;คะแนน; ทำคะแนน
+race;n/v;การแข่งวิ่ง; แข่ง
+marathon;n;มาราธอน
+runner;n;นักวิ่ง
+cyclist;n;นักปั่นจักรยาน
+bicycle;n;จักรยาน
+swimmer;n;นักว่ายน้ำ
+goalkeeper;n;ผู้รักษาประตู
+recreation;n;นันทนาการ
+recreational;adj;เพื่อนันทนาการ
+leisure;n;เวลาว่าง
+hobby;n;งานอดิเรก
+enthusiast;n;ผู้หลงใหล/ชื่นชอบ
+enthusiasm;n;ความกระตือรือร้น
+photography;n;การถ่ายภาพ
+gardening;n;การทำสวน
+puzzle;n;ปริศนา, ตัวต่อ
+chess;n;หมากรุก
+outing;n;การออกไปเที่ยว
+retreat;n;สัมมนา/พักผ่อนนอกสถานที่
+healthful;adj;ดีต่อสุขภาพ
+diagnostic;adj;เพื่อการวินิจฉัย
+medical record;n;เวชระเบียน
+medical records;n;เวชระเบียน (แฟ้มประวัติ)
+pediatric;adj;เกี่ยวกับกุมารเวช
+elderly;adj;สูงอายุ
+senior citizen;n;ผู้สูงอายุ
+lifeguard;n;เจ้าหน้าที่ช่วยชีวิตทางน้ำ
+volunteer;n/v;อาสาสมัคร; อาสา
+charitable;adj;เพื่อการกุศล
+donate;v;บริจาค
+donation;n;เงิน/ของบริจาค
+donor;n;ผู้บริจาค
+fundraiser;n;งานระดมทุน, ผู้ระดมทุน
+fundraising;n;การระดมทุน
+
+@ exam-arts | Arts, Media & Events | ศิลปะ สื่อ & อีเวนต์
+exhibitor;n;ผู้ออกบูธ/จัดแสดง
+booth;n;บูธ
+trade show;n;งานแสดงสินค้า
+trade fair;n;งานแสดงสินค้า (นานาชาติ)
+career fair;n;งานหางาน
+ceremony;n;พิธี
+ceremonial;adj;เกี่ยวกับพิธีการ
+celebration;n;งานเฉลิมฉลอง
+celebrate;v;ฉลอง
+anniversary;n;วันครบรอบ
+gathering;n;งานพบปะ
+get-together;n;การสังสรรค์
+stage;n;เวที, ขั้นตอน
+backdrop;n;ฉากหลัง
+crowd;n;ฝูงชน
+applause;n;เสียงปรบมือ
+usher;n;พนักงานนำที่นั่ง
+assigned seat;n;ที่นั่งที่กำหนดไว้
+intermission;n;พักครึ่งการแสดง
+perform;v;แสดง, ปฏิบัติงาน
+performer;n;นักแสดง
+actor;n;นักแสดงชาย
+actress;n;นักแสดงหญิง
+understudy;n;นักแสดงสำรอง
+cast;n/v;ทีมนักแสดง; คัดนักแสดง
+troupe;n;คณะการแสดง
+celebrity;n;คนดัง
+fame;n;ชื่อเสียง
+playwright;n;นักเขียนบทละคร
+script;n;บท
+screenplay;n;บทภาพยนตร์
+plot;n;โครงเรื่อง, แปลงที่ดิน
+scene;n;ฉาก
+character;n;ตัวละคร, ลักษณะนิสัย
+documentary;n;สารคดี
+trilogy;n;ไตรภาค
+sequel;n;ภาคต่อ
+episode;n;ตอน (รายการ)
+series;n;ชุด, ซีรีส์
+screening;n;การฉาย, การคัดกรอง
+footage;n;ภาพวิดีโอที่ถ่ายไว้
+photo shoot;n;การถ่ายแบบ/ถ่ายภาพ
+photographer;n;ช่างภาพ
+videographer;n;ช่างถ่ายวิดีโอ
+podcast;n;พอดแคสต์
+listener;n;ผู้ฟัง
+announcer;n;ผู้ประกาศ
+journalist;n;นักข่าว
+journalism;n;วารสารศาสตร์
+reporter;n;ผู้สื่อข่าว
+critic;n;นักวิจารณ์
+critique;n/v;บทวิจารณ์; วิจารณ์
+reviewer;n;ผู้เขียนรีวิว
+article;n;บทความ
+edition;n;ฉบับพิมพ์
+author;n;ผู้เขียน
+novelist;n;นักเขียนนวนิยาย
+novel;n/adj;นวนิยาย; แปลกใหม่
+fiction;n;เรื่องแต่ง
+nonfiction;n;สารคดี (หนังสือ)
+biography;n;ชีวประวัติ
+autobiography;n;อัตชีวประวัติ
+memoir;n;บันทึกความทรงจำ
+poetry;n;บทกวี
+poem;n;กลอน
+poet;n;กวี
+literature;n;วรรณกรรม
+literary;adj;ทางวรรณกรรม
+manuscript;n;ต้นฉบับ
+chapter;n;บท (หนังสือ)
+paragraph;n;ย่อหน้า
+excerpt;n;ข้อความที่ตัดตอนมา
+proofreader;n;คนพิสูจน์อักษร
+essay;n;เรียงความ
+hardcover;n;หนังสือปกแข็ง
+paperback;n;หนังสือปกอ่อน
+bestseller;n;หนังสือ/สินค้าขายดี
+best-selling;adj;ขายดี
+librarian;n;บรรณารักษ์
+book club;n;ชมรมหนังสือ
+autograph;n;ลายเซ็นคนดัง
+sketch;n/v;ภาพร่าง; ร่างภาพ
+painting;n;ภาพวาดสี
+painter;n;จิตรกร, ช่างทาสี
+illustration;n;ภาพประกอบ
+illustrate;v;อธิบายด้วยภาพ/ตัวอย่าง
+heritage;n;มรดกทางวัฒนธรรม
+historian;n;นักประวัติศาสตร์
+historic;adj;ที่สำคัญทางประวัติศาสตร์
+historical;adj;เกี่ยวกับประวัติศาสตร์
+ancient;adj;โบราณ
+medieval;adj;ยุคกลาง
+archaeological;adj;ทางโบราณคดี
+cultural;adj;ทางวัฒนธรรม
+tradition;n;ประเพณี
+traditional;adj;ดั้งเดิม
+composer;n;นักแต่งเพลง
+compose;v;แต่ง (เพลง), ประกอบด้วย
+conductor;n;วาทยกร, พนักงานตรวจตั๋ว
+instrumental;adj;มีส่วนสำคัญ, เพลงบรรเลง
+violinist;n;นักไวโอลิน
+pianist;n;นักเปียโน
+soundtrack;n;เพลงประกอบ
+choreography;n;การออกแบบท่าเต้น
+debut;n/v;การเปิดตัวครั้งแรก
+nominate;v;เสนอชื่อเข้าชิง
+nomination;n;การเสนอชื่อ
+nominee;n;ผู้ได้รับการเสนอชื่อ
+finalist;n;ผู้เข้ารอบสุดท้าย
+contestant;n;ผู้เข้าแข่งขัน
+judge;n/v;กรรมการ, ผู้พิพากษา; ตัดสิน
+prize;n;รางวัล
+plaque;n;โล่, แผ่นป้าย
+award-winning;adj;ได้รับรางวัล
+acclaimed;adj;ได้รับการยกย่อง
+keynote speaker;n;ผู้บรรยายหลัก
+guest speaker;n;วิทยากรรับเชิญ
+lecturer;n;ผู้บรรยาย, อาจารย์
+panelist;n;ผู้ร่วมเสวนา
+thought-provoking;adj;กระตุ้นความคิด
+breathtaking;adj;สวยจนน่าทึ่ง
+captivate;v;ทำให้หลงใหล
+captivating;adj;มีเสน่ห์ดึงดูด
+fascinating;adj;น่าหลงใหล, น่าสนใจมาก
+memorable;adj;น่าจดจำ
+unforgettable;adj;ลืมไม่ลง
+inspire;v;สร้างแรงบันดาลใจ
+inspiration;n;แรงบันดาลใจ
+giveaway;n;ของแจกฟรี
+
+@ exam-travel | Travel & Transportation | เดินทาง & ยานพาหนะ
+vehicle;n;ยานพาหนะ
+automobile;n;รถยนต์
+automotive;adj;เกี่ยวกับยานยนต์
+sedan;n;รถเก๋ง
+van;n;รถตู้
+truck;n;รถบรรทุก
+tractor;n;รถแทรกเตอร์
+motorcycle;n;รถจักรยานยนต์
+scooter;n;สกู๊ตเตอร์
+fleet;n;ฝูงรถ/เรือ/เครื่องบิน
+tire;n;ยางรถ
+wheel;n;ล้อ, พวงมาลัย
+brake;n/v;เบรก
+tune-up;n;การตรวจเช็กและปรับเครื่อง
+tow;v;ลากจูง
+seat belt;n;เข็มขัดนิรภัย
+driver's license;n;ใบขับขี่
+traffic;n;การจราจร
+congestion;n;ความแออัด
+rush hour;n;ชั่วโมงเร่งด่วน
+carpool;v/n;นั่งรถร่วมกัน
+public transportation;n;ขนส่งสาธารณะ
+rail;n;ราง, รถไฟ
+crew;n;ลูกเรือ, ทีมงาน
+aisle seat;n;ที่นั่งริมทางเดิน
+window seat;n;ที่นั่งริมหน้าต่าง
+carry-on;n/adj;กระเป๋าถือขึ้นเครื่อง
+belongings;n;ของใช้ส่วนตัว
+baggage claim;n;จุดรับกระเป๋า
+connecting flight;n;เที่ยวบินต่อเครื่อง
+round-trip;adj;ไป-กลับ
+one-way;adj;เที่ยวเดียว
+domestic;adj;ภายในประเทศ
+international;adj;ระหว่างประเทศ
+direction;n;ทิศทาง
+directions;n;คำบอกทาง, คำแนะนำวิธีทำ
+map;n;แผนที่
+navigational;adj;ใช้ในการนำทาง
+excursion;n;ทริปเที่ยวสั้น ๆ
+expedition;n;การเดินทางสำรวจ
+guidebook;n;หนังสือนำเที่ยว
+tour guide;n;มัคคุเทศก์
+tourist attraction;n;สถานที่ท่องเที่ยว
+frequent flyer;n;ผู้โดยสารที่บินบ่อย
+bed-and-breakfast;n;ที่พักพร้อมอาหารเช้า
+hotelier;n;เจ้าของโรงแรม
+hospitality;n;การต้อนรับ, ธุรกิจโรงแรม
+front desk;n;แผนกต้อนรับ
+check out;phr v;เช็กเอาต์, ยืม, ลองดู
+on board;phr;บนเครื่อง/เรือ, ร่วมทีม
+give a ride;phr;ให้ติดรถไปด้วย
+drop off;phr v;ไปส่ง, นำมาส่ง
+pick up;phr v;ไปรับ, หยิบขึ้น
+baggage handler;n;พนักงานขนสัมภาระ
+rental car;n;รถเช่า
+access road;n;ถนนทางเข้า
+turnoff;n;ทางแยกเลี้ยว

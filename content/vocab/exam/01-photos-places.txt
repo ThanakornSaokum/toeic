@@ -1,0 +1,436 @@
+# ศัพท์จากข้อสอบจริง 28 ชุด — format: word ; pos ; Thai meaning
+# ประโยคตัวอย่างดึงจากข้อสอบอัตโนมัติ (tools/exam_examples.py → content/vocab/exam/examples.tsv)
+# ห้ามเปลี่ยนตัวสะกดของคำที่มีแล้ว: id ในฐานข้อมูลผู้ใช้สร้างจากคำนี้
+
+@ exam-photos | Part 1 · Actions in Photos | Part 1 · ท่าทางในภาพ
+lean;v;พิง, เอนตัว
+lean against;phr v;พิงกับ
+bend;v;ก้ม, งอ
+kneel;v;คุกเข่า
+crouch;v;นั่งยอง, หมอบ
+stare;v;จ้องมอง
+stare at;phr v;จ้องมองที่
+grasp;v;จับแน่น, เข้าใจ
+grab;v;คว้า, หยิบเร็ว ๆ
+grip;v/n;กำแน่น; การจับ
+reach for;phr v;เอื้อมหยิบ
+hang;v;แขวน, ห้อย
+hang up;phr v;แขวนขึ้น, วางสาย
+wipe;v;เช็ด
+wipe off;phr v;เช็ดออก
+sweep;v;กวาด
+mop;v/n;ถูพื้น; ไม้ถูพื้น
+rinse;v;ล้างน้ำเปล่า
+polish;v/n;ขัดเงา; น้ำยาขัด
+scatter;v;กระจัดกระจาย
+stack;v/n;วางซ้อนกัน; กอง
+pile;n/v;กอง; กองสุม
+a stack of;phr;กองหนึ่ง, ปึกหนึ่ง
+fold;v;พับ
+wrap;v;ห่อ
+tie;v;ผูก, มัด
+fasten;v;รัด, ยึดให้แน่น
+buckle;v/n;รัดเข็มขัด; หัวเข็มขัด
+button;v/n;ติดกระดุม; ปุ่ม
+roll;v/n;กลิ้ง, ม้วน; ม้วน
+roll up;phr v;ม้วนขึ้น, พับแขนเสื้อ
+pour;v;เท, ริน
+spill;v;ทำหก, ล้นออก
+stir;v;คน, กวน
+dig;v;ขุด
+dig up;phr v;ขุดขึ้นมา
+rake;v/n;คราด, กวาดใบไม้; คราด
+shovel;v/n;ตัก, ขุดด้วยพลั่ว; พลั่ว
+weed;v/n;ถอนวัชพืช; วัชพืช
+trim;v;ตัดแต่ง, เล็ม
+mow;v;ตัดหญ้า
+sew;v;เย็บ
+stitch;v/n;เย็บ; ฝีเข็ม
+hammer;v/n;ตอกด้วยค้อน; ค้อน
+drill;v/n;เจาะ; สว่าน
+nail;n/v;ตะปู, เล็บ; ตอกตะปู
+climb;v;ปีน, ขึ้น
+step down;phr v;ก้าวลง, ลงจากตำแหน่ง
+stroll;v;เดินเล่น
+jog;v;วิ่งเหยาะ
+row;n/v;แถว; พายเรือ
+paddle;v/n;พาย; ไม้พาย
+dive;v;ดำน้ำ, พุ่งลง
+float;v;ลอย
+ride;v/n;ขี่, นั่ง (รถ); การโดยสาร
+wave;v/n;โบกมือ; คลื่น
+gesture;v/n;ทำท่าทาง; ท่าทาง
+greet;v;ทักทาย, ต้อนรับ
+pose;v;โพสท่า, ก่อ (ปัญหา)
+pose for;phr v;โพสท่าสำหรับ
+face;v;หันหน้าไปทาง, เผชิญ
+gather around;phr v;มารวมตัวรอบ ๆ
+search through;phr v;ค้นหาในสิ่งของ
+point at;phr v;ชี้ไปที่
+push;v;ผลัก, ดัน
+pull;v;ดึง, ลาก
+haul;v;ขนลาก, ขนส่ง
+haul away;phr v;ขนออกไป
+throw;v;ขว้าง, โยน
+drop;v/n;ทำตก, ลดลง; การลดลง
+lay;v;วาง, ปู
+lie;v;นอน, วางอยู่
+lock;v/n;ล็อก; กุญแจ
+unlock;v;ปลดล็อก
+unpack;v;แกะของออก
+load up;phr v;บรรทุกของขึ้น
+occupied;adj;มีคนใช้อยู่, ไม่ว่าง
+unoccupied;adj;ว่าง, ไม่มีคนใช้
+propped against;adj phr;พิงไว้กับ
+put on;phr v;กำลังสวมใส่
+try on;phr v;ลองสวม
+take off;phr v;ถอดออก, (เครื่องบิน) ขึ้น
+put away;phr v;เก็บเข้าที่
+set out;phr v;จัดวาง, ออกเดินทาง
+pass out;phr v;แจก
+line up;phr v;เข้าแถว, จัดหาไว้
+in a row;phr;เรียงเป็นแถว
+side by side;phr;เคียงข้างกัน
+in the distance;phr;ในระยะไกล
+on display;phr;จัดแสดงอยู่
+across from;prep;ตรงข้ามกับ
+underneath;prep;ใต้, ข้างใต้
+beneath;prep;ใต้, ภายใต้
+alongside;prep;ข้าง ๆ, เคียงข้าง
+opposite;prep/adj;ตรงข้าม
+beside;prep;ข้าง ๆ
+
+@ exam-objects | Part 1 · Objects & Furniture | Part 1 · สิ่งของ & เฟอร์นิเจอร์
+shelf;n;ชั้นวางของ
+drawers;n;ลิ้นชัก (หลายชั้น)
+cupboard;n;ตู้เก็บของ, ตู้กับข้าว
+cushion;n;เบาะรอง, หมอนอิง
+couch;n;โซฟายาว
+armchair;n;เก้าอี้มีที่เท้าแขน
+stool;n;เก้าอี้ไม่มีพนัก
+rug;n;พรมผืนเล็ก
+carpet;n;พรม
+curtain;n;ผ้าม่าน
+pillow;n;หมอน
+mattress;n;ที่นอน
+blanket;n;ผ้าห่ม
+towel;n;ผ้าเช็ดตัว
+tablecloth;n;ผ้าปูโต๊ะ
+linens;n;ผ้าปูที่นอน/ผ้าใช้ในบ้าน
+lamp;n;โคมไฟ
+light fixture;n;ดวงโคม, อุปกรณ์ไฟ
+lightbulb;n;หลอดไฟ
+bulb;n;หลอดไฟ, หัวพืช
+candle;n;เทียน
+vase;n;แจกัน
+mirror;n;กระจกเงา
+frame;n/v;กรอบ; ใส่กรอบ
+portrait;n;ภาพเหมือน
+sculpture;n;ประติมากรรม
+statue;n;รูปปั้น
+basket;n;ตะกร้า
+bucket;n;ถังน้ำ
+tray;n;ถาด
+jar;n;ขวดโหล
+mug;n;แก้วมีหู
+bowl;n;ชาม
+pan;n;กระทะ
+pot;n;หม้อ, กระถาง
+kettle;n;กาต้มน้ำ
+silverware;n;ช้อนส้อมมีด
+cookware;n;เครื่องครัว
+dinnerware;n;ชุดจานชาม
+dishware;n;ถ้วยชาม
+glassware;n;เครื่องแก้ว
+stove;n;เตา
+sink;n;อ่างล้าง
+faucet;n;ก๊อกน้ำ
+countertop;n;พื้นผิวเคาน์เตอร์
+counter;n;เคาน์เตอร์
+dishwasher;n;เครื่องล้างจาน
+refrigerator;n;ตู้เย็น
+freezer;n;ช่องแช่แข็ง
+blender;n;เครื่องปั่น
+toaster;n;เครื่องปิ้งขนมปัง
+vacuum;n/v;เครื่องดูดฝุ่น; ดูดฝุ่น
+heater;n;เครื่องทำความร้อน
+furnace;n;เตาให้ความร้อน
+radiator;n;เครื่องทำความร้อนแบบแผง
+thermostat;n;ตัวควบคุมอุณหภูมิ
+fan;n;พัดลม, แฟนคลับ
+ladder;n;บันไดปีน
+stepladder;n;บันไดพับ
+tool;n;เครื่องมือ
+toolbox;n;กล่องเครื่องมือ
+wheelbarrow;n;รถเข็นล้อเดียว
+cart;n;รถเข็น
+cardboard;n;กระดาษแข็ง
+strap;n;สายรัด
+string;n;เชือกเส้นเล็ก, สาย
+hose;n;สายยาง
+pole;n;เสา, ไม้ยาว
+cord;n;สายไฟ, เชือก
+hook;n;ตะขอ
+hanger;n;ไม้แขวนเสื้อ
+handle;n/v;มือจับ; จัดการ
+lid;n;ฝาปิด
+tote bag;n;ถุงผ้า
+backpack;n;กระเป๋าเป้
+purse;n;กระเป๋าถือสตรี
+handbag;n;กระเป๋าถือ
+wallet;n;กระเป๋าสตางค์
+umbrella;n;ร่ม
+goggles;n;แว่นตานิรภัย
+binoculars;n;กล้องส่องทางไกล
+musical instrument;n;เครื่องดนตรี
+awning;n;กันสาด
+canopy;n;หลังคาผ้าใบ
+furnishings;n;เครื่องตกแต่งบ้าน
+upholstery;n;วัสดุหุ้มเบาะ
+slipcover;n;ผ้าคลุมเฟอร์นิเจอร์
+podium;n;แท่นยืนพูด
+display case;n;ตู้จัดแสดง
+file cabinet;n;ตู้เอกสาร
+potted plant;n;ต้นไม้ในกระถาง
+trash;n;ขยะ
+garbage;n;ขยะ (เศษอาหาร)
+recycling bin;n;ถังรีไซเคิล
+
+@ exam-places | Buildings, Streets & Construction | อาคาร ถนน & ก่อสร้าง
+sidewalk;n;ทางเท้า
+pavement;n;พื้นถนน, ทางเท้า
+pathway;n;ทางเดิน
+walkway;n;ทางเดินเชื่อม
+curb;n;ขอบทางเท้า
+curbside;adj;ริมทางเท้า
+roadway;n;ถนน (ส่วนที่รถวิ่ง)
+lane;n;ช่องทางเดินรถ
+intersection;n;สี่แยก
+pedestrian;n;คนเดินเท้า
+bridge;n;สะพาน
+tunnel;n;อุโมงค์
+canal;n;คลอง
+bypass;n;ทางเลี่ยงเมือง
+exit;n/v;ทางออก; ออก
+entrance;n;ทางเข้า
+entryway;n;โถงทางเข้า
+gateway;n;ประตูสู่, ทางเข้า
+gate;n;ประตูรั้ว, ประตูขึ้นเครื่อง
+doorway;n;ช่องประตู
+lobby;n;ล็อบบี้
+foyer;n;ห้องโถงหน้า
+lounge;n/v;ห้องพักผ่อน; เอนกายพัก
+staircase;n;บันได (ทั้งช่วง)
+stairway;n;บันได
+stairs;n;ขั้นบันได
+upstairs;adv;ชั้นบน
+downstairs;adv;ชั้นล่าง
+escalator;n;บันไดเลื่อน
+railing;n;ราวกั้น
+handrail;n;ราวจับ
+ramp;n;ทางลาด
+rooftop;n;ดาดฟ้า
+balcony;n;ระเบียง
+terrace;n;ลานระเบียง
+courtyard;n;ลานกลางอาคาร
+backyard;n;สนามหลังบ้าน
+fence;n;รั้ว
+barn;n;โรงนา
+greenhouse;n;เรือนกระจก
+storefront;n;หน้าร้าน
+plaza;n;ลานกว้าง, จัตุรัส
+square;n;จัตุรัส, สี่เหลี่ยมจัตุรัส
+fountain;n;น้ำพุ
+monument;n;อนุสาวรีย์
+landmark;n;สถานที่สำคัญ
+tower;n;หอคอย
+skyscraper;n;ตึกระฟ้า
+high-rise;n/adj;ตึกสูง
+skyline;n;เส้นขอบฟ้าของเมือง
+stadium;n;สนามกีฬาใหญ่
+playground;n;สนามเด็กเล่น
+library;n;ห้องสมุด
+mall;n;ห้างสรรพสินค้า
+supermarket;n;ซูเปอร์มาร์เก็ต
+bookstore;n;ร้านหนังสือ
+convenience store;n;ร้านสะดวกซื้อ
+hardware store;n;ร้านวัสดุและเครื่องมือ
+laundromat;n;ร้านซักผ้าหยอดเหรียญ
+courthouse;n;ศาล
+city hall;n;ศาลากลาง
+city council;n;สภาเทศบาล
+community center;n;ศูนย์ชุมชน
+parking lot;n;ลานจอดรถ
+downtown;n/adv;ย่านใจกลางเมือง
+suburban;adj;ชานเมือง
+urban;adj;ในเมือง
+rural;adj;ชนบท
+neighborhood;n;ย่าน, ละแวกบ้าน
+countryside;n;ชนบท
+village;n;หมู่บ้าน
+district;n;เขต, ย่าน
+province;n;จังหวัด, มณฑล
+vicinity;n;บริเวณใกล้เคียง
+brick;n;อิฐ
+concrete;n/adj;คอนกรีต; เป็นรูปธรรม
+cement;n;ปูนซีเมนต์
+tile;n;กระเบื้อง
+wooden;adj;ทำจากไม้
+hardwood;n;ไม้เนื้อแข็ง
+timber;n;ไม้ท่อน
+steel;n;เหล็กกล้า
+drywall;n;แผ่นยิปซัม
+insulation;n;ฉนวน
+shingle;n;แผ่นมุงหลังคา
+carpentry;n;งานไม้
+pave;v;ลาดยาง, ปูพื้นถนน
+resurface;v;ลาดผิวถนนใหม่
+repaint;v;ทาสีใหม่
+demolish;v;รื้อถอน
+demolition;n;การรื้อถอน
+refurbish;v;ปรับปรุงใหม่
+restoration;n;การบูรณะ
+restore;v;บูรณะ, ทำให้กลับคืน
+architect;n;สถาปนิก
+architecture;n;สถาปัตยกรรม
+architectural;adj;เกี่ยวกับสถาปัตยกรรม
+builder;n;ผู้สร้าง, ผู้รับเหมา
+floor plan;n;แผนผังชั้น
+ground floor;n;ชั้นล่างสุด
+square footage;n;พื้นที่เป็นตารางฟุต
+square meter;n;ตารางเมตร
+drainage;n;การระบายน้ำ
+gutter;n;รางน้ำฝน
+sewer;n;ท่อระบายน้ำเสีย
+sewage;n;น้ำเสีย
+pipe;n;ท่อ
+pipeline;n;ท่อส่ง, แผนงานที่รออยู่
+leak;v/n;รั่ว; รอยรั่ว
+clog;v;อุดตัน
+crack;n/v;รอยร้าว; แตกร้าว
+debris;n;เศษซาก
+dust;n;ฝุ่น
+hard hat;n;หมวกนิรภัย
+safety cone;n;กรวยจราจร
+barrier;n;สิ่งกีดขวาง
+barricade;n;แผงกั้น
+road closure;n;การปิดถนน
+road work;n;งานซ่อมถนน
+building code;n;ข้อบังคับอาคาร
+well-lit;adj;มีแสงสว่างเพียงพอ
+spacious;adj;กว้างขวาง
+compact;adj;กะทัดรัด
+adjacent;adj;ที่อยู่ติดกัน
+adjoining;adj;ติดกัน, ต่อเนื่องกัน
+nearby;adj/adv;ใกล้เคียง
+indoor;adj;ในร่ม
+outdoor;adj;กลางแจ้ง
+outdoors;adv;กลางแจ้ง, นอกอาคาร
+waterfront;n;พื้นที่ริมน้ำ
+
+@ exam-nature | Nature, Weather & Farming | ธรรมชาติ อากาศ & เกษตร
+landscape;n;ภูมิทัศน์
+landscaper;n;นักจัดสวน
+scenery;n;ทิวทัศน์
+scenic;adj;ทิวทัศน์สวยงาม
+wildlife;n;สัตว์ป่า
+habitat;n;ถิ่นที่อยู่อาศัย
+species;n;ชนิดพันธุ์
+creature;n;สิ่งมีชีวิต
+ecosystem;n;ระบบนิเวศ
+biodiversity;n;ความหลากหลายทางชีวภาพ
+conservation;n;การอนุรักษ์
+conserve;v;อนุรักษ์, ประหยัด
+preserve;v;รักษา, คงสภาพ
+preservation;n;การเก็บรักษา, การอนุรักษ์
+sanctuary;n;เขตรักษาพันธุ์สัตว์
+sustainability;n;ความยั่งยืน
+sustainable;adj;ยั่งยืน
+renewable;adj;หมุนเวียนใช้ใหม่ได้
+eco-friendly;adj;เป็นมิตรต่อสิ่งแวดล้อม
+environment;n;สิ่งแวดล้อม
+environmental;adj;ด้านสิ่งแวดล้อม
+environmentally;adv;ในเชิงสิ่งแวดล้อม
+pollution;n;มลพิษ
+emission;n;การปล่อยก๊าซ
+carbon;n;คาร์บอน
+fossil fuel;n;เชื้อเพลิงฟอสซิล
+solar;adj;เกี่ยวกับแสงอาทิตย์
+solar panel;n;แผงโซลาร์เซลล์
+recyclable;adj;รีไซเคิลได้
+reusable;adj;ใช้ซ้ำได้
+wastewater;n;น้ำทิ้ง
+landfill;n;ที่ฝังกลบขยะ
+reservoir;n;อ่างเก็บน้ำ
+pond;n;บ่อน้ำ, สระ
+stream;n/v;ลำธาร; สตรีม
+shore;n;ชายฝั่ง
+coast;n;ชายฝั่งทะเล
+coastal;adj;ตามชายฝั่ง
+mainland;n;แผ่นดินใหญ่
+continent;n;ทวีป
+slope;n;ทางลาด, ความลาดชัน
+cave;n;ถ้ำ
+woods;n;ป่าไม้
+rainfall;n;ปริมาณน้ำฝน
+rainstorm;n;พายุฝน
+snowstorm;n;พายุหิมะ
+storm;n;พายุ
+breeze;n;ลมอ่อน ๆ
+humidity;n;ความชื้นในอากาศ
+moisture;n;ความชื้น
+temperature;n;อุณหภูมิ
+climate;n;ภูมิอากาศ
+inclement;adj;เลวร้าย (อากาศ)
+mild;adj;อ่อน, ไม่รุนแรง
+freeze;v;แช่แข็ง, แข็งตัว
+sunlight;n;แสงแดด
+shade;n;ร่มเงา
+soil;n;ดิน
+fertilizer;n;ปุ๋ย
+pesticide;n;ยาฆ่าแมลง
+herbicide;n;ยากำจัดวัชพืช
+irrigate;v;ให้น้ำ, ชลประทาน
+crop;n;พืชผล
+harvest;n/v;การเก็บเกี่ยว; เก็บเกี่ยว
+grain;n;ธัญพืช, ลายไม้
+wheat;n;ข้าวสาลี
+seed;n;เมล็ดพันธุ์
+seedling;n;ต้นกล้า
+shrub;n;พุ่มไม้
+bush;n;พุ่มไม้เตี้ย
+hedge;n;แนวพุ่มไม้
+herb;n;สมุนไพร
+bloom;v;ออกดอก
+blossom;n;ดอกไม้ (ไม้ผล)
+floral;adj;เกี่ยวกับดอกไม้
+florist;n;คนขายดอกไม้
+vegetation;n;พืชพรรณ
+greenery;n;พื้นที่สีเขียว, ต้นไม้ใบหญ้า
+lawn;n;สนามหญ้า
+orchard;n;สวนผลไม้
+farmland;n;พื้นที่เพาะปลูก
+agriculture;n;เกษตรกรรม
+agricultural;adj;เกี่ยวกับการเกษตร
+cattle;n;วัวควาย
+livestock;n;ปศุสัตว์
+dairy;n/adj;ผลิตภัณฑ์นม
+grower;n;ผู้ปลูก
+gardener;n;คนสวน
+cultivate;v;เพาะปลูก, บ่มเพาะ
+hydroponic;adj;ปลูกพืชแบบไม่ใช้ดิน
+forestry;n;วนศาสตร์, การป่าไม้
+botanical garden;n;สวนพฤกษศาสตร์
+trail;n;เส้นทางเดินป่า
+hike;v/n;เดินป่า; การเดินป่า
+hiker;n;นักเดินป่า
+canoe;n;เรือแคนู
+migrate;v;อพยพ, ย้ายถิ่น
+migration;n;การอพยพ
+flood;n/v;น้ำท่วม
+mineral;n;แร่ธาตุ
+granite;n;หินแกรนิต
+aquatic;adj;เกี่ยวกับน้ำ, ที่อยู่ในน้ำ
+marine;adj;เกี่ยวกับทะเล
+native;adj/n;พื้นเมือง; คนท้องถิ่น
+wild;adj;ป่า, ตามธรรมชาติ

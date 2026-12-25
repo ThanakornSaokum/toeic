@@ -1072,3 +1072,187 @@ shipping | Shipping takes three to five business days. | การจัดส�
 supplier | We changed suppliers to reduce costs. | เราเปลี่ยนผู้จัดหาสินค้าเพื่อลดต้นทุน
 tender | The city invited tenders for the new bridge. | เมืองเปิดประกวดราคาสร้างสะพานใหม่
 vendor | Food vendors will be set up outside the stadium. | ผู้ขายอาหารจะตั้งร้านนอกสนามกีฬา
+
+# คำจากข้อสอบที่อยู่แค่ในตัวเลือก หรือข้อสอบใช้คนละความหมาย → ประโยคเขียนเอง
+blanket | The hotel provides an extra blanket in every closet. | โรงแรมมีผ้าห่มสำรองไว้ในตู้ทุกห้อง
+rainstorm | The outdoor concert was delayed by a sudden rainstorm. | คอนเสิร์ตกลางแจ้งล่าช้าเพราะพายุฝนที่มากะทันหัน
+outerwear | The store has moved its winter outerwear to the second floor. | ร้านย้ายเสื้อกันหนาวไปไว้ที่ชั้นสอง
+genuine | All of our bags are made from genuine leather. | กระเป๋าทุกใบของเราทำจากหนังแท้
+hairstylist | The salon is looking for an experienced hairstylist. | ร้านเสริมสวยกำลังหาช่างทำผมที่มีประสบการณ์
+swimmer | A swimmer is climbing out of the pool. | นักว่ายน้ำกำลังขึ้นจากสระ
+videographer | We hired a videographer to record the product launch. | เราจ้างช่างวิดีโอมาบันทึกงานเปิดตัวสินค้า
+novelist | The novelist will sign copies of her latest book. | นักเขียนนวนิยายจะเซ็นหนังสือเล่มล่าสุดของเธอ
+excerpt | The magazine printed an excerpt from his new book. | นิตยสารตีพิมพ์ข้อความบางตอนจากหนังสือเล่มใหม่ของเขา
+bestseller | Her first cookbook became a bestseller within a month. | ตำราอาหารเล่มแรกของเธอขายดีภายในเดือนเดียว
+scooter | Visitors can rent a scooter near the station. | นักท่องเที่ยวเช่าสกู๊ตเตอร์ได้ใกล้สถานี
+biologist | A marine biologist will lead the boat tour. | นักชีววิทยาทางทะเลจะนำทัวร์ทางเรือ
+surveyor | A surveyor measured the land before construction began. | นักสำรวจวัดที่ดินก่อนเริ่มก่อสร้าง
+inexperienced | The course is designed for inexperienced drivers. | หลักสูตรนี้ออกแบบมาสำหรับคนขับที่ยังขาดประสบการณ์
+competent | We need a competent assistant who can work independently. | เราต้องการผู้ช่วยที่มีความสามารถและทำงานเองได้
+competence | The exam tests your competence in basic accounting. | ข้อสอบวัดความสามารถด้านบัญชีเบื้องต้นของคุณ
+occupational | The factory follows strict occupational safety rules. | โรงงานปฏิบัติตามกฎความปลอดภัยในการทำงานอย่างเคร่งครัด
+sender | The package was returned to the sender. | พัสดุถูกส่งคืนให้ผู้ส่ง
+categorize | Please categorize the receipts by date. | กรุณาจัดหมวดใบเสร็จตามวันที่
+classification | The library uses a simple classification system. | ห้องสมุดใช้ระบบจำแนกหมวดหมู่ที่เรียบง่าย
+objective | The main objective of the training is to improve service. | วัตถุประสงค์หลักของการอบรมคือพัฒนาการบริการ
+make-progress | The team continues to make progress on the design. | ทีมมีความคืบหน้าเรื่องการออกแบบอย่างต่อเนื่อง
+importer | The company is a leading importer of coffee beans. | บริษัทเป็นผู้นำเข้าเมล็ดกาแฟรายใหญ่
+pricey | The restaurant is a little pricey, but the food is excellent. | ร้านนี้แพงไปนิด แต่อาหารยอดเยี่ยม
+economize | We must economize on office supplies this quarter. | ไตรมาสนี้เราต้องประหยัดเครื่องใช้สำนักงาน
+width | Please measure the width of the doorway before ordering the desk. | กรุณาวัดความกว้างของช่องประตูก่อนสั่งโต๊ะ
+invention | His invention made packaging much faster. | สิ่งประดิษฐ์ของเขาทำให้การบรรจุเร็วขึ้นมาก
+inventor | The inventor applied for a patent last year. | นักประดิษฐ์ยื่นขอสิทธิบัตรเมื่อปีที่แล้ว
+flammable | Keep flammable liquids away from the heater. | เก็บของเหลวไวไฟให้ห่างจากเครื่องทำความร้อน
+instruction-manual | The instruction manual explains how to assemble the shelf. | คู่มืออธิบายวิธีประกอบชั้นวางของ
+search-engine | Our Web site appears first on every search engine. | เว็บไซต์ของเราขึ้นเป็นอันดับแรกในทุกเครื่องมือค้นหา
+amuse | The speaker's stories amused the audience. | เรื่องเล่าของวิทยากรทำให้ผู้ฟังขบขัน
+conceal | The cables are concealed behind the wall. | สายไฟถูกซ่อนไว้หลังผนัง
+confide | She confided in her mentor about the job offer. | เธอเล่าเรื่องข้อเสนองานให้พี่เลี้ยงฟังเป็นการส่วนตัว
+cooperate | The two departments cooperate on every major project. | สองแผนกร่วมมือกันในทุกโครงการใหญ่
+exclude | The listed price excludes tax and delivery. | ราคาที่แสดงไม่รวมภาษีและค่าส่ง
+exert | The new director exerts a strong influence on the team. | ผู้อำนวยการคนใหม่มีอิทธิพลต่อทีมมาก
+familiarize | Please familiarize yourself with the safety rules. | กรุณาทำความคุ้นเคยกับกฎความปลอดภัย
+ignore | Do not ignore the warning light on the machine. | อย่าเพิกเฉยต่อไฟเตือนบนเครื่อง
+induce | Low prices induced many shoppers to visit the store. | ราคาถูกชักนำให้ลูกค้าจำนวนมากมาที่ร้าน
+isolate | The technician isolated the cause of the problem. | ช่างแยกหาสาเหตุของปัญหาได้
+multiply | Online orders multiplied after the advertisement aired. | คำสั่งซื้อออนไลน์เพิ่มขึ้นหลายเท่าหลังโฆษณาออกอากาศ
+oblige | The contract obliges the supplier to deliver on time. | สัญญาบังคับให้ผู้จัดส่งส่งของตรงเวลา
+obstruct | Parked cars must not obstruct the emergency exit. | รถที่จอดต้องไม่กีดขวางทางออกฉุกเฉิน
+pretend | He pretended to be a customer to test the service. | เขาแสร้งเป็นลูกค้าเพื่อทดสอบบริการ
+pronounce | Could you tell me how to pronounce your last name? | ช่วยบอกวิธีออกเสียงนามสกุลของคุณได้ไหม
+reassess | We should reassess the budget after the first month. | เราควรประเมินงบประมาณใหม่หลังเดือนแรก
+regulate | This valve regulates the flow of water. | วาล์วนี้ควบคุมการไหลของน้ำ
+signal | A green light signals that the machine is ready. | ไฟเขียวส่งสัญญาณว่าเครื่องพร้อมใช้งาน
+tighten | Tighten the screws before moving the chair. | ขันสกรูให้แน่นก่อนย้ายเก้าอี้
+validate | Visitors can validate their parking tickets at the front desk. | ผู้มาติดต่อประทับตราบัตรจอดรถได้ที่แผนกต้อนรับ
+weaken | A strong currency may weaken export sales. | ค่าเงินที่แข็งอาจทำให้ยอดส่งออกอ่อนลง
+approximation | The figure is only an approximation of the final cost. | ตัวเลขนี้เป็นเพียงค่าประมาณของต้นทุนสุดท้าย
+authentication | Two-step authentication keeps your account safe. | การยืนยันตัวตนสองขั้นตอนช่วยให้บัญชีปลอดภัย
+comprehension | The quiz checks your comprehension of the policy. | แบบทดสอบนี้วัดความเข้าใจนโยบายของคุณ
+consistency | Customers value the consistency of our products. | ลูกค้าให้คุณค่ากับความสม่ำเสมอของสินค้าเรา
+constraint | Budget constraints forced us to delay the project. | ข้อจำกัดด้านงบทำให้เราต้องเลื่อนโครงการ
+disagreement | There was some disagreement about the new schedule. | มีความเห็นไม่ตรงกันเรื่องตารางใหม่
+distinction | There is a clear distinction between the two plans. | สองแผนนี้มีความแตกต่างกันชัดเจน
+encouragement | Her manager's encouragement helped her apply for the position. | กำลังใจจากผู้จัดการช่วยให้เธอกล้าสมัครตำแหน่งนี้
+estimation | In my estimation, the work will take three weeks. | จากการประมาณของผม งานนี้จะใช้เวลาสามสัปดาห์
+examination | A careful examination revealed a small crack. | การตรวจอย่างละเอียดพบรอยร้าวเล็ก ๆ
+extent | The engineers assessed the extent of the damage. | วิศวกรประเมินขอบเขตของความเสียหาย
+fragment | Workers found a fragment of an ancient vase. | คนงานพบชิ้นส่วนแตกของแจกันโบราณ
+friendliness | Guests often praise the friendliness of the staff. | แขกมักชมความเป็นมิตรของพนักงาน
+hesitation | She accepted the offer without hesitation. | เธอรับข้อเสนอโดยไม่ลังเล
+lateness | Repeated lateness may result in a warning. | การมาสายซ้ำ ๆ อาจถูกตักเตือน
+perception | The campaign changed the public's perception of the brand. | แคมเปญเปลี่ยนการรับรู้ของสาธารณชนที่มีต่อแบรนด์
+precaution | As a precaution, wear gloves when handling the liquid. | เพื่อป้องกันไว้ก่อน ให้สวมถุงมือเมื่อจับของเหลวนี้
+prominence | The architect gained prominence after designing the museum. | สถาปนิกมีชื่อเสียงโดดเด่นหลังออกแบบพิพิธภัณฑ์
+pursuit | He left the company in pursuit of a new career. | เขาออกจากบริษัทเพื่อมุ่งหาอาชีพใหม่
+relation | The report shows the relation between price and demand. | รายงานแสดงความสัมพันธ์ระหว่างราคากับความต้องการ
+relevance | The committee questioned the relevance of the data. | คณะกรรมการสงสัยว่าข้อมูลเกี่ยวข้องหรือไม่
+remedy | The best remedy for the problem is regular maintenance. | วิธีแก้ปัญหาที่ดีที่สุดคือการบำรุงรักษาเป็นประจำ
+substance | Do not mix this substance with water. | ห้ามผสมสารนี้กับน้ำ
+thesis | She wrote her thesis on consumer behavior. | เธอเขียนวิทยานิพนธ์เรื่องพฤติกรรมผู้บริโภค
+transformation | The old factory's transformation into a hotel took two years. | การเปลี่ยนโรงงานเก่าเป็นโรงแรมใช้เวลาสองปี
+translation | The contract includes an English translation. | สัญญามีฉบับแปลภาษาอังกฤษแนบมาด้วย
+accountable | Each manager is accountable for the results of the team. | ผู้จัดการแต่ละคนต้องรับผิดชอบต่อผลงานของทีม
+appreciative | We are appreciative of your continued support. | เราซาบซึ้งในการสนับสนุนของคุณเสมอมา
+careless | A careless mistake delayed the shipment. | ความผิดพลาดจากความประมาททำให้การส่งของล่าช้า
+civil | The bridge was designed by a team of civil engineers. | สะพานนี้ออกแบบโดยทีมวิศวกรโยธา
+constant | The storage room must be kept at a constant temperature. | ห้องเก็บของต้องรักษาอุณหภูมิให้คงที่
+cooperative | The staff were very cooperative during the audit. | พนักงานให้ความร่วมมือดีมากระหว่างการตรวจสอบบัญชี
+distant | The company ships its goods to distant markets. | บริษัทส่งสินค้าไปยังตลาดที่ห่างไกล
+dominant | The firm holds a dominant position in the market. | บริษัทครองตำแหน่งผู้นำเหนือคู่แข่งในตลาด
+exhausted | The crew was exhausted after the night shift. | ทีมงานเหนื่อยล้าหลังเข้ากะกลางคืน
+gradual | We have seen a gradual increase in sales. | เราเห็นยอดขายเพิ่มขึ้นทีละน้อย
+hopeful | Ms. Reyes is hopeful that the permit will be approved. | คุณเรเยสมีความหวังว่าใบอนุญาตจะผ่าน
+imaginative | The judges praised her imaginative window display. | กรรมการชมการจัดหน้าร้านที่เปี่ยมจินตนาการของเธอ
+intentional | The change to the logo was intentional. | การเปลี่ยนโลโก้เป็นความตั้งใจ
+legitimate | Only customers with a legitimate complaint will receive a refund. | เฉพาะลูกค้าที่ร้องเรียนอย่างมีเหตุอันชอบธรรมจึงจะได้เงินคืน
+marginal | The new software made only a marginal difference. | ซอฟต์แวร์ใหม่ทำให้ต่างไปเพียงเล็กน้อย
+objectionable | The editor removed the objectionable comments. | บรรณาธิการลบความเห็นที่ไม่เหมาะสมออก
+obligatory | Attendance at the safety meeting is obligatory. | การเข้าประชุมเรื่องความปลอดภัยเป็นข้อบังคับ
+odd | The engine is making an odd noise. | เครื่องยนต์มีเสียงแปลก ๆ
+persistent | The technician finally fixed the persistent leak. | ในที่สุดช่างก็ซ่อมรอยรั่วเรื้อรังได้
+plain | She chose a plain design for the business cards. | เธอเลือกแบบเรียบ ๆ สำหรับนามบัตร
+probable | Heavy rain is the probable cause of the delay. | ฝนตกหนักน่าจะเป็นสาเหตุของความล่าช้า
+regulatory | The product is waiting for regulatory approval. | สินค้ากำลังรอการอนุมัติจากหน่วยงานกำกับดูแล
+respective | The managers returned to their respective offices. | ผู้จัดการแยกย้ายกลับห้องทำงานของแต่ละคน
+severe | Severe weather closed the airport for six hours. | สภาพอากาศรุนแรงทำให้สนามบินปิดหกชั่วโมง
+skillful | The project needs a skillful negotiator. | โครงการนี้ต้องการนักเจรจาที่มีฝีมือ
+sudden | There was a sudden drop in temperature. | อุณหภูมิลดลงกะทันหัน
+systematic | We need a more systematic way to store files. | เราต้องการวิธีเก็บไฟล์ที่เป็นระบบกว่านี้
+ultimate | Our ultimate goal is to open stores in every region. | เป้าหมายสูงสุดของเราคือเปิดร้านในทุกภูมิภาค
+broadly | The new policy was broadly accepted by employees. | พนักงานส่วนใหญ่ยอมรับนโยบายใหม่
+concisely | Please describe your work experience concisely. | กรุณาอธิบายประสบการณ์ทำงานอย่างกระชับ
+consecutively | The pages must be numbered consecutively. | ต้องใส่เลขหน้าเรียงต่อเนื่องกัน
+cooperatively | The two teams worked cooperatively to meet the deadline. | สองทีมทำงานร่วมมือกันเพื่อให้ทันกำหนด
+cordially | You are cordially invited to our annual dinner. | ขอเรียนเชิญท่านร่วมงานเลี้ยงอาหารค่ำประจำปีด้วยความยินดี
+deliberately | The instructions were deliberately kept simple. | คำแนะนำถูกทำให้เรียบง่ายอย่างจงใจ
+doubtfully | He looked doubtfully at the old machine. | เขามองเครื่องเก่าอย่างไม่ค่อยแน่ใจ
+essentially | The two models are essentially the same. | โดยพื้นฐานแล้วสองรุ่นนี้เหมือนกัน
+explicitly | The contract explicitly states the payment date. | สัญญาระบุวันชำระเงินไว้อย่างชัดแจ้ง
+hardly | The new printer makes hardly any noise. | เครื่องพิมพ์ใหม่แทบจะไม่มีเสียงเลย
+impressively | Sales rose impressively after the redesign. | ยอดขายเพิ่มขึ้นอย่างน่าประทับใจหลังออกแบบใหม่
+inadvertently | An employee inadvertently deleted the file. | พนักงานลบไฟล์โดยไม่ตั้งใจ
+lightly | Press the button lightly to start the machine. | กดปุ่มเบา ๆ เพื่อเริ่มเครื่อง
+likewise | Rents have increased, and food prices have likewise gone up. | ค่าเช่าสูงขึ้น และราคาอาหารก็สูงขึ้นเช่นเดียวกัน
+meanwhile | Meanwhile, the marketing team will prepare the brochures. | ในขณะเดียวกัน ทีมการตลาดจะเตรียมโบรชัวร์
+mildly | Reviewers were only mildly interested in the new phone. | ผู้รีวิวสนใจโทรศัพท์รุ่นใหม่เพียงเล็กน้อย
+minimally | The storm minimally affected our delivery schedule. | พายุกระทบตารางส่งของของเราน้อยมาก
+narrowly | The proposal was narrowly approved by the council. | ข้อเสนอผ่านสภาไปอย่างหวุดหวิด
+nonetheless | The hotel was full; nonetheless, the service was excellent. | โรงแรมเต็ม แต่กระนั้นบริการก็ยอดเยี่ยม
+nowhere | The missing invoice was nowhere to be found. | หาใบแจ้งหนี้ที่หายไปไม่เจอที่ไหนเลย
+practically | The auditorium was practically empty by nine o'clock. | หอประชุมแทบจะว่างเปล่าตอนเก้าโมง
+predictably | Predictably, ticket prices rose during the holidays. | เป็นไปตามคาด ราคาตั๋วสูงขึ้นช่วงวันหยุด
+preferably | Send us a copy of your résumé, preferably by e-mail. | ส่งประวัติย่อมาให้เรา ถ้าเป็นไปได้ขอทางอีเมล
+profitably | The branch has operated profitably since it opened. | สาขานี้ดำเนินงานอย่างมีกำไรตั้งแต่เปิด
+punctually | The train departed punctually at noon. | รถไฟออกตรงเวลาตอนเที่ยง
+reliably | The new system works reliably even in cold weather. | ระบบใหม่ทำงานได้อย่างวางใจได้แม้อากาศหนาว
+seldom | Mr. Cho seldom misses a staff meeting. | คุณโชไม่ค่อยขาดประชุมพนักงาน
+severely | The road was severely damaged by the flood. | ถนนเสียหายอย่างรุนแรงจากน้ำท่วม
+sharply | The price of fuel rose sharply last month. | ราคาเชื้อเพลิงพุ่งขึ้นอย่างรวดเร็วเมื่อเดือนที่แล้ว
+similarly | The two buildings are similarly designed. | อาคารสองหลังออกแบบคล้ายกัน
+supposedly | The new app is supposedly easier to use. | ว่ากันว่าแอปใหม่ใช้ง่ายกว่า
+tremendously | Your advice has helped us tremendously. | คำแนะนำของคุณช่วยเราได้อย่างมหาศาล
+urgently | The clinic urgently needs more nurses. | คลินิกต้องการพยาบาลเพิ่มอย่างเร่งด่วน
+utterly | The view from the terrace is utterly beautiful. | วิวจากระเบียงสวยงามอย่างที่สุด
+vaguely | The job description was vaguely worded. | รายละเอียดงานเขียนไว้อย่างคลุมเครือ
+wholly | The company is wholly owned by the Sato family. | บริษัทนี้ตระกูลซาโตะเป็นเจ้าของทั้งหมด
+in-order-that | Please reply by Friday in order that we may book the room. | กรุณาตอบภายในวันศุกร์ เพื่อให้เราจองห้องได้
+neither | Neither of the candidates has management experience. | ผู้สมัครทั้งสองคนไม่มีประสบการณ์บริหารเลย
+besides | Besides English, she speaks two other languages. | นอกจากภาษาอังกฤษแล้ว เธอยังพูดได้อีกสองภาษา
+in-brief | In brief, the project will be finished on time. | กล่าวโดยย่อ โครงการจะเสร็จตรงเวลา
+look-after | Who will look after the front desk during lunch? | ใครจะดูแลแผนกต้อนรับช่วงพักเที่ยง
+use-up | We have used up all the printer paper. | เราใช้กระดาษพิมพ์จนหมดแล้ว
+wrap-up | Let's wrap up the meeting before noon. | สรุปปิดประชุมกันก่อนเที่ยงเถอะ
+iron | A man is ironing a shirt. | ผู้ชายกำลังรีดเสื้อ
+nail | He hung the picture on a nail. | เขาแขวนรูปไว้กับตะปู
+serving | This recipe makes four servings. | สูตรนี้ทำได้สี่ที่
+mark-down | All winter coats have been marked down by 30 percent. | เสื้อโค้ตกันหนาวทุกตัวลดราคาลง 30 เปอร์เซ็นต์
+adhere-to | All drivers must adhere to the speed limit. | คนขับทุกคนต้องปฏิบัติตามกำหนดความเร็ว
+work-out | She works out at the gym before going to the office. | เธอออกกำลังกายที่ยิมก่อนเข้าออฟฟิศ
+hold-on | Please hold on while I transfer your call. | กรุณารอสักครู่ ฉันจะโอนสายให้
+hold-up | Road repairs may hold up traffic this morning. | การซ่อมถนนอาจทำให้รถติดเช้านี้
+call-for | The recipe calls for two cups of flour. | สูตรนี้ต้องใช้แป้งสองถ้วย
+carry-out | The technicians will carry out a safety inspection. | ช่างจะดำเนินการตรวจความปลอดภัย
+come-up | Something urgent has come up, so I must cancel our lunch. | มีเรื่องด่วนเกิดขึ้น ฉันเลยต้องยกเลิกนัดมื้อเที่ยง
+take-over | Ms. Lin will take over as branch manager in May. | คุณหลินจะเข้ารับตำแหน่งผู้จัดการสาขาต่อในเดือนพฤษภาคม
+drop-by | Feel free to drop by my office this afternoon. | แวะมาที่ห้องทำงานฉันบ่ายนี้ได้เลย
+get-back-to | I will get back to you with an answer tomorrow. | ฉันจะติดต่อกลับพร้อมคำตอบพรุ่งนี้
+look-up | You can look up the address on our Web site. | คุณค้นหาที่อยู่ได้บนเว็บไซต์ของเรา
+make-up | I will make up the missed hours next week. | ฉันจะชดเชยชั่วโมงที่ขาดไปในสัปดาห์หน้า
+move-out | The tenants will move out at the end of the month. | ผู้เช่าจะย้ายออกตอนสิ้นเดือน
+turn-into | The old warehouse will be turned into a gallery. | โกดังเก่าจะถูกเปลี่ยนให้กลายเป็นหอศิลป์
+at-most | The repair will take two days at most. | การซ่อมจะใช้เวลาอย่างมากสองวัน
+in-effect | The new parking rules are now in effect. | กฎจอดรถใหม่มีผลบังคับใช้แล้ว
+in-place | New safety procedures are already in place. | มีขั้นตอนความปลอดภัยใหม่เตรียมไว้แล้ว
+for-now | Let's use the old schedule for now. | ตอนนี้ใช้ตารางเดิมไปก่อนนะ
+used-to | This building used to be a post office. | อาคารนี้เคยเป็นที่ทำการไปรษณีย์
+take-one-s-time | There is no rush, so please take your time. | ไม่ต้องรีบ ค่อย ๆ ทำได้เลย
+apart-from | Apart from the noise, the hotel was perfect. | นอกเหนือจากเสียงดังแล้ว โรงแรมสมบูรณ์แบบ
+up-to | The bus can carry up to forty passengers. | รถบัสรับผู้โดยสารได้สูงสุดสี่สิบคน
+ahead-of | We finished the work two days ahead of the deadline. | เราทำงานเสร็จก่อนกำหนดสองวัน
+switch-to | Many customers have switched to electronic billing. | ลูกค้าจำนวนมากเปลี่ยนไปใช้บิลอิเล็กทรอนิกส์
+on-board | Lunch will be served on board the ferry. | จะมีอาหารกลางวันเสิร์ฟบนเรือข้ามฟาก
+clean-up | Volunteers helped clean up the park after the festival. | อาสาสมัครช่วยกันทำความสะอาดสวนหลังงานเทศกาล
+report-to | New employees should report to the security office. | พนักงานใหม่ควรไปรายงานตัวที่สำนักงานรักษาความปลอดภัย
+given | Given the high cost, we decided to rent the equipment. | เมื่อคำนึงถึงราคาที่สูง เราจึงตัดสินใจเช่าอุปกรณ์
+belief | It is our belief that good service builds loyalty. | เรามีความเชื่อว่าบริการที่ดีสร้างความภักดี
