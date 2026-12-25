@@ -45,6 +45,17 @@ export const BOOKS: Book[] = [
     gradient: "from-rose-400 via-red-500 to-red-700",
     accent: "text-red-600",
   },
+  {
+    slug: "pink-white",
+    name: { en: "Pink-White Book", th: "เล่มชมพูขาว" },
+    short: "ชมพูขาว",
+    blurb: {
+      en: "5 full tests (Listening + Reading) · answer key + audio scripts, no explanations yet",
+      th: "Full Test 5 ชุด (Listening + Reading) · มีคำตอบ + บทพูด ยังไม่มีคำอธิบายรายข้อ",
+    },
+    gradient: "from-pink-300 via-pink-500 to-fuchsia-600",
+    accent: "text-pink-600",
+  },
 ];
 
 export const ALL_TESTS = tests as TestMeta[];
