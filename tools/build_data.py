@@ -23,7 +23,21 @@ TESTS = [
 ] + [
     {"id": f"gg{i}", "book": "grey-grey", "num": i, "content": f"gg{i}-", "img": f"gg{i}-", "keyL": f"GL{i}", "keyR": f"GR{i}", "asr": f"asr/gg{i}.jsonl"}
     for i in range(1, 6)
+] + [
+    # 4 เล่มใหม่: ไฟล์ใน public/data สร้างจาก OCR + ถอดเสียงไว้แล้ว สคริปต์นี้ไม่เขียนทับ แค่อ่านมาทำรายการ
+    {"id": f"{pre}{i}", "book": book, "num": i, "prebuilt": True}
+    for pre, book in (("rw", "red-white"), ("pw", "pink-white"), ("bp", "blue-purple"), ("ob", "orange-blue"))
+    for i in range(1, 6)
 ]
+
+
+def is_prebuilt(cfg):
+    """ใช้ public/data เดิม: เล่มที่ไม่มีไฟล์ content หรือชุดที่ไฟล์ถอดเสียงต้นทางไม่ได้อยู่ใน repo (กันบทพูด/เวลาเสียงหาย)"""
+    if cfg.get("prebuilt"):
+        return True
+    return bool(cfg.get("asr")) and not os.path.exists(os.path.join(ROOT, "tools", "src", cfg["asr"]))
+
+
 PART_RANGES = [(1, 1, 6), (2, 7, 31), (3, 32, 70), (4, 71, 100), (5, 101, 130), (6, 131, 146), (7, 147, 200)]
 LETTERS = "ABCD"
 TAGS = {"S", "A", "B", "C", "D", "ANS", "EV", "WHY", "XA", "XB", "XC", "XD", "GT", "GR", "GE", "VOC"}
@@ -281,12 +295,18 @@ def main():
     only = sys.argv[1:]
     for cfg in TESTS:
         tid = cfg["id"]
-        r = build(cfg)
-        if not r:
-            continue
-        data, problems = r
         out = os.path.join(ROOT, "public", "data", f"{tid}.json")
-        json.dump(data, open(out, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+        if is_prebuilt(cfg):
+            data, problems = json.load(open(out, encoding="utf-8")), []
+            if cfg.get("asr"):
+                print(f"{tid}: ไม่พบ tools/src/{cfg['asr']} — ใช้ public/data เดิม ไม่สร้างใหม่")
+        else:
+            r = build(cfg)
+            if not r:
+                continue
+            data, problems = r
+            with open(out, "w", encoding="utf-8") as f:
+                json.dump(data, f, ensure_ascii=False, separators=(",", ":"))
         parts = sorted({q["part"] for q in data["questions"]})
         if any(pr.startswith("missing questions") for pr in problems):
             print(f"{tid}: incomplete ({len(data['questions'])} questions) — not listed yet")
