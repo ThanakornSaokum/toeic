@@ -21,6 +21,7 @@ export async function loadTest(id: string): Promise<TestData> {
   if (IMAGES_BASE !== "/images")
     for (const g of d.groups) {
       if (g.image) g.image = imageUrl(g.image);
+      g.scans?.forEach((s) => (s.src = imageUrl(s.src)));
       if (g.graphic) g.graphic = g.graphic.replaceAll("](/images/", `](${IMAGES_BASE}/`).replaceAll('src="/images/', `src="${IMAGES_BASE}/`);
       if (g.passage) g.passage = g.passage.replaceAll("](/images/", `](${IMAGES_BASE}/`).replaceAll('src="/images/', `src="${IMAGES_BASE}/`);
     }

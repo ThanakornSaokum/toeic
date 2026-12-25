@@ -3,6 +3,7 @@ import { useState } from "react";
 import type { Choice, Group, Question } from "@/lib/types";
 import RichText from "./RichText";
 import Explanation from "./Explanation";
+import PassagePanel from "./PassagePanel";
 import { partInfo } from "@/lib/toeic";
 import { useLang } from "@/lib/i18n";
 
@@ -192,12 +193,16 @@ export default function GroupView({ group, questions, answers, onAnswer, review,
 
       {hasDoc ? (
         <div className="grid gap-4 lg:grid-cols-2">
-          <div className="lg:sticky lg:top-28 lg:max-h-[calc(100vh-11rem)] lg:overflow-y-auto">
-            <div className="rounded-2xl bg-white p-4 text-[15px] ring-1 ring-black/5">
-              <RichText text={group.passage!} evidence={evidences} />
-            </div>
+          <div className="min-w-0 lg:sticky lg:top-28 lg:max-h-[calc(100vh-11rem)] lg:overflow-y-auto">
+            {group.scans?.length ? (
+              <PassagePanel key={group.id} group={group} evidence={evidences} />
+            ) : (
+              <div className="rounded-2xl bg-white p-4 text-[15px] ring-1 ring-black/5">
+                <RichText text={group.passage!} evidence={evidences} />
+              </div>
+            )}
           </div>
-          <div>{questionList}</div>
+          <div className="min-w-0">{questionList}</div>
         </div>
       ) : group.graphic || (group.image && p !== 1) ? (
         <div className="grid gap-4 lg:grid-cols-2">

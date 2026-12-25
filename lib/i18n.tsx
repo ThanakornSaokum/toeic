@@ -94,6 +94,10 @@ const dict = {
   },
   "run.flagTitle": { en: "Flag to review later", th: "ทำเครื่องหมายไว้กลับมาดู" },
   "run.graphic": { en: "Graphic", th: "กราฟิก" },
+  "run.docScan": { en: "Original page", th: "ภาพต้นฉบับ" },
+  "run.docText": { en: "Text", th: "ข้อความ" },
+  "run.docZoom": { en: "Tap the page to open it full size", th: "แตะที่ภาพเพื่อเปิดขนาดเต็ม" },
+  "run.docOcr": { en: "Read from a scan. If something looks odd, check the original page.", th: "ข้อความอ่านจากภาพสแกน ถ้าตรงไหนแปลก ๆ ให้ดูภาพต้นฉบับ" },
   "run.script": { en: "Audio script", th: "Audio Script" },
   "run.scriptHint": { en: "(highlight = where the answer is)", th: "(ไฮไลต์ = จุดที่ตอบคำถาม)" },
   // audio

@@ -45,6 +45,10 @@ export interface Group {
   /** กราฟิกประกอบ Part 3/4 หรือเอกสาร Part 6/7 (markdown แบบง่าย) */
   graphic?: string;
   passage?: string;
+  /** ภาพสแกนหน้าต้นฉบับของเอกสาร Part 7 */
+  scans?: { src: string; w: number; h: number }[];
+  /** เปิดภาพต้นฉบับก่อน (ตาราง/ฟอร์ม/แชต ที่ข้อความจาก OCR จัดหน้าไม่ครบ) */
+  scanFirst?: boolean;
   /** [start, end] วินาทีในไฟล์เสียง */
   audio?: [number, number];
 }
