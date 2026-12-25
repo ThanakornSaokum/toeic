@@ -2,7 +2,7 @@
 import { Suspense, useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
-import { loadWords, parseDecks, wordIdsOf, deckById, shuffle, speak, type Word } from "@/lib/vocab";
+import { DECKS, loadWords, parseDecks, wordIdsOf, deckById, shuffle, speak, type Word } from "@/lib/vocab";
 import { vocab } from "@/lib/vocabStore";
 import { levelOf } from "@/lib/srs";
 import { useLang } from "@/lib/i18n";
@@ -123,7 +123,9 @@ function Game() {
   }, [phase, t0]);
 
   const rightText = (w: Word) => (dir === "en-syn" ? w.s![0] : short(w.m));
-  const bestKey = `${[...decks].sort().join("+")}|${size}|${dir}`;
+  // เล่น "ทุกหมวด": ใช้คีย์เดิม (core + topic) เพื่อให้สถิติเวลาที่เก็บไว้ก่อนเพิ่มหมวดจากข้อสอบยังอยู่
+  const keyDecks = decks.length === DECKS.length ? DECKS.filter((d) => d.group !== "exam").map((d) => d.id) : decks;
+  const bestKey = `${[...keyDecks].sort().join("+")}|${size}|${dir}`;
 
   const dealSet = (i: number) => {
     const ws = sets.current[i].map((id) => words!.get(id)!);
