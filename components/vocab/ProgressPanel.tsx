@@ -173,8 +173,8 @@ function Inner() {
   const ladder = (v: number, steps: number[]) => steps.find((s) => v < s) ?? steps[steps.length - 1];
   const badges: Badge[] = [
     { icon: "🔥", name: { en: "Streak", th: "ทำต่อเนื่อง" }, value: st.longest, goal: ladder(st.longest, [3, 7, 14, 30, 60, 100, 365]) },
-    { icon: "📚", name: { en: "Words learned", th: "คำที่จำได้" }, value: learned, goal: ladder(learned, [25, 100, 250, 500, 1000, allIds.length]) },
-    { icon: "💎", name: { en: "Words mastered", th: "คำที่จำแม่น" }, value: lvl.mastered, goal: ladder(lvl.mastered, [10, 50, 150, 400, 800, allIds.length]) },
+    { icon: "📚", name: { en: "Words learned", th: "คำที่จำได้" }, value: learned, goal: ladder(learned, [25, 100, 250, 500, 1000, 1500, 2500, allIds.length]) },
+    { icon: "💎", name: { en: "Words mastered", th: "คำที่จำแม่น" }, value: lvl.mastered, goal: ladder(lvl.mastered, [10, 50, 150, 400, 800, 1500, 2500, allIds.length]) },
     { icon: "⚡", name: { en: "Total XP", th: "XP สะสม" }, value: totalXp, goal: ladder(totalXp, [100, 500, 1000, 2500, 5000, 10000, 25000]) },
     { icon: "🎯", name: { en: "Daily goals hit", th: "วันที่ถึงเป้า" }, value: goalDays, goal: ladder(goalDays, [1, 5, 15, 30, 60, 100]) },
     { icon: "🧩", name: { en: "Match games", th: "เกมจับคู่" }, value: matches, goal: ladder(matches, [5, 20, 50, 100, 250]) },
